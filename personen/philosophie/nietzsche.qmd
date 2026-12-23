@@ -1,8 +1,8 @@
 ---
 title: "Friedrich Nietzsche"
-order: 1844
 person:
   id: nietzsche
+  nachname: Nietzsche
   geboren: 1844
   gestorben: 1900
   lebensdaten: "1844–1900"

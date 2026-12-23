@@ -39,6 +39,12 @@ karten2:
 
 **In den Büchern:** In Platons Frühdialogen prüft Sokrates seine Gesprächspartner, bis ihre Definitionen zerfallen. Ein Ergebnis bleibt oft aus.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Du weißt, dass Rauchen schadet, und rauchst trotzdem. Sokrates würde sagen: Dann weißt du es nicht wirklich. Im Moment der Entscheidung hältst du die Zigarette für das Bessere.
+
+**Kritik:** Aristoteles hält dagegen, dass das den Erfahrungen widerspricht. Es gibt *Willensschwäche*: Man kennt das Bessere und tut das Schlechtere (*Nikomachische Ethik*, Buch VII). Deshalb braucht Tugend für ihn auch Übung, nicht nur Einsicht.
+:::
+
 ## Tugendethik
 
 **Standpunkt:** Gut handelt, wer einen guten Charakter ausgebildet hat. Ziel ist das gelingende Leben.
@@ -49,12 +55,30 @@ karten2:
 
 **Kritik:** Welche Tugenden gelten, hängt von der Kultur ab. In Konflikten sagt die Tugendethik nicht klar, was zu tun ist.
 
+::: {.mehr titel="Beispiel, und was man auf die Kritik antwortet"}
+**Beispiel:** Ein Kind fällt ins Wasser. Wer erst überlegt, ob Retten seine Pflicht ist, dem fehlt etwas. Der Tapfere springt, weil er so *ist*. Er ist es geworden, weil er vorher oft tapfer gehandelt hat.
+
+**Die Mitte:** Tapferkeit liegt zwischen Feigheit und Tollkühnheit, Großzügigkeit zwischen Geiz und Verschwendung. Die Mitte ist kein Durchschnitt. Sie hängt von Person und Lage ab.
+
+**Gegen die Kritik:** Martha Nussbaum meint, dass alle Menschen ähnliche Grundsituationen kennen: Gefahr, Besitz, Umgang mit anderen. Zu jeder kann man fragen, was es heißt, sich darin *gut* zu verhalten. Die Antworten unterscheiden sich, die Fragen nicht.
+:::
+
 ## Hedonismus und Stoa
 
 Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 - **Epikur** (*Brief an Menoikeus*) setzt auf Lust, versteht darunter aber Schmerzfreiheit und Seelenruhe. Der Tod gehe uns nichts an: Solange wir sind, ist er nicht da.
 - Die **Stoa** (Seneca, Epiktet, Marc Aurel) rät, nur das wichtig zu nehmen, was in unserer Macht steht.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Epikur** teilt die Wünsche ein: natürliche und notwendige (essen), natürliche und nicht notwendige (fein essen), weder noch (Ruhm). Wer sich an die ersten hält, ist leicht zufrieden.
+
+**Epiktet** war als Sklave geboren. Sein *Handbüchlein* beginnt mit der Unterscheidung, was bei uns liegt (unsere Urteile, unser Wollen) und was nicht (Körper, Besitz, Ruf). Nicht die Dinge beunruhigen uns, sondern unsere Meinungen darüber.
+
+**Kritik am Hedonismus:** Robert Nozick fragt 1974: Würdest du dich an eine Maschine anschließen, die dir ein Leben lang perfekte Erlebnisse vorspielt? Wer Nein sagt, will offenbar mehr als angenehme Gefühle.
+
+**Kritik an der Stoa:** Wer Armut und Krankheit für gleichgültig erklärt, findet sich vielleicht zu schnell mit Unrecht ab.
+:::
 
 ## Deontologische Ethik
 
@@ -66,6 +90,14 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Kritik:** Was gilt, wenn zwei Pflichten sich widersprechen? Darf man lügen, um ein Leben zu retten?
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Du findest eine Geldbörse und niemand hat es gesehen. Du gibst sie zurück, *weil es sich gehört*, nicht weil du Finderlohn erwartest. Das Ergebnis kann in beiden Fällen gleich sein. Der moralische Wert ist es nach Kant nicht.
+
+**Wenn Pflichten zusammenstoßen:** W. D. Ross (1930) hält Pflichten nicht für absolut. Versprechen halten, helfen, nicht schaden: Jede gilt *auf den ersten Blick* (*prima facie*). Im Einzelfall wiegt eine schwerer. Wer zu spät zu einer Verabredung kommt, weil er einem Verletzten half, hat richtig gehandelt und schuldet trotzdem eine Entschuldigung.
+
+**Stärke:** Der Ansatz erklärt, warum man einen Unschuldigen nicht opfern darf, auch wenn es vielen nützen würde.
+:::
+
 ## Utilitarismus
 
 **Standpunkt:** Richtig ist, was das Glück aller Betroffenen insgesamt am meisten fördert.
@@ -76,16 +108,69 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Kritik:** Einzelne könnten für das Glück der Mehrheit geopfert werden. Folgen lassen sich schwer vorhersagen und Glück kaum messen.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Eine Straßenbahn rast auf fünf Menschen zu. Du kannst sie auf ein Gleis umleiten, auf dem nur einer steht. Viele würden umleiten. Fünf ist mehr als eins.
+
+**Dieselbe Rechnung, anderer Fall:** Eine Ärztin könnte fünf Kranke retten, wenn sie einen Gesunden tötet und seine Organe verteilt. Hier sagen fast alle Nein. Die Zahlen sind gleich. Also zählt für uns noch etwas anderes.
+
+**Die Antwort:** Der *Handlungsutilitarismus* prüft jede einzelne Handlung. Der *Regelutilitarismus* fragt, welche *Regel* den größten Nutzen bringt, wenn sich alle daran halten. „Ärzte dürfen Patienten opfern“ wäre eine schreckliche Regel, denn niemand ginge mehr zum Arzt.
+
+**Präferenzutilitarismus:** Singer fragte in der *Praktischen Ethik* nicht nach Lust, sondern nach den Interessen der Betroffenen. Seine Aussagen über schwer behinderte Neugeborene sind gerade in Deutschland auf scharfen Protest gestoßen.
+:::
+
 ## Mitleidsethik
 
 **Standpunkt:** Grundlage der Moral ist nicht Vernunft, sondern Mitleid.
 
 **Vertreter:** Arthur Schopenhauer (*Über die Grundlage der Moral*, 1840)
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Du siehst, wie jemand stürzt, und zuckst selbst zusammen. Für einen Augenblick ist die Grenze zwischen dir und ihm aufgehoben. Aus dieser Erfahrung stammen nach Schopenhauer Gerechtigkeit („Schade niemandem“) und Menschenliebe („Hilf, wo du kannst“). Sie schließt ausdrücklich die Tiere ein.
+
+**Kritik:** Mitleid ist parteiisch. Es gilt dem Kind auf dem Foto eher als tausend Unbekannten. Kant hält Gefühle deshalb für keine sichere Grundlage. Nietzsche geht weiter: Mitleid verdopple das Leid und beschäme den, dem es gilt.
+:::
+
 ## Verantwortungs- und Diskursethik
 
 - **Hans Jonas** (*Das Prinzip Verantwortung*, 1979): Technik wirkt weit in die Zukunft. Deshalb sind wir auch für kommende Generationen und die Natur verantwortlich.
 - **Jürgen Habermas** und **Karl-Otto Apel**: Gültig sind Normen, denen alle Betroffenen in einem fairen Gespräch zustimmen könnten.
+
+::: {.mehr titel="Beispiele und Kritik, dazu Max Weber"}
+**Jonas** verlangt eine *Heuristik der Furcht*: Solange unklar ist, wie eine Technik wirkt, soll die schlechtere Prognose mehr zählen als die bessere. Man darf vieles aufs Spiel setzen, nur nicht die Menschheit. *Kritik:* Auch Nichtstun hat Folgen. Welche Furcht soll gelten, die vor Atomkraft oder die vor dem Klimawandel?
+
+**Habermas** ersetzt Kants einsames Nachdenken durch ein Gespräch. Ich soll nicht allein prüfen, ob alle zustimmen *könnten*. Alle sollen es selbst sagen. *Kritik:* Kinder, Tiere und künftige Generationen können nicht mitreden.
+
+**Max Weber** (*Politik als Beruf*, 1919) unterscheidet zwei Haltungen: *Gesinnungsethik* tut das Richtige und überlässt die Folgen anderen. *Verantwortungsethik* steht für die absehbaren Folgen ein. Wer Politik macht, braucht nach Weber beides.
+:::
+
+## Fürsorgeethik
+
+**Standpunkt:** Moral beginnt nicht bei Regeln für Fremde, sondern bei der Sorge füreinander. Menschen sind aufeinander angewiesen.
+
+**Vertreterinnen:** Carol Gilligan (*Die andere Stimme*, 1982), Nel Noddings (*Caring*, 1984)
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Eine Frau ist todkrank. Ihr Mann kann das Medikament nicht bezahlen. Darf er es stehlen? Der Psychologe Lawrence Kohlberg legte dieses *Heinz-Dilemma* Kindern vor. Am höchsten bewertete er Antworten, die Rechte gegeneinander abwägen. Gilligan fiel auf, dass manche Mädchen anders fragten: Kann er nicht mit dem Apotheker reden? Was wird aus der Frau, wenn er ins Gefängnis muss? Das sei keine niedrigere Stufe, sondern ein anderer Blick.
+
+**Kritik:** Wer das für *weiblich* hält, schreibt alte Rollen fest. Und wer sorgt für die, die niemandem nahestehen? Deshalb verbinden viele heute beides, Fürsorge und Gerechtigkeit.
+:::
+
+## Metaethik
+
+**Frage:** Nicht: *Was* ist gut? Sondern: Was *tun* wir, wenn wir etwas gut nennen?
+
+| Position | „Folter ist falsch“ ist … | Vertreter |
+|---|---|---|
+| Realismus | eine Tatsache, die auch gälte, wenn alle anders dächten | Platon, G. E. Moore |
+| Emotivismus | Ausdruck eines Gefühls, weder wahr noch falsch | A. J. Ayer |
+| Relativismus | wahr nur für eine bestimmte Kultur | oft diskutiert, selten vertreten |
+| Irrtumstheorie | als Behauptung gemeint, aber falsch, weil es keine Werte gibt | J. L. Mackie |
+
+::: {.mehr titel="Relativismus und Toleranz"}
+Oft hört man: „Jede Kultur hat ihre Moral, also müssen wir alle tolerieren.“ Der Schluss geht nicht auf. Dass Menschen verschieden *urteilen*, heißt nicht, dass alle *recht* haben. Und „Wir müssen tolerieren“ ist selbst eine Forderung, die für alle gelten soll. Wer ganz relativistisch denkt, kann sie nicht erheben.
+
+Der Unterschied zwischen *beschreiben* und *bewerten* hilft: Dass es verschiedene Moralen gibt, ist eine Beobachtung. Was daraus folgt, muss man eigens begründen.
+:::
 
 ## Moralkritik
 
@@ -94,6 +179,14 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 **Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), Karl Marx, Michel Foucault
 
 **In den Büchern:** Die *Genealogie der Moral* nennt sich im Untertitel „eine Streitschrift“. Nietzsche argumentiert mit Wortgeschichte, Psychologie und bewusster Provokation.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Für Nietzsches *Herren* hieß „gut“ zuerst vornehm und stark, „schlecht“ nur gewöhnlich. Die Schwachen drehten das um: *Böse* heißt nun der Starke, *gut* der Bescheidene. Diese Umwertung nennt er *Sklavenmoral*. Ihr Motiv sei Groll (*Ressentiment*).
+
+**Marx** sieht in der herrschenden Moral die Interessen der herrschenden Klasse.
+
+**Kritik:** Wie eine Überzeugung entstand, entscheidet nicht, ob sie stimmt. Außerdem kritisiert Nietzsche Moral im Namen von Werten wie Redlichkeit und Lebensbejahung. Woher nimmt er die?
+:::
 
 ## Karteikarten
 

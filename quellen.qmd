@@ -14,6 +14,13 @@ Alle Texte zum Lesen und Herunterladen sind in Deutschland gemeinfrei. Das Urheb
 
 Ältere Übersetzungen weichen im Wortlaut von heutigen Schulausgaben ab. Zitiere in einer Klausur oder Hausarbeit nach der Ausgabe, die dein Kurs benutzt.
 
+## Bilder
+
+Die Porträts sind gemeinfrei oder frei lizenziert. Von den antiken Personen gibt es keine Bilder aus ihrer Lebenszeit, bei Augustinus und Thomas sind sie ebenfalls Jahrhunderte jünger: Diese Gesichter haben Künstler sich vorgestellt.
+
+::: {.bildquellen}
+:::
+
 ## Vorgaben für Nordrhein-Westfalen
 
 - [Vorgaben für das Zentralabitur 2029, Philosophie](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/philosophie_2029_gg.pdf) (Gymnasium und Gesamtschule)
@@ -28,4 +35,4 @@ Alle Texte zum Lesen und Herunterladen sind in Deutschland gemeinfrei. Das Urheb
 
 Schrift: [Figtree](https://github.com/erikdkennedy/figtree) von Erik Kennedy, [SIL Open Font License 1.1](theme/schrift/LICENSE.txt).
 
-Die Zusammenfassungen sind für diese Seite geschrieben. Lebensdaten wurden mit Wikipedia und Wikidata abgeglichen. Einen Fehler gefunden? Melde ihn über [GitHub](https://github.com/N-W-G/sophia/issues).
+Die Zusammenfassungen sind für diese Seite geschrieben. Lebensdaten wurden mit Wikipedia und Wikidata abgeglichen. Einen Fehler gefunden? Schreib an [lernwebseiten@gmx.de](mailto:lernwebseiten@gmx.de) oder melde ihn auf [GitHub](https://github.com/N-W-G/sophia/issues).

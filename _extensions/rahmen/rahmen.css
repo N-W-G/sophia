@@ -64,3 +64,5 @@ body.quarto-dark .quarto-color-scheme-toggle .bi::before { content: "\f5a1" !imp
 .ra-menue .dropdown-toggle { position: relative; }
 .ra-menue li:has(.kk-zahl) > .dropdown-toggle::before { content: ""; position: absolute; top: .3rem; right: .3rem; width: .6rem; height: .6rem; border-radius: 99px; background: var(--so-schlecht, #b03a2a); }
 @media (min-width: 992px) { body.docked .page-layout-full main.content { padding-right: 2.4rem; } }
+/* Quarto versteckt den Seitentitel am Handy, weil er sonst im (hier ausgeblendeten) Balken steht */
+h1.title.d-none { display: block !important; }

@@ -26,6 +26,18 @@ Erkenntnistheorie untersucht Quellen, Reichweite und Grenzen des Wissens. Der Ha
 
 **In den Büchern:** Sextus Empiricus sammelt im *Grundriss der pyrrhonischen Skepsis* Argumente, die jede Behauptung durch eine gleich starke Gegenbehauptung ausgleichen. Ziel ist Seelenruhe.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Wer etwas behauptet, muss es begründen. Und die Begründung? Es gibt nur drei Möglichkeiten:
+
+1. Man begründet immer weiter, ohne Ende.
+2. Man dreht sich im Kreis.
+3. Man bricht irgendwo ab.
+
+Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhausen-Trilemma*, nach dem Baron, der sich am eigenen Schopf aus dem Sumpf zieht.
+
+**Kritik:** Wer sagt „Nichts ist sicher“, behauptet damit etwas Sicheres. Kluge Skeptiker behaupten es deshalb nicht, sie enthalten sich. Eine andere Antwort: Wissen muss nicht *unfehlbar* sein, um Wissen zu sein.
+:::
+
 ## Rationalismus
 
 **Standpunkt:** Verlässliches Wissen stammt aus der Vernunft. Manche Einsichten sind angeboren.
@@ -33,6 +45,12 @@ Erkenntnistheorie untersucht Quellen, Reichweite und Grenzen des Wissens. Der Ha
 **Vertreter:** René Descartes, Baruch de Spinoza, Gottfried Wilhelm Leibniz
 
 **In den Büchern:** Descartes erzählt in den *Meditationen* (1641) in der Ich-Form von einem Experiment: Er zweifelt an allem, sogar an Mathematik, weil ein böser Geist ihn täuschen könnte. Übrig bleibt das denkende Ich. Von dort aus baut er das Wissen neu auf.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Descartes betrachtet ein Stück Wachs. Es ist hart, duftet und klingt, wenn man daraufklopft. Neben dem Feuer ändert sich alles: Geruch, Form, Härte. Trotzdem wissen wir, dass es *dasselbe* Wachs ist. Die Sinne können uns das nicht sagen, also der Verstand.
+
+**Kritik:** Wären Ideen angeboren, müssten sie allen bekannt sein, auch kleinen Kindern, sagt Locke. Außerdem droht bei Descartes ein Zirkel: Gott garantiert, dass klare Einsichten wahr sind. Dass es Gott gibt, weiß er aber aus klaren Einsichten.
+:::
 
 ## Empirismus
 
@@ -42,6 +60,14 @@ Erkenntnistheorie untersucht Quellen, Reichweite und Grenzen des Wissens. Der Ha
 
 **In den Büchern:** Hume führt in der *Untersuchung über den menschlichen Verstand* (1748) alle Vorstellungen auf Eindrücke zurück. Dann fragt er nach dem Eindruck von *Ursache*: Wir sehen nur, dass eine Billardkugel nach der anderen rollt, nie die Notwendigkeit. Die ergänzen wir aus Gewohnheit. Die Abschnitte 2 bis 5 gehören zum [NRW-Abitur 2029](../quellen.qmd).
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Locke fragt, ob jemand den Geschmack einer Ananas kennen kann, der nie eine gegessen hat. Beschreibungen helfen nicht. Man muss probieren.
+
+**Humes Gabel:** Es gibt nur zwei Arten von sinnvollen Sätzen. Entweder verbinden sie Begriffe („Ein Dreieck hat drei Seiten“), oder sie berichten Tatsachen („Es regnet“). Bücher, die weder das eine noch das andere enthalten, könne man verbrennen.
+
+**Kritik:** Leibniz ergänzt den Satz, nichts sei im Verstand, was nicht vorher in den Sinnen war: *außer dem Verstand selbst*. Und gehört Humes Gabel selbst zu einer der beiden Arten?
+:::
+
 ## Transzendentalphilosophie
 
 **Standpunkt:** Erfahrung liefert den Stoff, der Verstand die Form. Wir erkennen die Dinge, wie sie uns erscheinen.
@@ -49,6 +75,58 @@ Erkenntnistheorie untersucht Quellen, Reichweite und Grenzen des Wissens. Der Ha
 **Vertreter:** [Immanuel Kant](../personen/philosophie/kant.qmd)
 
 **In den Büchern:** Die *Kritik der reinen Vernunft* fragt nach den *Bedingungen der Möglichkeit* von Erfahrung. Kürzer und als Einstieg gedacht sind die *Prolegomena* (1783).
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Wer eine grüne Brille trägt, die er nicht absetzen kann, sieht alles grün. Er kann schon vorher sicher sagen: Auch das Nächste, was ich sehe, wird grün sein. So ähnlich wissen wir vor jeder Erfahrung, dass alles eine Ursache haben wird. Der Vergleich hinkt an einer Stelle: Die Brille verfälscht. Raum, Zeit und Ursache machen Erfahrung überhaupt erst möglich.
+
+**Kritik:** Friedrich Heinrich Jacobi fand schon 1787: Ohne das *Ding an sich* komme er nicht in Kants System hinein, *mit* ihm könne er nicht darin bleiben. Denn es soll unsere Sinne anregen, obwohl *Ursache* nur für Erscheinungen gilt. Später zeigte die Physik, dass der Raum nicht so beschaffen sein muss, wie Kant ihn für notwendig hielt.
+:::
+
+## Phänomenologie
+
+**Standpunkt:** Zurück zu den Sachen selbst: Man soll genau beschreiben, *wie* uns etwas gegeben ist, bevor man es erklärt.
+
+**Vertreter:** Edmund Husserl, Martin Heidegger, Edith Stein, Maurice Merleau-Ponty
+
+**In den Büchern:** Husserl beginnt mit den *Logischen Untersuchungen* (1900/01). Heidegger fragt in *Sein und Zeit* (1927) nicht mehr nach dem Bewusstsein, sondern nach dem Menschen, der immer schon in einer Welt lebt.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Von einem Würfel sehe ich höchstens drei Seiten. Trotzdem sehe ich einen *Würfel*, keine drei Flächen. Die Rückseite ist mitgemeint. Bewusstsein ist immer Bewusstsein *von etwas* (*Intentionalität*).
+
+**Die Methode:** Man klammert die Frage ein, ob es den Gegenstand wirklich gibt (*Epoché*), und achtet nur darauf, wie er erscheint.
+
+**Kritik:** Sind solche Beschreibungen überprüfbar? Was, wenn zwei Personen Verschiedenes beschreiben?
+:::
+
+## Pragmatismus
+
+**Standpunkt:** Was ein Gedanke bedeutet, zeigt sich an seinen praktischen Folgen. Wahr ist, was sich dauerhaft bewährt.
+
+**Vertreter:** Charles Sanders Peirce, William James, John Dewey, Richard Rorty
+
+**In den Büchern:** James hält seine Vorlesungen *Pragmatismus* (1907) für ein breites Publikum. Dewey überträgt den Ansatz in *Demokratie und Erziehung* (1916) auf die Schule: Man lernt, indem man Probleme löst.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Was heißt „Der Diamant ist hart“? Es heißt: Wenn du versuchst, ihn zu ritzen, gelingt es fast nie. Mehr steckt nicht dahinter.
+
+**Kritik:** Bertrand Russell wendet ein, dass auch falsche Überzeugungen nützlich sein können. Der Glaube an den Weihnachtsmann macht Kinder brav und bleibt trotzdem falsch.
+:::
+
+## Sprachphilosophie
+
+**Standpunkt:** Viele philosophische Probleme entstehen, weil wir unsere Sprache missverstehen. Also muss man zuerst die Sprache klären.
+
+**Vertreter:** Gottlob Frege, Bertrand Russell, Ludwig Wittgenstein, John L. Austin
+
+**In den Büchern:** Wittgenstein vertritt nacheinander zwei Ansichten. Im *Tractatus* (1921) bildet die Sprache die Welt ab wie ein Modell. In den *Philosophischen Untersuchungen* (postum 1953) ist sie eine Sammlung von *Sprachspielen*: Was ein Wort bedeutet, zeigt sein Gebrauch.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Was haben alle *Spiele* gemeinsam? Schach, Fangen, Patience: Es gibt keine Eigenschaft, die alle teilen. Sie ähneln sich nur wie die Mitglieder einer Familie. Trotzdem können wir das Wort benutzen.
+
+**Austin** zeigt, dass Sprechen oft Handeln ist. Wer „Ich verspreche es“ sagt, beschreibt nichts. Er *tut* etwas.
+
+**Kritik:** Lösen sich Fragen wie „Was ist gerecht?“ wirklich auf, wenn man nur den Sprachgebrauch klärt?
+:::
 
 ## Wissenschaftstheorie
 
@@ -60,6 +138,16 @@ Erkenntnistheorie untersucht Quellen, Reichweite und Grenzen des Wissens. Der Ha
 
 Feyerabend zeigt am Beispiel Galileis, dass die Wissenschaft vorankam, *weil* jemand gegen die Regeln verstieß. Die Kapitel 1, 2, 3 und 5 gehören im Leistungskurs zum NRW-Abitur 2029.
 
+::: {.mehr titel="Schwäne, Krisen und Tricks"}
+**Popper:** Tausend weiße Schwäne beweisen nicht, dass alle weiß sind. Ein schwarzer widerlegt es. Eine gute Theorie sagt deshalb, was *nicht* passieren darf. Horoskope sagen das nicht.
+
+**Kuhn:** So arbeitet die Forschung aber selten. Passt ein Messwert nicht, sucht man erst einmal den Messfehler. Erst wenn sich die Probleme häufen, kommt es zur Krise und zum Umbruch, etwa von Ptolemäus zu Kopernikus.
+
+**Feyerabend:** Auch das ist noch zu ordentlich. Galilei überzeugte mit Tricks, Propaganda und einem Fernrohr, dessen Bilder umstritten waren.
+
+**Kritik an Feyerabend:** Wenn *alles* geht, wie unterscheidet man Medizin von Quacksalberei? Er selbst verstand „Anything goes“ nicht als eigene Regel, sondern als das, was am Ende übrig bleibt, wenn jemand unbedingt eine Regel für alle Fälle haben will.
+:::
+
 ## Hermeneutik und Diskurs
 
 **Standpunkt:** Geistes- und Sozialwissenschaften erklären nicht nur, sie *verstehen*. Verstehen geschieht immer von einem eigenen Standort aus.
@@ -67,6 +155,14 @@ Feyerabend zeigt am Beispiel Galileis, dass die Wissenschaft vorankam, *weil* je
 **Vertreter:** Wilhelm Dilthey, Hans-Georg Gadamer (*Wahrheit und Methode*, 1960), Jürgen Habermas
 
 Habermas bindet Wahrheit an Verständigung: Als wahr darf gelten, worauf sich alle in einem herrschaftsfreien Gespräch einigen könnten (*ideale Sprechsituation*).
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Einen Satz versteht man erst aus dem ganzen Buch, das Buch aber nur aus seinen Sätzen. Dieser *hermeneutische Zirkel* ist kein Fehler. Man geht mit einer Vermutung hinein und korrigiert sie beim Lesen.
+
+**Gadamer** gibt dem Wort *Vorurteil* seinen alten Sinn zurück: ein Urteil, das ich schon mitbringe. Ohne es verstünde ich gar nichts.
+
+**Kritik:** Habermas warf Gadamer vor, der Überlieferung zu sehr zu vertrauen. In ihr steckten auch Macht und Unterdrückung. An Habermas richtet man dieselbe Art Frage: Gab es je ein Gespräch ohne Herrschaft?
+:::
 
 ## Karteikarten
 

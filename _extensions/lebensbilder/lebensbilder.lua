@@ -2,6 +2,8 @@
 --
 --   ::: {.zeitstrahl}                        Zeitstrahl mit Filtern und Pop-up
 --   ::: {.personenliste bereich="…"}         Karten aller Personen; Filter: bereich, epoche, richtung (alle optional)
+--   ::: {.mehr titel="…"}                    Ausklappbarer Kasten für Vertiefungen
+--   ::: {.bildquellen}                       Herkunft und Rechte der Porträts
 --   ::: {.werke}                             Hauptwerke der Person dieser Seite, mit PDF-Leser und Download
 --   ::: {.textquellen}                       Herkunft und Rechtslage aller Volltexte
 --
@@ -29,7 +31,7 @@ end
 
 local function abhaengigkeiten()
   quarto.doc.add_html_dependency({
-    name = "lebensbilder", version = "0.2.0",
+    name = "lebensbilder", version = "0.3.0",
     stylesheets = { "lebensbilder.css" },
     scripts = { { path = "lebensbilder.js", afterBody = true } },
   })
@@ -44,15 +46,34 @@ local function chips(p)
   return table.concat(t, " ")
 end
 
+local function bild(p, klasse)
+  if not p.bild then return "" end
+  return '<img class="' .. klasse .. '" src="' .. wurzel() .. "bilder/" .. p.id .. '.webp" width="480" height="600" alt="Porträt: ' .. esc(p.name) .. '">'
+end
+
+local function bildrecht(b)
+  local s = '<a href="' .. esc(b.url) .. '" target="_blank" rel="noopener">' .. b.text .. "</a>"
+  if b.lizenz then s = s .. ', <a href="' .. esc(b.lizenz_url) .. '" target="_blank" rel="noopener">' .. esc(b.lizenz) .. "</a>" end
+  return s
+end
+
 local function steckbrief(p)
-  local s = '<div class="pe-steckbrief"><p class="pe-kurz">' .. p.kurz .. "</p><dl>"
-  s = s .. "<div><dt>Lebensdaten</dt><dd>" .. esc(p.lebensdaten) .. "</dd></div>"
-  if p.orte then s = s .. "<div><dt>Wirkungsorte</dt><dd>" .. esc(p.orte) .. "</dd></div>" end
-  s = s .. "<div><dt>Denkrichtungen</dt><dd>" .. chips(p) .. "</dd></div>"
+  local s = '<div class="pe-kopf pe-' .. p.bereich .. '"><div class="pe-kopftext"><p class="pe-daten">' .. esc(p.lebensdaten)
+  if p.orte then s = s .. " · " .. esc(p.orte) end
+  s = s .. '</p><p class="pe-kurz">' .. p.kurz .. '</p><p class="pe-chips">' .. chips(p) .. "</p>"
   if p.abitur and p.abitur ~= "" then
-    s = s .. '<div class="pe-abi"><dt>Schule in NRW</dt><dd>' .. p.abitur .. "</dd></div>"
+    s = s .. '<p class="pe-abi"><i class="bi bi-mortarboard" aria-hidden="true"></i> <span>' .. p.abitur .. "</span></p>"
   end
-  return roh(s .. "</dl></div>")
+  s = s .. "</div>"
+  if p.bild then s = s .. '<figure class="pe-portraet">' .. bild(p, "pe-bild") .. "<figcaption>" .. bildrecht(p.bild) .. "</figcaption></figure>" end
+  return roh(s .. "</div>")
+end
+
+local function mehr(el)
+  local blocks = pandoc.Blocks({ roh('<details class="mehr"><summary>' .. esc(el.attributes.titel or "Genauer") .. "</summary>") })
+  blocks:extend(el.content)
+  blocks:insert(roh("</details>"))
+  return blocks
 end
 
 local function textlinks(key)
@@ -83,12 +104,13 @@ local function werke(p)
 end
 
 local function liste(attr)
-  local s = '<div class="pe-liste">'
+  local s = '<div class="pe-liste" data-sortierbar>'
   for _, p in ipairs(lade().personen) do
     if (not attr.bereich or p.bereich == attr.bereich) and (not attr.epoche or p.epoche == attr.epoche)
       and (not attr.richtung or hat(p.richtungen, attr.richtung)) then
-      s = s .. '<a class="pe-karte" href="' .. wurzel() .. p.seite .. '"><strong>' .. esc(p.name) .. '</strong><span class="pe-daten">'
-        .. esc(p.lebensdaten) .. "</span><span>" .. p.kurz .. "</span></a>"
+      s = s .. '<a class="pe-karte" href="' .. wurzel() .. p.seite .. '" data-geboren="' .. p.geboren .. '" data-name="' .. esc(p.name) .. '" data-liste="' .. esc(p.listenname) .. '">'
+        .. bild(p, "pe-mini") .. '<span class="pe-kartentext"><strong>' .. esc(p.name) .. '</strong><span class="pe-daten">'
+        .. esc(p.lebensdaten) .. "</span><span>" .. p.kurz .. "</span></span></a>"
     end
   end
   return roh(s .. "</div>")
@@ -112,6 +134,17 @@ local function textquellen()
   return roh(s .. "</tbody></table>")
 end
 
+local function bildquellen()
+  local s = '<table class="table pe-quellen"><thead><tr><th>Person</th><th>Bild</th><th>Rechte</th></tr></thead><tbody>'
+  for _, p in ipairs(lade().personen) do
+    if p.bild then
+      s = s .. "<tr><td>" .. esc(p.name) .. "</td><td>" .. bildrecht(p.bild) .. "</td><td>"
+        .. (p.bild.lizenz and "frei nutzbar mit Namensnennung; der Ausschnitt steht unter derselben Lizenz" or "gemeinfrei, " .. esc(p.bild.rechte)) .. "</td></tr>"
+    end
+  end
+  return roh(s .. "</tbody></table>")
+end
+
 function Pandoc(doc)
   if not quarto.doc.is_format("html:js") then return doc end
   local person
@@ -130,6 +163,8 @@ function Pandoc(doc)
       local c = el.classes
       if c:includes("zeitstrahl") then return ersetze(zeitstrahl()) end
       if c:includes("personenliste") then return ersetze(liste(el.attributes)) end
+      if c:includes("bildquellen") then return ersetze(bildquellen()) end
+      if c:includes("mehr") then return ersetze(mehr(el)) end
       if c:includes("textquellen") then return ersetze(textquellen()) end
       if c:includes("werke") then
         assert(person, "lebensbilder: .werke braucht person: im Front-Matter")

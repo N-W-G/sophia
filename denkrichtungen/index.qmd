@@ -41,4 +41,50 @@ Seit [Aristoteles](../personen/philosophie/aristoteles.qmd) unterscheidet man zw
 | Was macht eine Handlung gut? | Deontologie: die Pflicht | Konsequentialismus: die Folgen |
 | Was legitimiert den Staat? | Natürliche Gemeinschaft | Vertrag zwischen Einzelnen |
 
-Namen ohne Link haben noch keine eigene Seite.
+## Alle Richtungen von A bis Z
+
+::: {.register}
+- [Aristotelismus](metaphysik.qmd#aristotelismus)
+- [Aufklärung](staat.qmd#aufklärung)
+- [Befreiungs- und feministische Theologie](theologie.qmd#befreiungs--und-feministische-theologie)
+- [Deontologische Ethik](ethik.qmd#deontologische-ethik)
+- [Empirismus](erkenntnistheorie.qmd#empirismus)
+- [Existenzphilosophie](anthropologie.qmd#existenzphilosophie)
+- [Freiheit und Determinismus](anthropologie.qmd#freiheit-und-determinismus)
+- [Fürsorgeethik](ethik.qmd#fürsorgeethik)
+- [Hedonismus und Stoa](ethik.qmd#hedonismus-und-stoa)
+- [Hermeneutik und Diskurs](erkenntnistheorie.qmd#hermeneutik-und-diskurs)
+- [Idealismus](metaphysik.qmd#idealismus)
+- [Kritische Theorie](staat.qmd#kritische-theorie)
+- [Lebensphilosophie](anthropologie.qmd#lebensphilosophie)
+- [Liberalismus](staat.qmd#liberalismus)
+- [Marxismus](staat.qmd#marxismus)
+- [Materialismus](metaphysik.qmd#materialismus)
+- [Metaethik](ethik.qmd#metaethik)
+- [Mitleidsethik](ethik.qmd#mitleidsethik)
+- [Moralkritik](ethik.qmd#moralkritik)
+- [Mystik](theologie.qmd#mystik)
+- [Patristik](theologie.qmd#patristik)
+- [Phänomenologie](erkenntnistheorie.qmd#phänomenologie)
+- [Philosophische Anthropologie](anthropologie.qmd#philosophische-anthropologie)
+- [Platonismus](metaphysik.qmd#platonismus)
+- [Politische Theorie](staat.qmd#politische-theorie)
+- [Pragmatismus](erkenntnistheorie.qmd#pragmatismus)
+- [Rationalismus](erkenntnistheorie.qmd#rationalismus)
+- [Reformatorische Theologie](theologie.qmd#reformatorische-theologie)
+- [Religionskritik](theologie.qmd#religionskritik)
+- [Scholastik](theologie.qmd#scholastik)
+- [Skeptizismus](erkenntnistheorie.qmd#skeptizismus)
+- [Sokratik](ethik.qmd#sokratik)
+- [Sprachphilosophie](erkenntnistheorie.qmd#sprachphilosophie)
+- [Theodizee](theologie.qmd#theodizee)
+- [Transzendentalphilosophie](erkenntnistheorie.qmd#transzendentalphilosophie)
+- [Tugendethik](ethik.qmd#tugendethik)
+- [Universalienstreit](metaphysik.qmd#universalienstreit)
+- [Utilitarismus](ethik.qmd#utilitarismus)
+- [Verantwortungs- und Diskursethik](ethik.qmd#verantwortungs--und-diskursethik)
+- [Vertragstheorien](staat.qmd#vertragstheorien)
+- [Wissenschaftstheorie](erkenntnistheorie.qmd#wissenschaftstheorie)
+:::
+
+Personennamen ohne Link haben noch keine eigene Seite.

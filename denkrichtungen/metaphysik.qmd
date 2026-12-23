@@ -23,6 +23,14 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 
 **In den Büchern:** In der *Politeia* (Buch VI und VII) macht Platon den Gedanken mit Gleichnissen anschaulich: Sonne, Linie, Höhle. Plotin beschreibt in den *Enneaden*, wie alles stufenweise aus dem *Einen* hervorgeht. Augustinus versteht die Ideen als Gedanken Gottes.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Kein gezeichneter Kreis ist vollkommen rund. Trotzdem wissen wir, was ein Kreis ist, und messen den gezeichneten daran. Das vollkommene Muster muss es also geben, nur nicht in der sichtbaren Welt.
+
+**Kritik:** Wie genau haben die Dinge an den Ideen *teil*? Im *Parmenides* prüft Platon selbst einen Einwand: Wenn große Dinge groß sind, weil sie der Idee der Größe gleichen, braucht es für die Dinge *und* die Idee wieder ein gemeinsames Muster und so weiter ohne Ende. Aristoteles nennt das den *dritten Menschen*.
+
+**Heute:** Viele in der Mathematik denken im Stillen platonisch: Sätze werden *entdeckt*, nicht erfunden.
+:::
+
 ## Aristotelismus
 
 **Standpunkt:** Wirklich sind die einzelnen Dinge. Jedes besteht aus Stoff und Form; die Form ist im Ding, nicht jenseits davon.
@@ -30,6 +38,38 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 **Vertreter:** [Aristoteles](../personen/philosophie/aristoteles.qmd), Averroes, [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd)
 
 **In den Büchern:** Die *Metaphysik* untersucht Begriffe wie Substanz, Möglichkeit und Wirklichkeit. Sie argumentiert trocken und schrittweise, ohne Bilder. Thomas baut in der *Summa theologiae* seine Lehre von Gott darauf auf.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Warum steht da eine Statue? Aristoteles gibt vier Antworten, die *vier Ursachen*:
+
+| Ursache | Frage | Statue |
+|---|---|---|
+| Stoff | Woraus? | Bronze |
+| Form | Was ist es? | die Gestalt des Gottes |
+| Wirkursache | Wodurch? | der Bildhauer |
+| Zweck | Wozu? | die Ehrung des Gottes |
+
+**Kritik:** Die neuzeitliche Naturwissenschaft fragt fast nur noch nach der Wirkursache. Ein Stein fällt nicht, *um* unten anzukommen. In der Biologie redet man weiter von Zwecken („das Herz ist zum Pumpen da“), meint damit aber das Ergebnis der Evolution.
+:::
+
+## Universalienstreit
+
+**Frage:** Es gibt viele rote Dinge. Gibt es auch *das Rote*?
+
+| Position | Antwort | Vertreter |
+|---|---|---|
+| Realismus | Ja, vor den Dingen und unabhängig von ihnen. | Platon |
+| gemäßigter Realismus | Ja, aber nur in den Dingen. | Aristoteles, Thomas von Aquin |
+| Konzeptualismus | Nur als Begriff in unserem Denken. | Petrus Abaelardus (umstritten) |
+| Nominalismus | Nein. Es gibt nur einzelne Dinge und Zeichen für sie. | Wilhelm von Ockham |
+
+::: {.mehr titel="Warum das wichtig ist"}
+Im Mittelalter hing viel daran: Wenn es *die Menschheit* nicht gibt, wie kann sie dann in Adam gesündigt haben oder in Christus erlöst sein?
+
+Der Streit ist nicht vorbei. Gibt es Zahlen? Gibt es Tierarten wirklich, oder ziehen wir die Grenzen? Gibt es *das* Volk oder nur einzelne Menschen?
+
+Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung brauchst. Die berühmte Formel dafür steht so allerdings nicht in seinen Schriften.
+:::
 
 ## Materialismus
 
@@ -39,6 +79,14 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 
 **In den Büchern:** La Mettrie beschreibt in *Der Mensch als Maschine* (1747) den Menschen als Uhrwerk. Marx und Engels wenden den Gedanken in der *Deutschen Ideologie* auf die Geschichte an: Die Art, wie Menschen produzieren, prägt ihr Denken.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Für Demokrit gibt es nur Atome und leeren Raum. Süß, bitter und farbig sind die Dinge nur für uns.
+
+**Kritik:** Wie wird aus Materie Erleben? Selbst wer alles über das Gehirn weiß, weiß damit noch nicht, wie sich Rot *anfühlt*. Und was ist mit Zahlen oder Gesetzen, die nirgends im Raum liegen?
+
+**Achtung:** Im Alltag heißt „materialistisch“, dass jemand nur an Geld denkt. Das ist hier nicht gemeint.
+:::
+
 ## Idealismus
 
 **Standpunkt:** Geist oder Bewusstsein ist grundlegend.
@@ -46,6 +94,14 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 **Vertreter:** George Berkeley, Fichte, Schelling, Hegel
 
 **In den Büchern:** Für Berkeley besteht das Sein der Dinge darin, wahrgenommen zu werden. Hegel erzählt in der *Phänomenologie des Geistes* (1807), wie das Bewusstsein durch Widersprüche hindurch zum absoluten Wissen gelangt. Dieses Vorgehen heißt *Dialektik*.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Beschreibe einen Apfel. Du nennst Farbe, Geschmack, Festigkeit. Das sind alles Wahrnehmungen. Was bleibt übrig, wenn man sie wegnimmt? Nichts, sagt Berkeley. Der Baum im leeren Park verschwindet trotzdem nicht, denn Gott nimmt ihn wahr.
+
+**Kritik:** Marx wollte Hegel vom Kopf auf die Füße stellen: Nicht der Geist macht die Verhältnisse, sondern die Verhältnisse prägen den Geist. G. E. Moore wirft Berkeley 1903 vor, das *Wahrnehmen* mit dem *Wahrgenommenen* zu verwechseln.
+
+**Achtung:** Mit „Ideale haben“ hat der Begriff nichts zu tun.
+:::
 
 ## Rationalistische Systeme
 
@@ -56,6 +112,15 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 | Descartes | zwei: Denkendes und Ausgedehntes (dazu Gott) | *Meditationen* (1641) |
 | Spinoza | eine: Gott oder die Natur | *Ethik* (1677), aufgebaut wie ein Geometriebuch |
 | Leibniz | unendlich viele Monaden | *Monadologie* (1714) |
+
+::: {.mehr titel="Warum das ein Problem löst, und Kritik"}
+**Der gemeinsame Ausgangspunkt:** Substanz ist, was für sich bestehen kann. Bei Descartes entsteht daraus ein Problem. Der Geist ist nicht ausgedehnt, der Körper denkt nicht. Wie kann dann mein Entschluss den Arm heben? Elisabeth von der Pfalz hat ihn das 1643 in einem Brief gefragt. Eine überzeugende Antwort bekam sie nicht.
+
+- **Spinoza** löst das Problem auf: Geist und Körper sind dasselbe, nur von zwei Seiten gesehen.
+- **Leibniz** vergleicht beide mit zwei Uhren, die gleich gehen, weil sie von Anfang an aufeinander abgestimmt sind (*prästabilierte Harmonie*).
+
+**Kritik:** Drei scharfsinnige Denker leiten aus der Vernunft drei unvereinbare Systeme ab. Für Kant war das ein Zeichen, dass die Methode nicht stimmt.
+:::
 
 ## Kritik an der Metaphysik
 

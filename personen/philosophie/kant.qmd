@@ -1,8 +1,8 @@
 ---
 title: "Immanuel Kant"
-order: 1724
 person:
   id: kant
+  nachname: Kant
   geboren: 1724
   gestorben: 1804
   lebensdaten: "1724–1804"

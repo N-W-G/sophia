@@ -1,6 +1,5 @@
 ---
 title: "Thomas von Aquin"
-order: 1225
 person:
   id: thomas-von-aquin
   geboren: 1225
@@ -27,7 +26,7 @@ karten:
   thomas-tugenden: ["Welche Tugenden fügt Thomas den vier Kardinaltugenden hinzu?", "Die drei theologischen Tugenden Glaube, Hoffnung und Liebe. Sie werden von Gott geschenkt."]
 karten2:
   thomas-naturrecht: ["Was ist das Naturrecht nach Thomas?", "Der Anteil des vernünftigen Menschen am ewigen Gesetz Gottes. Oberster Grundsatz: Das Gute ist zu tun, das Böse zu meiden."]
-  thomas-analogie: ["Wie können wir nach Thomas über Gott sprechen?", "Analog: „Gut“ bedeutet bei Gott weder genau dasselbe wie bei Menschen noch etwas völlig anderes, sondern etwas Ähnliches bei größerer Verschiedenheit."]
+  thomas-analogie: ["Wie können wir nach Thomas über Gott sprechen?", "Analog: „Gut“ bedeutet bei Gott weder genau dasselbe wie bei Menschen noch etwas völlig anderes, sondern etwas Verwandtes: Geschöpfe sind gut, weil ihre Güte von Gott als Ursache kommt."]
   thomas-anselm: ["Warum lehnt Thomas Anselms Gottesbeweis ab?", "Aus dem Begriff Gottes im Verstand folgt nicht, dass Gott wirklich ist. Wir kennen Gottes Wesen nicht und müssen deshalb bei den Wirkungen ansetzen."]
   thomas-artikel: ["Wie ist ein Artikel der *Summa theologiae* aufgebaut?", "Frage, Einwände, Gegenargument (*sed contra*), eigene Antwort (*respondeo*), Erwiderung auf jeden Einwand."]
   thomas-naturrecht-kritik: ["Welcher Einwand trifft das Naturrecht besonders?", "Humes Gesetz: Aus dem, was die Natur des Menschen ist, folgt nicht ohne Weiteres, was er tun soll."]
@@ -35,15 +34,23 @@ karten2:
 
 ## Leben
 
-Thomas stammte aus einer Adelsfamilie südlich von Rom. Gegen ihren Willen trat er in den Bettelorden der Dominikaner ein; die Familie hielt ihn deshalb über ein Jahr lang fest. In Paris und Köln war er Schüler von Albertus Magnus. Er lehrte in Paris und in Italien.
+Thomas stammte aus einer Adelsfamilie südlich von Rom. Gegen ihren Willen trat er in den Bettelorden der Dominikaner ein; die Familie hielt ihn deshalb etwa ein Jahr lang fest. In Paris und Köln war er Schüler von Albertus Magnus. Er lehrte in Paris und in Italien.
 
 Ende 1273 hörte er nach einem Erlebnis in der Messe auf zu schreiben. Alles Bisherige komme ihm vor wie Stroh, soll er gesagt haben. Wenige Monate später starb er. 1323 wurde er heiliggesprochen, 1567 zum Kirchenlehrer erklärt.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Thomas war das jüngste von mindestens neun Geschwistern. Seine Eltern hofften, er werde im nahen Kloster Monte Cassino eine führende Rolle spielen. Dort war er als Kind zur Schule gegangen. Viele bekannte Geschichten stammen aus Zeugenaussagen für die Heiligsprechung und lassen sich nicht prüfen. Eine *Legende* erzählt, er habe während der Haft eine Frau, die ihn verführen sollte, mit einem brennenden Holzscheit vertrieben. Nach einer anderen nannten ihn Mitschüler wegen seiner Schweigsamkeit den „stummen Ochsen“. Albertus Magnus soll entgegnet haben, sein Brüllen werde man noch in der ganzen Welt hören. Thomas starb am 7. März 1274 in der Abtei Fossanova, auf dem Weg zum Konzil von Lyon.
+:::
 
 ## Grundgedanken
 
 ### Glaube und Vernunft
 
 Im 13. Jahrhundert wurden die Schriften des [Aristoteles](../philosophie/aristoteles.qmd) in Westeuropa neu bekannt, auch durch arabische und jüdische Gelehrte. Manche hielten sie für gefährlich. Thomas nahm sie auf: Wahrheit kann der Wahrheit nicht widersprechen. Die Vernunft trägt weit, und der Glaube führt weiter.
+
+::: {.mehr titel="Genauer"}
+Thomas begründet die Einheit beider in der *Summa contra gentiles* (I,7). Gott hat dem Menschen die Vernunft gegeben, und von Gott kommt auch die Offenbarung. Widersprächen sie sich, würde Gott Falsches lehren. Taucht ein Widerspruch auf, muss also irgendwo ein Denkfehler stecken. Dass Gott existiert, zählt Thomas nicht zu den Glaubensartikeln, sondern zu deren Vorstufen (*praeambula*). Wer den Beweis nicht versteht, darf es trotzdem glauben (*S.th.* I, 2, 2 ad 1). Ein Beispiel für die Grenze der Vernunft: Ob die Welt einen Anfang hatte, lässt sich nach Thomas nicht beweisen. Das weiß man nur aus dem Glauben (*S.th.* I, 46, 2). Ein Missverständnis ist, er wolle den ganzen Glauben beweisen. Schlechte Beweise, warnt er an dieser Stelle, geben Ungläubigen nur Anlass zum Spott.
+:::
 
 ### Die fünf Wege
 
@@ -57,11 +64,19 @@ Thomas geht nicht vom Begriff Gottes aus, sondern von der Erfahrung.
 
 Die ersten drei Wege gehören zu den kosmologischen Beweisen, der fünfte zu den teleologischen. Einwände dagegen stehen auf der Seite [Gottesbeweise](../../gottesbeweise/index.qmd).
 
+::: {.mehr titel="Genauer"}
+„Bewegung“ meint jede Veränderung, also den Übergang vom Möglichen zum Wirklichen. Holz *kann* heiß sein, aber erst das Feuer *macht* es heiß (*S.th.* I, 2, 3). Das häufigste Missverständnis: Thomas suche den ersten Anstoß in der Vergangenheit, wie den ersten Dominostein. Doch eine zeitlich endlose Kette von Vätern und Söhnen hält er für denkbar (I, 46, 2 ad 7). Er meint eine Ordnung, in der alles gleichzeitig abhängt: Der Stein wird vom Stock bewegt, der Stock von der Hand. Ohne die Hand bewegt sich nichts. Auch den stärksten Einwand nennt Thomas selbst, nämlich das Übel in der Welt. Er antwortet mit Augustinus: Gott lässt es zu, um daraus Gutes zu machen (I, 2, 3 ad 1).
+:::
+
 ### Naturrecht und Tugend
 
 Der Mensch hat von Natur aus bestimmte Neigungen: am Leben zu bleiben, Kinder großzuziehen, die Wahrheit über Gott zu suchen, in Gemeinschaft zu leben. Die Vernunft erkennt daran, was gut für ihn ist. Ein menschliches Gesetz, das dem Naturrecht widerspricht, ist kein wirkliches Gesetz mehr.
 
 Die Tugendlehre des Aristoteles übernimmt Thomas und ergänzt sie um Glaube, Hoffnung und Liebe. Vollkommenes Glück gibt es erst in der Anschauung Gottes.
+
+::: {.mehr titel="Genauer"}
+Der oberste Grundsatz ist für das Handeln, was der Satz vom Widerspruch für das Denken ist: Man kann ihn nicht beweisen, setzt ihn aber immer voraus (*S.th.* I-II, 94, 2). Je konkreter eine Regel wird, desto eher gibt es Ausnahmen und Irrtümer. Thomas nennt die Germanen, die nach Caesars Bericht Raub nicht für Unrecht hielten (94, 4). Ein Missverständnis ist, „natürlich“ heiße „jedem Trieb folgen“. Neigungen zählen nur, soweit die Vernunft sie ordnet (94, 2 ad 2). Auch soll der Staat nicht jedes Laster verbieten. Er soll vor allem verhindern, was anderen schadet, etwa Mord und Diebstahl (96, 2). Ungerechte Gesetze binden das Gewissen nicht. Manchmal soll man sie trotzdem befolgen, um Unruhe zu vermeiden, aber nie gegen Gottes Gebot (96, 4).
+:::
 
 ## Hauptwerke
 

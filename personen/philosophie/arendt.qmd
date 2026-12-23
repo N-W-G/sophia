@@ -1,0 +1,163 @@
+---
+title: "Hannah Arendt"
+person:
+  id: arendt
+  nachname: Arendt
+  geboren: 1906
+  gestorben: 1975
+  lebensdaten: "1906–1975"
+  orte: "Hannover, Königsberg, Paris, New York"
+  epoche: moderne
+  richtungen: [politische-theorie]
+  kurz: "Fragt nach den Erfahrungen von Flucht und Diktatur, was Politik ist: Menschen handeln gemeinsam und fangen etwas Neues an."
+  abstract: "Arendt untersucht, wie totale Herrschaft möglich wurde und was sie zerstört: die Vielfalt der Menschen und ihre Fähigkeit, neu anzufangen. Dagegen stellt sie einen Begriff von Politik als gemeinsamem Handeln in der Öffentlichkeit. Macht entsteht, wo Menschen zusammen handeln, nicht durch Gewalt. Am Fall Eichmann fragt sie, wie jemand ungeheures Unrecht tun kann, ohne darüber nachzudenken."
+  werke:
+    - titel: "Elemente und Ursprünge totaler Herrschaft"
+      jahr: "1951 (engl. The Origins of Totalitarianism), deutsch 1955"
+      inhalt: "Drei Teile: Antisemitismus, Imperialismus, totale Herrschaft. Arendt vergleicht Nationalsozialismus und Stalinismus. Beide sind für sie keine gewöhnliche Tyrannei, sondern eine neue Staatsform aus Ideologie und Terror. Im Kapitel über die Staatenlosen steht der Gedanke vom *Recht, Rechte zu haben*."
+    - titel: "Vita activa oder Vom tätigen Leben"
+      jahr: "1958 (engl. The Human Condition), deutsch 1960"
+      inhalt: "Arendt unterscheidet drei Grundtätigkeiten: Arbeiten, Herstellen und Handeln. In der Neuzeit, so ihre These, verdrängt die Arbeit das politische Handeln. Das Buch führt auch die Begriffe Natalität und Pluralität aus."
+    - titel: "Eichmann in Jerusalem. Ein Bericht von der Banalität des Bösen"
+      jahr: "1963 (engl.), deutsch 1964"
+      inhalt: "Bericht über den Prozess gegen Adolf Eichmann, der die Deportation der europäischen Juden organisiert hatte. Arendt sieht in ihm keinen Dämon, sondern einen gedankenlosen Menschen. Sie hält ihn trotzdem für voll verantwortlich. Das Buch löste einen heftigen Streit aus."
+    - titel: "Über die Revolution"
+      jahr: "1963 (engl. On Revolution)"
+      inhalt: "Vergleich der Amerikanischen und der Französischen Revolution. Eine Revolution gelingt für Arendt, wenn sie der Freiheit einen dauerhaften Ort gibt, etwa in einer Verfassung."
+    - titel: "Macht und Gewalt"
+      jahr: "1970 (engl. On Violence)"
+      inhalt: "Kurze Schrift, gut als Einstieg. Macht beruht auf der Zustimmung vieler, Gewalt auf Werkzeugen und Zwang. Gewalt kann Macht zerstören, aber keine schaffen."
+    - titel: "Vom Leben des Geistes"
+      jahr: "1978 (engl. The Life of the Mind), deutsch 1979, aus dem Nachlass"
+      inhalt: "Geplant waren drei Teile: Denken, Wollen, Urteilen. Den dritten konnte Arendt nicht mehr schreiben. Ihre Vorlesungen über Kant geben einen Eindruck davon (engl. 1982, deutsch als *Das Urteilen* 1985)."
+karten:
+  arendt-taetigkeiten: ["Welche drei Grundtätigkeiten unterscheidet Arendt?", "Arbeiten (erhält das Leben), Herstellen (schafft eine dauerhafte Welt aus Dingen) und Handeln (geschieht zwischen Menschen, durch Worte und Taten)."]
+  arendt-natalitaet: ["Was bedeutet Natalität (Gebürtlichkeit)?", "Mit jeder Geburt kommt jemand Neues in die Welt. Deshalb können Menschen selbst etwas Neues anfangen. Darin liegt ihre Freiheit."]
+  arendt-pluralitaet: ["Was meint Arendt mit Pluralität?", "Menschen sind als Menschen gleich und doch ist keiner wie der andere. Diese Vielfalt ist die Bedingung für Handeln und Politik."]
+  arendt-macht-gewalt: ["Macht und Gewalt: Was ist der Unterschied?", "Macht entsteht, wenn Menschen gemeinsam handeln, und gehört nie einem allein. Gewalt braucht Werkzeuge und zwingt. Sie kann Macht zerstören, aber nicht schaffen."]
+  arendt-totale-herrschaft: ["Was kennzeichnet totale Herrschaft nach Arendt?", "Eine Ideologie, die alles aus einer einzigen Idee erklärt, und Terror. Ziel ist, Vielfalt und Spontaneität der Menschen auszulöschen. Am deutlichsten zeigt sich das in den Lagern."]
+  arendt-banalitaet: ["Was meint Arendt mit der „Banalität des Bösen“?", "Nicht die Taten sind banal, sondern der Täter: Eichmann erschien ihr ohne dämonische Tiefe, als jemand, der nicht darüber nachdachte, was er tat."]
+karten2:
+  arendt-recht-auf-rechte: ["Was ist das „Recht, Rechte zu haben“?", "Das Recht, einer politischen Gemeinschaft anzugehören. Wer staatenlos ist, verliert den Schutz aller anderen Rechte, auch der Menschenrechte."]
+  arendt-oeffentlichkeit: ["Welche zwei Seiten hat die Öffentlichkeit bei Arendt?", "Sie ist der Raum, in dem Menschen sich handelnd und sprechend zeigen (Erscheinungsraum), und die gemeinsame Welt aus Dingen und Einrichtungen, die Menschen verbindet."]
+  arendt-verzeihen: ["Warum braucht Handeln nach Arendt Verzeihen und Versprechen?", "Handeln lässt sich nicht rückgängig machen und seine Folgen sind nicht vorhersehbar. Verzeihen hilft gegen das Erste, Versprechen gegen das Zweite."]
+  arendt-urteilen: ["Was heißt „erweiterte Denkungsart“ beim Urteilen?", "Ich stelle mir eine Sache aus der Sicht anderer vor und urteile trotzdem selbst. Den Gedanken übernimmt Arendt aus Kants *Kritik der Urteilskraft*."]
+  arendt-radikal-banal: ["Wie verändert sich Arendts Begriff des Bösen?", "Im Buch über totale Herrschaft spricht sie vom radikalen Bösen, das Menschen überflüssig macht. Nach dem Eichmann-Prozess nennt sie das Böse extrem, aber ohne Tiefe."]
+  arendt-stangneth: ["Was wendet Bettina Stangneth gegen Arendts Bild von Eichmann ein?", "Texte und Gespräche aus Argentinien zeigen einen überzeugten Nationalsozialisten mit geschlossenem Weltbild. In Jerusalem habe er sich verstellt und Arendt getäuscht."]
+  arendt-soziales: ["Was kritisiert man an Arendts Trennung von Politischem und Sozialem?", "Armut, Arbeit oder Familie gelten bei ihr nicht als politische Fragen. So lässt sich schwer erklären, dass auch dort um Macht und Gerechtigkeit gestritten wird."]
+---
+
+## Leben
+
+Arendt wurde in Linden bei Hannover geboren und wuchs in Königsberg in einer jüdischen Familie auf. Sie studierte in Marburg bei Martin Heidegger, mit dem sie eine geheime Liebesbeziehung hatte, und promovierte 1928 in Heidelberg bei Karl Jaspers. 1933 nahm die Gestapo sie kurz in Haft. Danach floh sie nach Paris und arbeitete für jüdische Hilfsorganisationen. 1940 wurde sie im Lager Gurs interniert, 1941 kam sie nach New York. Sie blieb staatenlos, bis sie 1951 die amerikanische Staatsbürgerschaft erhielt. Später lehrte sie unter anderem in Chicago und New York.
+
+Philosophin wollte sie nicht genannt werden, ihr Beruf sei politische Theorie. Über ihr Schreiben sagte sie:
+
+> Ich selber wirken? Nein, ich will verstehen.
+>
+> Gespräch mit Günter Gaus, 28. Oktober 1964
+
+## Grundgedanken
+
+### Arbeiten, Herstellen, Handeln
+
+In *Vita activa* unterscheidet Arendt drei Tätigkeiten:
+
+| Tätigkeit | Wozu? | Bedingung | Beispiel |
+|---|---|---|---|
+| **Arbeiten** | das Leben erhalten; das Ergebnis wird verbraucht | das Leben selbst | kochen, putzen |
+| **Herstellen** | eine haltbare Welt aus Dingen schaffen | Weltlichkeit | einen Tisch bauen |
+| **Handeln** | sich mit anderen verständigen, etwas beginnen | Pluralität | eine Bürgerinitiative gründen |
+
+Alle drei gehören zum Leben. Aber nur im Handeln und Sprechen zeigt sich, *wer* jemand ist, nicht nur, *was* er kann. Arendts Sorge: In der modernen Gesellschaft dreht sich alles um Arbeit und Konsum, und das Handeln verkümmert.
+
+### Natalität und Pluralität
+
+Ihr Lehrer Heidegger denkt den Menschen vom Tod her. Arendt beginnt bei der Geburt. Mit jedem Menschen kommt jemand in die Welt, den es noch nie gab. Weil wir selbst ein Anfang *sind*, können wir auch etwas anfangen (*Vita activa*, Kapitel 5).
+
+Diese Fähigkeit heißt *Natalität*. Freiheit bedeutet deshalb nicht, zwischen fertigen Möglichkeiten zu wählen, sondern etwas anzufangen.
+
+*Pluralität* heißt: Nicht *der* Mensch lebt auf der Erde, sondern viele verschiedene Menschen. Weil andere mithandeln, hat niemand die Folgen seines Handelns in der Hand. Zurücknehmen lässt es sich auch nicht. Dagegen helfen zwei Fähigkeiten: *verzeihen* und *versprechen*.
+
+### Öffentlichkeit
+
+Politik braucht einen Ort, an dem Menschen einander sehen und hören. Arendts Vorbild ist die griechische Polis: Dort trafen sich Bürger als Gleiche, um über gemeinsame Fragen zu reden. Diesen Raum gibt es nicht von Natur aus. Er entsteht, wenn Menschen zusammenkommen, und verschwindet, wenn sie sich zurückziehen. Dazu gehört auch eine gemeinsame Welt aus Gebäuden, Gesetzen und Einrichtungen, die länger hält als ein einzelnes Leben.
+
+### Macht und Gewalt
+
+Im Alltag klingen beide Wörter ähnlich. Für Arendt sind sie Gegensätze:
+
+- **Macht** entsteht, wenn Menschen sich zusammentun. Sie gehört einer Gruppe und endet, wenn die Gruppe zerfällt.
+- **Gewalt** ist ein Mittel zum Zweck. Sie braucht Werkzeuge, etwa Waffen, und kann auch von wenigen ausgehen.
+
+Wo eine Regierung nur noch mit Gewalt herrscht, hat sie ihre Macht schon verloren.
+
+**So wendest du die Unterscheidung an** (Beispiel: Eine Regierung lässt auf Demonstrierende schießen):
+
+1. Wer handelt gemeinsam? Die Menschen auf der Straße. Sie haben Macht, auch ohne Waffen.
+2. Wer setzt Mittel ein, um zu zwingen? Die Regierung. Sie übt Gewalt aus.
+3. Was sagt das über die Regierung? Ihr fehlt Zustimmung. Die Gewalt zeigt, dass sie Macht verliert.
+4. Was kann die Gewalt erreichen? Gehorsam, solange die Angst anhält. Neue Macht entsteht so nicht.
+
+### Totale Herrschaft
+
+Nationalsozialismus und Stalinismus sind für Arendt mehr als besonders harte Diktaturen. Eine Tyrannei unterdrückt Gegner. Totale Herrschaft will den ganzen Menschen. Sie stützt sich auf
+
+- **Ideologie:** Eine einzige Idee, etwa der Kampf der Rassen oder Klassen, soll die ganze Geschichte erklären. Tatsachen zählen nicht mehr.
+- **Terror:** Er trifft nicht nur Gegner, sondern kann jeden treffen.
+- **vereinzelte Massen:** Menschen ohne Halt und ohne Bindungen sind für solche Bewegungen besonders anfällig.
+
+In den Konzentrations- und Vernichtungslagern sieht Arendt den Kern dieses Systems. Dort sollte alles verschwinden, was Menschen einzigartig und frei macht. Arendt sucht keine einfache Ursache dafür. Sie beschreibt Elemente, aus denen die totale Herrschaft entstehen konnte, aber nicht musste.
+
+### Das Recht, Rechte zu haben
+
+Menschenrechte sollen für alle gelten. Arendt erlebte als Staatenlose, dass sie gerade dann versagten, wenn jemand nichts mehr war als ein Mensch: Kein Staat fühlte sich zuständig. Vor allen einzelnen Rechten braucht es deshalb ein erstes Recht: zu einer Gemeinschaft zu gehören, in der die eigene Stimme zählt. Das nennt Arendt das *Recht, Rechte zu haben*. Es bedeutet, dass man nach dem beurteilt wird, was man tut und meint, und nicht nach dem, was man von Geburt an ist.
+
+### Eichmann und die Banalität des Bösen
+
+1961 beobachtete Arendt in Jerusalem für die Zeitschrift *The New Yorker* den Prozess gegen Adolf Eichmann. Sie wollte wissen, wie ein Mensch aussieht, der so etwas getan hat. Sie sah kein Ungeheuer, sondern einen Mann, der in Phrasen sprach und sich nicht in andere hineinversetzen konnte. In der Vorrede zur deutschen Ausgabe schreibt sie:
+
+> [E]r war nicht dumm. Es war gewissermaßen schiere Gedankenlosigkeit – etwas, was mit Dummheit keineswegs identisch ist –, die ihn dafür prädisponierte, zu einem der größten Verbrecher jener Zeit zu werden.
+>
+> *Eichmann in Jerusalem*, Vorrede zur deutschen Ausgabe (1964)
+
+Drei Missverständnisse solltest du vermeiden:
+
+- Arendt nennt nicht den Massenmord banal, sondern den Täter.
+- Sie entschuldigt Eichmann nicht. Sie hält ihn für voll verantwortlich und befürwortet das Todesurteil.
+- Sie hält ihn nicht für ein bloßes Rädchen im Getriebe. Und sie beschreibt diesen einen Täter, nicht das Böse überhaupt.
+
+### Denken und Urteilen
+
+Nach dem Prozess fragt Arendt: Kann Denken vom Bösen abhalten? *Denken* ist für sie ein stilles Gespräch mit mir selbst. Wer es führt, muss mit sich selbst weiterleben können. So erklärt Arendt, warum manche beim Nationalsozialismus nicht mitmachten: Sie fragten sich, ob sie danach noch in Frieden mit sich leben könnten.
+
+*Urteilen* heißt, einen einzelnen Fall zu beurteilen, ohne dass eine fertige Regel die Antwort liefert. Dafür nutzt Arendt einen Gedanken aus [Kants](kant.qmd) *Kritik der Urteilskraft*: Ich betrachte die Sache auch vom Standpunkt anderer. Ihre Meinung übernehme ich dabei nicht einfach. Je mehr Sichtweisen ich einbeziehe, desto besser begründet ist mein Urteil.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Streit um die Judenräte:** Arendt warf jüdischen Führungspersonen vor, durch ihre Mitarbeit, etwa an Listen, die Deportationen erleichtert zu haben. Kritiker halten das für ungerecht: Sie habe die Zwangslage in den Ghettos nicht genau genug gekannt und die Stimmen der Überlebenden übergangen. Gershom Scholem nannte ihren Ton herzlos.
+- **Streit um Eichmann:** Historiker wie David Cesarani betonen, wie stark Eichmann von der NS-Ideologie überzeugt war. Bettina Stangneth zeigt das 2011 in *Eichmann vor Jerusalem* an Texten und Gesprächen aus seiner Zeit in Argentinien. Andere verteidigen Arendt: Ihr Begriff treffe etwas Wichtiges, auch wenn Eichmann vielleicht das falsche Beispiel war.
+- **„Reflections on Little Rock“ (1959):** Arendt kritisierte, dass der Staat in den USA die gemeinsame Schule für schwarze und weiße Kinder erzwang. Gesetze zur Rassentrennung lehnte sie ab, die Schule aber zählte sie zum sozialen, nicht zum politischen Bereich. Kritiker werfen ihr vor, den Rassismus in den USA verkannt zu haben. Dem Schriftsteller Ralph Ellison gestand sie 1965 in einem Brief zu, die Lage der schwarzen Eltern nicht verstanden zu haben.
+- **Privat und öffentlich:** Arendt trennt das Politische streng vom Privaten und Sozialen. Seyla Benhabib und andere wenden ein, dass Fragen wie Armut, Arbeit oder die Rollen in der Familie dann aus der Politik herausfallen. Gerade dort wurden aber viele Rechte erkämpft.
+- **Verhältnis zu Heidegger:** Heidegger trat 1933 in die NSDAP ein und leitete als Rektor die Gleichschaltung der Universität Freiburg. Trotzdem nahm Arendt 1950 den Kontakt wieder auf und würdigte ihn 1969 zum 80. Geburtstag. Dass er sich mit den Nationalsozialisten einließ, verglich sie mit Platons Neigung zu Tyrannen. Ob sie ihn damit zu milde beurteilte, ist umstritten.
+- **Wirkung:** Arendts Gedanken prägen bis heute Debatten über Demokratie, Flucht und Menschenrechte. Seit 1995 wird in Bremen der Hannah-Arendt-Preis für politisches Denken verliehen.
+
+## Lückentext
+
+::: {.lueckentext extra="Arbeiten|Sterblichkeit|Dummheit|Berlin"}
+Arendt floh 1933 nach [Paris]{.luecke} und lebte ab 1941 in New York. Von den drei Grundtätigkeiten geschieht nur das [Handeln]{.luecke} direkt zwischen Menschen. Die Fähigkeit, durch das Geborensein neu anzufangen, heißt [Natalität]{.luecke auch="Gebürtlichkeit"}. Dass viele verschiedene Menschen die Welt bewohnen, nennt Arendt [Pluralität]{.luecke}. Wenn Menschen gemeinsam handeln, entsteht [Macht]{.luecke}. Wer sich auf Werkzeuge und Zwang stützt, übt [Gewalt]{.luecke} aus. Totale Herrschaft beruht auf Ideologie und [Terror]{.luecke}. An Eichmann fiel Arendt vor allem seine [Gedankenlosigkeit]{.luecke} auf.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Hannah Arendt"}
+:::
+
+## Zum Weiterlesen
+
+[Hannah Arendt](https://plato.stanford.edu/entries/arendt/) in der Stanford Encyclopedia of Philosophy (englisch), [Lebenslauf](https://www.dhm.de/lemo/biografie/hannah-arendt) bei LeMO, [Auszüge aus dem Gespräch mit Günter Gaus](https://germanhistory-intersections.org/de/wissen-und-bildung/ghis:document-105.pdf) (PDF) und Arendts [Vorrede zur deutschen Ausgabe von *Eichmann in Jerusalem*](https://www.bpb.de/shop/zeitschriften/apuz/archiv/527061/vorrede-zur-deutschen-ausgabe/) bei der bpb

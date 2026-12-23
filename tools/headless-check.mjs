@@ -43,7 +43,7 @@ if (scriptPath && scriptPath !== "-") {
 }
 if (shotPath) {
   const m = await send("Page.getLayoutMetrics");
-  const h = Math.min(Math.ceil(m.result.cssContentSize.height), 6000);
+  const h = Math.min(Math.ceil(m.result.cssContentSize.height), 4000);
   await send("Emulation.setDeviceMetricsOverride", { width: +width, height: h, deviceScaleFactor: 1, mobile: false });
   await sleep(400);
   const s = await send("Page.captureScreenshot", { format: "png" });

@@ -1,8 +1,8 @@
 ---
 title: "Martin Luther"
-order: 1483
 person:
   id: luther
+  nachname: Luther
   geboren: 1483
   gestorben: 1546
   lebensdaten: "1483–1546"
@@ -40,7 +40,7 @@ karten2:
   luther-zwei-reiche: ["Was besagt die Zwei-Reiche-Lehre?", "Gott regiert geistlich durch das Evangelium und weltlich durch Recht und Obrigkeit. Beides darf nicht vermischt werden."]
   luther-erasmus: ["Worüber stritt Luther mit Erasmus?", "Über den freien Willen: Erasmus hält daran fest, dass der Mensch an seinem Heil mitwirken kann. Luther bestreitet das."]
   luther-gerechtigkeit: ["Wie versteht Luther die „Gerechtigkeit Gottes“ in Röm 1,17?", "Nicht als die Gerechtigkeit, mit der Gott straft, sondern als die, die er dem Glaubenden schenkt."]
-  luther-bauernkrieg: ["Wie verhält sich Luther im Bauernkrieg 1525?", "Er ruft die Fürsten auf, die Aufstände niederzuschlagen. Christliche Freiheit versteht er geistlich, nicht als politische Forderung."]
+  luther-bauernkrieg: ["Wie verhält sich Luther im Bauernkrieg 1525?", "Zuerst mahnt er beide Seiten zum Frieden. Dann ruft er die Fürsten auf, die Aufstände niederzuschlagen. Christliche Freiheit versteht er geistlich, nicht als politische Forderung."]
   luther-juden: ["Warum gehört Luthers Spätschrift von 1543 zu jeder Beschäftigung mit ihm?", "In *Von den Juden und ihren Lügen* fordert er, Synagogen anzuzünden und Juden zu vertreiben. Die Nationalsozialisten beriefen sich darauf."]
 ---
 
@@ -50,23 +50,43 @@ Luther sollte Jurist werden. 1505 geriet er in ein Gewitter, gelobte in Todesang
 
 1517 veröffentlichte er seine Thesen gegen den Ablass. 1521 schloss ihn der Papst aus der Kirche aus. Vor dem Reichstag in Worms weigerte er sich, zu widerrufen. Kurfürst Friedrich der Weise ließ ihn auf der Wartburg verstecken, wo er das Neue Testament ins Deutsche übersetzte. 1525 heiratete er die frühere Nonne Katharina von Bora. 1534 erschien die vollständige deutsche Bibel.
 
+::: {.mehr titel="Mehr aus dem Leben"}
+Luthers Gelübde im Gewitter galt der heiligen Anna, der Patronin der Bergleute. Sein Vater war im Bergbau tätig und ärgerte sich über den Schritt ins Kloster. Am 10. Dezember 1520 verbrannte Luther vor dem Wittenberger Elstertor das Schreiben, mit dem ihm der Papst den Ausschluss androhte. Auf der Wartburg lebte er verkleidet als „Junker Jörg“. Das Neue Testament übersetzte er dort in nur etwa elf Wochen. Es erschien im September 1522, und schon im Dezember war eine zweite Auflage nötig. Zwei bekannte Geschichten sind nicht belegt: Dass er ein Tintenfass nach dem Teufel warf, ist eine *Legende*. Auch der Satz „Hier stehe ich, ich kann nicht anders“ ist unsicher.
+:::
+
 ## Grundgedanken
 
 ### Gerecht allein durch Glauben
 
 Luther quälte die Frage, wie er vor einem gerechten Gott bestehen könne. Beim Lesen des Römerbriefs (Röm 1,17) verstand er: Gottes Gerechtigkeit ist nicht die, mit der er straft, sondern die, die er schenkt. Wer glaubt, vertraut darauf. Gute Werke folgen daraus wie Früchte aus einem guten Baum.
 
+::: {.mehr titel="Genauer"}
+1545 blickt Luther auf seine Entdeckung zurück (Vorrede zu den lateinischen Schriften, WA 54). Er habe als Mönch untadelig gelebt und den strafenden Gott doch gehasst. Dann achtete er auf den Zusammenhang in Röm 1,17: Der Gerechte lebt aus Glauben. Da sei ihm gewesen, als trete er durch offene Tore ins Paradies. In der Freiheitsschrift erklärt er den Glauben mit dem Bild einer Ehe (Abschnitt 12). Braut und Bräutigam teilen alles: Christus übernimmt die Sünde, die Seele erhält seine Gerechtigkeit. Ein Missverständnis ist, Glaube sei nun selbst die Leistung, die Gott belohnt. Gemeint ist Vertrauen, das sich beschenken lässt. Forscher streiten, ob die Einsicht wirklich so plötzlich kam oder über Jahre reifte.
+:::
+
 ### Freiheit und Dienst
 
 Die Freiheitsschrift verbindet zwei Sätze, die sich zu widersprechen scheinen. Durch den Glauben ist der Christ innerlich frei: Keine Vorschrift entscheidet über sein Heil. Gerade deshalb kann er anderen dienen, ohne dabei an seinen eigenen Vorteil zu denken.
 
+::: {.mehr titel="Genauer"}
+Luther unterscheidet den inneren und den äußeren Menschen (*Von der Freiheit eines Christenmenschen*, WA 7, Abschnitt 2). Dem inneren nützen heilige Kleider oder Fasten nichts, und Krankheit oder Gefängnis schaden ihm nicht. Der äußere lebt mit anderen zusammen und kann nicht untätig sein. Ein Vergleich macht die Reihenfolge klar: Nicht das gute Haus macht den guten Zimmermann, sondern der gute Zimmermann baut ein gutes Haus (Abschnitt 23). So folgt auch die gute Tat aus dem Menschen, der schon angenommen ist. Der Christ soll für den Nächsten eine Art Christus werden (Abschnitt 27). Zwei Missverständnisse weist Luther ab: Freiheit heißt nicht, nichts zu tun oder Böses tun zu dürfen (Abschnitt 10). Und sie bedeutet keine äußere Macht über die Dinge (Abschnitt 15).
+:::
+
 ### Schrift und Kirche
 
-Maßstab ist allein die Bibel. Papst und Konzilien können irren. Alle Getauften stehen Gott gleich nah. Von sieben Sakramenten bleiben Taufe und Abendmahl.
+Maßstab ist allein die Bibel. Papst und Konzilien können irren. Alle Getauften stehen Gott gleich nah. Von sieben Sakramenten bleiben am Ende Taufe und Abendmahl, die Buße nur zunächst.
+
+::: {.mehr titel="Genauer"}
+Bei der Leipziger Disputation 1519 drängte ihn Johannes Eck zu der Frage, ob ein Konzil irren könne. Luther sagte, nicht alle Sätze des Jan Hus seien ketzerisch gewesen. Das Konzil von Konstanz hatte Hus aber verurteilt, und er war verbrannt worden. 1521 in Worms nannte Luther zwei Maßstäbe, die ihn widerlegen könnten: die Schrift und klare Gründe der Vernunft (WA 7, 838). „Allein die Schrift“ heißt nicht, dass jeder Bibelsatz gleich viel zählt. Luther prüft, ob ein Buch „Christus treibt“, also von ihm handelt. Den Jakobusbrief zählte er deshalb 1522 nicht zu den Hauptbüchern. Auch die Pfarrer schafft er nicht ab: Alle sind Priester, aber nicht alle können predigen (Freiheitsschrift, Abschnitt 17).
+:::
 
 ### Zwei Weisen, in denen Gott regiert
 
 Mit dem Evangelium lässt sich kein Staat regieren, und mit Gewalt kein Glaube erzwingen. Die weltliche Ordnung schützt den Frieden, die geistliche führt zum Heil.
+
+::: {.mehr titel="Genauer"}
+Luther malt ein Bild (*Von weltlicher Obrigkeit*, WA 11, 252): Ein Hirte sperrt Wölfe, Löwen und Schafe in einen Stall und mahnt sie zum Frieden. Die Schafe würden sich daran halten, aber nicht lange leben. Darum braucht die Welt Recht und Strafe. Christen bräuchten sie für sich selbst nicht. Sie sollen aber aus Liebe zum Nächsten Ämter übernehmen, sogar das des Richters oder Henkers (WA 11, 254 f.). Die Grenze ist klar: Der Staat ordnet Leib und Besitz, nicht die Seele. Glauben kann man nicht erzwingen, und auch Ketzerei lässt sich nicht mit Gewalt bekämpfen. Ein Missverständnis ist, der weltliche Bereich sei gottlos oder habe freie Hand. Für Luther regiert Gott in beiden, und Fürsten sollen ihren Untertanen dienen.
+:::
 
 ## Hauptwerke
 
@@ -76,7 +96,7 @@ Mit dem Evangelium lässt sich kein Staat regieren, und mit Gewalt kein Glaube e
 ## Kritik und Wirkung
 
 - **Judenfeindschaft:** 1543 fordert Luther in *Von den Juden und ihren Lügen*, Synagogen anzuzünden und Juden zu vertreiben. Die Nationalsozialisten beriefen sich darauf. Die evangelische Kirche hat sich von diesen Schriften distanziert.
-- **Bauernkrieg:** 1525 rief er die Fürsten auf, die aufständischen Bauern niederzuschlagen, obwohl sich diese auf seine Freiheitslehre beriefen.
+- **Bauernkrieg:** 1525 kritisierte er zuerst beide Seiten und riet zu Verhandlungen. Als die Gewalt zunahm, rief er die Fürsten auf, die Aufständischen niederzuschlagen, obwohl diese sich auf seine Freiheitslehre beriefen.
 - **Obrigkeit:** Der Zwei-Reiche-Lehre wird vorgeworfen, politischen Gehorsam gefördert zu haben. Barmen (1934) und Dietrich Bonhoeffer setzen dagegen, dass Christus über alle Lebensbereiche Herr ist.
 - **Annäherung:** 1999 unterzeichneten Lutherischer Weltbund und katholische Kirche eine *Gemeinsame Erklärung zur Rechtfertigungslehre*.
 

@@ -1,17 +1,41 @@
 /* Farben kommen aus dem Theme (--so-*), mit Ersatzwerten für andere Projekte */
-.pe-steckbrief { background: var(--so-grund, #fff); box-shadow: var(--so-schatten, none); border-radius: var(--so-rund, 16px); padding: 1.1rem 1.3rem .4rem; margin: 0 0 1.8rem; }
-.pe-kurz { font-size: 1.12rem; line-height: 1.5; margin-bottom: .9rem; }
-.pe-steckbrief dl { margin: 0; }
-.pe-steckbrief dl > div { display: grid; grid-template-columns: 9rem 1fr; gap: .2rem 1rem; padding: .45rem 0; border-top: 1px solid var(--so-linie, #ddd6c8); }
-.pe-steckbrief dt { font-weight: 600; font-size: .9rem; }
-.pe-steckbrief dd { margin: 0; font-size: .95rem; }
+/* Kopf der Personenseite: Text links, Porträt rechts, bis neben den Seitentitel hochgezogen */
+.pe-kopf { display: grid; grid-template-columns: minmax(0, 1fr) 215px; gap: 2.2rem; margin: 0 0 1rem; --farbe: var(--so-philosophie, #1f4e79); }
+.pe-kopf.pe-christentum { --farbe: var(--so-christentum, #8c2f1b); }
+.pe-kopf .pe-daten { font-size: 1rem; margin-bottom: 1rem; }
+.pe-kopf .pe-kurz { font-size: 1.35rem; line-height: 1.45; font-weight: 500; margin-bottom: 1.1rem; text-wrap: pretty; }
+.pe-chips { margin-bottom: .9rem; }
+.pe-abi { display: flex; gap: .6rem; margin: 0; font-size: .92rem; color: var(--so-leise, #655f55); }
+.pe-portraet { margin: -4.4rem 0 0; position: relative; }
+.pe-bild { display: block; width: 100%; height: auto; border-radius: var(--so-rund, 16px); box-shadow: var(--so-schatten, none); border-bottom: 5px solid var(--farbe); }
+.pe-portraet figcaption { font-size: .74rem; line-height: 1.35; color: var(--so-leise, #655f55); margin-top: .5rem; }
+.pe-portraet figcaption a { color: inherit; }
+@media (max-width: 640px) {
+  .pe-kopf { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .pe-kopf .pe-portraet.pe-portraet { margin: .9rem 0 0; order: -1; display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 1rem; align-items: end; }
+}
+
+/* Grundgedanken als einzelne Karten, damit die Seite nicht als eine lange Textwand wirkt */
+#grundgedanken > section.level3 { background: var(--so-grund, #fff); border-radius: var(--so-rund, 16px); box-shadow: var(--so-schatten, none); padding: 1.3rem 1.5rem 1.1rem; margin: 1.1rem 0; }
+#grundgedanken > section.level3 > h3 { margin-top: 0; }
+#grundgedanken blockquote { background: var(--so-flaeche, #f4f1ea); box-shadow: none; }
+
+/* Vertiefungen zum Ausklappen */
+details.mehr { margin: .9rem 0 .4rem; }
+details.mehr > summary { display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; list-style: none; padding: .22rem .85rem .22rem .65rem; border: 1px solid var(--so-linie, #cfc7b6); border-radius: 99px; font-size: .9rem; font-weight: 600; color: var(--so-akzent, #1f4e79); }
+details.mehr > summary::-webkit-details-marker { display: none; }
+details.mehr > summary::before { content: "+"; font-weight: 700; width: .8em; text-align: center; }
+details.mehr[open] > summary::before { content: "–"; }
+details.mehr > summary:hover { border-color: currentColor; }
+details.mehr[open] > summary { margin-bottom: .8rem; }
+details.mehr[open] { padding-left: 1rem; border-left: 3px solid var(--so-linie, #cfc7b6); }
+details.mehr > :last-child { margin-bottom: .3rem; }
+
 .pe-chip { display: inline-block; padding: .08rem .6rem; border: 1px solid var(--so-linie, #cfc7b6); border-radius: 99px; font-size: .84rem; text-decoration: none; background: var(--so-grund, #fff); margin: .1rem 0; }
 .pe-chip:hover { border-color: currentColor; }
 .pe-daten { color: var(--so-leise, #655f55); font-size: .88rem; font-variant-numeric: tabular-nums; }
-@media (max-width: 560px) { .pe-steckbrief dl > div { grid-template-columns: 1fr; } }
 
-.pe-werk { padding: 1rem 0 1.1rem; border-top: 1px solid var(--so-linie, #ddd6c8); }
-.pe-werk:first-child { border-top: 0; padding-top: 0; }
+.pe-werk { background: var(--so-grund, #fff); border-radius: var(--so-rund, 16px); box-shadow: var(--so-schatten, none); padding: 1.1rem 1.4rem 1.2rem; margin: .9rem 0; }
 .pe-werktitel { font-size: 1.15rem; margin: 0 0 .35rem; border: 0; }
 .pe-jahr { font-weight: 400; font-size: .92rem; color: var(--so-leise, #655f55); margin-left: .35rem; }
 .pe-werk p { margin-bottom: .6rem; }
@@ -21,8 +45,14 @@
 .pe-pdf:hover { filter: brightness(1.12); }
 .pe-ausgabe { color: var(--so-leise, #655f55); flex: 1 1 16rem; font-size: .84rem; line-height: 1.4; }
 
-.pe-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: .8rem; margin: 1rem 0 2rem; }
-.pe-karte { display: flex; flex-direction: column; gap: .15rem; padding: .9rem 1.05rem; background: var(--so-grund, #fff); box-shadow: var(--so-schatten, none); border-radius: var(--so-rund, 16px); text-decoration: none; color: inherit; line-height: 1.45; font-size: .94rem; }
+#title-block-header:has(+ .pe-kopf) .title, body:has(.pe-kopf) h1.title { max-width: 30rem; }
+.pe-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.pe-karte { display: flex; gap: 1rem; align-items: flex-start; padding: .8rem; background: var(--so-grund, #fff); box-shadow: var(--so-schatten, none); border-radius: var(--so-rund, 16px); text-decoration: none; color: inherit; line-height: 1.45; font-size: .94rem; }
+.pe-kartentext { display: flex; flex-direction: column; gap: .15rem; padding-top: .2rem; }
+.pe-mini { width: 92px; height: auto; flex: none; border-radius: var(--so-rund-klein, 10px); }
+.pe-sortieren { display: inline-flex; gap: .3rem; align-items: center; margin: .2rem 0 0; font-size: .92rem; color: var(--so-leise, #655f55); }
+.pe-sortieren button { border: 1px solid var(--so-linie, #cfc7b6); border-radius: 99px; background: none; color: inherit; padding: .2rem .85rem; }
+.pe-sortieren button[aria-pressed=true] { background: var(--so-akzent, #1f4e79); border-color: transparent; color: var(--so-auf-akzent, #fff); font-weight: 600; }
 .pe-karte strong { font-family: var(--so-titel, inherit); font-size: 1.12rem; color: var(--so-akzent, #8c2f1b); }
 .pe-karte:hover { background: var(--so-flaeche2, #eae5d9); }
 
@@ -61,6 +91,7 @@
 .pe-innen { position: relative; padding: 1.5rem 1.7rem 1.6rem; }
 .pe-popup h2 { margin: 0 2rem .7rem 0; border: 0; padding: 0; font-size: 1.7rem; }
 .pe-popup p { margin-bottom: .75rem; } .pe-popup .pe-daten { margin-bottom: .1rem; padding-right: 2rem; }
+.pe-popbild { float: right; width: 118px; height: auto; margin: 1.6rem 0 .8rem 1.2rem; border-radius: var(--so-rund-klein, 10px); }
 .pe-klein { font-size: .93rem; }
 .pe-zu { position: absolute; top: .6rem; right: .7rem; width: 2.2rem; height: 2.2rem; border: 0; border-radius: 99px; background: none; font-size: 1.6rem; line-height: 1; color: inherit; cursor: pointer; }
 .pe-zu:hover { background: var(--so-flaeche, #f4f1ea); }

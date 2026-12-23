@@ -59,6 +59,7 @@
     function popup(p) {
       dialog('pe-popup', p.name,
         el('p', { class: 'pe-daten' }, `${p.lebensdaten} · ${BEREICH[p.bereich] || p.bereich}`),
+        ...(p.bild ? [el('img', { class: 'pe-popbild', src: `${pfad}bilder/${p.id}.webp`, alt: '' })] : []),
         el('h2', {}, p.name),
         el('p', { html: p.abstract }),
         el('p', { class: 'pe-klein' }, el('strong', {}, 'Hauptwerke: '), el('span', { html: p.werke.map((w) => w.titel_html).join(' · ') })),
@@ -136,6 +137,25 @@
     zeichne();
   }
 
-  const start = () => document.querySelectorAll('.pe-zeitstrahl').forEach(zeitstrahl);
+  /* ---------- Personenliste: Reihenfolge umschalten, gilt für alle Listen der Seite ---------- */
+  function sortierung(listen) {
+    const ordne = (nachName) => {
+      for (const liste of listen) {
+        liste.append(...[...liste.children].sort((a, b) => (nachName ? a.dataset.liste.localeCompare(b.dataset.liste, 'de') : a.dataset.geboren - b.dataset.geboren)));
+        liste.querySelectorAll('.pe-karte').forEach((k) => { k.querySelector('strong').textContent = nachName ? k.dataset.liste : k.dataset.name; });
+      }
+      knoepfe.forEach((b, i) => b.setAttribute('aria-pressed', nachName === (i === 0)));
+    };
+    const knoepfe = [['Name', true], ['Lebenszeit', false]].map(([text, wert]) => el('button', { type: 'button', onclick: () => ordne(wert) }, text));
+    const feld = el('div', { class: 'pe-sortieren', role: 'group', 'aria-label': 'Sortieren nach' }, 'Sortieren nach', ...knoepfe);
+    (listen[0].closest('section') || listen[0]).before(feld);
+    ordne(true);
+  }
+
+  const start = () => {
+    document.querySelectorAll('.pe-zeitstrahl').forEach(zeitstrahl);
+    const listen = [...document.querySelectorAll('.pe-liste[data-sortierbar]')];
+    if (listen.length) sortierung(listen);
+  };
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', start) : start();
 })();

@@ -28,11 +28,29 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 | Jean-Jacques Rousseau | von Natur gut, durch Gesellschaft verdorben | *Diskurs über die Ungleichheit* (1755) |
 | [Kant](../personen/philosophie/kant.qmd) | Naturwesen und zugleich freies Vernunftwesen | *Grundlegung* (1785) |
 
+::: {.mehr titel="Hobbes und Rousseau im Vergleich"}
+**Hobbes oder Rousseau?** Beide denken sich den Staat weg und fragen, was übrig bleibt. Hobbes hatte den Bürgerkrieg vor Augen und sieht Misstrauen: Auch wer friedlich ist, muss vorbeugend zuschlagen. Rousseau wirft ihm vor, den Menschen seiner Zeit in den Naturzustand zurückversetzt zu haben. Neid und Stolz entstünden erst, wenn Menschen sich vergleichen.
+
+**Warum das wichtig ist:** Vom Menschenbild hängt ab, was man für nötig hält. Wer dem Menschen misstraut, will starke Regeln. Wer ihm vertraut, will bessere Verhältnisse.
+
+**Vorsicht:** „Zurück zur Natur“ wird Rousseau gern zugeschrieben. In seinen Werken steht der Satz nicht.
+:::
+
 ## Leib und Seele
 
 - **Dualismus:** Körper und Geist sind verschieden. [Platon](../personen/philosophie/platon.qmd) (*Phaidon*) und Descartes (*Meditationen*). Schwierigkeit: Wie wirken sie aufeinander?
 - **Materialismus:** Geistiges ist nichts anderes als Vorgänge im Gehirn. Schwierigkeit: Wie entsteht daraus Erleben? Thomas Nagel fragt 1974, *wie es ist, eine Fledermaus zu sein*.
 - **Funktionalismus:** Geist ist, was ein System *tut*, egal woraus es besteht. Dann könnten auch Maschinen denken. John Searle widerspricht 1980 mit dem *chinesischen Zimmer*: Wer Zeichen nach Regeln verschiebt, versteht sie noch nicht.
+
+::: {.mehr titel="Fledermaus und chinesisches Zimmer"}
+**Thomas Nagels Fledermaus:** Wir können alles über ihr Echolot herausfinden. Wie es sich *anfühlt*, sich so zu orientieren, wissen wir dann immer noch nicht. Erleben hat eine Innenseite, die in keiner Beschreibung von außen vorkommt.
+
+**Searles Zimmer:** Ein Mann sitzt in einem Raum und beantwortet chinesische Fragen, indem er Zeichen nach einem Regelbuch zusammenstellt. Von außen sieht es aus, als könne er Chinesisch. Er versteht kein Wort.
+
+**Einwand gegen Searle:** Vielleicht versteht nicht der Mann, sondern das *ganze System* aus Mann, Buch und Zetteln. Eine einzelne Nervenzelle versteht ja auch nichts.
+
+**Heute** stellt sich die Frage bei Sprachmodellen neu: Reicht es, dass die Antworten passen?
+:::
 
 ## Philosophische Anthropologie
 
@@ -42,6 +60,14 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 - **Helmuth Plessner** (*Die Stufen des Organischen und der Mensch*, 1928): Der Mensch kann neben sich treten.
 - **Arnold Gehlen** (*Der Mensch*, 1940): Das Mängelwesen braucht Kultur und feste Institutionen. Gehlen war Mitglied der NSDAP; sein Lob der Institutionen wird auch deshalb kritisch gelesen.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Ein Fohlen steht kurz nach der Geburt. Ein Menschenkind braucht etwa ein Jahr. Für Gehlen ist das der Schlüssel: Der Mensch kommt unfertig zur Welt und muss sich seine Umwelt erst bauen. Institutionen wie Ehe, Recht und Sitte *entlasten* ihn, weil er nicht alles jedes Mal neu entscheiden muss.
+
+**Plessner:** Ein Tier *ist* sein Körper. Der Mensch ist sein Körper und *hat* ihn zugleich. Deshalb kann er sich schämen, schauspielern und über sich lachen.
+
+**Kritik:** Ist der Mensch wirklich mangelhaft? Er läuft ausdauernd, greift genau und lernt lebenslang. Und viele Fähigkeiten, die man für rein menschlich hielt, findet man in Ansätzen auch bei Tieren.
+:::
+
 ## Lebensphilosophie
 
 **Standpunkt:** Das Leben geht dem Denken voraus und lässt sich nicht vollständig in Begriffe fassen.
@@ -49,6 +75,12 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 **Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), Wilhelm Dilthey, Henri Bergson
 
 **In den Büchern:** Nietzsche wählt im *Zarathustra* die Form einer Dichtung, weil ein Lehrbuch dem Gedanken widersprechen würde.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Bergson unterscheidet zwei Arten von Zeit. Die Uhr teilt sie in gleiche Stücke. Erlebt wird sie anders: Fünf Minuten beim Zahnarzt sind lang, ein Abend mit Freunden ist kurz. Die erlebte *Dauer* fließt und lässt sich nicht zerlegen.
+
+**Kritik:** Wer dem Leben mehr traut als der Vernunft, hat kein Mittel, um falsche Berufungen auf „das Leben“ zurückzuweisen. Im Nationalsozialismus wurden Schlagworte der Lebensphilosophie missbraucht.
+:::
 
 ## Existenzphilosophie
 
@@ -58,6 +90,16 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 **In den Büchern:** Sartre verteidigt in *Der Existentialismus ist ein Humanismus* (1946) seine Lehre in einem leicht lesbaren Vortrag. Ein Brieföffner wird nach einem Plan gemacht, der Mensch nicht. Der Text gehört zum [NRW-Abitur 2029](../quellen.qmd). De Beauvoir überträgt den Gedanken in *Das andere Geschlecht* (1949) auf Frauen: Man kommt nicht als Frau zur Welt, man wird es.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Im Krieg fragt ein Schüler Sartre um Rat: Soll er bei seiner Mutter bleiben, die nur noch ihn hat, oder sich dem Widerstand anschließen? Keine Lehre gibt ihm die Antwort. Auch wer einen Rat sucht, wählt schon, *wen* er fragt. Sartre sagt ihm: Du bist frei, wähle.
+
+**Kierkegaard** denkt christlich. Der Mensch ist ein Verhältnis zu sich selbst und verzweifelt, solange er sich nicht in Gott gründet. **Jaspers** beschreibt *Grenzsituationen* wie Tod, Schuld und Leid, in denen wir merken, wer wir sind.
+
+**Unwahrhaftigkeit:** Wer sagt „Ich kann nicht anders, ich bin eben so“, macht sich nach Sartre zu einem Ding.
+
+**Kritik:** Wie frei ist jemand, der arm, krank oder unterdrückt ist? De Beauvoir nimmt das ernster als der frühe Sartre: Freiheit braucht Umstände, in denen man sie nutzen kann. **Heidegger** war Mitglied der NSDAP. Seine *Schwarzen Hefte* enthalten antisemitische Stellen. Wie weit das sein Denken prägt, wird gestritten.
+:::
+
 ## Freiheit und Determinismus
 
 | Position | These | Vertreter |
@@ -65,6 +107,16 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 | Harter Determinismus | Alles hat Ursachen, also gibt es keine Freiheit. | d’Holbach |
 | Libertarismus | Es gibt Freiheit, also ist nicht alles festgelegt. | Sartre, Roderick Chisholm |
 | Kompatibilismus | Beides passt zusammen. | Hume, Harry Frankfurt |
+
+::: {.mehr titel="Libet, Frankfurt und die Hirnforschung"}
+**Das Experiment von Libet** (1983): Versuchspersonen bewegen die Hand, wann sie wollen, und merken sich den Zeitpunkt des Entschlusses. Im Gehirn steigt schon vorher ein *Bereitschaftspotenzial* an, etwa eine Drittelsekunde vor dem bewussten Entschluss. Entscheidet also das Gehirn, bevor *ich* entscheide?
+
+**Einwände:** Eine Handbewegung ohne Grund ist keine Entscheidung wie eine Berufswahl. Das Signal könnte nur eine Bereitschaft zeigen, keine Entscheidung. Libet selbst glaubte, man könne die Bewegung noch bewusst stoppen.
+
+**Frankfurts Antwort:** Ein Süchtiger nimmt die Droge und *will* diesen Wunsch nicht haben. Er ist unfrei. Frei ist, wessen Wille so ist, wie er ihn haben will. Ob dieser Wille Ursachen hat, spielt dafür keine Rolle.
+
+**Einwand gegen den Libertarismus:** Eine Entscheidung ganz ohne Ursache wäre Zufall. Auch das ist keine Freiheit.
+:::
 
 ## Karteikarten
 

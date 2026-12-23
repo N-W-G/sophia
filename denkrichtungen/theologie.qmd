@@ -28,6 +28,12 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 
 **In den Büchern:** Augustinus wechselt die Formen: Die *Bekenntnisse* sind ein Gebet, der *Gottesstaat* eine Deutung der Weltgeschichte.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Wie kann Gott *einer* sein und zugleich Vater, Sohn und Geist? Arius lehrte, der Sohn sei ein Geschöpf. Das Konzil von Nizäa (325) entschied dagegen: Er ist *wesensgleich* mit dem Vater. Das Wort stammt aus der griechischen Philosophie, nicht aus der Bibel. In Chalcedon (451) hieß es dann, Christus sei wahrer Gott und wahrer Mensch, unvermischt und ungetrennt.
+
+**Kritik:** Tertullian fragte schon um 200, was Athen mit Jerusalem zu tun habe. Adolf von Harnack sah im Dogma ein Werk des griechischen Geistes auf dem Boden des Evangeliums. Hat die Philosophie den Glauben geklärt oder verfremdet?
+:::
+
 ## Scholastik
 
 **Standpunkt:** Glaube und Vernunft passen zusammen. Der Glaube sucht das Verstehen.
@@ -35,6 +41,20 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 **Vertreter:** Anselm von Canterbury, Petrus Abaelardus, Albertus Magnus, [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd), Wilhelm von Ockham
 
 **In den Büchern:** Anselm entwickelt im *Proslogion* (1077/78) seinen Gottesbeweis mitten in einem Gebet. Thomas ordnet in der *Summa theologiae* den gesamten Stoff in Frage und Antwort.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** So ist jeder Artikel der *Summa* gebaut:
+
+1. **Frage:** Gibt es Gott?
+2. **Einwände:** Es scheint nicht, denn es gibt das Übel.
+3. **Dagegen aber:** eine Autorität, hier ein Bibelvers.
+4. **Antwort:** die eigene Lösung.
+5. **Erwiderung** auf jeden Einwand.
+
+Man muss die Gegenseite also erst so stark wie möglich machen. Als Übung für eine Erörterung ist das noch immer brauchbar.
+
+**Kritik:** Die Humanisten spotteten über lebensferne Spitzfindigkeiten. Luther meinte, Aristoteles habe in der Theologie nichts zu suchen. Dass die Scholastiker darüber stritten, wie viele Engel auf eine Nadelspitze passen, ist allerdings spätere Satire.
+:::
 
 ## Mystik
 
@@ -44,6 +64,14 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 
 **In den Büchern:** Meister Eckhart predigt auf Deutsch über die *Abgeschiedenheit*, das Loslassen von allem, was nicht Gott ist.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Eckhart sagt: Wer Gott um etwas bittet, macht ihn zur Kuh, die man wegen Milch und Käse liebt. Man soll Gott lassen, wie man auch sich selbst lässt.
+
+**Konflikt:** Wer Gott in sich selbst findet, braucht vielleicht keine Kirche mehr. Papst Johannes XXII. verurteilte 1329 mehrere Sätze Eckharts, da war dieser schon tot.
+
+**Kritik:** Mystische Erfahrung kann man nicht überprüfen. Die Mystik antwortet oft selbst mit einem Prüfstein: Echt ist sie, wenn sie zur Liebe führt. Eckhart stellt sogar die tätige Marta über die lauschende Maria.
+:::
+
 ## Reformatorische Theologie
 
 **Standpunkt:** Allein die Schrift, allein die Gnade, allein der Glaube, allein Christus.
@@ -51,6 +79,14 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 **Vertreter:** [Martin Luther](../personen/christentum/luther.qmd), Philipp Melanchthon, Huldrych Zwingli, Johannes Calvin
 
 **In den Büchern:** Luther schreibt kurze deutsche Schriften für ein breites Publikum. Calvin fasst die Lehre in der *Institutio* systematisch zusammen.
+
+::: {.mehr titel="Streitpunkte und Annäherung"}
+**Unterschiede:** Beim Abendmahl trennten sich die Wege. Für Luther *ist* Christus in Brot und Wein gegenwärtig. Für Zwingli *bedeutet* das Brot seinen Leib. 1529 in Marburg einigten sie sich in fast allem, nur darin nicht. Calvin lehrte außerdem, Gott habe von Ewigkeit bestimmt, wer gerettet wird (*Prädestination*).
+
+**Kritik:** Das Konzil von Trient (1545–1563) hielt fest, dass der Mensch an seiner Rettung mitwirkt und dass neben der Schrift auch die Überlieferung zählt. Und wenn allein die Schrift gilt: Wer entscheidet, wenn zwei sie verschieden lesen?
+
+**Annäherung:** 1999 unterschrieben die katholische Kirche und der Lutherische Weltbund eine *Gemeinsame Erklärung zur Rechtfertigungslehre*. In diesem Punkt gelten die alten Verurteilungen nicht mehr.
+:::
 
 ## Theologie seit der Aufklärung
 
@@ -66,6 +102,34 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 | Dorothee Sölle | Gott leidet mit und braucht unser Handeln. | *Leiden* (1973) |
 | Hans Küng | Ohne Frieden zwischen Religionen kein Weltfrieden. | *Projekt Weltethos* (1990) |
 
+::: {.mehr titel="Der große Streit: Wo fängt Theologie an?"}
+**Der Grundkonflikt:** Kann man beim Menschen anfangen, um von Gott zu reden?
+
+- **Ja,** sagen Schleiermacher, Tillich und Rahner. Im Menschen gibt es etwas, das über ihn hinausweist: ein Gefühl, ein letztes Anliegen, eine Offenheit.
+- **Nein,** sagt Barth. Wer beim Menschen anfängt, landet bei einem Götzen. 1914 hatten viele seiner liberalen Lehrer die deutsche Kriegspolitik unterstützt. Für ihn war das der Beweis.
+
+Barth übernimmt damit Feuerbachs Kritik und richtet sie gegen die *Religion*. Der Glaube antworte dagegen auf Gottes eigenes Wort. 1934 schrieb er wesentlich an der *Barmer Theologischen Erklärung* gegen die „Deutschen Christen“ mit.
+
+**Bultmann** will die Wunder nicht streichen, sondern fragen, was sie über das Leben sagen. **Bonhoeffer** überlegt im Gefängnis, wie man in einer Welt von Gott redet, die ohne ihn auskommt. 1945 wurde er im KZ Flossenbürg ermordet.
+:::
+
+## Befreiungs- und feministische Theologie
+
+**Standpunkt:** Theologie beginnt bei der Erfahrung derer, die unterdrückt werden.
+
+| Person | Standpunkt | Werk |
+|---|---|---|
+| Gustavo Gutiérrez | Gott steht auf der Seite der Armen. Rettung meint auch Befreiung aus Not. | *Theologie der Befreiung* (1971) |
+| James H. Cone | Der Gott der Bibel befreit die Unterdrückten, in den USA also die Schwarzen. | *A Black Theology of Liberation* (1970) |
+| Mary Daly | Ist Gott männlich, dann ist das Männliche Gott. | *Jenseits von Gottvater* (1973) |
+| Elisabeth Schüssler Fiorenza | Frauen prägten das frühe Christentum. Ihre Spuren wurden verwischt. | *Zu ihrem Gedächtnis* (1983) |
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Der Auszug aus Ägypten. Man kann ihn als Bild für die Erlösung der Seele lesen. In Lateinamerika lasen ihn Kleinbauern als das, was dort steht: Gott führt Sklaven in die Freiheit.
+
+**Kritik:** Der Vatikan warnte 1984 davor, marxistische Begriffe wie den Klassenkampf zu übernehmen. Der Gedanke einer *vorrangigen Option für die Armen* ging trotzdem in die katholische Soziallehre ein.
+:::
+
 ## Religionskritik
 
 **Standpunkt:** Religion lässt sich aus menschlichen Bedürfnissen erklären.
@@ -80,6 +144,16 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 
 **Einwände:** Dass sich jemand etwas wünscht, beweist nicht, dass es das nicht gibt. Hans Küng erkennt die Kritik an falschen Gottesbildern an, bestreitet aber den Schluss auf den Atheismus.
 
+::: {.mehr titel="Genauer: Von Feuerbach zu Freud"}
+**Feuerbach genauer:** Der Mensch ist schwach, unwissend und sterblich. Also denkt er sich ein Wesen, das allmächtig, allwissend und ewig ist. Je reicher er Gott macht, desto ärmer wird er selbst. Holt er sich diese Eigenschaften zurück, kann er sie *unter Menschen* leben: Aus „Gott ist die Liebe“ wird „Die Liebe ist göttlich“.
+
+**Marx** findet das richtig, aber zu harmlos. Warum brauchen Menschen denn Trost? Weil ihre Welt trostlos ist. Man muss die Verhältnisse ändern, dann verschwindet die Religion von selbst.
+
+**Freud** nennt Religion eine *Illusion*. Das heißt bei ihm nicht unbedingt falsch, sondern: aus einem Wunsch entstanden.
+
+**Zwei Fragen auseinanderhalten:** *Woher* kommt der Glaube? Und: *Stimmt* er? Wer die erste beantwortet, hat die zweite noch nicht entschieden. Der Durst beweist kein Wasser, aber er spricht auch nicht dagegen. Und auch der Atheismus kann einem Wunsch entspringen, etwa dem, niemandem Rechenschaft zu schulden.
+:::
+
 ## Theodizee
 
 Epikur wird die Zuspitzung zugeschrieben: Will Gott das Übel nicht verhindern, ist er nicht gut. Kann er es nicht, ist er nicht allmächtig. Einige Antworten:
@@ -89,6 +163,17 @@ Epikur wird die Zuspitzung zugeschrieben: Will Gott das Übel nicht verhindern, 
 - **Reifung:** Leid lässt Menschen wachsen (John Hick). Das rechtfertigt sinnloses Leid nicht.
 - **Verzicht auf Allmacht:** Nach Auschwitz kann Gott nicht als allmächtig gedacht werden (Hans Jonas, *Der Gottesbegriff nach Auschwitz*, 1984).
 - **Mitleidender Gott:** Gott leidet am Kreuz mit (Jürgen Moltmann, *Der gekreuzigte Gott*, 1972).
+
+::: {.mehr titel="Genauer: Logisches Problem, Hiob und Protest"}
+**Zwei Fassungen**
+
+- **Logisch** (J. L. Mackie, 1955): „Gott ist allmächtig“, „Gott ist gut“ und „Es gibt Übel“ können nicht alle wahr sein. Plantinga antwortet: Es ist zumindest *möglich*, dass Gott freie Wesen nicht ohne das Risiko des Bösen schaffen konnte. Damit ist der Widerspruch für viele behoben.
+- **Als Indiz** (William Rowe, 1979): Ein Rehkitz verbrennt langsam bei einem Waldbrand, niemand erfährt davon. Wozu? Das ist kein Widerspruch, aber es macht einen guten Gott *unwahrscheinlicher*. Gegenantwort: Dass *wir* keinen Grund sehen, heißt nicht, dass es keinen gibt.
+
+**Hiob:** In der Bibel erklären die Freunde Hiobs Leid mit seiner Schuld. Gott gibt ihnen unrecht. Hiob, der klagt und streitet, hat richtig geredet. Eine Erklärung bekommt auch er nicht.
+
+**Protest:** Iwan Karamasow will bei Dostojewski die Eintrittskarte zurückgeben. Keine künftige Harmonie sei die Tränen eines einzigen gequälten Kindes wert. Theologinnen und Theologen wie Johann Baptist Metz sagen deshalb: Die Frage darf man nicht beantworten, man muss sie wachhalten.
+:::
 
 ## Karteikarten
 

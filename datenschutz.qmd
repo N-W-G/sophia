@@ -27,7 +27,7 @@ Rechtsgrundlage ist das berechtigte Interesse an einer sicheren und zuverlässig
 
 ## Wenn du Kontakt aufnimmst
 
-Schreibst du dem Betreiber, wird deine Nachricht mit deinen Kontaktdaten nur benutzt, um sie zu beantworten, und danach gelöscht, sofern keine gesetzliche Pflicht zur Aufbewahrung besteht. Rechtsgrundlage ist das berechtigte Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 Buchst. f DSGVO). Beiträge auf GitHub sind öffentlich. Schreib dort bitte nichts Persönliches hinein.
+Schreibst du eine E-Mail, läuft sie über den Anbieter GMX (1&1 Mail & Media GmbH). Schreibst du dem Betreiber, wird deine Nachricht mit deinen Kontaktdaten nur benutzt, um sie zu beantworten, und danach gelöscht, sofern keine gesetzliche Pflicht zur Aufbewahrung besteht. Rechtsgrundlage ist das berechtigte Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 Buchst. f DSGVO). Beiträge auf GitHub sind öffentlich. Schreib dort bitte nichts Persönliches hinein.
 
 ## Links zu anderen Seiten
 
@@ -35,4 +35,4 @@ Einige Werke sind bei anderen Anbietern verlinkt. Erst wenn du einen solchen Lin
 
 ## Deine Rechte
 
-Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Einer Verarbeitung aufgrund berechtigter Interessen kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, **widersprechen** (Art. 21 DSGVO). Du kannst dich außerdem bei einer Datenschutzaufsicht beschweren, in Nordrhein-Westfalen bei der [Landesbeauftragten für Datenschutz und Informationsfreiheit](https://www.ldi.nrw.de/). Verantwortlich ist, wer diese Seite betreibt: das GitHub-Konto [N-W-G](https://github.com/N-W-G), siehe [Impressum](impressum.qmd).
+Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Einer Verarbeitung aufgrund berechtigter Interessen kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, **widersprechen** (Art. 21 DSGVO). Du kannst dich außerdem bei einer Datenschutzaufsicht beschweren, in Nordrhein-Westfalen bei der [Landesbeauftragten für Datenschutz und Informationsfreiheit](https://www.ldi.nrw.de/). Verantwortlich ist, wer diese Seite betreibt: das GitHub-Konto [N-W-G](https://github.com/N-W-G), erreichbar unter [lernwebseiten@gmx.de](mailto:lernwebseiten@gmx.de). Dorthin kannst du dich auch mit allen Anliegen zum Datenschutz wenden.

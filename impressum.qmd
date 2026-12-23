@@ -5,7 +5,9 @@ toc: false
 
 Sophia ist ein privates, nicht kommerzielles Lernprojekt.
 
-**Kontakt:** über [GitHub](https://github.com/N-W-G/sophia/issues)
+**Kontakt:** [lernwebseiten@gmx.de](mailto:lernwebseiten@gmx.de)
+
+Fehler und Vorschläge kannst du auch öffentlich auf [GitHub](https://github.com/N-W-G/sophia/issues) melden.
 
 ## Inhalte
 

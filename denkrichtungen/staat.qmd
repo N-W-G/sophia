@@ -24,6 +24,14 @@ Politische Philosophie fragt, warum Menschen überhaupt gehorchen sollen und wie
 
 **Vertreter:** [Platon](../personen/philosophie/platon.qmd) (*Politeia*), [Aristoteles](../personen/philosophie/aristoteles.qmd) (*Politik*); in der Gegenwart der Kommunitarismus (Michael Sandel, Charles Taylor)
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Eine Hand, die vom Körper getrennt ist, ist nur noch dem Namen nach eine Hand. So sieht Aristoteles den Einzelnen ohne Gemeinschaft (*Politik* I, 2). Wer allein leben kann, ist entweder ein Tier oder ein Gott.
+
+**Heute:** Sandel wirft Rawls vor, sich Menschen ohne Bindungen vorzustellen. In Wirklichkeit gehören Familie, Sprache und Herkunft zu dem, *wer* ich bin. Ich habe sie nicht gewählt wie eine Ware.
+
+**Kritik:** Wer zuerst an die Gemeinschaft denkt, übergeht leicht, wer nicht hineinpasst. Aristoteles hielt Sklaverei für natürlich und schloss Frauen von der Politik aus. Karl Popper sah in Platons Idealstaat sogar einen Vorläufer totalitärer Staaten.
+:::
+
 ## Vertragstheorien
 
 **Standpunkt:** Der Staat ist ein Werk von Menschen und braucht ihre Zustimmung. Der *Naturzustand* ist ein Gedankenexperiment: Wie wäre es ohne Staat?
@@ -37,6 +45,16 @@ Politische Philosophie fragt, warum Menschen überhaupt gehorchen sollen und wie
 
 Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:** Hume wendet ein, dass kaum ein Staat durch einen Vertrag entstand und niemand gefragt wurde.
 
+::: {.mehr titel="Die drei Verträge genauer, und Kritik"}
+**Hobbes, als Denkfalle:** Zwei Menschen misstrauen sich. Für beide wäre es am besten, die Waffen abzulegen. Aber wer es allein tut, ist verloren. Also behalten beide die Waffen, und beide leben schlechter. Heraus kommt man nur, wenn ein Dritter den Frieden erzwingt.
+
+**Locke** gibt dem Naturzustand schon ein Gesetz: Niemand soll einem anderen an Leben, Freiheit und Besitz schaden. Was fehlt, ist ein unparteiischer Richter.
+
+**Rousseau** will mehr als Sicherheit. Jeder soll sich mit allen verbinden und trotzdem nur sich selbst gehorchen. Das geht, wenn alle gemeinsam die Gesetze machen, denen sie folgen. *Problem:* Wer dem Gemeinwillen nicht folgt, soll dazu gezwungen werden, und das heiße nur, dass man ihn zwinge, frei zu sein. Hier sehen manche ein Einfallstor für Diktatur.
+
+**Was man leicht übersieht:** Carole Pateman (*The Sexual Contract*, 1988) zeigt, dass die Frauen in den klassischen Verträgen nicht als Vertragspartner vorkommen, sondern schon vorher unterworfen sind.
+:::
+
 ## Aufklärung
 
 **Standpunkt:** Jeder soll selbst denken. Autoritäten müssen sich vor der Vernunft rechtfertigen.
@@ -44,6 +62,30 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 **Vertreter:** Voltaire, Montesquieu (Gewaltenteilung, *Vom Geist der Gesetze*, 1748), Lessing, Moses Mendelssohn, [Immanuel Kant](../personen/philosophie/kant.qmd)
 
 **In den Büchern:** Lessing verpackt die Forderung nach Toleranz in ein Drama, *Nathan der Weise* (1779). Kant schreibt für eine Zeitschrift einen kurzen Aufsatz mit klarer Definition.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Die Ringparabel in *Nathan der Weise*: Drei Brüder erben drei gleiche Ringe. Jeder glaubt, den echten zu haben. Der Richter rät ihnen, so zu leben, dass die Kraft des echten Rings sichtbar wird. Ob eine Religion wahr ist, zeigt sich am Handeln.
+
+**Kritik:** Max Horkheimer und Theodor W. Adorno fragen in der *Dialektik der Aufklärung* (1947), warum die aufgeklärte Menschheit in Barbarei versinkt. Ihre Antwort: Vernunft wurde zum bloßen Werkzeug. Sie sagt, *wie* man etwas erreicht, und nicht mehr, *ob* man es soll.
+
+**Blinde Flecken:** „Alle Menschen sind gleich“ schrieben Männer, die Frauen und Kolonisierte oft ausnahmen. Olympe de Gouges antwortete 1791 mit einer *Erklärung der Rechte der Frau und Bürgerin*.
+:::
+
+## Liberalismus
+
+**Standpunkt:** Die Freiheit des Einzelnen kommt zuerst. Der Staat muss jede Einschränkung begründen.
+
+**Vertreter:** John Locke, Wilhelm von Humboldt, John Stuart Mill, Isaiah Berlin
+
+**In den Büchern:** Mill formuliert in *Über die Freiheit* (1859) das *Schadensprinzip*: Zwang ist nur erlaubt, um Schaden von anderen abzuwenden. Das eigene Wohl eines Menschen genügt nicht als Grund.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Darf man eine offensichtlich falsche Meinung verbieten? Mill sagt Nein, aus drei Gründen. Sie könnte doch wahr sein. Sie könnte ein Stück Wahrheit enthalten. Und selbst wenn sie ganz falsch ist, verkommt die richtige Meinung ohne Widerspruch zum toten Dogma.
+
+**Zwei Begriffe der Freiheit** (Berlin, 1958): *Negative* Freiheit heißt, dass mich niemand hindert. *Positive* Freiheit heißt, dass ich selbst über mein Leben bestimme.
+
+**Kritik:** Was zählt als Schaden? Trifft die Gurtpflicht nur mich selbst? Und nützt mir Freiheit etwas, wenn mir das Geld fehlt, sie zu gebrauchen?
+:::
 
 ## Marxismus
 
@@ -53,15 +95,73 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 **In den Büchern:** Das *Manifest der Kommunistischen Partei* (1848) ist ein zugespitzter Aufruf, *Das Kapital* (Band 1, 1867) eine umfangreiche Analyse der Wirtschaft.
 
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Eine Arbeiterin näht am Tag Hemden im Wert von 200 Euro und bekommt 80 Euro Lohn. Zieht man Stoff und Maschinen ab, bleibt etwas übrig, das der Eigentümer behält: der *Mehrwert*. Für Marx ist das kein Betrug, sondern die normale Funktionsweise des Systems.
+
+**Entfremdung:** Das Produkt gehört ihr nicht, die Arbeit bestimmt ein anderer, die Kollegin ist Konkurrentin. Der Mensch, der sich durch Arbeit verwirklichen könnte, erkennt sich darin nicht wieder.
+
+**Basis und Überbau:** Recht, Religion und Philosophie wachsen auf dem Boden der Wirtschaft.
+
+**Kritik:** Die vorhergesagte Revolution blieb in den Industrieländern aus. Staaten, die sich auf Marx beriefen, wurden zu Diktaturen. Ob das an der Theorie liegt oder an ihrer Umsetzung, ist umstritten.
+:::
+
+## Kritische Theorie
+
+**Standpunkt:** Philosophie soll die Gesellschaft nicht nur beschreiben, sondern zeigen, wo sie Menschen unfrei macht.
+
+**Vertreter:** Max Horkheimer, Theodor W. Adorno, Herbert Marcuse, Jürgen Habermas, Axel Honneth
+
+**In den Büchern:** Adornos *Minima Moralia* (1951) besteht aus kurzen Stücken über den Alltag. Habermas entwickelt in der *Theorie des kommunikativen Handelns* (1981) einen Maßstab für die Kritik: das Gespräch, in dem nur das bessere Argument zählt.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Filme und Musik kommen vom Fließband und geben sich als etwas Besonderes. Diese *Kulturindustrie* unterhält nicht nur, sie gewöhnt uns auch daran, dass alles so bleibt, wie es ist.
+
+**Honneth** erklärt soziale Kämpfe als Kämpfe um *Anerkennung*: in der Liebe, im Recht und in der Wertschätzung für das, was jemand leistet.
+
+**Kritik:** Wenn alle verblendet sind, woher weiß es dann der Kritiker? Adornos Urteil über Jazz gilt vielen als bloße Geschmacksfrage.
+:::
+
+## Politische Theorie
+
+**Standpunkt:** Politik ist mehr als Verwalten und Herrschen. Sie geschieht, wo Menschen öffentlich miteinander reden und handeln.
+
+**Vertreterin:** [Hannah Arendt](../personen/philosophie/arendt.qmd)
+
+**In den Büchern:** *Elemente und Ursprünge totaler Herrschaft* (1951) verbindet Geschichte und Analyse. *Vita activa* (1958) geht von alltäglichen Tätigkeiten aus: Arbeiten, Herstellen, Handeln.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Ein Bürgermeister lässt eine Straße reparieren. Das ist Verwaltung. Einwohner treffen sich und streiten, wie ihre Stadt aussehen soll. Das ist für Arendt Politik, auch wenn noch nichts entschieden ist.
+
+**Kritik:** Armut, Arbeit und Familie zählt Arendt nicht zum eigentlich Politischen. Viele Rechte wurden aber genau dort erkämpft.
+:::
+
 ## Gerechtigkeit heute
 
 - **John Rawls** (*Eine Theorie der Gerechtigkeit*, 1971): Hinter dem *Schleier des Nichtwissens* würden wir gleiche Grundfreiheiten wählen. Ungleichheiten sind nur erlaubt, wenn sie den Schwächsten nützen.
 - **Robert Nozick** (*Anarchie, Staat, Utopia*, 1974): Wer sein Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen.
 - **Martha Nussbaum** (*Die Grenzen der Gerechtigkeit*, 2006): Gerecht ist eine Gesellschaft, die allen ein Mindestmaß an Fähigkeiten sichert. Auszüge gehören zum NRW-Abitur 2029.
 
+::: {.mehr titel="Torte, Basketball und Fähigkeiten"}
+**Das Gedankenexperiment:** Ihr teilt eine Torte, und wer schneidet, bekommt das letzte Stück. Er wird gerecht schneiden. So wirkt der *Schleier des Nichtwissens*: Weil ich auch der Ärmste sein könnte, sorge ich vor.
+
+**Nozicks Gegenbeispiel:** Alle haben gleich viel. Dann zahlen eine Million Menschen freiwillig je 25 Cent, um den Basketballspieler Wilt Chamberlain zu sehen. Nun ist er reich. Was ist daran ungerecht? Wer die Gleichheit erhalten will, muss den Leuten ständig verbieten, ihr Geld auszugeben, wie sie wollen.
+
+**Dagegen:** Chamberlains Talent und sein Publikum sind auch Glück. Verdient hat er sie nicht.
+
+**Nussbaum** fragt nicht, was Menschen *besitzen*, sondern was sie *tun und sein können*. Zu ihrer Liste gehören Leben, Gesundheit, Bildung, Bindungen, Spiel und Mitbestimmung. *Kritik:* Wer entscheidet, was auf die Liste kommt?
+:::
+
 ## Frieden zwischen Staaten
 
 Hobbes sieht Staaten untereinander im Naturzustand. [Kant](../personen/philosophie/kant.qmd) entwirft in *Zum ewigen Frieden* (1795) dagegen einen Bund freier Staaten.
+
+::: {.mehr titel="Kants Bedingungen und der gerechte Krieg"}
+**Kants Bedingungen:** Republiken führen seltener Krieg, weil die mitentscheiden, die ihn bezahlen müssen. Ein Weltstaat wäre gefährlich, denn er könnte zur Despotie werden. Darum ein *Bund* von Staaten.
+
+**Heute** gilt die Schrift als ein Vorläufer der Idee der Vereinten Nationen. Dass Demokratien *untereinander* kaum Kriege führen, wird in der Politikwissenschaft viel diskutiert.
+
+**Gerechter Krieg:** Augustinus und Thomas fragen, wann ein Krieg überhaupt erlaubt ist. Thomas nennt drei Bedingungen: rechtmäßige Autorität, gerechter Grund, rechte Absicht (*Summa theologiae* II-II, 40, 1). Die Kirchen sprechen heute lieber vom *gerechten Frieden*.
+:::
 
 ## Karteikarten
 

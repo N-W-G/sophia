@@ -42,7 +42,9 @@ def schreibe(name, daten):
         ziel.write_text(neu, encoding="utf-8", newline="\n")
 
 
-epochen, richtungen, texte = lade("epochen.yml"), lade("richtungen.yml"), lade("texte.yml")
+epochen, richtungen, texte, bilder = lade("epochen.yml"), lade("richtungen.yml"), lade("texte.yml"), lade("bilder.yml")
+for b in bilder.values():
+    b["text"] = md(b["text"])
 for key, t in texte.items():
     pdf = WURZEL / "texte" / f"{key}.pdf"
     if pdf.exists():
@@ -75,8 +77,8 @@ for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):
     if fehlt:
         fehler.append(f"{quelle}: es fehlt {', '.join(fehlt)}")
         continue
-    if meta.get("order") != p["geboren"]:
-        fehler.append(f"{quelle}: „order: {p['geboren']}“ fehlt (Reihenfolge in der Seitenleiste)")
+    if p["id"] in bilder and not (WURZEL / "bilder" / f"{p['id']}.webp").exists():
+        fehler.append(f"{quelle}: bilder/{p['id']}.webp fehlt")
     if p["epoche"] not in {e["id"] for e in epochen}:
         fehler.append(f"{quelle}: unbekannte Epoche {p['epoche']}")
     fehler += [f"{quelle}: unbekannte Richtung {r}" for r in p["richtungen"] if r not in richtungen]
@@ -85,7 +87,10 @@ for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):
             fehler.append(f"{quelle}: PDF {w['pdf']} steht nicht in texte.yml")
         w["inhalt"], w["titel_html"] = md(w["inhalt"]), md(w["titel"])
     seite = quelle.replace(".qmd", ".html")
-    personen.append({**p, "name": meta["title"], "bereich": pfad.parent.name, "seite": seite,
+    # „Kant, Immanuel“ für die alphabetische Liste; ohne nachname: gilt der ganze Name (Thomas von Aquin)
+    nach = p.get("nachname")
+    listenname = f"{nach}, {meta['title'].removesuffix(nach).strip()}" if nach else meta["title"]
+    personen.append({**p, "name": meta["title"], "listenname": listenname, "bild": bilder.get(p["id"]), "bereich": pfad.parent.name, "seite": seite,
                      "kurz": md(p["kurz"]), "abstract": md(p["abstract"]), "abitur": md(p.get("abitur", ""))})
     sammle_karten(meta, meta["title"], "Personen", seite, quelle)
 

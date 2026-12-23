@@ -42,8 +42,8 @@ RISS = {"hell": "rgb(120,82,28)", "dunkel": "rgb(0,0,0)"}
 
 
 def kante(oben):
-    """Gerissener Rand als schmaler Streifen, 1200 px breit und periodisch. Bewusst keine CSS-Maske über den ganzen
-    Abschnitt: Damit blieb Chrome beim Zeichnen sehr hoher Seiten stehen."""
+    """Gerissener Rand als schmaler Streifen, 1200 px breit und periodisch. Ein kleines Bild statt
+    einer CSS-Maske über den ganzen Abschnitt ist für den Browser weniger Arbeit."""
     x = np.linspace(0, 1, 151)
     y = sum(rng.uniform(.3, 1) / k**.55 * np.sin(2 * np.pi * (k * x + rng.uniform())) for k in range(2, 46))
     y = 3 + 11 * (y - y.min()) / (y.max() - y.min())

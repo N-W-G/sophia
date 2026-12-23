@@ -22,16 +22,20 @@ karten2:
 
 ## Überblick
 
-| Beweis | Ausgangspunkt | Art | Fürsprecher | Kritik |
-|---|---|---|---|---|
-| ontologisch | der Begriff Gottes | *a priori* | Anselm, Descartes, Gödel | Gaunilo, Thomas, Kant |
-| kosmologisch | die Existenz der Welt | *a posteriori* | Aristoteles, Thomas, Leibniz | Hume, Kant, Russell |
-| teleologisch | die Ordnung der Natur | *a posteriori* | Thomas, Paley, Swinburne | Hume, Kant, Darwin |
-| moralisch | das moralische Bewusstsein | praktisch | Kant, Newman, Lewis | Nietzsche, Mackie |
+| Beweis | Ausgangspunkt | Fürsprecher | Kritiker |
+|---|---|---|---|
+| **ontologisch** (*a priori*) | der Begriff Gottes | Anselm, Descartes, Leibniz, Gödel, Plantinga | Gaunilo, Thomas, Hume, Kant |
+| **kosmologisch** (*a posteriori*) | die Existenz der Welt | Aristoteles, Thomas, Leibniz, Craig | Hume, Kant, Russell |
+| **teleologisch** (*a posteriori*) | die Ordnung der Natur | Thomas, Paley, Swinburne | Hume, Kant, Darwin, Dawkins |
+| **moralisch** (praktisch) | das moralische Bewusstsein | Kant, Newman, Lewis, Adams | Nietzsche, Freud, Mackie |
+
+: {tbl-colwidths="[24,22,28,26]"}
 
 Die Namen *ontologisch*, *kosmologisch* und *physikotheologisch* (für teleologisch) verwendet [Kant](../personen/philosophie/kant.qmd) in der *Kritik der reinen Vernunft*. Er hält alle drei für gescheitert.
 
 *A priori* heißt: unabhängig von Erfahrung. *A posteriori* heißt: auf Erfahrung gestützt.
+
+Thomas und Kant stehen auf beiden Seiten: Sie verwerfen manche Beweise und verteidigen andere. Unter jedem Schritt findest du mit *Genauer* die ausführliche Fassung.
 
 ::: {.callout-note title="Gibt es einen deontologischen Gottesbeweis?"}
 So heißt keiner der klassischen Beweise. *Deontologisch* nennt man eine [Ethik der Pflicht](../denkrichtungen/ethik.qmd#deontologische-ethik), vor allem die von Kant. Wer an Pflicht und Gott zugleich denkt, meint meist den *moralischen* Beweis. Der Name klingt außerdem fast wie *ontologisch* und *teleologisch*.
@@ -49,32 +53,112 @@ So heißt keiner der klassischen Beweise. *Deontologisch* nennt man eine [Ethik 
 5. Also existiert Gott auch in Wirklichkeit.
 
 **René Descartes** (*Meditationen* V) formuliert es kürzer: Gott ist das vollkommene Wesen. Existenz gehört zur Vollkommenheit wie die Winkelsumme zum Dreieck.
+
+::: {.mehr titel="Genauer: Wie der Beweis gebaut ist"}
+**Der Anlass.** Anselm sucht ein einziges Argument, das ohne andere Voraussetzungen auskommt. Er schreibt es als Gebet. Sein Gegner ist der Tor aus Psalm 14, der in seinem Herzen spricht, es gebe keinen Gott.
+
+**Der Begriff.** Anselm sagt nicht, Gott sei „das Größte“. Er sagt: Man kann nichts Größeres *denken*. Das ist eine Regel für das Denken, keine Beschreibung. „Größer“ meint vollkommener, nicht ausgedehnter.
+
+**Im Verstand und in Wirklichkeit.** Ein Maler hat sein Bild zuerst nur im Kopf. Wenn er es gemalt hat, ist es im Kopf und in der Welt. Genauso hat der Tor den Begriff Gottes im Verstand, sobald er das Wort versteht.
+
+**Die Form.** Es ist ein indirekter Beweis: Anselm nimmt das Gegenteil an und führt es zum Widerspruch.
+
+**Die zweite Fassung (Kapitel 3).** Was man sich nicht einmal als nicht existierend denken kann, ist größer als etwas, bei dem das geht. Gott existiert also nicht nur, er existiert *notwendig*. An diese Fassung knüpfen die modernen Verteidiger an.
+
+**Descartes** stützt sich auf seine Regel, dass wahr ist, was er klar und deutlich einsieht. Berg und Tal lassen sich nicht getrennt denken, Gott und Existenz ebenso wenig. Schon sein Zeitgenosse Caterus wandte ein: Das zeigt nur, dass die *Begriffe* zusammengehören.
+:::
 :::
 
 ::: {.zug .einwand}
 **Gaunilo von Marmoutiers**, ein Mönch und Zeitgenosse: Dann gäbe es auch die vollkommenste aller Inseln, nur weil ich sie mir denken kann.
+
+::: {.mehr titel="Genauer: Zwei Einwände in einem"}
+Gaunilo antwortet „anstelle des Toren“, obwohl er selbst glaubt. Er greift den *Weg* an, nicht das Ziel.
+
+1. **Verstehen ist nicht Haben.** Ich verstehe die Worte „worüber hinaus nichts Größeres gedacht werden kann“. Aber habe ich damit wirklich etwas im Verstand? Ich kenne nichts Ähnliches, an dem ich mir das vorstellen könnte.
+2. **Die Insel.** Jemand erzählt von einer verlorenen Insel, die alle anderen übertrifft. Dann sagt er: Sie muss existieren, sonst wäre jede wirkliche Insel besser. Darüber würde man lachen.
+
+Das zweite Argument ist eine *Parodie*: Es übernimmt die Form und kommt zu einem absurden Ergebnis. Also muss an der Form etwas faul sein. Wo genau der Fehler steckt, sagt Gaunilo nicht.
+:::
 :::
 
 ::: {.zug .antwort}
 **Anselm:** Das Argument gilt nur für dieses Eine. Eine Insel kann man sich auch als nicht existierend denken. Bei dem, worüber hinaus nichts Größeres gedacht werden kann, geht das nicht.
+
+::: {.mehr titel="Genauer: Warum die Insel nicht passt"}
+Eine Insel hat Anfang und Ende, sie besteht aus Teilen. Was so ist, kann man sich immer auch wegdenken. Das gilt für alles in der Welt, nur nicht für das, worüber hinaus nichts Größeres gedacht werden kann.
+
+Heutige Verteidiger ergänzen: Für Inseln gibt es kein Höchstmaß. Man kann immer noch eine Palme hinzufügen. Bei Wissen oder Macht ist ein Höchstmaß dagegen denkbar.
+
+**Offen bleibt,** ob Anselm damit nur zeigt: *Wenn* es Gott gibt, dann notwendig. Ob es ihn gibt, wäre damit noch nicht entschieden.
+:::
 :::
 
 ::: {.zug .einwand}
 **[Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd):** Aus dem Begriff im Verstand folgt nur ein Dasein im Verstand. Uns ist Gottes Wesen nicht so bekannt, dass seine Existenz für uns selbstverständlich wäre.
+
+::: {.mehr titel="Genauer: Selbstverständlich, aber nicht für uns"}
+Thomas behandelt die Frage in der *Summa theologiae* I, 2, 1. Er unterscheidet zwei Arten von Selbstverständlichkeit:
+
+- **An sich:** Das Prädikat steckt schon im Subjekt.
+- **Für uns:** Wir kennen das Subjekt gut genug, um das zu sehen.
+
+„Gott existiert“ ist *an sich* selbstverständlich, denn Gottes Wesen und sein Sein sind dasselbe. Aber wir kennen Gottes Wesen nicht. Also müssen wir bei dem anfangen, was wir besser kennen: bei seinen Wirkungen in der Welt. Deshalb gibt es bei Thomas fünf Wege aus der Erfahrung und keinen aus dem Begriff.
+
+Außerdem versteht nicht jeder unter „Gott“ das, was Anselm darunter versteht. Manche hielten Gott für einen Körper.
+:::
 :::
 
 ::: {.zug .einwand}
 **[Immanuel Kant](../personen/philosophie/kant.qmd)**, *Kritik der reinen Vernunft* (B 626): *Sein* ist kein reales Prädikat. Hundert wirkliche Taler enthalten nicht mehr als hundert mögliche. Ob sie da sind, sagt mir der Begriff nicht, sondern nur die Erfahrung.
+
+::: {.mehr titel="Genauer: Warum Sein kein Prädikat ist"}
+Kant hat zwei Einwände (B 620 bis 630).
+
+**1. Man kann das Ganze wegdenken.** Ein Dreieck ohne drei Winkel ist ein Widerspruch. Aber kein Dreieck *und* keine drei Winkel sind keiner. Ebenso: Wenn es Gott gibt, ist er allmächtig. Streiche ich Gott mitsamt der Allmacht, widerspricht sich nichts.
+
+**2. Existenz ist keine Eigenschaft.** Wer eine Sache beschreibt, zählt Merkmale auf: rund, schwer, gelb. „Sie existiert“ ist kein weiteres Merkmal. Es sagt, dass es zu dieser Beschreibung einen Gegenstand gibt. Für mein Vermögen macht es einen großen Unterschied, ob ich hundert Taler habe. Für den *Begriff* von hundert Talern macht es keinen.
+
+**Gottlob Frege** (*Die Grundlagen der Arithmetik*, 1884) gibt dem eine logische Form: Existenz sagt etwas über einen Begriff aus, nämlich dass die Zahl der Dinge, die unter ihn fallen, nicht null ist.
+
+**Häufiges Missverständnis:** Kant widerlegt damit nicht Gott, sondern nur diesen Weg zu ihm.
+:::
 :::
 
 ::: {.zug .antwort}
 **Hegel:** Der Vergleich mit Talern passt nicht. Bei endlichen Dingen sind Begriff und Sein verschieden, bei Gott gerade nicht.
 
 **Norman Malcolm** und **Alvin Plantinga** (*The Nature of Necessity*, 1974) weichen auf *notwendige* Existenz aus: Wenn ein notwendiges Wesen überhaupt möglich ist, dann existiert es. **Kurt Gödel** hat diese Form logisch streng ausgearbeitet.
+
+::: {.mehr titel="Genauer: Der modale Beweis Schritt für Schritt"}
+Die moderne Fassung arbeitet mit *möglichen Welten*, also mit Weisen, wie alles hätte sein können. *Notwendig* ist, was in jeder möglichen Welt gilt.
+
+1. Ein größtmögliches Wesen wäre in jeder möglichen Welt vorhanden und vollkommen.
+2. Es ist möglich, dass es ein solches Wesen gibt. Das heißt: In mindestens einer möglichen Welt gibt es eines.
+3. Wenn es dort existiert, dann seiner Art nach in allen.
+4. Also existiert es auch in unserer Welt.
+
+Schritt 3 folgt aus einer anerkannten Form der Modallogik (S5). Existenz wird hier nicht als Eigenschaft gebraucht, nur *notwendige* Existenz. Damit soll Kants Einwand umgangen sein.
+
+**Kurt Gödel** ersetzt „vollkommen“ durch den Begriff *positiver Eigenschaften*. Sein Beweis wurde erst nach seinem Tod (1978) veröffentlicht. 2013 haben Christoph Benzmüller und Bruno Woltzenlogel Paleo ihn am Computer geprüft: Der Schluss stimmt. Aus den ursprünglichen Annahmen folgt aber auch, dass *alles*, was wahr ist, notwendig wahr ist. Das wollen die wenigsten zugeben.
+:::
 :::
 
 ::: {.zug .einwand}
 **Heutige Kritik:** Der Schluss mag gültig sein. Aber warum sollte man annehmen, dass ein solches Wesen *möglich* ist? Mit demselben Recht könnte man annehmen, dass sein Nichtsein möglich ist. Dann folgt das Gegenteil.
+
+::: {.mehr titel="Genauer: Das Spiegelargument"}
+„Möglich“ klingt harmlos, wie „könnte ja sein“. In diesem Beweis ist es das nicht. Man kann ihn umdrehen:
+
+1. Es ist möglich, dass es *kein* größtmögliches Wesen gibt.
+2. Dann fehlt es in mindestens einer möglichen Welt.
+3. Was notwendig wäre, darf in keiner fehlen.
+4. Also gibt es das Wesen in keiner Welt.
+
+Beide Schlüsse sind gültig. Nur eine der beiden Annahmen kann stimmen. Welche, sagt die Logik nicht.
+
+Plantinga räumt das ein. Sein Beweis zwinge niemanden. Er zeige aber, dass es *vernünftig sein kann*, die Annahme und damit Gottes Existenz zu akzeptieren.
+:::
 :::
 
 ## Der kosmologische Beweis
@@ -88,32 +172,92 @@ So heißt keiner der klassischen Beweise. *Deontologisch* nennt man eine [Ethik 
 4. Also gibt es etwas Erstes, Unverursachtes, Notwendiges. Das nennen alle Gott.
 
 **Leibniz** fragt grundsätzlicher: Warum gibt es überhaupt etwas und nicht vielmehr nichts? Alles braucht einen zureichenden Grund, auch die Welt im Ganzen.
+
+::: {.mehr titel="Genauer: Die drei Wege und die Frage von Leibniz"}
+**Bewegung.** *Bewegung* meint jede Veränderung: Etwas wird, was es vorher nur werden *konnte*. Holz kann heiß werden, aber nur durch etwas, das schon heiß ist. Nichts bringt sich selbst vom Können zum Sein.
+
+**Wirkursache.** Nichts ist Ursache seiner selbst, sonst müsste es vor sich selbst da sein.
+
+**Zufälligkeit.** Vieles entsteht und vergeht, muss also nicht sein (*kontingent*). Bestünde alles nur aus solchen Dingen, gäbe es irgendwann nichts. Es braucht etwas, das notwendig ist.
+
+**Leibniz** braucht gar keine Kette. Sein Beispiel: Ein Geometriebuch wurde immer wieder abgeschrieben, seit Ewigkeit. Jede Abschrift erklärt sich aus der vorigen. Trotzdem bleibt offen, warum es dieses Buch überhaupt gibt und warum es so lautet. Dieselbe Frage stellt sich für die Welt, selbst wenn sie keinen Anfang hat. Der Grund muss deshalb *außerhalb* der Reihe liegen.
+:::
 :::
 
 ::: {.zug .einwand}
 **David Hume**, *Dialoge über natürliche Religion* (1779): Wer jedes Glied einer Kette erklärt hat, hat die Kette erklärt. Außerdem: Wenn etwas ohne Ursache sein darf, warum nicht die Welt selbst?
+
+::: {.mehr titel="Genauer: Zwanzig Teilchen"}
+Hume lässt im neunten Teil Cleanthes sprechen, der selbst an Gott glaubt. Sein Beispiel: Wer mir bei zwanzig Teilchen für jedes einzelne erklärt, warum es da ist, dem kann ich nicht vorwerfen, er habe die Zwanzig als Ganzes nicht erklärt. Das „Ganze“ ist nur eine Zusammenfassung in meinem Kopf.
+
+Der zweite Einwand trifft den Begriff des Notwendigen: Alles, was ich mir als existierend denken kann, kann ich mir auch als nicht existierend denken. Also ist „notwendiges Wesen“ ein Ausdruck ohne klaren Sinn.
+
+**Dagegen Leibniz:** Beim Geometriebuch ist jede Abschrift erklärt, und trotzdem fehlt etwas.
+:::
 :::
 
 ::: {.zug .antwort}
 **Verteidigung:** Thomas meint keine Kette in der Zeit, sondern Abhängigkeit in jedem Augenblick. Ein Zug aus lauter Wagen fährt nicht, auch wenn er unendlich lang ist. Er braucht eine Lokomotive.
+
+::: {.mehr titel="Genauer: Zwei Arten von Ketten"}
+- **Nacheinander:** Großvater, Vater, Sohn. Der Sohn kann selbst Kinder zeugen, auch wenn der Großvater tot ist. Eine solche Kette dürfte nach Thomas endlos zurückreichen.
+- **Zugleich:** Die Hand bewegt den Stock, der Stock den Stein. Lässt die Hand los, steht alles still. Der Stock hat keine eigene Kraft, er gibt sie nur weiter.
+
+Um die zweite Art geht es ihm. Dass die Welt einen zeitlichen Anfang hat, hält Thomas ausdrücklich für einen Glaubenssatz, der sich nicht beweisen lässt (*Summa theologiae* I, 46, 2). Der Einwand „Vielleicht gab es die Welt schon immer“ trifft ihn deshalb nicht.
+
+**Rückfrage:** Brauchen Dinge überhaupt etwas, das sie in jedem Augenblick im Sein hält? Nach dem Trägheitsgesetz bewegt sich ein Körper auch ohne ständigen Antrieb weiter.
+:::
 :::
 
 ::: {.zug .einwand}
 **Kant:** *Ursache* ist ein Begriff unseres Verstandes und gilt nur innerhalb möglicher Erfahrung. Über die Welt hinaus trägt er nicht. Und dass das notwendige Wesen auch das vollkommenste ist, setzt den ontologischen Beweis schon voraus.
+
+::: {.mehr titel="Genauer: Der versteckte zweite Schritt"}
+Kant zerlegt den Beweis in zwei Teile (B 631 bis 642).
+
+**Teil 1:** Wenn etwas existiert, muss auch etwas Notwendiges existieren. Ich existiere, also gibt es ein notwendiges Wesen. Das klingt nach Erfahrung. Aber „Jede Wirkung hat eine Ursache“ ist nur für die Welt der Erfahrung begründet. Hier wird der Satz benutzt, um sie zu verlassen.
+
+**Teil 2:** Was für ein Wesen ist das? Die Erfahrung hilft nicht weiter. Also sucht die Vernunft unter ihren Begriffen und findet: Nur das allervollkommenste Wesen kann notwendig sein. Wer das sagt, behauptet zugleich, dass aus höchster Vollkommenheit Existenz folgt. Genau das ist der ontologische Beweis, und der ist gescheitert.
+
+**Gegenfrage der Verteidiger:** Der Beweis setzt nicht voraus, dass aus dem *Begriff* Existenz folgt. Dass es etwas Notwendiges gibt, weiß er aus Teil 1. Er fragt nur noch, wie es beschaffen ist.
+:::
 :::
 
 ::: {.zug .einwand}
 **Bertrand Russell** im Radiogespräch mit dem Jesuiten Frederick Copleston (1948): Die Welt ist einfach da, und das ist alles. Jeder Mensch hat eine Mutter, aber daraus folgt nicht, dass die Menschheit eine hat.
+
+::: {.mehr titel="Genauer: Vom Teil aufs Ganze"}
+Der Schluss vom Teil aufs Ganze ist manchmal falsch: Jeder Spieler ist leicht, die Mannschaft nicht. Manchmal stimmt er: Ist jeder Stein der Mauer rot, dann ist es die Mauer auch. Man muss also zeigen, zu welcher Art „verursacht“ gehört.
+
+Russell hält schon die Frage für verfehlt. *Ursache* lernen wir an einzelnen Dingen. Für „die Welt als Ganzes“ haben wir keinen Vergleich und keine Erfahrung, was eine Erklärung wäre. Auch mit dem Wort *notwendig* kann er nur bei Sätzen etwas anfangen („Junggesellen sind unverheiratet“), nicht bei Dingen.
+:::
 :::
 
 ::: {.zug .antwort}
 **Copleston:** Wer die Frage nach dem Grund der Welt gar nicht erst zulässt, hat sie nicht beantwortet.
 
 **William Lane Craig** greift das *Kalam-Argument* aus der islamischen Theologie auf: Was zu existieren beginnt, hat eine Ursache. Das Universum begann zu existieren, wofür er auch den Urknall anführt. Also hat es eine Ursache.
+
+::: {.mehr titel="Genauer: Das Kalam-Argument"}
+Vertreter in der islamischen Theologie ist vor allem al-Ghazali (um 1100). Craig hat das Argument 1979 neu aufgestellt. Anders als bei Thomas geht es wirklich um einen Anfang in der Zeit. Den zweiten Satz, das Universum habe begonnen, stützt Craig doppelt:
+
+- **Philosophisch:** Eine unendliche Vergangenheit ist unmöglich, weil es wirklich Unendliches nicht geben kann. Beispiel ist *Hilberts Hotel*: Alle unendlich vielen Zimmer sind belegt. Rücken alle Gäste ein Zimmer weiter, ist trotzdem wieder eines frei.
+- **Physikalisch:** Das Universum dehnt sich aus. Rechnet man zurück, kommt man zu einem sehr heißen, dichten Frühzustand.
+
+**Einwände:** Hilberts Hotel ist seltsam, aber nicht widersprüchlich. Und wenn die Zeit selbst erst mit dem Universum begann, gab es kein *Vorher*, in dem eine Ursache hätte wirken können. Craig hält dagegen, eine Ursache könne auch *gleichzeitig* mit ihrer Wirkung sein.
+:::
 :::
 
 ::: {.zug .einwand}
 **Heutige Kritik:** Der Urknall beschreibt die Entwicklung des Universums aus einem frühen Zustand. Ob das ein Anfang aus dem Nichts war, ist offen. Und eine erste Ursache muss noch nicht der persönliche Gott des Christentums sein.
+
+::: {.mehr titel="Genauer: Von der Ursache zu Gott?"}
+Selbst wenn alles stimmt, steht am Ende nur „etwas Erstes“. Ist es eines oder sind es viele? Existiert es noch? Hat es einen Willen? Kümmert es sich um Menschen?
+
+Thomas weiß das. Nach den fünf Wegen argumentiert er in den folgenden Fragen weiter (*Summa theologiae* I, 3 bis 11): Was reine Wirklichkeit ist, hat keine Teile, verändert sich nicht und kann nur eines sein. Diese Schritte müssen eigens überzeugen. Oft wird vergessen, dass sie überhaupt dazugehören.
+
+Dass Gott dreifaltig ist und Mensch wurde, hält auch Thomas nicht für beweisbar. Das weiß man für ihn nur durch Offenbarung.
+:::
 :::
 
 ## Der teleologische Beweis
@@ -122,26 +266,92 @@ So heißt keiner der klassischen Beweise. *Deontologisch* nennt man eine [Ethik 
 **Thomas von Aquin**, fünfter Weg: Auch Dinge ohne Verstand wirken regelmäßig auf ein Ziel hin. Wie der Pfeil einen Schützen braucht, brauchen sie jemanden, der sie lenkt.
 
 **William Paley**, *Natural Theology* (1802): Wer in der Heide eine Uhr findet, schließt aus ihrem Aufbau auf einen Uhrmacher. Ein Auge ist noch kunstvoller gebaut.
+
+::: {.mehr titel="Genauer: Pfeil und Uhr sind zwei Argumente"}
+**Thomas** meint keine komplizierten Bauteile. Ihm geht es um Regelmäßigkeit: Eicheln werden Eichen, Schweres fällt. Dinge ohne Verstand erreichen fast immer dasselbe Ziel. Das ist kein Zufall, also werden sie gelenkt.
+
+**Paley** meint den *Aufbau*. An der Uhr fällt auf, dass viele Teile zusammenpassen und nur gemeinsam einen Zweck erfüllen. Wären sie etwas anders geformt, ginge nichts. Ein Stein in der Heide wirft diese Frage nicht auf. Paley vergleicht das Auge mit einem Fernrohr: Beide bündeln Licht nach denselben Gesetzen.
+
+Man kann Paley auf zwei Arten lesen:
+
+- **Als Vergleich:** Natur und Uhr ähneln sich, also ähneln sich auch ihre Ursachen.
+- **Als beste Erklärung:** Von allen möglichen Erklärungen passt ein Planer am besten.
+
+Für die Kritik ist das wichtig. Hume trifft vor allem die erste Lesart, Darwin die zweite.
+:::
 :::
 
 ::: {.zug .einwand}
 **Hume** (schon vor Paley): Der Vergleich hinkt. Die Welt ähnelt eher einem Lebewesen als einer Maschine. Und selbst wenn: Die Mängel der Welt sprächen für einen unfähigen Baumeister oder gleich für mehrere.
+
+::: {.mehr titel="Genauer: Humes Einwände der Reihe nach"}
+- **Schwache Ähnlichkeit.** Bei einem Haus schließe ich auf den Baumeister, weil ich viele Häuser entstehen sah. Welten habe ich noch keine entstehen sehen.
+- **Falsches Vorbild.** Die Welt gleicht mindestens so sehr einer Pflanze oder einem Tier. Die wachsen, niemand baut sie.
+- **Wirkung und Ursache müssen zueinander passen.** Aus einer endlichen, fehlerhaften Welt folgt kein unendlicher, vollkommener Gott. Vielleicht war es der erste Versuch eines Gotteskinds. Vielleicht waren es mehrere.
+- **Zufall.** Wenn sich Materie endlos neu ordnet, entsteht irgendwann eine Ordnung, die sich hält. Von innen sieht sie dann geplant aus.
+
+Der letzte Punkt klingt wie eine Vorahnung Darwins. Es fehlt noch die Erklärung, wie sich *Anpassung* Schritt für Schritt ansammelt.
+:::
 :::
 
 ::: {.zug .einwand}
 **Kant** nennt diesen Beweis den ältesten und klarsten und spricht mit Achtung von ihm. Er zeige aber höchstens einen *Weltbaumeister*, der vorhandenen Stoff ordnet, keinen Schöpfer.
+
+::: {.mehr titel="Genauer: Baumeister oder Schöpfer"}
+Ein Baumeister ist auf sein Material angewiesen. Die Ordnung der Welt zeigt höchstens, dass jemand den Stoff *geformt* hat. Dass er ihn auch *geschaffen* hat, müsste man eigens beweisen, und zwar über die Zufälligkeit der Welt. Das wäre der kosmologische Beweis. Der stützt sich nach Kant wiederum auf den ontologischen. So hängen alle drei zusammen, und mit dem ersten fallen sie alle (B 648 bis 658).
+
+Trotzdem behält der Gedanke einen Wert. In der *Kritik der Urteilskraft* sagt Kant: Wir können Lebewesen gar nicht anders betrachten, als *wären* sie zweckmäßig eingerichtet. Das leitet die Forschung, beweist aber nichts.
+:::
 :::
 
 ::: {.zug .einwand}
 **Charles Darwin**, *Über die Entstehung der Arten* (1859): Variation und natürliche Auslese erklären, wie Organe entstehen, die aussehen wie geplant.
+
+::: {.mehr titel="Genauer: Ordnung ohne Planer"}
+Drei Beobachtungen genügen:
+
+1. Nachkommen unterscheiden sich ein wenig (*Variation*).
+2. Vieles davon wird vererbt.
+3. Nicht alle überleben und pflanzen sich gleich gut fort (*Auslese*).
+
+Über viele Generationen sammeln sich so kleine Vorteile an. Darwin geht selbst auf das Auge ein: Vom lichtempfindlichen Fleck bis zum Linsenauge ist jede Zwischenstufe für ihren Träger nützlich.
+
+Mutationen sind zufällig, die Auslese ist es *nicht*. „Alles nur Zufall“ gibt Darwin deshalb falsch wieder.
+
+**Folgt daraus Atheismus?** Nein. Darwin nimmt Paley das Argument, er widerlegt nicht Gott. Der Botaniker Asa Gray, ein Freund Darwins, verband beides. Auch die großen Kirchen in Deutschland sehen heute keinen Widerspruch zwischen Evolution und Schöpfungsglauben, denn die Bibel sei kein Buch der Naturkunde.
+:::
 :::
 
 ::: {.zug .antwort}
 **Richard Swinburne**, *Die Existenz Gottes* (1979): Evolution setzt Naturgesetze schon voraus. Zu erklären ist, warum es Gesetze gibt und warum die Naturkonstanten so genau passen, dass Leben möglich wurde (*Feinabstimmung*). Gott sei dafür die einfachste Erklärung.
+
+::: {.mehr titel="Genauer: Feinabstimmung und Wahrscheinlichkeit"}
+**Die Beobachtung.** In den Gleichungen der Physik stehen Zahlen, die man nur messen kann, etwa die Stärke der Grundkräfte. Wären manche davon ein wenig anders, gäbe es keine Sterne oder keinen Kohlenstoff, also auch kein Leben, wie wir es kennen.
+
+**Der Schluss.** Swinburne will nicht beweisen, sondern abwägen, wie vor Gericht:
+
+- Gäbe es keinen Gott, wäre ein solches Universum sehr unwahrscheinlich.
+- Gäbe es einen guten Gott, wäre es zu erwarten, denn er hätte Gründe, Lebewesen zu wollen.
+- Also spricht die Beobachtung *für* Gott.
+
+Ein einzelnes Indiz reicht nicht. Swinburne nimmt mehrere zusammen: dass es eine Welt gibt, dass Gesetze gelten, dass es Bewusstsein und religiöse Erfahrung gibt. Alles zusammen mache Gott wahrscheinlicher als nicht.
+
+**Rückfrage:** Woher wissen wir, wie wahrscheinlich ein Universum ist? Wir kennen nur eines.
+:::
 :::
 
 ::: {.zug .einwand}
 **Heutige Kritik:** Wir können nur ein Universum beobachten, in dem es uns gibt (*anthropisches Prinzip*). Gäbe es sehr viele Universen, wäre ein passendes nicht erstaunlich. **Richard Dawkins** fragt außerdem, wer den Planer geplant hat.
+
+::: {.mehr titel="Genauer: Das Erschießungskommando"}
+**Der Beobachter-Einwand.** Wer staunt, dass alles für ihn passt, übersieht: In einem unpassenden Universum wäre niemand da, der staunt.
+
+**Die Antwort darauf** stammt vom Philosophen John Leslie. Du stehst vor fünfzig Scharfschützen, alle schießen, alle verfehlen dich. Natürlich könntest du es sonst nicht bemerken. Trotzdem wäre es unvernünftig, nicht nach einer Erklärung zu fragen.
+
+**Viele Universen.** Gibt es sehr viele mit verschiedenen Werten, ist ein passendes darunter so wenig erstaunlich wie ein Gewinner im Lotto.
+
+**Dawkins** (*Der Gotteswahn*, 2006): Wer etwas so Komplexes wie die Welt planen kann, muss selbst noch komplexer sein. Dann hat man das Rätsel vergrößert. Swinburne bestreitet das: Gott sei kein Gebilde aus Teilen, sondern denkbar einfach.
+:::
 :::
 
 ::: {.zug .antwort}
@@ -163,26 +373,78 @@ So heißt keiner der klassischen Beweise. *Deontologisch* nennt man eine [Ethik 
 Kant nennt das *Postulat*, nicht Beweis: Es ist moralisch notwendig, Gott anzunehmen, wissen können wir es nicht.
 
 **John Henry Newman** und **C. S. Lewis** gehen anders vor. Sie schließen aus der Stimme des Gewissens oder aus objektiven Werten auf einen Gesetzgeber.
+
+::: {.mehr titel="Genauer: Was ein Postulat ist"}
+**Pflicht zuerst.** Man soll *nicht* gut handeln, um belohnt zu werden. Das wäre Eigennutz. Die Pflicht gilt auch für den, der an nichts glaubt.
+
+**Das höchste Gut.** Aber Moral hat ein Ziel. Eine Welt, in der die Guten leiden und die Bösen gedeihen, ist nicht in Ordnung. Wer moralisch handelt, will, dass Menschen so glücklich werden, wie sie es verdienen.
+
+**Sollen setzt Können voraus.** Wäre dieses Ziel unmöglich, wäre das Gesetz, das es aufgibt, leer. Die Natur sorgt nicht dafür. Also braucht es jemanden, der Natur *und* Gesinnung kennt und lenkt.
+
+**Der Status.** Ein Postulat ist eine Annahme, die ich als Handelnder machen muss, aber nicht beweisen kann. In der *Kritik der reinen Vernunft* (B 857) achtet er deshalb auf die Ausdrucksweise: Man soll nicht sagen, *es sei* moralisch gewiss, dass es Gott gibt, sondern *ich bin* moralisch gewiss.
+
+**Newman** (1870) geht vom Gewissen aus: Es macht uns Vorwürfe, auch wenn niemand zusieht. Vor Dingen schämt man sich nicht, nur vor jemandem. **Lewis** geht vom Streit aus: Wer ruft „Das ist unfair!“, beruft sich auf einen Maßstab, den der andere kennen soll.
+:::
 :::
 
 ::: {.zug .einwand}
 **Wunschdenken:** Dass Tugend belohnt werden *soll*, zeigt nicht, dass sie belohnt *wird*. Vielleicht ist das höchste Gut einfach unerreichbar.
+
+::: {.mehr titel="Genauer: Der Einwand des Verliebten"}
+Schon zu Kants Zeit brachte Thomas Wizenmann das auf den Punkt: Aus einem Bedürfnis folgt nicht, dass es das Gewünschte gibt. Ein Verliebter malt sich vielleicht eine Schönheit aus, die es nur in seinem Kopf gibt.
+
+Man kann auch bei Schritt 2 ansetzen. Vielleicht verlangt die Moral nur, dass wir uns dem höchsten Gut *nähern*. Dafür muss es nicht vollständig erreichbar sein. Ein Arzt kämpft auch gegen Krankheit, ohne zu glauben, dass sie je ganz verschwindet.
+:::
 :::
 
 ::: {.zug .antwort}
 **Im Sinne Kants:** Es geht nicht um einen Wunsch, sondern um eine Forderung der Vernunft. Wer ernsthaft moralisch handelt, setzt voraus, dass es nicht vergeblich ist.
+
+::: {.mehr titel="Genauer: Kants Antwort und Camus"}
+Kant antwortet Wizenmann in einer Fußnote der *Kritik der praktischen Vernunft*. Bei einer *Neigung* wie der Verliebtheit gibt er ihm recht. Hier liege aber ein Bedürfnis der *Vernunft* vor. Es komme aus einem Gesetz, das für alle gilt, nicht aus persönlichen Wünschen.
+
+Ein Gegenbild bietet **Albert Camus**: In *Die Pest* (1947) kämpft der Arzt Rieux gegen die Seuche, ohne an Gott oder einen Sieg zu glauben. Für ihn genügt es, das Nötige zu tun. Ob man so leben kann, ohne sich zu widersprechen, ist die eigentliche Streitfrage.
+:::
 :::
 
 ::: {.zug .einwand}
 **[Nietzsche](../personen/philosophie/nietzsche.qmd)** und **Freud** erklären das Gewissen aus verinnerlichten Zwängen. **John Leslie Mackie** bestreitet, dass es objektive Werte gibt. Die Evolutionstheorie erklärt Moral aus den Vorteilen der Zusammenarbeit.
+
+::: {.mehr titel="Genauer: Drei Erklärungen der Moral ohne Gott"}
+- **Nietzsche** (*Zur Genealogie der Moral*, 1887): Als Menschen in Staaten leben mussten, konnten sie ihre Grausamkeit nicht mehr nach außen richten. Sie wandte sich nach innen. So entstand das schlechte Gewissen.
+- **Freud** (*Das Ich und das Es*, 1923): Das Kind nimmt die Verbote der Eltern in sich auf. Daraus wird das Über-Ich, das uns später wie eine fremde Stimme vorkommt.
+- **Mackie** (*Ethik*, 1977): Objektive Werte wären sehr seltsame Dinge, anders als alles, was wir sonst kennen. Moralische Urteile *behaupten* solche Werte, aber es gibt keine. Das heißt *Irrtumstheorie*.
+
+**Gegeneinwand:** Woher eine Überzeugung kommt, entscheidet nicht, ob sie wahr ist. Auch das Rechnen haben wir von anderen gelernt.
+:::
 :::
 
 ::: {.zug .einwand}
 **Euthyphron-Dilemma** (nach [Platon](../personen/philosophie/platon.qmd)): Ist etwas gut, weil Gott es will? Dann wirkt Moral willkürlich. Oder will Gott es, weil es gut ist? Dann braucht Moral ihn nicht.
+
+::: {.mehr titel="Genauer: Beide Seiten der Zwickmühle"}
+Im Dialog *Euthyphron* (10a) fragt Sokrates nach dem *Frommen*: Lieben die Götter es, weil es fromm ist, oder ist es fromm, weil sie es lieben? Später hat man die Frage auf den einen Gott und das Gute übertragen.
+
+- **Gut, weil Gott es will.** Dann hätte Gott auch Grausamkeit gebieten können, und sie wäre gut. Außerdem sagt „Gott ist gut“ dann nichts mehr, nur noch: Gott will, was er will.
+- **Gott will es, weil es gut ist.** Dann gibt es einen Maßstab, nach dem Gott sich richtet. Diesen Maßstab könnten wir auch ohne ihn erkennen.
+
+Als biblischer Prüfstein dient oft die Erzählung von Abraham, der seinen Sohn opfern soll (Genesis 22). Kant meint, Abraham hätte zweifeln müssen, ob diese Stimme wirklich von Gott kommt. Kierkegaard sieht in Abraham gerade das Vorbild des Glaubens.
+:::
 :::
 
 ::: {.zug .antwort}
 **Robert M. Adams:** Das Gute ist weder willkürlich noch von Gott unabhängig. Es gründet in Gottes Wesen, und das ist selbst gut.
+
+::: {.mehr titel="Genauer: Ein dritter Weg"}
+Adams (*Finite and Infinite Goods*, 1999) trennt zwei Dinge:
+
+- **Das Gute** ist Gott selbst. Anderes ist gut, soweit es ihm ähnlich ist. Das kann Gott nicht nach Laune ändern.
+- **Das Gebotene** hängt von Gottes Willen ab. Verpflichtet ist man immer *jemandem*. Bindend sind dabei nur die Gebote eines *liebenden* Gottes. Ein Befehl zur Grausamkeit wäre keiner.
+
+Ähnlich dachte schon Thomas: Gottes Wille folgt seiner Weisheit und ist nicht von ihr getrennt.
+
+**Nachfrage:** Ist Gottes Wesen gut, weil es *Gottes* Wesen ist? Oder nennen wir es gut, weil es liebevoll und gerecht ist? Dann scheint die Frage des Sokrates zurückzukehren.
+:::
 :::
 
 ## Weitere Argumente

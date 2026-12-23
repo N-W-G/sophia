@@ -1,6 +1,5 @@
 ---
 title: "Augustinus"
-order: 354
 person:
   id: augustinus
   geboren: 354
@@ -41,7 +40,11 @@ karten2:
 
 Augustinus wuchs im heutigen Algerien auf. Seine Mutter Monnica war Christin, sein Vater ließ sich erst kurz vor dem Tod taufen. Als Lehrer der Redekunst machte er Karriere in Karthago, Rom und Mailand. Etwa neun Jahre lang gehörte er zu den Manichäern, die die Welt als Kampf zwischen Licht und Finsternis deuten.
 
-In Mailand hörte er den Bischof Ambrosius predigen. 386 vernahm er in einem Garten eine Kinderstimme: *Tolle, lege*, „Nimm und lies“. Er schlug die Bibel auf und fand im Römerbrief die Antwort auf seine Zweifel. 387 ließ er sich taufen, um 395 wurde er Bischof von Hippo Regius. Er starb, während die Vandalen die Stadt belagerten.
+In Mailand hörte er den Bischof Ambrosius predigen. 386 vernahm er in einem Garten eine Kinderstimme: *Tolle, lege*, „Nimm und lies“. Er schlug die Bibel auf und las im Römerbrief (13,13 f.) die Aufforderung, sein Leben zu ändern. 387 ließ er sich taufen, um 395 wurde er Bischof von Hippo Regius. Er starb, während die Vandalen die Stadt belagerten.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Mit etwa 18 Jahren las Augustinus Ciceros *Hortensius*, eine Werbeschrift für die Philosophie. Sie weckte seine Sehnsucht nach Weisheit (*Confessiones* III,4). Zur selben Zeit begann eine Beziehung, die rund 14 Jahre hielt. Aus ihr stammte sein Sohn Adeodatus. In Mailand schickte er die Frau fort, weil eine vorteilhafte Ehe geplant war. Er schreibt, sein Herz habe dabei geblutet (VI,15). Ihren Namen nennt er nicht. 391 weihte man ihn in Hippo zum Priester, offenbar gegen seinen Willen. Sein Biograf Possidius berichtet vom Ende: Der Kranke ließ Bußpsalmen abschreiben und an die Wand hängen. Er las sie vom Bett aus und weinte.
+:::
 
 ## Grundgedanken
 
@@ -49,17 +52,33 @@ In Mailand hörte er den Bischof Ambrosius predigen. 386 vernahm er in einem Gar
 
 Der Mensch ist auf Gott hin geschaffen. Alles andere kann ihn nur vorläufig zufriedenstellen. Diesen Weg führt Augustinus an sich selbst vor. Damit entdeckt er das Innere des Menschen als Thema.
 
+::: {.mehr titel="Genauer"}
+Augustinus erklärt die Unruhe mit einem Bild aus der antiken Physik. Jeder Körper strebt an seinen Platz: das Feuer nach oben, der Stein nach unten. Beim Menschen wirkt die Liebe wie ein solches Gewicht. Sie zieht ihn dorthin, wo er Ruhe sucht (*Confessiones* XIII,9). Entscheidend ist also, was jemand liebt. In Buch X,27 blickt er zurück: Er suchte Gott draußen in den schönen Dingen, doch Gott war in seinem Inneren. Ein Missverständnis wäre, die Welt deshalb für schlecht zu halten. Die Dinge sind schön, weil Gott sie gemacht hat. Falsch ist nur, von ihnen zu erwarten, was allein Gott geben kann.
+:::
+
 ### Woher kommt das Böse?
 
 Gott hat alles gut geschaffen. Das Böse kann also kein Ding sein. Augustinus versteht es als Mangel, so wie Blindheit das Fehlen des Sehens ist. Moralisches Übel entsteht, wenn der freie Wille sich vom höheren Gut zum niederen wendet. Das ist eine klassische Antwort auf die *Theodizeefrage*, warum ein guter und allmächtiger Gott das Übel zulässt.
+
+::: {.mehr titel="Genauer"}
+In *Confessiones* VII,12 argumentiert Augustinus so: Nur was gut ist, kann verdorben werden. Wäre an einer Sache gar nichts Gutes, gäbe es nichts zu verderben. Verlöre sie alles Gute, würde sie aufhören zu sein. Also ist alles, was existiert, insoweit gut. Ein Beispiel für den verkehrten Willen ist der Birnendiebstahl seiner Jugend (II,4–9). Er stahl nicht aus Hunger, denn er hatte bessere Birnen. Ihn reizten das Verbotene und die Gruppe. Warum sich ein Wille zuerst abwendet, lässt sich nach Augustinus nicht weiter erklären. Danach zu fragen sei, als wolle man die Dunkelheit sehen (*De civitate Dei* XII,7). Ein Missverständnis ist, „Mangel“ heiße „nur eingebildet“. Auch Blindheit ist wirklich, obwohl etwas fehlt.
+:::
 
 ### Sünde und Gnade
 
 Durch Adams Fall ist der Wille beschädigt. Der Mensch kann das Gute nicht mehr von sich aus wollen, Gott muss ihm zuvorkommen. Wen er rettet, ist sein freies Geschenk. Daraus folgt der Gedanke der Vorherbestimmung (*Prädestination*).
 
+::: {.mehr titel="Genauer"}
+In den *Confessiones* bittet Augustinus Gott, er möge geben, was er befiehlt, und dann befehlen, was er will (X,29). Pelagius ärgerte sich in Rom heftig über diesen Satz, berichtet Augustinus später (*De dono perseverantiae* 20,53). Der Streit zeigt den Kern: Schenkt Gott auch das Wollen des Guten? Ein Prüffall ist Röm 9: Gott wählt Jakob und nicht Esau, noch vor ihrer Geburt. Früher erklärte Augustinus das damit, dass Gott Jakobs Glauben vorhersah. In *Ad Simplicianum* I,2 (um 396) verwirft er diese Lösung. Dann wäre die Wahl ja doch ein Lohn. Ein Missverständnis ist, Pelagius habe die Gnade geleugnet. Er hielt sie für wichtig, sah den Menschen aber von Natur aus fähig, nicht zu sündigen.
+:::
+
 ### Zwei Gemeinschaften
 
 Die Menschheit teilt sich nach dem, was sie liebt. Kein irdischer Staat ist der Gottesstaat. Ohne Gerechtigkeit seien Reiche nichts anderes als große Räuberbanden.
+
+::: {.mehr titel="Genauer"}
+Zum Satz über die Räuberbanden erzählt Augustinus eine Geschichte (*De civitate Dei* IV,4). Alexander der Große stellt einen gefangenen Seeräuber zur Rede. Der antwortet: Wir tun dasselbe. Ich habe nur ein kleines Schiff und heiße Räuber, du hast eine Flotte und heißt Kaiser. Trotzdem lehnt Augustinus den Staat nicht ab. Irdischer Frieden ist ein echtes Gut. Auch die Bürger des Gottesstaates brauchen ihn und befolgen deshalb die Gesetze, solange sie den Glauben nicht behindern (XIX,17). Ein Missverständnis ist die Gleichung „Gottesstaat gleich Kirche, irdischer Staat gleich Rom“. In den Kirchen sitzen auch Menschen, die nicht dazugehören. Und unter den Gegnern sind künftige Mitbürger verborgen (I,35).
+:::
 
 ## Hauptwerke
 

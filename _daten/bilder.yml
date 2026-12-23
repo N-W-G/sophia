@@ -1,0 +1,10 @@
+# Porträts in bilder/<person>.webp (Zuschnitt: tools/bilder.py). lizenz fehlt = gemeinfrei
+sokrates: {text: "Jacques-Louis David, *Der Tod des Sokrates* (Ausschnitt), 1787", url: "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg", rechte: "David † 1825"}
+platon: {text: "Raffael, *Die Schule von Athen* (Ausschnitt), um 1510", url: "https://commons.wikimedia.org/wiki/File:The_School_of_Athens_by_Raffaello_Sanzio_da_Urbino.jpg", rechte: "Raffael † 1520"}
+aristoteles: {text: "Raffael, *Die Schule von Athen* (Ausschnitt), um 1510", url: "https://commons.wikimedia.org/wiki/File:The_School_of_Athens_by_Raffaello_Sanzio_da_Urbino.jpg", rechte: "Raffael † 1520"}
+augustinus: {text: "Philippe de Champaigne, *Der heilige Augustinus* (Ausschnitt), um 1645–1650", url: "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg", rechte: "Champaigne † 1674"}
+thomas-von-aquin: {text: "Carlo Crivelli, *Thomas von Aquin* (Ausschnitt), 1476", url: "https://commons.wikimedia.org/wiki/File:St-thomas-aquinas.jpg", rechte: "Crivelli † um 1495"}
+luther: {text: "Lucas Cranach d. Ä., *Martin Luther* (Ausschnitt), 1529", url: "https://commons.wikimedia.org/wiki/File:Martin_Luther_by_Cranach-restoration.jpg", rechte: "Cranach † 1553"}
+kant: {text: "Johann Gottlieb Becker, *Immanuel Kant* (Ausschnitt), 1768", url: "https://commons.wikimedia.org/wiki/File:Kant_gemaelde_3.jpg", rechte: "Becker † 1782"}
+nietzsche: {text: "Foto: Gustav Adolf Schultze (Ausschnitt), 1882", url: "https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg", rechte: "Schultze † 1897"}
+arendt: {text: "Foto: Barbara Niggl Radloff (Ausschnitt), 1958, Münchner Stadtmuseum", url: "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg", lizenz: "CC BY-SA 4.0", lizenz_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.de"}

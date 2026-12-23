@@ -11,14 +11,14 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 | `_daten/epochen.yml`, `richtungen.yml`, `texte.yml` | Epochen, Denkrichtungen (mit Zielanker), Volltexte mit Herkunft und Rechten |
 | `_daten/personen.json`, `karten.json` | **erzeugt** von `scripts/build_daten.py` (pre-render), nicht im Git |
 | `texte/*.pdf` | Volltexte; neu gesetzte und geschnittene PDFs baut `tools/texte_bauen.py` aus heruntergeladenen Vorlagen |
-| `_extensions/lebensbilder/` | Zeitstrahl, Pop-up, Personenliste, Steckbrief, Werke, PDF-Leser. Heißt nicht `personen`, weil Quarto sonst den gleichnamigen Ordner als Filter ausführen will |
+| `_extensions/lebensbilder/` | Zeitstrahl, Pop-up, Personenliste (sortierbar nach Name oder Lebenszeit), Kopf der Personenseite mit Porträt, Werke, PDF-Leser, Vertiefungen zum Ausklappen (`::: {.mehr titel="…"}`). Heißt nicht `personen`, weil Quarto sonst den gleichnamigen Ordner als Filter ausführen will |
 | `_extensions/rahmen/` | Rahmen ohne Kopfbalken: Werkzeugfeld (Sonne/Mond, Suche, ☰), einklappbare Leisten, Schublade am Handy |
 | `_extensions/karteikarten/` | Karteikarten nach Leitner, unabhängig von dieser Seite nutzbar (Doku im Kopf der `.lua`) |
 | `_extensions/lueckentext/` | Lückentexte: `[Lösung]{.luecke auch="x\|y"}` |
 
 ## Person hinzufügen
 
-1. `personen/<bereich>/<id>.qmd` nach dem Muster von `kant.qmd` anlegen (Front Matter `person:`, `karten:` = Stufe 1 Grundlagen, `karten2:` = Stufe 2 Vertiefung). Zeitstrahl, Listen, Pop-up und Karteikarten entstehen daraus von selbst.
+1. `personen/<bereich>/<id>.qmd` nach dem Muster von `kant.qmd` anlegen (Front Matter `person:`, `karten:` = Stufe 1 Grundlagen, `karten2:` = Stufe 2 Vertiefung). `nachname:` nur angeben, wenn danach sortiert werden soll (bei „Thomas von Aquin“ nicht). Der Dateiname bestimmt die Reihenfolge in der Seitenleiste. Optional Porträt `bilder/<id>.webp` mit Eintrag in `_daten/bilder.yml`. Zeitstrahl, Listen, Pop-up und Karteikarten entstehen daraus von selbst.
 2. Neue Denkrichtung: Eintrag in `richtungen.yml` **und** Überschrift mit passendem Anker in `denkrichtungen/`.
 3. Neuer Volltext: Eintrag in `texte.yml`, PDF nach `texte/`.
 4. Name in den Tabellen unter `denkrichtungen/` und `gottesbeweise/` verlinken.
@@ -38,8 +38,9 @@ Nächste sinnvolle Personen (Zentralabitur Philosophie NRW 2029): Hume, Rousseau
 - **Volltexte:** Nur, was in Deutschland gemeinfrei ist: Autor **und** Übersetzer seit über 70 Jahren tot (§ 64 UrhG). Bei Wikisource gilt für Transkriptionen CC BY-SA. Sonst nur verlinken. Beispiel: Platons *Gastmahl* von Kassner († 1959) ist bis Ende 2029 geschützt.
 - **Zitate** wörtlich am Original prüfen, mit Fundstelle.
 - **Keine Fremdressourcen** laden (Schriften, Skripte, MathJax). `tools/check_site.py` bricht sonst ab. Deshalb kein `$…$` in Texten.
-- **Speichern** dürfen nur die Karteikarten (erst nach einer eigenen Aktion) Quartos Hell/Dunkel-Schalter (erst beim Umschalten) und eingeklappte Leisten (erst beim Klick). Darauf beruhen `datenschutz.qmd` und der Verzicht auf ein Cookie-Banner. Quartos Reiter-Skript wird deshalb von `scripts/ohne_speicher.py` (post-render) geleert; Quarto-Tabsets funktionieren hier nicht.
-- Impressum: Der Nutzer will Name und Anschrift derzeit bewusst nicht angeben (sieht die Seite als privat an, Risiko wurde erklärt). Nicht ungefragt einsetzen. Kontakt bisher nur über GitHub.
+- **Speichern** dürfen nur die Karteikarten (erst nach einer eigenen Aktion), Quartos Hell/Dunkel-Schalter (erst beim Umschalten) und eingeklappte Leisten (erst beim Klick). Darauf beruhen `datenschutz.qmd` und der Verzicht auf ein Cookie-Banner. Quartos Reiter-Skript wird deshalb von `scripts/ohne_speicher.py` (post-render) geleert; Quarto-Tabsets funktionieren hier nicht.
+- Impressum: Kontakt ist `lernwebseiten@gmx.de` (vom Nutzer dafür eingerichtet). Name und Anschrift fehlen bewusst; der Nutzer besorgt sich eine Anschrift, die er nennen kann. Nicht ungefragt einsetzen.
+- **Bilder:** Porträts nur gemeinfrei oder CC BY/BY-SA, Herkunft in `_daten/bilder.yml`, Zuschnitt mit `tools/bilder.py`. Bei CC-Lizenzen erscheint die Namensnennung unter dem Bild.
 - Kein Zugriff aufs NAS oder Heimnetz (Entscheidung des Nutzers). Lernstand wandert per Sicherungsdatei.
 
 ## Befehle

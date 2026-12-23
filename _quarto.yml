@@ -9,6 +9,7 @@ project:
     - texte/*.pdf
     - theme/schrift/*
     - theme/bild/*
+    - bilder/*.webp
   render:
     - "*.qmd"
     - "personen/**/*.qmd"
