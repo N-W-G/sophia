@@ -59,6 +59,8 @@ main table.table tbody tr:last-child td { border-bottom: 0; }
 .wege .bi { font-size: 1.9rem; line-height: 1; color: var(--so-akzent); }
 .wege h3 { font-size: 1.3rem; margin: .7rem 0 .25rem; }
 .wege h3 a { text-decoration: none; color: inherit; font-weight: 700; }
+// Quartos Ankersymbol an der Überschrift würde sonst ebenfalls über der ganzen Karte liegen und den Link verdecken
+.wege .anchorjs-link { display: none; }
 .wege h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--so-rund); }
 
 // Lange Titel („Gedankenexperimente“) passen sonst nicht in die Spalte
