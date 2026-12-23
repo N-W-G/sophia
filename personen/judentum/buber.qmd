@@ -45,7 +45,9 @@ karten2:
 
 ## Leben
 
-Buber war drei, als seine Mutter die Familie verließ. Er wuchs bei den Großeltern in Lemberg auf. Für die verpasste Begegnung mit ihr erfand er später das Wort *Vergegnung*. Er sammelte chassidische Geschichten, schrieb *Ich und Du* und übersetzte mit Franz Rosenzweig die Bibel. In der NS-Zeit stärkte er die jüdische Erwachsenenbildung, bis er Redeverbot bekam. 1938 ging er nach Jerusalem. 1953 nahm er den Friedenspreis des Deutschen Buchhandels an, was manche in Israel ihm vorwarfen.
+Buber war drei, als seine Mutter die Familie verließ. Er wuchs bei den Großeltern in Lemberg auf. Als er sie viele Jahre später wiedersah, blieb das Treffen leer. Dafür erfand er das Wort *Vergegnung*, eine Begegnung, die nicht gelingt. Man kann sein ganzes Denken als Antwort darauf lesen.
+
+Er sammelte chassidische Geschichten, schrieb *Ich und Du* und begann mit Franz Rosenzweig, die hebräische Bibel neu zu übersetzen. In der NS-Zeit stärkte er die jüdische Erwachsenenbildung, bis er Redeverbot bekam. 1938 ging er nach Jerusalem, wo er für eine Verständigung zwischen Juden und Arabern eintrat. 1953 nahm er den Friedenspreis des Deutschen Buchhandels an, was manche in Israel ihm vorwarfen.
 
 ## Grundgedanken
 
@@ -55,7 +57,9 @@ Buber war drei, als seine Mutter die Familie verließ. Er wuchs bei den Großelt
 >
 > *Ich und Du*, 1923
 
-Eine Ärztin betrachtet einen Patienten: Blutdruck, Alter, Befund. Das ist *Ich-Es*, und es ist nötig. Dann sieht sie auf, und beide sehen sich an. Für einen Augenblick ist er kein Fall. Das ist *Ich-Du*.
+Buber sagt, der Mensch könne zwei *Grundworte* sprechen, und je nachdem ist er selbst ein anderer. Eine Ärztin betrachtet einen Patienten: Blutdruck, Alter, Befund. Das ist *Ich-Es*. Sie ordnet ein und benutzt, was sie weiß, und das ist nötig, denn ohne diese Haltung gäbe es keine Medizin.
+
+Dann sieht sie auf, und beide sehen sich an. Für einen Augenblick ist er kein Fall mehr. Das ist *Ich-Du*. Sie erfährt dabei nichts *über* ihn, sie steht in Beziehung *zu* ihm. Falsch wird das Ich-Es erst, wenn es alles ist. Ohne Es, schreibt Buber, kann der Mensch nicht leben, aber wer nur mit ihm lebt, ist nicht der Mensch.
 
 ::: {.mehr titel="Genauer: Kann man das machen?"}
 Eine Begegnung lässt sich nicht herstellen. Sie braucht beide und immer ein Stück *Gnade*, wie Buber sagt. Und sie bleibt nicht: Jedes Du wird wieder zum Es, sobald ich darüber nachdenke. Es kann aber wieder zum Du werden.
@@ -69,11 +73,13 @@ Er meint nicht nur Menschen. Auch ein Baum kann mir so gegenübertreten, dass ic
 >
 > *Ich und Du*, 1923
 
-Ein Baby ist nicht erst ein fertiges Ich und sucht dann Anschluss. Es wird angesprochen, angesehen, gehalten. So lernt es, wer es ist.
+Man denkt leicht, zuerst gebe es ein fertiges Ich, das dann Kontakt zu anderen aufnimmt. Buber sieht es umgekehrt: Am Anfang ist die Beziehung. Ein Baby wird angesprochen, angesehen und gehalten, und erst daran lernt es, wer es ist. Das endet nicht mit der Kindheit. Auch später zeigt sich erst in Begegnungen, wer wir sein können. Mein Ich steckt also nicht einfach in mir. Es entsteht im *Zwischen*.
 
 ### Das ewige Du
 
-Über Gott kann man nach Buber nicht gut *reden*, aber man kann *zu* ihm reden. Er ist das Du, das nie zum Es wird. Man findet ihn nicht abseits der Welt. In jeder echten Begegnung blickt man durch zu ihm.
+Jedes menschliche Du wird irgendwann wieder zum Es: Man denkt über den Freund nach, plant, vergleicht. Nur ein Du kann nie zum Gegenstand werden, das *ewige Du*. So nennt Buber Gott. Über ihn kann man deshalb nicht gut *reden*, aber man kann *zu* ihm reden.
+
+Dafür muss niemand die Welt verlassen. In jeder echten Begegnung blickt man durch den anderen hindurch auf das ewige Du. Wer die Menschen meidet, um Gott zu finden, sucht nach Buber am falschen Ort.
 
 ::: {.mehr titel="Genauer: Gottesfinsternis"}
 Nietzsche sagt, Gott sei tot. Buber antwortet mit einem anderen Bild. Bei einer Sonnenfinsternis ist die Sonne nicht weg, es steht nur etwas davor. Heute steht das *Ich-Es* davor: Wir berechnen und verwalten alles, auch Gott.

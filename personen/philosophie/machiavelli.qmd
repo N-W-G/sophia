@@ -41,7 +41,7 @@ karten2:
 
 ## Leben
 
-Machiavelli arbeitete vierzehn Jahre für die Republik Florenz. Er reiste als Gesandter zum französischen König und zu Cesare Borgia, dessen Härte ihn beeindruckte. 1512 kehrten die Medici an die Macht zurück. Er verlor sein Amt, wurde 1513 als angeblicher Verschwörer verhaftet und gefoltert. Danach lebte er auf seinem Landgut und schrieb.
+Machiavelli arbeitete vierzehn Jahre für die Republik Florenz, in einer Zeit, in der italienische Städte und fremde Großmächte ständig Krieg führten. Als Gesandter erlebte er den französischen König und Cesare Borgia, dessen kalte Entschlossenheit ihn beeindruckte. Dann kehrten 1512 die Medici an die Macht zurück. Er verlor sein Amt und wurde 1513 als angeblicher Verschwörer verhaftet und gefoltert. Danach lebte er auf seinem Landgut und schrieb. *Der Fürst* war auch eine Bewerbung: Er wollte zeigen, was er über Politik wusste, und wieder gebraucht werden.
 
 ::: {.mehr titel="Ein Brief vom Landgut"}
 Im Dezember 1513 beschreibt er seinem Freund Francesco Vettori seinen Tag. Vormittags ärgert er sich mit Holzfällern, nachmittags spielt er im Wirtshaus. Abends zieht er festliche Kleider an und liest die antiken Autoren. Er befragt sie, und sie antworten ihm. Aus diesen Gesprächen sei ein kleines Buch über Fürstenherrschaft entstanden.
@@ -51,7 +51,7 @@ Im Dezember 1513 beschreibt er seinem Freund Francesco Vettori seinen Tag. Vormi
 
 ### Wie es ist, nicht wie es sein soll
 
-Viele haben sich Staaten ausgedacht, die es nie gab. Machiavelli will der *wirklichen Wahrheit der Sache* folgen. Und die ist unbequem: Wer unter vielen Schlechten immer nur gut sein will, geht zugrunde.
+Ratgeber für Herrscher gab es schon viele. Sie empfahlen Güte, Treue und Frömmigkeit und beschrieben Staaten, die es nie gab. Machiavelli will stattdessen der *wirklichen Wahrheit der Sache* folgen und fragt, womit sich Herrscher tatsächlich an der Macht gehalten haben. Das Ergebnis ist unbequem: Wer unter vielen Schlechten immer nur gut sein will, geht zugrunde, und mit ihm oft sein Staat.
 
 > Daher muss ein Fürst, der sich behaupten will, lernen, auch nicht gut zu sein, und dies anwenden oder nicht anwenden, je nach der Notwendigkeit.
 >
@@ -67,11 +67,13 @@ In der Klausur solltest du mindestens die ersten beiden unterscheiden.
 
 ### Fuchs und Löwe
 
-Ein Fürst braucht die Stärke des Löwen und die List des Fuchses. Er soll gütig, treu und fromm *erscheinen*, aber fähig sein, anders zu handeln. Geliebt zu werden ist schön, doch Liebe hängt von den anderen ab, Furcht vom Fürsten selbst. Nur gehasst werden darf er nicht. Deshalb soll er Besitz und Familien seiner Bürger in Ruhe lassen.
+Mit Gesetzen allein kommt ein Fürst nicht aus, er muss auch kämpfen können. Dafür braucht er die Stärke des Löwen, der Wölfe vertreibt, und die List des Fuchses, der Fallen erkennt. Er soll gütig, treu und fromm *erscheinen*, aber fähig sein, anders zu handeln, denn die meisten urteilen nach dem Schein und nach dem Erfolg.
+
+Soll er lieber geliebt oder gefürchtet werden? Am besten beides. Wenn das nicht geht, ist Furcht sicherer, denn Liebe hängt von den anderen ab, Furcht von ihm selbst. Nur gehasst werden darf er nicht. Deshalb soll er Besitz und Familien seiner Bürger in Ruhe lassen.
 
 ### Glück und Tüchtigkeit
 
-*Fortuna*, das Schicksal, bestimmt ungefähr die Hälfte unseres Handelns. Sie gleicht einem reißenden Fluss. Bei Hochwasser kann man nichts tun, aber vorher kann man Dämme bauen. Diese Tatkraft nennt er *Virtù*.
+Wie viel haben wir überhaupt in der Hand? Machiavelli schätzt: ungefähr die Hälfte. Die andere gehört *Fortuna*, dem Schicksal. Sie gleicht einem reißenden Fluss. Bei Hochwasser kann man nichts mehr tun, in ruhigen Zeiten aber Dämme bauen. Diese Mischung aus Tatkraft, Klugheit und Mut nennt er *Virtù*. Mit christlicher Tugend hat das Wort wenig zu tun. Es meint die Fähigkeit, im richtigen Moment das Nötige zu tun.
 
 ## Hauptwerke
 

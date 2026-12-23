@@ -63,7 +63,7 @@ Von den sieben Kindern wurden nur drei Töchter erwachsen. Marx saß jahrelang i
 
 ### Das Sein bestimmt das Bewusstsein
 
-[Hegel](hegel.qmd) meint, in der Geschichte entfalte sich der Geist. Marx kehrt das um. Menschen müssen zuerst essen, wohnen und arbeiten. *Wie* sie das tun, prägt, wie sie denken. Wer in einer Adelsgesellschaft lebt, hält Rang für natürlich. Wer im Kapitalismus lebt, hält Konkurrenz für natürlich.
+[Hegel](hegel.qmd) meint, in der Geschichte entfalte sich der Geist. Marx kehrt das um. Menschen müssen zuerst essen, wohnen und arbeiten. *Wie* sie das tun, prägt, wie sie denken. Wer in einer Adelsgesellschaft lebt, hält Rang für natürlich. Wer im Kapitalismus lebt, hält Konkurrenz für natürlich. Marx unterscheidet deshalb zwei Ebenen:
 
 - **Basis:** Werkzeuge, Arbeit und die Frage, wem die Produktionsmittel gehören
 - **Überbau:** Recht, Staat, Moral, Kunst, Religion
@@ -76,7 +76,9 @@ Eine Rückfrage liegt nahe: Wenn alles Denken von der Lage abhängt, gilt das da
 
 ### Entfremdung und Mehrwert
 
-Durch Arbeit könnte der Mensch sich entfalten. In der Fabrik geschieht das Gegenteil. Das Produkt gehört einem anderen, die Handgriffe schreibt ein anderer vor, die Kollegin wird zur Konkurrentin. Der Lohn deckt nur, was man zum Leben braucht. Was darüber hinaus erarbeitet wird, der *Mehrwert*, bleibt beim Eigentümer. Ein Rechenbeispiel steht unter [Marxismus](../../denkrichtungen/staat.qmd#marxismus).
+Durch Arbeit könnte der Mensch sich entfalten: Er gestaltet die Welt und erkennt sich in dem wieder, was er geschaffen hat. In der Fabrik geschieht das Gegenteil. Das Produkt gehört einem anderen, die Handgriffe schreibt ein anderer vor, die Kollegin wird zur Konkurrentin. Marx nennt das *Entfremdung*: Was meines sein könnte, steht mir fremd gegenüber.
+
+Später erklärt er im *Kapital*, woher der Gewinn kommt. Der Lohn deckt nur, was man zum Leben braucht. Was darüber hinaus erarbeitet wird, der *Mehrwert*, bleibt beim Eigentümer. Das ist für Marx keine Bosheit einzelner Unternehmer, die Konkurrenz zwingt sie dazu. Ein Rechenbeispiel steht unter [Marxismus](../../denkrichtungen/staat.qmd#marxismus).
 
 ::: {.mehr titel="Genauer und Kritik"}
 Der Lohn ist für Marx kein Betrug. Die Arbeitskraft wird zu ihrem Wert bezahlt. Sie hat aber die besondere Eigenschaft, mehr Wert zu schaffen, als sie kostet. Dahinter steht die Lehre, dass der Wert einer Ware von der nötigen Arbeitszeit abhängt. Die meisten heutigen Ökonomen lehnen das ab. Für sie bestimmen Angebot und Nachfrage den Preis, und der Unternehmer trägt ein Risiko. Der Begriff der Entfremdung hat sich davon unabhängig gehalten: Auch wer gut verdient, kann in seiner Arbeit keinen Sinn finden.
@@ -88,7 +90,7 @@ Der Lohn ist für Marx kein Betrug. Die Arbeitskraft wird zu ihrem Wert bezahlt.
 >
 > *Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung* (1844)
 
-Marx beschimpft die Gläubigen nicht. Opium war damals vor allem ein Schmerzmittel. Religion lindert, aber sie heilt nicht. Es hilft deshalb wenig, Menschen den Glauben auszureden. Man muss die Zustände ändern, die ihn nötig machen.
+Dass der Mensch die Religion macht und nicht umgekehrt, übernimmt Marx von Feuerbach. Er fragt weiter: *Warum* macht er sie? Weil es ihm schlecht geht. Marx beschimpft die Gläubigen nicht. Opium war damals vor allem ein Schmerzmittel: Religion lindert, aber sie heilt nicht. Deshalb hilft es wenig, Menschen den Glauben auszureden. Man muss die Zustände ändern, die ihn nötig machen.
 
 ::: {.mehr titel="Genauer: Für die Klausur"}
 **Oft falsch zitiert:** Bei Marx steht „Opium *des* Volks“, das Volk nimmt es selbst. „Opium *für das* Volk“ klingt, als würde es ihm von oben verabreicht. Die zweite Fassung ist später bekannt geworden.

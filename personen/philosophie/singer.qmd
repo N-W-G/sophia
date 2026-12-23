@@ -40,13 +40,15 @@ karten2:
 
 ## Leben
 
-Singers Eltern flohen 1938 aus Wien nach Australien. Drei seiner Großeltern wurden im Holocaust ermordet. In Oxford lernte er Vegetarier kennen und begann, über Tiere nachzudenken. Seit 1999 lehrte er in Princeton. Einen großen Teil seines Einkommens spendet er. In Deutschland wurden 1989 und später Vorträge von ihm nach Protesten abgesagt.
+Singers Eltern flohen 1938 aus Wien nach Australien, drei seiner Großeltern wurden im Holocaust ermordet. In Oxford fragte er einen Mitstudenten, warum dieser kein Fleisch aß, und fand auf dessen Gründe keine gute Antwort. Aus diesem Gespräch entstand *Animal Liberation*, eines der wichtigsten Bücher der Tierrechtsbewegung. Seit 1999 lehrte er in Princeton. Einen großen Teil seines Einkommens spendet er, denn er will leben, was er fordert. In Deutschland wurden 1989 und später Vorträge von ihm nach Protesten abgesagt.
 
 ## Grundgedanken
 
 ### Gleiches Leid zählt gleich
 
-Warum ist Rassismus falsch? Weil die Hautfarbe für das Leid keine Rolle spielt. Genauso wenig, sagt Singer, spielt es eine Rolle, zu welcher *Art* jemand gehört. Ein Schwein spürt Schmerz und Angst. Wer es für ein etwas billigeres Schnitzel ein Leben lang einsperrt, stellt ein kleines eigenes Interesse über ein großes fremdes.
+Singer beginnt mit etwas, dem fast alle zustimmen: Rassismus ist falsch. Aber warum? Weil die Hautfarbe nichts daran ändert, wie sehr jemand leidet. Genau dasselbe, sagt Singer, gilt für die Art, zu der ein Lebewesen gehört. Wer das Leid eines Tieres nur deshalb übergeht, weil es kein Mensch ist, macht denselben Fehler. Singer nennt ihn *Speziesismus*.
+
+Ein Schwein spürt Schmerz und Angst. Wer es ein Leben lang einsperrt, damit das Schnitzel etwas billiger wird, stellt ein kleines eigenes Interesse über ein großes fremdes. Gefordert ist eine *gleiche Abwägung der Interessen*, egal wem sie gehören.
 
 ::: {.mehr titel="Genauer"}
 Gleiche Abwägung heißt nicht gleiche Behandlung. Ein Schwein braucht kein Wahlrecht. Auch zählt nicht jedes Leben gleich: Wer Pläne für die Zukunft hat, verliert durch den Tod mehr. **Einwand:** Darf man von *Leid* so sprechen, als ließe es sich über Arten hinweg vergleichen? Und haben wir gegenüber Menschen nicht besondere Pflichten?
@@ -54,11 +56,11 @@ Gleiche Abwägung heißt nicht gleiche Behandlung. Ein Schwein braucht kein Wahl
 
 ### Das Kind im Teich
 
-Du siehst ein Kind ertrinken. Hilfst du, wenn es deine Schuhe kostet? Natürlich. Warum dann nicht spenden, wenn für einen ähnlichen Betrag anderswo ein Kind gerettet werden kann? Entfernung macht moralisch keinen Unterschied. [Entscheide selbst](../../gedankenexperimente/index.qmd#das-kind-im-teich).
+Du gehst an einem Teich vorbei und siehst ein Kind ertrinken. Hilfst du, auch wenn es deine neuen Schuhe kostet? Natürlich, und wer es nicht täte, handelte falsch. Singer zieht daraus einen unbequemen Schluss: Für einen ähnlichen Betrag kann eine Spende anderswo ein Kind retten. Dass es weit weg ist und dass auch andere helfen könnten, ändert moralisch nichts. Spenden ist dann keine besondere Güte, sondern Pflicht. [Entscheide selbst](../../gedankenexperimente/index.qmd#das-kind-im-teich).
 
 ### Der umstrittene Teil
 
-Singer unterscheidet *Mensch* und *Person*. Person ist nur, wer sich seiner selbst bewusst ist. Bei schwerstbehinderten Neugeborenen hält er in bestimmten Fällen eine Tötung auf Wunsch der Eltern für vertretbar.
+Aus dem gleichen Ansatz folgt ein Teil seiner Ethik, der bis heute heftig umstritten ist. Wenn es nicht auf die Art ankommt, dann hat auch das bloße Menschsein kein besonderes Gewicht. Singer unterscheidet deshalb *Mensch* und *Person*. Person ist nur, wer sich seiner selbst bewusst ist und Wünsche für die Zukunft hat. Bei schwerstbehinderten Neugeborenen hält er in bestimmten Fällen eine Tötung auf Wunsch der Eltern für vertretbar.
 
 ::: {.mehr titel="Genauer: Warum das so heftigen Widerspruch auslöst"}
 - **Menschenwürde:** Nach dem Grundgesetz hat jeder Mensch Würde, ohne Prüfung seiner Fähigkeiten.

@@ -40,17 +40,21 @@ karten2:
 
 ## Leben
 
-Gehlen wurde mit 30 Jahren Professor in Leipzig, auf dem Lehrstuhl des entlassenen Hans Driesch. 1933 war er in die NSDAP eingetreten. Nach 1945 lehrte er in Speyer und Aachen und wurde zu einem bekannten konservativen Denker. In der Ausgabe von 1940 lobte er die „obersten Führungssysteme“, später strich er solche Stellen.
+Gehlen machte früh Karriere. 1933 trat er in die NSDAP ein, ein Jahr später bekam er mit nur 30 Jahren in Leipzig den Lehrstuhl des entlassenen Hans Driesch. Sein Hauptwerk *Der Mensch* erschien 1940. Darin lobte er noch die „obersten Führungssysteme“, in den Ausgaben nach dem Krieg strich er solche Stellen. Nach 1945 lehrte er in Speyer und Aachen und wurde zu einem der bekanntesten konservativen Denker der Bundesrepublik. Seine Lebensgeschichte und seine Theorie werden deshalb oft zusammen diskutiert.
 
 ## Grundgedanken
 
 ### Das Mängelwesen
 
-Ein neugeborenes Fohlen steht nach einer Stunde. Ein Menschenkind braucht Jahre. Der Mensch hat kein Fell, keine Reißzähne, und kein Instinkt sagt ihm sicher, was zu tun ist. In der Wildnis wäre er verloren. Also muss er *handeln*: vorausplanen, Werkzeuge bauen, Feuer machen. So wird aus dem Nachteil ein Vorteil. Er kann überall leben.
+Ein neugeborenes Fohlen steht nach einer Stunde auf eigenen Beinen, ein Menschenkind braucht dafür rund ein Jahr. Auch später ist der Mensch schlecht ausgestattet: Er hat kein Fell, keine Reißzähne und keinen Instinkt, der ihm sicher sagt, was zu tun ist. Gehlen nennt ihn deshalb ein *Mängelwesen*. In der reinen Natur könnte er nicht überleben.
+
+Gerade dieser Mangel zwingt ihn aber zum *Handeln*. Er plant voraus, baut Werkzeuge, macht Feuer und verwandelt seine Umgebung, bis er darin leben kann. Diese selbst geschaffene Welt nennt Gehlen die *zweite Natur*, also die Kultur. So wird aus dem Nachteil ein Vorteil: Das Tier ist an seine Umwelt gebunden, der Mensch kann überall leben, in der Wüste wie im ewigen Eis.
 
 ### Entlastung durch Institutionen
 
-Stell dir vor, du müsstest jeden Morgen neu aushandeln, auf welcher Straßenseite man fährt. Gewohnheiten und Institutionen nehmen uns das ab. Dadurch wird der Kopf frei für Neues.
+Weil dem Menschen die Instinkte fehlen, strömen ständig mehr Eindrücke und Möglichkeiten auf ihn ein, als er verarbeiten kann. Er braucht deshalb etwas, das ihm Entscheidungen abnimmt. Stell dir vor, du müsstest jeden Morgen neu aushandeln, auf welcher Straßenseite man fährt, wie man sich begrüßt und wem was gehört. Gewohnheiten und *Institutionen* wie Familie, Recht und Staat haben das längst geregelt.
+
+Gehlen nennt das *Entlastung*. Wer nicht mehr über alles nachdenken muss, hat den Kopf frei für Neues. Institutionen engen also nicht nur ein, sie machen ein freies Leben überhaupt erst möglich.
 
 ::: {.mehr titel="Genauer und Kritik"}
 Gehlen folgert: Wer Institutionen schwächt, liefert den Menschen seinen Trieben aus. Deshalb misstraute er den Protesten von 1968.
@@ -70,6 +74,8 @@ Gehlen folgert: Wer Institutionen schwächt, liefert den Menschen seinen Trieben
 ## Kritik und Wirkung
 
 - **Politisch belastet:** Man sollte fragen, ob sein Bild vom schwachen Menschen, der Führung braucht, zu dieser Karriere passt.
+- **Stimmt die Biologie?** Der Mensch ist kein reines Mängelwesen. Er läuft ausdauernd, hat geschickte Hände und ein großes Gehirn.
+- **Halten Institutionen nur fest?** Sie können auch unterdrücken. Wer sie nur als Entlastung sieht, hat wenig Gründe, schlechte zu verändern.
 - **Wirkung:** Soziologie und Technikphilosophie. Im Unterricht ist er der übliche Gegenpart zu [Plessner](plessner.qmd). Beide stehen unter [Philosophische Anthropologie](../../denkrichtungen/anthropologie.qmd#philosophische-anthropologie).
 
 ## Lückentext

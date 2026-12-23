@@ -33,7 +33,7 @@ karten2:
 
 ## Leben
 
-Sicher ist fast nichts. Zhuangzi soll einen kleinen Posten in einem „Lackgarten“ gehabt und arm gelebt haben. Ein König bot ihm einen Ministerposten an. Er lehnte ab. Als er im Sterben lag, wollten seine Schüler ihn prächtig begraben. Er sagte, Himmel und Erde seien ihm Sarg genug.
+Sicher ist über Zhuangzi fast nichts. Er soll einen kleinen Posten in einem „Lackgarten“ gehabt und arm gelebt haben, in einer Zeit, in der sich die chinesischen Staaten fast ununterbrochen bekriegten. Die Anekdoten über ihn erzählen alle vom gleichen Charakter: Als ihm ein König einen Ministerposten anbot, lehnte er ab, um frei zu bleiben. Und als seine Schüler ihn prächtig begraben wollten, sagte er, Himmel und Erde seien ihm Sarg genug.
 
 ## Grundgedanken
 
@@ -43,7 +43,7 @@ Sicher ist fast nichts. Zhuangzi soll einen kleinen Posten in einem „Lackgarte
 >
 > *Zhuangzi* II, 12, übersetzt von Richard Wilhelm
 
-Kannst du beweisen, dass du gerade wach bist?
+Im Traum halten wir alles für wirklich, erst beim Aufwachen merken wir den Irrtum. Kannst du also beweisen, dass du gerade wach bist? Zhuangzi will damit keine Angst machen. Er lockert eine Gewissheit, die wir nie prüfen: dass unsere eigene Sicht die richtige ist. Der Mensch hält sich für den Maßstab, der Schmetterling vermutlich auch.
 
 ::: {.mehr titel="Genauer: Vergleich mit Descartes"}
 [Descartes](descartes.qmd) stellt fast zweitausend Jahre später dieselbe Frage. Ihm macht sie Angst, er sucht festen Boden und findet das *Ich denke*. Zhuangzi bleibt gelassen. Ihm geht es um die *Wandlung der Dinge*: Vielleicht bin ich gar nicht so fest umrissen, wie ich glaube.
@@ -51,11 +51,13 @@ Kannst du beweisen, dass du gerade wach bist?
 
 ### Der Koch und das Messer
 
-Ein Koch zerlegt ein Rind wie im Tanz. Seit neunzehn Jahren hat er sein Messer nicht geschliffen. Er hackt nicht, er findet die Zwischenräume. So sieht *wuwei* aus: Können, das man nicht mehr merkt. Wer ein Instrument spielt oder Sport macht, kennt das.
+Ein Koch zerlegt ein Rind so mühelos, dass es aussieht wie ein Tanz. Der Fürst staunt, und der Koch erklärt es ihm: Ein schlechter Koch braucht jeden Monat ein neues Messer, weil er hackt. Er selbst benutzt seines seit neunzehn Jahren, denn er folgt den Zwischenräumen, die schon da sind.
+
+Das ist *wuwei*, das Handeln ohne Gewalt. Gemeint ist kein Nichtstun, sondern ein Können, das durch lange Übung so selbstverständlich geworden ist, dass es keine Anstrengung mehr zeigt. Wer ein Instrument spielt oder Sport macht, kennt solche Momente. Am Ende sagt der Fürst, er habe vom Koch gelernt, wie man lebt.
 
 ### Die Freude der Fische
 
-Zhuangzi sieht Fische springen und sagt: Sie freuen sich. Sein Freund Hui widerspricht: Du bist kein Fisch, woher willst du das wissen? Zhuangzi antwortet: Du bist nicht ich, woher willst du wissen, dass ich es nicht weiß?
+Zhuangzi steht mit seinem Freund Hui auf einer Brücke, sieht Fische springen und sagt: Sie freuen sich. Hui, ein geübter Logiker, widerspricht: Du bist kein Fisch, woher willst du das wissen? Zhuangzi dreht das Argument um: Und du bist nicht ich. Woher willst du wissen, dass ich es nicht weiß? Der Witz hat einen ernsten Kern. Wer nur gelten lässt, was er von innen kennt, dürfte auch über seinen Freund nichts sagen.
 
 ::: {.mehr titel="Genauer: Kann man wissen, was andere fühlen?"}
 Hui hat die bessere Logik. Trotzdem behandeln wir andere ständig so, als wüssten wir, wie es ihnen geht, und meist zu Recht. Heute stellt sich die Frage bei Tieren neu. Haben sie Freude und Schmerz, dann hat das Folgen dafür, wie wir mit ihnen umgehen. Vergleiche [Singer](singer.qmd).

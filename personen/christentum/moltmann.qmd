@@ -40,13 +40,17 @@ karten2:
 
 ## Leben
 
-Im Juli 1943 überlebte Moltmann mit 17 Jahren als Flakhelfer die Bombennächte in Hamburg. Neben ihm starb ein Freund. Er fragte: Mein Gott, wo bist du? Und warum lebe ich? In britischer Gefangenschaft sah er Bilder aus den Konzentrationslagern. Ein Geistlicher schenkte ihm eine Bibel. Im Schrei Jesu am Kreuz fand er einen, der ihn verstand. Von 1967 bis 1994 lehrte er in Tübingen. Seine Frau Elisabeth Moltmann-Wendel war eine bekannte feministische Theologin.
+Moltmann kam nicht aus einem frommen Haus. Im Juli 1943 erlebte er mit 17 Jahren als Flakhelfer die Bombennächte in Hamburg. Der Freund neben ihm wurde zerrissen, er selbst überlebte. In dieser Nacht rief er zum ersten Mal nach Gott: Wo bist du? Und warum lebe ich? In britischer Gefangenschaft sah er Bilder aus den Konzentrationslagern und schämte sich für sein Land. Ein Geistlicher schenkte ihm eine Bibel. Im Schrei Jesu am Kreuz fand er einen, der ihn verstand.
+
+Aus diesen Erfahrungen wurde seine Theologie. Von 1967 bis 1994 lehrte er in Tübingen. Seine Frau Elisabeth Moltmann-Wendel war eine bekannte feministische Theologin.
 
 ## Grundgedanken
 
 ### Hoffnung, die unruhig macht
 
-Christen glauben, dass Gott Jesus auferweckt hat. Damit ist ein Versprechen in der Welt: Tod und Unrecht behalten nicht das letzte Wort. Wer das glaubt, kann sich nicht abfinden. Hoffnung ist deshalb nicht Trost statt Handeln, sondern der Grund zum Handeln.
+Hoffnung gilt oft als Trost für Leute, die nichts ändern können. Moltmann versteht sie genau umgekehrt. Christen glauben, dass Gott den gekreuzigten Jesus auferweckt hat. Damit ist für sie ein Versprechen in der Welt: Tod und Unrecht behalten nicht das letzte Wort.
+
+Wer das glaubt, sieht den Abstand zwischen dem Versprechen und der Wirklichkeit und kann sich mit ihr nicht abfinden. Hoffnung macht deshalb unruhig. Sie ist der Grund zum Handeln und kein Ersatz dafür.
 
 ::: {.mehr titel="Genauer"}
 Die Theologie sprach lange zuletzt von den „letzten Dingen“ (*Eschatologie*). Moltmann stellt sie an den Anfang. Damit antwortet er auch auf Marx: Vertrösten lässt sich nur, wer die Zukunft allein im Jenseits sucht. Zusammenhang und Gegenpositionen findest du unter [Heil ohne Gott](../../religion/hoffnung.qmd#heil-ohne-gott).
@@ -54,7 +58,9 @@ Die Theologie sprach lange zuletzt von den „letzten Dingen“ (*Eschatologie*)
 
 ### Der gekreuzigte Gott
 
-Philosophen dachten Gott oft als unberührbar. Moltmann hält dagegen: Ein Gott, der nicht leiden kann, ist ärmer als jeder Mensch, denn er kann nicht lieben. Am Kreuz schreit Jesus: „Mein Gott, warum hast du mich verlassen?“ In diesem Riss leidet Gott selbst. Kein Leid ist mehr gottverlassen.
+Seit den Griechen galt es als Zeichen von Vollkommenheit, dass Gott nichts erleiden kann. Moltmann hält dagegen: Wer nicht leiden kann, der kann auch nicht lieben, und ein solcher Gott wäre ärmer als jeder Mensch.
+
+Er liest das Kreuz deshalb als ein Geschehen in Gott selbst. Jesus schreit: „Mein Gott, warum hast du mich verlassen?“ Der Sohn erleidet das Sterben, der Vater erleidet den Tod des Sohnes. In diesen Riss ist nach Moltmann alles Leid der Welt hineingenommen. Niemand leidet mehr an einem Ort, an dem Gott nicht wäre.
 
 ::: {.mehr titel="Für die Klausur"}
 **Als Antwort auf die [Theodizee](../../denkrichtungen/theologie.qmd#theodizee):** Sie erklärt das Leid nicht. Sie sagt, *wo* Gott dabei ist.
@@ -75,7 +81,9 @@ Mehr dazu unter [Der solidarische Gott](../../religion/gott.qmd#der-solidarische
 
 ## Kritik und Wirkung
 
-- **Politisch:** Kritikern wird das Evangelium hier zu sehr zum Programm für diese Welt.
+- **Zu politisch?** Kritikern wird das Evangelium hier zu sehr zum Programm für diese Welt. Moltmann antwortet: Wer auf Gottes Zukunft hofft, muss nicht alles selbst schaffen, darf aber auch nichts verloren geben.
+- **Hilft ein leidender Gott?** Rahner und Metz fragten, was es einem Leidenden nützt, wenn es Gott genauso schlecht geht. Moltmanns Gegenfrage: Könnte man einem Gott vertrauen, den Auschwitz nicht berührt?
+- **Vater gegen Sohn?** Sölle hielt ihm vor, sein Gott wirke wie einer, der den eigenen Sohn opfert. Moltmann betont dagegen, dass am Kreuz auch der Vater leidet.
 - **Wirkung:** Er wurde in viele Sprachen übersetzt und beeinflusste die [Befreiungstheologie](../../denkrichtungen/theologie.qmd#befreiungs--und-feministische-theologie). Mit seiner Schöpfungslehre passt er auch zu [Schöpfung und Umwelt](../../religion/ethik.qmd#schöpfung-und-umwelt).
 
 ## Lückentext

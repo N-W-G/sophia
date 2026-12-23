@@ -61,7 +61,9 @@ Mit etwa 18 Jahren las Augustinus Ciceros *Hortensius*, eine Werbeschrift für d
 
 ### Das unruhige Herz
 
-Der Mensch ist auf Gott hin geschaffen. Alles andere kann ihn nur vorläufig zufriedenstellen. Diesen Weg führt Augustinus an sich selbst vor. Damit entdeckt er das Innere des Menschen als Thema.
+Augustinus hatte alles ausprobiert: Liebe, Ruhm, Philosophie, eine Sekte. Nichts davon hielt, was es versprach. In den *Confessiones* erklärt er sich das so: Der Mensch ist auf Gott hin geschaffen, deshalb kann ihn alles andere nur vorläufig zufriedenstellen. Falsch ist nicht, dass er liebt. Falsch ist die Reihenfolge, wenn er Vergängliches liebt, als wäre es Gott.
+
+Neu daran ist auch die Form. Augustinus führt diesen Weg an sich selbst vor, mit Erinnerungen, Schwächen und Zweifeln. Damit entdeckt er das Innere des Menschen als Thema.
 
 ::: {.mehr titel="Genauer"}
 Augustinus erklärt die Unruhe mit einem Bild aus der antiken Physik. Jeder Körper strebt an seinen Platz: das Feuer nach oben, der Stein nach unten. Beim Menschen wirkt die Liebe wie ein solches Gewicht. Sie zieht ihn dorthin, wo er Ruhe sucht (*Confessiones* XIII,9). Entscheidend ist also, was jemand liebt. In Buch X,27 blickt er zurück: Er suchte Gott draußen in den schönen Dingen, doch Gott war in seinem Inneren. Ein Missverständnis wäre, die Welt deshalb für schlecht zu halten. Die Dinge sind schön, weil Gott sie gemacht hat. Falsch ist nur, von ihnen zu erwarten, was allein Gott geben kann.
@@ -69,7 +71,9 @@ Augustinus erklärt die Unruhe mit einem Bild aus der antiken Physik. Jeder Kör
 
 ### Woher kommt das Böse?
 
-Gott hat alles gut geschaffen. Das Böse kann also kein Ding sein. Augustinus versteht es als Mangel, so wie Blindheit das Fehlen des Sehens ist. Moralisches Übel entsteht, wenn der freie Wille sich vom höheren Gut zum niederen wendet. Das ist eine klassische Antwort auf die *Theodizeefrage*, warum ein guter und allmächtiger Gott das Übel zulässt.
+Als Manichäer hatte Augustinus geglaubt, Gut und Böse seien zwei gleich starke Mächte. Als Christ kann er das nicht mehr sagen, denn Gott hat alles geschaffen, und zwar gut. Woher kommt dann das Böse? Seine Antwort: Es ist kein Ding, sondern ein Mangel an Gutem (*privatio boni*), so wie Blindheit das Fehlen des Sehens ist.
+
+Das *moralische* Übel entsteht, wenn der freie Wille sich vom höheren Gut zum niederen wendet. Verantwortlich ist also der Mensch und nicht Gott. Das ist eine klassische Antwort auf die *Theodizeefrage*, warum ein guter und allmächtiger Gott das Übel zulässt.
 
 ::: {.mehr titel="Genauer"}
 In *Confessiones* VII,12 argumentiert Augustinus so: Nur was gut ist, kann verdorben werden. Wäre an einer Sache gar nichts Gutes, gäbe es nichts zu verderben. Verlöre sie alles Gute, würde sie aufhören zu sein. Also ist alles, was existiert, insoweit gut. Ein Beispiel für den verkehrten Willen ist der Birnendiebstahl seiner Jugend (II,4–9). Er stahl nicht aus Hunger, denn er hatte bessere Birnen. Ihn reizten das Verbotene und die Gruppe. Warum sich ein Wille zuerst abwendet, lässt sich nach Augustinus nicht weiter erklären. Danach zu fragen sei, als wolle man die Dunkelheit sehen (*De civitate Dei* XII,7). Ein Missverständnis ist, „Mangel“ heiße „nur eingebildet“. Auch Blindheit ist wirklich, obwohl etwas fehlt.
@@ -77,7 +81,9 @@ In *Confessiones* VII,12 argumentiert Augustinus so: Nur was gut ist, kann verdo
 
 ### Sünde und Gnade
 
-Durch Adams Fall ist der Wille beschädigt. Der Mensch kann das Gute nicht mehr von sich aus wollen, Gott muss ihm zuvorkommen. Wen er rettet, ist sein freies Geschenk. Daraus folgt der Gedanke der Vorherbestimmung (*Prädestination*).
+Wer genau hinsieht, entdeckt, dass der Wille nicht einfach frei ist. Augustinus kannte das von sich: Er wollte sein Leben ändern und schaffte es nicht. Er deutet das als Folge von Adams Fall. Seitdem ist der Wille beschädigt, und der Mensch kann das Gute nicht mehr von sich aus wollen. Gott muss ihm zuvorkommen.
+
+Darüber stritt er mit dem Mönch Pelagius, der meinte, jeder könne mit eigener Kraft gut sein. Augustinus bleibt hart: Wen Gott rettet, ist sein freies Geschenk. Daraus folgt der Gedanke der Vorherbestimmung (*Prädestination*).
 
 ::: {.mehr titel="Genauer"}
 In den *Confessiones* bittet Augustinus Gott, er möge geben, was er befiehlt, und dann befehlen, was er will (X,29). Pelagius ärgerte sich in Rom heftig über diesen Satz, berichtet Augustinus später (*De dono perseverantiae* 20,53). Der Streit zeigt den Kern: Schenkt Gott auch das Wollen des Guten? Ein Prüffall ist Röm 9: Gott wählt Jakob und nicht Esau, noch vor ihrer Geburt. Früher erklärte Augustinus das damit, dass Gott Jakobs Glauben vorhersah. In *Ad Simplicianum* I,2 (um 396) verwirft er diese Lösung. Dann wäre die Wahl ja doch ein Lohn. Ein Missverständnis ist, Pelagius habe die Gnade geleugnet. Er hielt sie für wichtig, sah den Menschen aber von Natur aus fähig, nicht zu sündigen.
@@ -97,7 +103,7 @@ Solange niemand fragt, meinen wir zu wissen, was Zeit ist. Sollen wir es erklär
 
 ### Zwei Gemeinschaften
 
-Die Menschheit teilt sich nach dem, was sie liebt. Kein irdischer Staat ist der Gottesstaat. Ohne Gerechtigkeit seien Reiche nichts anderes als große Räuberbanden.
+410 plünderten die Westgoten Rom, und viele gaben den Christen die Schuld. Augustinus antwortet mit *De civitate Dei*. Die Menschheit teilt sich nicht nach Völkern, sondern nach dem, was sie liebt: Die einen lieben Gott, die anderen vor allem sich selbst. Beide Gemeinschaften leben bis zum Ende der Zeit vermischt, auch in der Kirche. Kein irdischer Staat ist also der Gottesstaat, auch das christliche Rom nicht. Trotzdem ist Politik nicht egal, denn ohne Gerechtigkeit seien Reiche nichts anderes als große Räuberbanden.
 
 ::: {.mehr titel="Genauer"}
 Zum Satz über die Räuberbanden erzählt Augustinus eine Geschichte (*De civitate Dei* IV,4). Alexander der Große stellt einen gefangenen Seeräuber zur Rede. Der antwortet: Wir tun dasselbe. Ich habe nur ein kleines Schiff und heiße Räuber, du hast eine Flotte und heißt Kaiser. Trotzdem lehnt Augustinus den Staat nicht ab. Irdischer Frieden ist ein echtes Gut. Auch die Bürger des Gottesstaates brauchen ihn und befolgen deshalb die Gesetze, solange sie den Glauben nicht behindern (XIX,17). Ein Missverständnis ist die Gleichung „Gottesstaat gleich Kirche, irdischer Staat gleich Rom“. In den Kirchen sitzen auch Menschen, die nicht dazugehören. Und unter den Gegnern sind künftige Mitbürger verborgen (I,35).

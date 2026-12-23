@@ -34,7 +34,7 @@ karten2:
 
 ## Leben
 
-Der Legende nach war Laozi Archivar am Hof der Zhou. Als er sah, wie das Reich verfiel, ritt er auf einem Büffel nach Westen. Am Grenzpass bat ihn der Wächter, seine Weisheit aufzuschreiben. So sei das *Daodejing* entstanden. Danach habe niemand mehr von ihm gehört. Bertolt Brecht hat daraus ein bekanntes Gedicht gemacht.
+Der Legende nach war Laozi Archivar am Hof der Zhou. Als er sah, wie das Reich verfiel, ritt er auf einem Büffel nach Westen. Am Grenzpass bat ihn der Wächter, vor dem Abschied seine Weisheit aufzuschreiben. So sei das *Daodejing* entstanden, und danach habe niemand mehr von ihm gehört. Bertolt Brecht hat daraus ein bekanntes Gedicht gemacht. Die Erzählung passt gut zum Buch: Der Weise drängt sich nicht auf, er schreibt nur, weil ihn jemand fragt.
 
 ::: {.mehr titel="Was die Forschung sagt"}
 Viele halten Laozi für eine erfundene Figur. Die ältesten Funde von Teilen des Textes sind Bambusstreifen aus einem Grab in Guodian, etwa aus der Zeit um 300 v. Chr. Im religiösen Daoismus wird Laozi als Gottheit verehrt.
@@ -48,11 +48,11 @@ Viele halten Laozi für eine erfundene Figur. Die ältesten Funde von Teilen des
 >
 > *Daodejing* 1, übersetzt von Richard Wilhelm, der *Dao* mit „SINN“ wiedergibt
 
-Sobald ich etwas benenne, grenze ich es ab. Das Dao ist aber gerade das, was allem vorausgeht. Darum redet das Buch in Bildern und Widersprüchen.
+Das Buch beginnt mit einer Warnung vor sich selbst. Sobald ich etwas benenne, grenze ich es von anderem ab: Der Tisch ist kein Stuhl. Das *Dao*, wörtlich „Weg“, ist aber gerade das, was allen Unterschieden vorausgeht und aus dem alles hervorkommt. Jeder Name macht es kleiner. Deshalb erklärt das Buch nicht, was das Dao ist. Es umkreist es in Bildern und Widersprüchen, mit Wasser, Tal, Krug und Säugling.
 
 ### Handeln, ohne zu drängen
 
-Wer an einer Pflanze zieht, damit sie schneller wächst, reißt sie aus. *Wuwei* heißt wörtlich „nicht tun“. Gemeint ist, nichts zu erzwingen.
+Wer an einer Pflanze zieht, damit sie schneller wächst, reißt sie aus. So ergeht es nach Laozi vielen, die es gut meinen: Mit ihrem Eifer stören sie, was von selbst gelungen wäre. Dagegen setzt er *wuwei*, wörtlich „nicht tun“. Gemeint ist kein Faulenzen, sondern ein Handeln, das nichts erzwingt und sich nach dem Lauf der Dinge richtet. Sein liebstes Beispiel ist das Wasser:
 
 > Auf der ganzen Welt gibt es nichts Weicheres als das Wasser. Und doch in der Art, wie es dem Harten zusetzt, kommt nichts ihm gleich.
 >
@@ -64,7 +64,7 @@ Ein Rad hat dreißig Speichen, doch gebraucht wird das Loch in der Mitte. Ein Kr
 
 ### Wenig regieren
 
-Je mehr Verbote es gibt, desto ärmer wird das Volk (Kapitel 57). Der beste Herrscher fällt kaum auf.
+Was für den Einzelnen gilt, gilt auch für den Staat. Laozi beobachtet, dass Eingriffe oft das Gegenteil bewirken: Je mehr Verbote es gibt, desto ärmer wird das Volk (Kapitel 57). Der beste Herrscher fällt deshalb kaum auf. Ist sein Werk getan, sagen die Leute, es sei von selbst so gekommen (Kapitel 17). In einer Zeit ständiger Kriege war das auch Kritik an ehrgeizigen Fürsten.
 
 ::: {.mehr titel="Kritik"}
 Das Buch wünscht sich auch ein Volk mit leerem Kopf und vollem Bauch (Kapitel 3). Ist das Weisheit oder Bevormundung? Und wer nicht eingreift, lässt auch Unrecht geschehen. **Dagegen:** Wasser bleibt nicht stehen. Nachgeben kann eine Art sein, etwas zu verändern.
@@ -78,6 +78,7 @@ Das Buch wünscht sich auch ein Volk mit leerem Kopf und vollem Bauch (Kapitel 3
 ## Kritik und Wirkung
 
 - **Viele Übersetzungen, viele Laozis:** Die knappe alte Sprache lässt oft mehrere Deutungen zu. Manche Kalendersprüche stehen gar nicht im Text.
+- **Hilft Nicht-Eingreifen immer?** Wenn jemand unterdrückt wird, kann Zurückhaltung auch bedeuten, dass man das Unrecht geschehen lässt.
 - **Wirkung:** Malerei, Medizin und Kampfkünste in China, der Zen-Buddhismus, im Westen Brecht, Hesse und die Umweltbewegung. Mehr unter [Daoismus](../../denkrichtungen/asien.qmd#daoismus).
 
 ## Lückentext

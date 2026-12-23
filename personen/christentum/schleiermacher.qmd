@@ -37,7 +37,9 @@ karten2:
 
 ## Leben
 
-Schleiermacher wurde bei den Herrnhutern erzogen, einer sehr frommen Gemeinschaft. Als Student zweifelte er und brach mit ihr. Fromm blieb er trotzdem, „nur von einer höheren Ordnung“, wie er schrieb. In Berlin war er Prediger an der Charité und verkehrte in den Salons der Romantiker. Er übersetzte Platon, half 1810 bei der Gründung der Berliner Universität und setzte sich für die Vereinigung von Lutheranern und Reformierten ein. Den jungen Bismarck hat er konfirmiert.
+Schleiermacher wurde bei den Herrnhutern erzogen, einer sehr frommen Gemeinschaft, in der das persönliche Gefühl für Jesus viel zählte. Als Student zweifelte er an ihren Lehren und brach mit ihr, was auch den Vater schwer traf. Fromm blieb er trotzdem, „nur von einer höheren Ordnung“, wie er schrieb.
+
+In Berlin war er Prediger an der Charité und verkehrte in den Salons der Romantiker. Seine gebildeten Freunde wunderten sich, dass ein kluger Mensch Pfarrer sein kann. Für sie schrieb er 1799 die Reden *Über die Religion*. Später übersetzte er Platon, half 1810 bei der Gründung der Berliner Universität und setzte sich für die Vereinigung von Lutheranern und Reformierten ein. Den jungen Bismarck hat er konfirmiert.
 
 ## Grundgedanken
 
@@ -47,11 +49,11 @@ Schleiermacher wurde bei den Herrnhutern erzogen, einer sehr frommen Gemeinschaf
 >
 > *Über die Religion*, 2. Rede (1799)
 
-Die Gebildeten verachten Religion, weil sie sie verwechseln: mit veralteter Naturerklärung oder mit Moral. Beides trifft sie nicht. **Beispiel:** Unter dem Sternenhimmel lernst du nichts Neues und tust auch nichts. Trotzdem geschieht etwas: Du spürst, dass du Teil von etwas Unendlichem bist.
+Die Gebildeten verachten Religion, weil sie sie verwechseln: mit veralteter Naturerklärung oder mit Moral. Wäre sie das, könnte man tatsächlich auf sie verzichten, denn das eine leistet die Wissenschaft besser und das andere die Ethik. Religion ist für Schleiermacher aber etwas Drittes neben Denken und Handeln. **Beispiel:** Unter dem Sternenhimmel lernst du nichts Neues und tust auch nichts. Trotzdem geschieht etwas: Du spürst, dass du Teil von etwas Unendlichem bist.
 
 ### Schlechthinnige Abhängigkeit
 
-In der Welt sind wir immer teils frei, teils abhängig. Aber dass es mich überhaupt gibt, habe ich in keiner Weise selbst gemacht. Dieses Gefühl nennt er *schlechthinnig*, also ganz und gar. „Gott“ heißt das Woher dieses Gefühls.
+In seinem Hauptwerk *Der christliche Glaube* fasst Schleiermacher das genauer. In der Welt sind wir immer teils frei und teils abhängig: Wir werden beeinflusst und wirken zurück. Aber dass es mich überhaupt gibt, habe ich in keiner Weise selbst gemacht, und auch meine Freiheit habe ich mir nicht gegeben. Wer sich das bewusst macht, fühlt sich *schlechthinnig* abhängig, also ganz und gar. „Gott“ heißt das Woher dieses Gefühls.
 
 Gemeint ist damit *nicht* die Abhängigkeit von der Welt oder der Natur. Auf die Welt können wir immer auch zurückwirken, auf Gott nicht (*Der christliche Glaube*, § 4). Hier hat sich Schleiermacher verändert: 1799 sprach er noch vom Universum und kaum von Gott, was ihm den Vorwurf des Pantheismus einbrachte.
 
@@ -63,7 +65,7 @@ Gemeint ist damit *nicht* die Abhängigkeit von der Welt oder der Natur. Auf die
 
 ### Verstehen als Kunst
 
-Missverstehen ist der Normalfall. Um einen Text zu verstehen, muss man die Sprache seiner Zeit kennen *und* sich in den Autor hineindenken. Das gilt auch für die Bibel. Siehe [Hermeneutik](../../denkrichtungen/erkenntnistheorie.qmd#hermeneutik-und-diskurs).
+Wer liest, glaubt meistens, er verstehe von selbst. Schleiermacher dreht das um: Missverstehen ist der Normalfall, und Verstehen muss man in jedem Punkt wollen und suchen. Dafür braucht man zweierlei. Man muss die Sprache kennen, die zur Zeit des Textes gesprochen wurde, *und* man muss sich in den Autor hineindenken, der sie auf seine Weise benutzt. Das gilt auch für die Bibel, für die er keine Sonderregeln zulässt. Damit wurde er zum Begründer der modernen [Hermeneutik](../../denkrichtungen/erkenntnistheorie.qmd#hermeneutik-und-diskurs).
 
 ## Hauptwerke
 
@@ -72,8 +74,9 @@ Missverstehen ist der Normalfall. Um einen Text zu verstehen, muss man die Sprac
 
 ## Kritik und Wirkung
 
-- **Barth** kämpfte sein Leben lang gegen ihn und bewunderte ihn trotzdem.
+- **Barth** kämpfte sein Leben lang gegen ihn und bewunderte ihn trotzdem. Sein Einwand: Wer beim Gefühl anfängt, redet am Ende nur noch vom Menschen.
 - **Altes Testament:** Er wollte ihm nicht denselben Rang geben wie dem Neuen. Das löst das Christentum von seinen jüdischen Wurzeln und gilt heute als schwerer Fehler.
+- **Hegel** spottete, wenn Religion auf dem Gefühl der Abhängigkeit beruhe, wäre der Hund der beste Christ. Schleiermacher meint aber keine Unterwürfigkeit, sondern das Bewusstsein, sich nicht selbst gemacht zu haben.
 - **Wirkung:** Liberale Theologie, Religionspädagogik, Geisteswissenschaften.
 
 ## Lückentext

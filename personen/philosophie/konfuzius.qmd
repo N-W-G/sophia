@@ -35,7 +35,7 @@ karten2:
 
 ## Leben
 
-Konfuzius verlor früh den Vater und wuchs in einfachen Verhältnissen bei der Mutter auf. Er arbeitete in der Verwaltung seines Heimatstaates Lu und soll mit etwa fünfzig Jahren ein hohes Amt bekommen haben. Enttäuscht gab er es auf und zog mit Schülern von Hof zu Hof. Kein Fürst setzte seine Ideen um. Erst Jahrhunderte später wurde seine Lehre zur Grundlage des chinesischen Staates.
+Konfuzius lebte in einer Zeit, in der die alte Ordnung Chinas zerfiel und Fürsten gegeneinander Krieg führten. Er verlor früh den Vater und wuchs in einfachen Verhältnissen bei der Mutter auf. Er arbeitete in der Verwaltung seines Heimatstaates Lu und soll mit etwa fünfzig Jahren ein hohes Amt bekommen haben. Enttäuscht gab er es auf und zog jahrelang mit Schülern von Hof zu Hof, auf der Suche nach einem Fürsten, der auf ihn hört. Keiner setzte seine Ideen um. Erst Jahrhunderte später wurde seine Lehre zur Grundlage des chinesischen Staates.
 
 ::: {.mehr titel="Was wir wirklich wissen"}
 Alles Wichtige über ihn wurde erst nach seinem Tod aufgeschrieben. Auch die *Gespräche* sind nicht von ihm selbst. Der Name *Konfuzius* ist die lateinische Form, die Jesuiten in Europa bekannt gemacht haben. Damit ähnelt er [Sokrates](sokrates.qmd): ein Lehrer, den wir nur durch seine Schüler kennen.
@@ -49,7 +49,7 @@ Alles Wichtige über ihn wurde erst nach seinem Tod aufgeschrieben. Auch die *Ge
 >
 > *Gespräche* XV, 23, übersetzt von Richard Wilhelm
 
-Du musst dafür keine Lehre kennen. Du musst dich nur fragen, wie es dir ginge.
+Das Grundwort seiner Ethik ist *ren*, Menschlichkeit. Du musst dafür keine Lehre kennen und keine Prüfung bestehen, du musst dich nur fragen, wie es dir an der Stelle des anderen ginge. Einfach ist das trotzdem nicht, denn es gilt jeden Tag neu. Menschlichkeit ist für Konfuzius nichts Angeborenes, das fertig da wäre. Man bildet sie aus, zuerst in der Familie, dann im Umgang mit allen anderen.
 
 ::: {.mehr titel="Genauer: Die Goldene Regel"}
 Fast alle Kulturen kennen diese Regel. In der Bibel steht sie positiv: Was ihr wollt, das euch die Leute tun sollen, das tut ihnen auch (Mt 7,12).
@@ -59,11 +59,13 @@ Fast alle Kulturen kennen diese Regel. In der Bibel steht sie positiv: Was ihr w
 
 ### Formen, die uns formen
 
-Warum gibt man sich die Hand oder steht auf, wenn jemand trauert? Die Geste drückt Achtung aus, und wer sie oft übt, wird achtsamer. Deshalb nimmt Konfuzius Riten (*li*) so ernst. Ohne das richtige Gefühl sind sie aber leer.
+Warum gibt man sich die Hand oder steht auf, wenn jemand trauert? Die Geste drückt Achtung aus. Sie wirkt aber auch zurück: Wer sie oft übt, wird mit der Zeit achtsamer. Deshalb nimmt Konfuzius die Riten (*li*) so ernst, vom Opfer für die Ahnen bis zum Gruß. Sie geben guten Gefühlen eine Form, die andere verstehen. Umgekehrt ist ein Ritus ohne das richtige Gefühl leer.
 
 ### Regieren durch Vorbild
 
-Wer mit Strafen regiert, bekommt Menschen, die sich nicht erwischen lassen. Wer mit gutem Beispiel vorangeht, bekommt Menschen, die sich schämen, Unrecht zu tun (*Gespräche* II, 3). Jeder hat dabei seine Rolle: Fürst, Vater, Sohn. Wer sie nicht ausfüllt, verdient auch den Namen nicht.
+Wer mit Strafen regiert, bekommt Menschen, die sich nicht erwischen lassen. Wer mit gutem Beispiel vorangeht, bekommt Menschen, die sich schämen, Unrecht zu tun (*Gespräche* II, 3). Gute Politik beginnt für Konfuzius deshalb beim Charakter des Herrschers.
+
+Dazu gehört, dass jeder seine Rolle wirklich ausfüllt: Der Fürst soll Fürst sein, der Vater Vater, der Sohn Sohn. Man nennt das die *Richtigstellung der Namen*. Ein Fürst, der sein Volk ausplündert, trägt den Titel, verdient ihn aber nicht.
 
 ::: {.mehr titel="Kritik: Ordnung oder Unterordnung?"}
 In den Rollen steckt viel Oben und Unten. Frauen kommen kaum vor, und wenn, dann als Untergeordnete. Herrscher haben sich gern auf Konfuzius berufen, um Gehorsam zu verlangen. In der Kulturrevolution wurde er deshalb als reaktionär bekämpft, heute wirbt China wieder mit seinem Namen.
@@ -79,6 +81,7 @@ In den Rollen steckt viel Oben und Unten. Frauen kommen kaum vor, und wenn, dann
 ## Kritik und Wirkung
 
 - **Religion oder Philosophie?** Er sprach wenig über Götter und das Leben nach dem Tod. Später gab es trotzdem Tempel für ihn.
+- **Zu viel Gehorsam?** Kinder ehren die Eltern, Untertanen den Herrscher: Damit ließ sich Unterordnung begründen, besonders die der Frauen. Dagegen steht, dass auch der Obere Pflichten hat und man ihm widersprechen soll, wenn er Unrecht tut.
 - **Wirkung:** China, Korea, Japan und Vietnam. In Europa bewunderten ihn Leibniz und Voltaire als Beleg, dass Moral ohne Offenbarung möglich ist. Mehr unter [Konfuzianismus](../../denkrichtungen/asien.qmd#konfuzianismus).
 
 ## Lückentext

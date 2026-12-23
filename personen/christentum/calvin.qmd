@@ -40,7 +40,9 @@ karten2:
 
 ## Leben
 
-Calvin studierte in Frankreich Jura. Um 1533 schloss er sich der Reformation an und musste fliehen. 1536 wollte er in Genf nur übernachten. Der Reformator Guillaume Farel drohte ihm mit Gottes Zorn, wenn er nicht bleibe. Zwei Jahre später warf ihn die Stadt hinaus. Er ging nach Straßburg, heiratete die Witwe Idelette de Bure und kam 1541 zurück. Ihr gemeinsamer Sohn starb nach wenigen Tagen. Calvin war oft krank und wünschte sich ein Grab ohne Stein. Wo es liegt, weiß niemand genau.
+Calvin studierte in Frankreich Jura und die alten Sprachen. Um 1533 schloss er sich der Reformation an und musste fliehen. 1536 veröffentlichte er die erste Fassung der *Institutio*, seines Lehrbuchs des Glaubens, und wollte in Genf nur übernachten. Der Reformator Guillaume Farel drohte ihm mit Gottes Zorn, wenn er nicht bleibe. Zwei Jahre später warf ihn die Stadt hinaus. Er ging nach Straßburg, heiratete die Witwe Idelette de Bure und kam 1541 zurück, weil Genf ihn doch wieder brauchte.
+
+Ihr gemeinsamer Sohn starb nach wenigen Tagen. Calvin war oft krank und wünschte sich ein Grab ohne Stein. Wo es liegt, weiß niemand genau.
 
 ## Grundgedanken
 
@@ -50,11 +52,11 @@ Calvin studierte in Frankreich Jura. Um 1533 schloss er sich der Reformation an 
 >
 > *Institutio* I, 1, 1 (eigene Übersetzung nach der englischen Fassung)
 
-Wer auf sich schaut, merkt, was ihm fehlt, und fragt nach Gott. Wer auf Gott schaut, sieht sich selbst erst richtig. Das Herz des Menschen aber macht sich ständig falsche Götter. Deshalb haben reformierte Kirchen keine Bilder.
+Mit diesem Satz beginnt sein Hauptwerk. Beide Erkenntnisse hängen zusammen: Wer auf sich schaut, merkt, was ihm fehlt, und fragt nach Gott. Wer auf Gott schaut, sieht sich selbst erst richtig. Das Herz des Menschen macht sich aber ständig falsche Götter, es ist für Calvin geradezu eine Werkstatt dafür. Deshalb soll allein die Bibel zeigen, wer Gott ist, und deshalb haben reformierte Kirchen keine Bilder.
 
 ### Erwählung
 
-Warum glauben die einen und die anderen nicht? Calvin antwortet: weil Gott es so bestimmt hat. Niemand kann sich die Rettung verdienen, also liegt sie ganz bei Gott.
+Dieselbe Predigt lässt den einen kalt und verändert den anderen. Woran liegt das? Wie Luther ist Calvin überzeugt, dass sich niemand die Rettung verdienen kann. Dann kann auch der Glaube keine eigene Leistung sein. Er ist ein Geschenk, und wem Gott es gibt, hat er von Ewigkeit her entschieden. Diese Lehre heißt *Prädestination*. Calvin geht weiter als viele vor ihm, denn für ihn sind auch die Verlorenen vorherbestimmt.
 
 > Vorherbestimmung nennen wir Gottes ewigen Beschluss, durch den er bei sich festgelegt hat, was aus jedem einzelnen Menschen werden soll.
 >
@@ -74,7 +76,7 @@ Warum glauben die einen und die anderen nicht? Calvin antwortet: weil Gott es so
 
 ### Ein geordnetes Leben
 
-Gute Werke retten nicht, sie sind aber die Antwort auf die Rettung. Deshalb ist der ganze Alltag Gottesdienst, auch die Arbeit. In Genf wachten Pfarrer und Älteste gemeinsam über Ehe, Streit, Tanz und Glücksspiel.
+Wozu dann noch gut handeln? Gute Werke retten nicht, sie sind die Antwort auf die Rettung. Weil diese Antwort das ganze Leben umfasst, ist der Alltag Gottesdienst, auch die Arbeit. Und weil eine christliche Gemeinde daran erkennbar sein soll, wachten in Genf Pfarrer und Älteste gemeinsam über Ehe, Streit, Tanz und Glücksspiel. Was als Hilfe gedacht war, wurde für viele zur Überwachung.
 
 ::: {.mehr titel="Der Fall Servet"}
 Der Arzt Michael Servet bestritt die Dreieinigkeit. Er war schon in Frankreich von der Inquisition verurteilt und floh über Genf. Dort wurde er verhaftet und 1553 lebendig verbrannt. Verurteilt hat ihn der Rat der Stadt. Calvin hatte ihn anzeigen lassen, war Gutachter und verteidigte das Urteil. Er hatte nur um eine mildere Todesart gebeten.

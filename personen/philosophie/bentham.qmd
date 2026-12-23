@@ -40,11 +40,15 @@ karten2:
 
 ## Leben
 
-Bentham studierte schon mit zwölf Jahren in Oxford. Er wurde Jurist, arbeitete aber nie richtig als Anwalt. Ihn ärgerte, wie unlogisch und grausam die Gesetze waren. Er forderte die Abschaffung der Todesstrafe, bessere Gefängnisse, ein allgemeines Wahlrecht und in Schriften, die er nicht zu veröffentlichen wagte, Straffreiheit für Homosexuelle. Seinen Körper ließ er konservieren. Das bekleidete Skelett mit einem Kopf aus Wachs steht noch heute im University College London.
+Bentham galt als Wunderkind und studierte schon mit zwölf Jahren in Oxford. Er wurde Jurist, arbeitete aber nie richtig als Anwalt, weil ihn die englischen Gesetze ärgerten: Er fand sie unlogisch, unverständlich und grausam. Sein Leben lang entwarf er deshalb bessere. Er forderte die Abschaffung der Todesstrafe, menschlichere Gefängnisse und ein allgemeines Wahlrecht. In Schriften, die er nicht zu veröffentlichen wagte, verlangte er auch Straffreiheit für Homosexuelle.
+
+Nützlich wollte er sogar nach dem Tod sein: Er vermachte seinen Körper der Wissenschaft. Das bekleidete Skelett mit einem Kopf aus Wachs steht noch heute im University College London.
 
 ## Grundgedanken
 
 ### Freude und Leid
+
+Wonach soll ein Gesetzgeber entscheiden? Tradition, Gottes Wille oder das Gefühl für Anstand reichen Bentham nicht, denn darüber streiten alle. Er sucht einen Maßstab, den jeder aus eigener Erfahrung kennt.
 
 > Die Natur hat die Menschheit unter die Herrschaft zweier unumschränkter Herren gestellt, des Leids und der Freude. Ihnen allein kommt es zu, uns zu zeigen, was wir tun sollen, und zu bestimmen, was wir tun werden.
 >
@@ -52,7 +56,7 @@ Bentham studierte schon mit zwölf Jahren in Oxford. Er wurde Jurist, arbeitete 
 
 ### Die Rechnung
 
-Wie misst man Glück? Bentham nennt sieben Merkmale. **Beispiel:** Du überlegst, die Nacht vor einer Klausur durchzufeiern.
+Gut ist nach Bentham also die Handlung, die für alle Betroffenen zusammen mehr Freude als Leid bringt. Das nennt er das *Prinzip der Nützlichkeit*. Damit es kein bloßes Gefühl bleibt, nennt er sieben Merkmale, nach denen man Freude und Leid abwägen kann. **Beispiel:** Du überlegst, die Nacht vor einer Klausur durchzufeiern.
 
 | Merkmal | Party | Lernen und Schlafen |
 |---|---|---|
@@ -70,7 +74,7 @@ Bentham weiß, dass man nicht vor jeder Handlung rechnet. Die Merkmale sollen ze
 
 ### Jeder zählt gleich
 
-Es ist egal, wessen Glück es ist: König oder Bettler. Das war damals eine gefährliche Forderung. Auch bei Tieren fragt Bentham nur, ob sie *leiden* können. Eines Tages werde man es für ebenso willkürlich halten, sie wegen ihres Fells zu quälen, wie Menschen wegen ihrer Hautfarbe.
+In der Rechnung ist es egal, wessen Glück es ist: Das eines Königs zählt genauso viel wie das eines Bettlers. In einer Gesellschaft mit festen Ständen war das eine gefährliche Forderung. Bentham bleibt aber nicht beim Menschen stehen. Wenn es auf Freude und Leid ankommt, ist die entscheidende Frage nicht, ob ein Wesen denken oder sprechen kann, sondern ob es *leiden* kann. Eines Tages werde man es für ebenso willkürlich halten, Tiere wegen ihres Fells zu quälen, wie Menschen wegen ihrer Hautfarbe.
 
 ## Hauptwerke
 
@@ -80,7 +84,8 @@ Es ist egal, wessen Glück es ist: König oder Bettler. Das war damals eine gef�
 ## Kritik und Wirkung
 
 - **Menschenrechte** nannte er „Unsinn auf Stelzen“. Rechte gebe es nur durch Gesetze. Damit fehlt dem Einzelnen ein fester Schutz.
-- **Mill:** Freuden unterscheiden sich auch in der Art.
+- **Mill:** Freuden unterscheiden sich auch in der Art. Sonst wäre ein Leben voller einfacher Vergnügen besser als ein kluges mit Sorgen.
+- **Lässt sich Glück messen?** Wie rechnet man deine Freude gegen meinen Schmerz auf? Eine gemeinsame Einheit dafür gibt es nicht.
 - **Wirkung:** Reformen im Strafrecht, die Kosten-Nutzen-Rechnung in der Politik und die [Tierethik](singer.qmd).
 
 ## Lückentext

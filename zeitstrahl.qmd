@@ -8,6 +8,6 @@ page-layout: full
 ::: {.zeitstrahl}
 :::
 
-Zuerst siehst du nur die bekanntesten Personen. Mit **+** zoomst du hinein wie auf einer Landkarte, dann erscheinen auch weniger bekannte. Suche, Denkrichtung und „Nur Abitur“ finden immer alle.
+Der Balken zeigt die Lebenszeit, jede Spur eine Tradition. Zuerst siehst du die bekanntesten Personen, mit **Mehr** und **Alle** kommen weitere dazu, mit **+** wird es größer. Suche, Denkrichtung und „Nur Abitur“ finden immer alle.
 
-Der Balken zeigt die Lebenszeit. Der Maßstab wechselt zwischen den Epochen: Dicht besetzte Jahrhunderte bekommen mehr Platz als die Antike und das Mittelalter.
+Der Maßstab wechselt zwischen den Epochen: Zeiten mit vielen Personen bekommen mehr Platz als die Antike und das Mittelalter.

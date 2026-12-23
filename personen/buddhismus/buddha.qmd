@@ -40,7 +40,9 @@ karten2:
 
 ## Leben
 
-Siddhartha Gautama kam aus einer angesehenen Familie an der Grenze des heutigen Nepal. Der Legende nach sah er bei Ausfahrten einen Alten, einen Kranken, einen Toten und einen Bettelmönch. Mit 29 Jahren verließ er Frau und Kind. Er hungerte sich als Asket fast zu Tode, gab das auf und erlebte mit 35 unter einem Feigenbaum sein *Erwachen*. Danach zog er 45 Jahre lehrend durch Nordindien und gründete Orden für Mönche und auch für Nonnen.
+Siddhartha Gautama kam aus einer angesehenen Familie an der Grenze des heutigen Nepal und soll sorglos aufgewachsen sein. Der Legende nach sah er bei Ausfahrten einen Alten, einen Kranken, einen Toten und einen Bettelmönch. Er begriff, dass kein Reichtum vor Leid schützt, und verließ mit 29 Jahren Frau und Kind, um einen Ausweg zu suchen.
+
+Er hungerte sich als Asket fast zu Tode und fand auch darin keine Antwort. So kam er auf den *Mittleren Weg* zwischen Genuss und Selbstquälerei. Mit 35 erlebte er unter einem Feigenbaum sein *Erwachen*. Danach zog er 45 Jahre lehrend durch Nordindien und gründete Orden für Mönche und auch für Nonnen.
 
 ::: {.mehr titel="Legende und Geschichte"}
 Die Lebensgeschichte wurde erst lange nach seinem Tod ausgeschmückt. Auch die Jahreszahlen sind unsicher. Früher rechnete man mit 563 bis 483 v. Chr. Heute nehmen viele an, dass er erst um 400 v. Chr. starb. Nonnen nahm er der Überlieferung nach nur zögernd auf und stellte sie unter die Mönche.
@@ -50,7 +52,7 @@ Die Lebensgeschichte wurde erst lange nach seinem Tod ausgeschmückt. Auch die J
 
 ### Die Vier Edlen Wahrheiten
 
-Sie sind gebaut wie ein Arztbesuch:
+Der Buddha will nicht die Welt erklären, er will von Leid befreien. Seine erste Lehrrede ist deshalb gebaut wie ein Arztbesuch:
 
 1. **Befund:** Leben ist mit Leid (*dukkha*) verbunden. Auch Schönes vergeht.
 2. **Ursache:** Durst, also Begehren und Festhalten.
@@ -69,7 +71,7 @@ Es ist keine Treppe. Alle acht gehören zusammen wie Speichen eines Rades.
 
 ### Kein festes Ich
 
-Was bist *du*? Dein Körper hat sich verändert, deine Gedanken wechseln ständig. Der Buddha findet nur Vorgänge, keinen Besitzer. Spätere Buddhisten vergleichen das mit einem Wagen: Räder, Achse und Deichsel gibt es, aber keinen „Wagen“ noch dazu.
+Woran halten wir am stärksten fest? An uns selbst. Der Buddha fragt deshalb: Was bist *du* eigentlich? Dein Körper hat sich verändert, deine Gedanken und Gefühle wechseln ständig. Wohin man auch schaut, findet man nur Vorgänge und keinen Besitzer. Diese Lehre heißt *Anatta*, Nicht-Selbst. Spätere Buddhisten vergleichen das mit einem Wagen: Räder, Achse und Deichsel gibt es, aber keinen „Wagen“ noch dazu. Wer das durchschaut, muss sein Ich nicht länger verteidigen.
 
 ::: {.mehr titel="Genauer: Wer wird dann wiedergeboren?"}
 Buddhisten antworten mit dem Bild einer Flamme, die eine andere anzündet. Es ist nicht dieselbe, aber auch nicht unabhängig von der ersten. **Frage zum Weiterdenken:** Wenn es kein festes Ich gibt, wer ist dann für eine Tat von vor zehn Jahren verantwortlich?
@@ -77,7 +79,7 @@ Buddhisten antworten mit dem Bild einer Flamme, die eine andere anzündet. Es is
 
 ### Erst den Pfeil herausziehen
 
-Ist die Welt ewig? Lebt man nach dem Tod weiter? Der Buddha beantwortet solche Fragen nicht. Wer von einem vergifteten Pfeil getroffen ist, fragt auch nicht zuerst nach dem Namen des Schützen. Auch die eigene Lehre soll kein Besitz werden:
+Ist die Welt ewig? Lebt man nach dem Tod weiter? Ein Schüler wollte erst Mönch bleiben, wenn der Buddha solche Fragen beantwortet. Der antwortete mit einem Gleichnis: Wer von einem vergifteten Pfeil getroffen ist, fragt auch nicht zuerst nach dem Namen des Schützen, sonst stirbt er, bevor er es weiß. Entscheidend ist, was vom Leid befreit. Auch die eigene Lehre soll deshalb kein Besitz werden:
 
 > Als Floß, ihr Mönche, will ich euch die Lehre weisen, zum Entrinnen tauglich, nicht zum Festhalten.
 >

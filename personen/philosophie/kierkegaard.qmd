@@ -46,11 +46,15 @@ karten2:
 
 ## Leben
 
-Kierkegaard war das jüngste von sieben Kindern eines reichen und schwermütigen Vaters. Er studierte Theologie. 1840 verlobte er sich mit Regine Olsen und löste die Verlobung ein Jahr später. Er liebte sie wohl bis zuletzt. Ein Satireblatt machte ihn zum Gespött von Kopenhagen. Am Ende griff er die dänische Staatskirche an, weil dort jeder Christ heiße und niemand es sei. Mitten in diesem Streit brach er auf der Straße zusammen und starb mit 42 Jahren.
+Kierkegaard war das jüngste von sieben Kindern eines reichen und schwermütigen Vaters. Er studierte Theologie. 1840 verlobte er sich mit Regine Olsen und löste die Verlobung ein Jahr später, obwohl er sie wohl bis zuletzt liebte. Der Bruch wurde zum Anstoß für sein Werk. In wenigen Jahren schrieb er mehr als ein Dutzend Bücher, viele unter erfundenen Namen.
+
+Ein Satireblatt machte ihn zum Gespött von Kopenhagen. Am Ende griff er die dänische Staatskirche an, weil dort jeder Christ heiße und niemand es sei. Mitten in diesem Streit brach er auf der Straße zusammen und starb mit 42 Jahren.
 
 ## Grundgedanken
 
 ### Drei Arten zu leben
+
+Die Philosophie seiner Zeit, vor allem die Hegels, erklärte die ganze Welt in einem System. Kierkegaard vermisste darin den einzelnen Menschen, der morgen eine Entscheidung treffen muss. Er beschreibt deshalb von innen, wie man leben kann, und unterscheidet drei Möglichkeiten.
 
 | Stadium | Was zählt | Woran es scheitert |
 |---|---|---|
@@ -64,7 +68,7 @@ Die Stadien sind keine Altersstufen. Man kann ein Leben lang im ersten bleiben. 
 
 ### Angst und Freiheit
 
-Wer in einen Abgrund schaut, dem wird schwindlig. Er fürchtet nicht nur zu fallen. Er merkt, dass er springen *könnte*. So ist Angst der Schwindel der Freiheit. Tiere kennen sie nicht. Sie gehört zum Menschen, weil er Möglichkeiten hat.
+Furcht hat man vor etwas Bestimmtem, vor einem Hund oder einer Prüfung. Angst ist anders, sie hat keinen Gegenstand. Kierkegaard erklärt sie mit einem Bild: Wer in einen Abgrund schaut, dem wird schwindlig. Er könnte fallen, aber er könnte auch *springen*, und niemand hält ihn davon ab außer er selbst. So ist Angst der Schwindel der Freiheit. Tiere kennen sie nicht. Sie gehört zum Menschen, weil er Möglichkeiten hat und zwischen ihnen wählen muss.
 
 > Es ist ganz wahr, was die Philosophie sagt, dass das Leben rückwärts verstanden werden muss. Aber darüber vergisst man den andern Satz, dass vorwärts gelebt werden muss.
 >
@@ -72,7 +76,7 @@ Wer in einen Abgrund schaut, dem wird schwindlig. Er fürchtet nicht nur zu fall
 
 ### Glaube als Wagnis
 
-Dass Gott in Jesus Mensch wurde, ist für den Verstand ein Paradox. Beweise helfen nicht, sie verschieben nur die Entscheidung. Glauben heißt, etwas festzuhalten, obwohl es unsicher bleibt.
+Dass der ewige Gott in Jesus ein einzelner Mensch wurde, ist für den Verstand ein Paradox. Man kann es nicht auflösen, und wer auf Beweise wartet, verschiebt nur die Entscheidung. Glauben heißt für Kierkegaard deshalb, mit aller Leidenschaft an etwas festzuhalten, obwohl es unsicher bleibt. Wer es sicher wüsste, bräuchte nicht zu glauben. Damit wendet er sich auch gegen eine Kirche, in der man Christ ist, weil man in Dänemark geboren wurde.
 
 ::: {.mehr titel="Genauer: Stammt der „Sprung in den Glauben“ von ihm?"}
 Die berühmte Formel steht so nicht in seinen veröffentlichten Schriften. Das hat der Kierkegaard-Forscher Alastair McKinnon [am Wortbestand gezeigt](https://tidsskrift.dk/kierkegaardiana/article/download/31284/28763/71620) (englisch). Kierkegaard spricht vom *Sprung* oder vom *qualitativen Sprung*: Etwas wirklich Neues entsteht nicht Schritt für Schritt aus dem Alten. In *Der Begriff Angst* erklärt er so, wie die Sünde in die Welt kommt. In der *Unwissenschaftlichen Nachschrift* geht es um den Übergang zum Glauben.

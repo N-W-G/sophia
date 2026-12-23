@@ -61,7 +61,9 @@ Descartes war auch ein großer Mathematiker. Dass man Punkte durch Zahlen angebe
 
 ### Der methodische Zweifel
 
-Vieles, was Descartes gelernt hatte, erwies sich als falsch. Also reißt er einmal im Leben alles ein und baut neu. Er muss nicht jede Meinung einzeln prüfen. Es genügt, die Fundamente anzugreifen:
+Vieles, was Descartes gelernt hatte, erwies sich als falsch, und in der Philosophie stritten alle über alles. Nur die Mathematik schien sicher. So etwas wollte er auch für das übrige Wissen. Also reißt er einmal im Leben alles ein und baut neu. Als wahr soll nur gelten, woran man nicht einmal mit Mühe zweifeln kann.
+
+Der Zweifel ist dabei sein Werkzeug, deshalb heißt er *methodisch*. Er muss nicht jede Meinung einzeln prüfen, es genügt, die Fundamente anzugreifen:
 
 1. **Die Sinne täuschen.** Ein Turm sieht von Weitem rund aus und ist eckig.
 2. **Ich könnte träumen.** Auch im Traum glaube ich, wach zu sein.

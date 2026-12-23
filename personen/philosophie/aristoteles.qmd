@@ -48,7 +48,9 @@ karten2:
 
 ## Leben
 
-Aristoteles kam mit siebzehn Jahren an die Akademie [Platons](platon.qmd) und blieb zwanzig Jahre. Danach unterrichtete er den späteren Alexander den Großen. 335 v. Chr. gründete er in Athen seine eigene Schule, das Lykeion. Als sich nach Alexanders Tod die Stimmung gegen Makedonien wandte, verließ er die Stadt.
+Aristoteles kam mit siebzehn Jahren aus dem Norden Griechenlands an die Akademie [Platons](platon.qmd) und blieb zwanzig Jahre. Er war der Sohn eines Arztes, und man merkt es: Er wollte beobachten und ordnen, Tiere ebenso wie Verfassungen. Nach Platons Tod ging er fort und unterrichtete den späteren Alexander den Großen.
+
+335 v. Chr. gründete er in Athen seine eigene Schule, das Lykeion. Dort arbeitete er über fast alles, was man wissen konnte, von der Logik bis zur Dichtung. Als sich nach Alexanders Tod die Stimmung gegen Makedonien wandte, verließ er die Stadt und starb bald darauf.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Nach Platons Tod ging Aristoteles nach Assos an der Küste der heutigen Türkei. Dort herrschte sein Freund Hermeias. Wahrscheinlich begann er hier, Meerestiere zu erforschen. Etwa drei Jahre später zog er auf die Insel Lesbos und arbeitete mit Theophrast weiter. Er heiratete Pythias, die Nichte des Hermeias; ihre Tochter hieß ebenfalls Pythias. 343 v. Chr. holte ihn König Philipp nach Makedonien. Sein Schüler Alexander war damals dreizehn. Am Ende seines Lebens floh Aristoteles nach Chalkis auf Euböa und starb dort ein Jahr später. Er wolle nicht zulassen, dass sich Athen ein zweites Mal an der Philosophie vergeht, soll er gesagt haben. Das ist eine antike Anekdote, keine gesicherte Aussage.
@@ -58,7 +60,7 @@ Nach Platons Tod ging Aristoteles nach Assos an der Küste der heutigen Türkei.
 
 ### Das Wesen liegt in den Dingen
 
-Aristoteles geht von dem aus, was man beobachten kann. Jedes Ding ist geformter Stoff: Die Statue ist Bronze in einer bestimmten Gestalt. Die Form existiert nicht in einem eigenen Reich. Veränderung heißt, dass etwas *Mögliches* zu etwas *Wirklichem* wird: aus der Eichel die Eiche.
+Platon suchte das Wesen der Dinge in den Ideen, außerhalb der sichtbaren Welt. Aristoteles findet, dass die Welt damit nur verdoppelt wird. Er geht von dem aus, was man beobachten kann. Jedes Ding ist geformter Stoff: Die Statue ist Bronze in einer bestimmten Gestalt. Die Form gibt es nicht in einem eigenen Reich, sie steckt im Ding. Veränderung heißt, dass etwas *Mögliches* zu etwas *Wirklichem* wird: aus der Eichel die Eiche.
 
 Um etwas zu erklären, fragt man nach vier Ursachen: Woraus ist es? Was ist es? Wer hat es hervorgebracht? Wozu ist es da? Die letzte Frage zeigt sein *teleologisches* Denken, denn Lebewesen und ihre Teile sind für ihn auf ein Ziel hin angelegt.
 

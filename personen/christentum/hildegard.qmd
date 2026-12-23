@@ -39,7 +39,9 @@ karten2:
 
 ## Leben
 
-Hildegard war das zehnte Kind einer adligen Familie. Früh wurde sie der Klausnerin Jutta von Sponheim anvertraut und lebte mit ihr am Kloster Disibodenberg. Nach Juttas Tod leitete sie die Frauengemeinschaft. Um 1150 gründete sie gegen den Willen des Abtes ein eigenes Kloster auf dem Rupertsberg bei Bingen. 2012 erklärte Papst Benedikt XVI. sie zur Kirchenlehrerin.
+Hildegard war das zehnte Kind einer adligen Familie. Früh wurde sie der Klausnerin Jutta von Sponheim anvertraut und lebte mit ihr am Kloster Disibodenberg. Nach Juttas Tod leitete sie die Frauengemeinschaft. Von Kindheit an hatte sie Visionen, sprach aber kaum darüber. Erst mit über vierzig Jahren begann sie, sie aufzuschreiben, und Papst Eugen III. ermutigte sie dazu. Damit durfte sie öffentlich reden, was für eine Frau damals fast undenkbar war.
+
+Um 1150 gründete sie gegen den Willen des Abtes ein eigenes Kloster auf dem Rupertsberg bei Bingen. Sie schrieb über Glauben, Natur und Heilkunde, komponierte und stand mit Kaisern und Päpsten im Briefwechsel. 2012 erklärte Papst Benedikt XVI. sie zur Kirchenlehrerin.
 
 ::: {.mehr titel="Der letzte Streit"}
 Mit etwa achtzig Jahren ließ sie einen Adligen auf ihrem Friedhof begraben. Die Mainzer Kirchenleitung hielt ihn für gebannt und verlangte, ihn wieder auszugraben. Hildegard weigerte sich: Er sei vor seinem Tod versöhnt worden. Dafür durften die Schwestern keine Messe mehr feiern und nicht mehr singen. Sie kämpfte mit Briefen, bis das Verbot kurz vor ihrem Tod aufgehoben wurde.
@@ -49,13 +51,13 @@ Mit etwa achtzig Jahren ließ sie einen Adligen auf ihrem Friedhof begraben. Die
 
 ### Sehen und verstehen
 
-Hildegard berichtet, dass sie wach und mit offenen Augen sah. Zu jedem Bild gehört bei ihr eine Deutung. Alles steht für etwas: Berge, Farben, Flügel.
+Hildegard legt Wert darauf, dass sie ihre Bilder wach und mit offenen Augen sah und nicht im Traum oder in Ekstase. Zu jedem Bild gehört eine lange Deutung. Alles steht darin für etwas: Berge, Farben, Flügel. So entsteht ein Bild der ganzen Heilsgeschichte, von der Schöpfung bis zum Ende der Welt.
 
 > Die Gräslein können den Acker nicht begreifen, aus dem sie sprießen.
 >
 > *Scivias* (*Wisse die Wege*)
 
-So geht es dem Menschen mit Gott. Er lebt aus ihm und kann ihn doch nicht überblicken.
+So geht es dem Menschen mit Gott. Er lebt aus ihm und kann ihn doch nicht überblicken. Was die Bilder zeigen, bleibt deshalb immer ein Ausschnitt.
 
 ::: {.mehr titel="Genauer: Nur Migräne?"}
 Der Neurologe Oliver Sacks erkannte in den Lichtern und Mustern eine Migräne-Aura. Das kann stimmen. Es erklärt aber höchstens, *woher* das Flimmern kam, nicht, *was* sie daraus gemacht hat.
@@ -65,7 +67,7 @@ Der Neurologe Oliver Sacks erkannte in den Lichtern und Mustern eine Migräne-Au
 
 ### Grünkraft
 
-Im Frühling treibt alles aus. Darin sieht Hildegard die *viriditas*, die Kraft Gottes. Auch die Seele kann grünen oder verdorren. Körper, Seele und Natur gehören zusammen: Wer die eine Seite verletzt, trifft auch die anderen.
+Im Frühling treibt alles aus. Darin sieht Hildegard mehr als Biologie: die *viriditas*, Grünkraft, mit der Gott alles Lebendige durchdringt. Auch die Seele kann grünen oder verdorren, etwa durch Hartherzigkeit. Der Mensch steht für sie mitten im Kosmos und ist mit allem verbunden. Körper, Seele und Natur gehören zusammen, und wer die eine Seite verletzt, trifft auch die anderen.
 
 ::: {.mehr titel="Kritik: Hildegard als Marke"}
 Dinkelkekse, Edelsteine, „Hildegard-Medizin“: Vieles davon entstand erst im 20. Jahrhundert. Ihre Heilkunde beruht auf der alten Lehre von den vier Säften und ersetzt keine Behandlung. Auch eine Umweltschützerin im heutigen Sinn war sie nicht. Ihr Gedanke, dass der Mensch Teil eines Ganzen ist, spricht trotzdem viele an.
@@ -73,7 +75,7 @@ Dinkelkekse, Edelsteine, „Hildegard-Medizin“: Vieles davon entstand erst im 
 
 ### Eine Frau redet mit
 
-Sie nannte sich selbst arm und ungebildet. Gerade dadurch bekam ihr Wort Gewicht, denn dann musste es von Gott kommen. So konnte sie Bischöfe tadeln und auf Reisen vor Klerus und Volk predigen.
+Wie konnte eine Nonne im 12. Jahrhundert Bischöfe zurechtweisen? Hildegard nannte sich selbst arm und ungebildet. Das klingt bescheiden, gab ihrem Wort aber Gewicht: Wenn eine einfache Frau so sprach, musste es von Gott kommen. In dieser Rolle tadelte sie faule Priester und mächtige Herren und predigte auf Reisen vor Klerus und Volk.
 
 ::: {.mehr titel="Kritik: Gleich vor Gott?"}
 Tenxwind von Andernach fragte sie in einem höflichen, spitzen Brief, warum sie nur Adlige aufnehme. Jesus habe doch einfache Fischer gewählt. Hildegard antwortete, man sperre auch nicht alle Tiere in einen Stall. An der Ordnung der Stände rüttelte sie nicht.

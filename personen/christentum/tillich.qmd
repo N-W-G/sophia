@@ -41,7 +41,9 @@ karten2:
 
 ## Leben
 
-Tillich war Sohn eines Pfarrers. Als Militärpfarrer erlebte er im Ersten Weltkrieg das Massensterben, danach konnte er nicht weiter reden wie zuvor. Er lehrte unter anderem in Marburg, Dresden und Frankfurt und war Religiöser Sozialist. 1933 wurde er entlassen und ging nach New York. Mit 47 Jahren musste er in einer neuen Sprache neu anfangen. Später lehrte er in Harvard und Chicago.
+Tillich war Sohn eines Pfarrers und wuchs in einer festen, frommen Welt auf. Der Erste Weltkrieg zerstörte sie. Als Militärpfarrer erlebte er das Massensterben und begrub viele Freunde. Danach konnte er nicht weiter von Gott reden wie zuvor. Er suchte das Gespräch mit Kunst, Politik und Philosophie, lehrte unter anderem in Marburg, Dresden und Frankfurt und wurde Religiöser Sozialist.
+
+1933 verlor er als einer der ersten nichtjüdischen Professoren seine Stelle und ging nach New York. Mit 47 Jahren musste er in einer neuen Sprache neu anfangen. Später lehrte er in Harvard und Chicago und wurde in den USA weit über die Kirchen hinaus bekannt.
 
 ## Grundgedanken
 
@@ -51,7 +53,7 @@ Tillich war Sohn eines Pfarrers. Als Militärpfarrer erlebte er im Ersten Weltkr
 >
 > *Systematische Theologie* I, Einleitung
 
-Viele Dinge sind wichtig: Noten, Geld, Freunde. Aber was wäre so wichtig, dass ohne es alles zerbräche? Wer das nennt, nennt seinen Gott, auch wenn er ihn nicht so bezeichnet. Darum gibt es für Tillich kaum Menschen ganz ohne Glauben.
+Viele denken bei Glauben an Sätze, die man für wahr hält. Tillich fragt tiefer. Vieles ist uns wichtig: Noten, Geld, Freunde. Aber was wäre so wichtig, dass ohne es alles zerbräche? Darauf richtet sich ein Mensch mit seiner ganzen Person, und genau das ist für Tillich Glaube. Wer es nennt, nennt seinen Gott, auch wenn er ihn nicht so bezeichnet. Darum gibt es für ihn kaum Menschen ganz ohne Glauben. Die Frage ist nur, ob das, woran jemand hängt, auch trägt.
 
 ::: {.mehr titel="Genauer: Glaube und Götzen"}
 **Beispiel:** Jemand lebt nur für den Beruf. Dann kommt die Kündigung, und alles bricht zusammen. Etwas Vorläufiges hatte den Platz des Unbedingten. Tillich nennt das *Götzendienst*. Das schlimmste Beispiel war für ihn die Nation im Nationalsozialismus.
@@ -61,11 +63,11 @@ Viele Dinge sind wichtig: Noten, Geld, Freunde. Aber was wäre so wichtig, dass 
 
 ### Frage und Antwort
 
-Tillich verbindet beide Seiten in der *Methode der Korrelation*. Philosophie, Kunst und Psychologie zeigen, was Menschen bedrängt. Die Theologie sagt, was die Botschaft dazu beiträgt. Eine Antwort auf eine Frage, die niemand stellt, nützt nichts.
+Predigten beantworten oft Fragen, die niemand gestellt hat. Tillich will Leben und Botschaft deshalb aufeinander beziehen und nennt das *Methode der Korrelation*. Philosophie, Kunst und Psychologie zeigen, was Menschen bedrängt, etwa Angst, Schuld oder Sinnlosigkeit. Die Theologie sagt, was die christliche Botschaft dazu beiträgt. Die Antwort kommt dabei nicht aus der Frage selbst, sie muss aber zu ihr passen.
 
 ### Gott ist kein Ding
 
-Gibt es Gott so, wie es Tische gibt? Nein, sagt Tillich. Dann wäre er nur ein besonders großes Ding. Gott ist das *Sein-Selbst*, der Grund, der alles trägt. Fast alles, was wir sagen (Vater, Hirte, König), ist ein *Symbol*.
+Gibt es Gott so, wie es Tische gibt? Nein, sagt Tillich, denn dann wäre er nur ein besonders großes Ding neben anderen Dingen, und man könnte mit Recht fragen, wo er denn steckt. Gott ist das *Sein-Selbst*, der Grund, der alles trägt, was es gibt. Weil unsere Sprache für Dinge gemacht ist, reden wir von ihm fast nur in *Symbolen*: Vater, Hirte, König.
 
 ::: {.mehr titel="Genauer: „Nur“ ein Symbol?"}
 Wer so redet, hat Tillich missverstanden. Ein Straßenschild ist ein Zeichen, man kann es austauschen. Eine Fahne ist ein Symbol: Wer sie verbrennt, trifft Menschen. Symbole haben teil an dem, was sie zeigen. Sie können auch sterben, wenn sie niemandem mehr etwas sagen.
@@ -75,7 +77,7 @@ Wer so redet, hat Tillich missverstanden. Ein Straßenschild ist ein Zeichen, ma
 
 ### Mut trotz Angst
 
-Der Mensch weiß, dass er stirbt, dass er schuldig wird und dass alles sinnlos sein könnte. Mut heißt nicht, keine Angst zu haben. Mut heißt, sich trotzdem zu bejahen. Das kann man nach Tillich, weil man schon bejaht *ist*.
+Der Mensch weiß, dass er sterben muss, dass er schuldig wird und dass alles sinnlos sein könnte. Diese drei Ängste gehören zu ihm und lassen sich nicht wegtherapieren. Mut heißt für Tillich, sich trotzdem zu bejahen und die Angst dabei mitzunehmen. Woher kommt dieser Mut? Daraus, dass man schon bejaht *ist*, bevor man etwas geleistet hat. So übersetzt Tillich Luthers Rechtfertigung für Menschen, denen das Wort *Sünde* nichts mehr sagt.
 
 ## Hauptwerke
 
@@ -85,7 +87,8 @@ Der Mensch weiß, dass er stirbt, dass er schuldig wird und dass alles sinnlos s
 ## Kritik und Wirkung
 
 - **Zu angepasst?** Bestimmen unsere Fragen, was Gott antworten darf? So sah es die Schule Barths.
-- **Schwere Begriffe:** *Sein-Selbst* klingt nach Philosophie und wenig nach Bibel.
+- **Zu abstrakt?** *Sein-Selbst* klingt nach Philosophie und wenig nach Bibel. Kann man zu einem Seinsgrund beten? Tillich antwortet, Gott sei nicht weniger als eine Person, sondern der Grund alles Persönlichen.
+- **Glaubt dann jeder?** Wenn schon jedes unbedingte Anliegen Glaube ist, können sich Atheisten vereinnahmt fühlen.
 - **Wirkung:** Der Religionsunterricht in Deutschland arbeitet bis heute oft *korrelativ*: Er bringt Lebensfragen und Glaubenstradition miteinander ins Gespräch.
 
 ## Lückentext

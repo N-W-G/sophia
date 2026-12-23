@@ -3,7 +3,7 @@
 function Pandoc(doc)
   if quarto.doc.is_format("html:js") then
     quarto.doc.add_html_dependency({
-      name = "rahmen", version = "0.1.1", stylesheets = { "rahmen.css" }, scripts = { { path = "rahmen.js", afterBody = true } },
+      name = "rahmen", version = "0.2.0", stylesheets = { "rahmen.css" }, scripts = { { path = "rahmen.js", afterBody = true } },
     })
   end
 end

@@ -57,7 +57,9 @@ Er war begeistert und hoch gebildet, aber jähzornig. 1926 schlug er einen elfj�
 >
 > *Tractatus*, 5.6
 
-Ein Satz ist wie ein Modell. „Das Buch liegt auf dem Tisch“ zeigt, wie es sein könnte, und wir können nachsehen. Sätze wie „Das Leben hat einen Sinn“ bilden keine Tatsache ab. Sie sind deshalb nicht *falsch*, sie sagen im strengen Sinn nichts. Für Wittgenstein war das keine Abwertung: Gerade das Wichtigste lässt sich nicht aussprechen.
+Was kann man überhaupt sinnvoll sagen? Der junge Wittgenstein antwortet mit einem Vergleich: Ein Satz ist wie ein Modell, das eine Lage der Dinge nachbaut. „Das Buch liegt auf dem Tisch“ zeigt, wie es sein könnte, und wir können nachsehen, ob es stimmt. Sätze wie „Das Leben hat einen Sinn“ bilden keine Tatsache ab. Sie sind deshalb nicht *falsch*, sie sagen im strengen Sinn nichts.
+
+Für Wittgenstein war das keine Abwertung. Gerade das Wichtigste, Ethik, Schönheit und Religion, lässt sich nicht aussprechen, es *zeigt* sich nur. Darum endet das Buch mit der Aufforderung, darüber zu schweigen.
 
 ::: {.mehr titel="Genauer: Die Leiter"}
 Nach dieser Regel wären auch die Sätze des *Tractatus* unsinnig. Das weiß er. Man müsse sie benutzen wie eine Leiter und diese wegwerfen, wenn man oben ist (6.54). Der Wiener Kreis las das Buch als Angriff auf Metaphysik und Religion. Wittgenstein fühlte sich missverstanden.
@@ -69,7 +71,9 @@ Nach dieser Regel wären auch die Sätze des *Tractatus* unsinnig. Das weiß er.
 >
 > *Philosophische Untersuchungen*, § 43 (Wittgenstein schränkt dort ein: für eine *große* Klasse von Fällen)
 
-„Wasser!“ kann eine Bitte sein, eine Warnung oder eine Antwort im Chemieunterricht. Was gemeint ist, hängt davon ab, was wir gerade zusammen tun.
+Jahre später fand Wittgenstein sein eigenes Bild zu eng. Sprache bildet nicht nur Tatsachen ab, wir bitten, warnen, scherzen und danken mit ihr. „Wasser!“ kann eine Bitte sein, eine Warnung oder eine Antwort im Chemieunterricht. Was gemeint ist, hängt davon ab, was wir gerade zusammen tun.
+
+Solche Zusammenhänge nennt er *Sprachspiele*. Wie bei Spielen gibt es viele verschiedene, jedes mit eigenen Regeln, und man lernt sie durch Mitmachen. Philosophische Probleme entstehen für ihn oft dadurch, dass man ein Wort aus seinem Spiel herausreißt und dann fragt, was es „eigentlich“ bedeutet.
 
 ::: {.mehr titel="Genauer: Der Käfer in der Schachtel"}
 Jeder hat eine Schachtel und nennt ihren Inhalt „Käfer“. Niemand kann in die Schachtel des anderen schauen. Dann ist es für das Wort egal, was darin ist. Mit *Schmerz* ist es ähnlich: Wir lernen das Wort nicht durch Blick nach innen, sondern durch Weinen, Trösten, Verbinden. Eine ganz private Sprache kann es nicht geben, denn niemand könnte prüfen, ob ich sie richtig benutze.
@@ -96,7 +100,8 @@ Entkommt Religion damit jeder Prüfung? Viele Gläubige *meinen* mit „Gott exi
 
 ## Kritik und Wirkung
 
-- **Relativismus?** Wenn jedes Sprachspiel eigene Regeln hat, kann man dann noch von außen kritisieren?
+- **Relativismus?** Wenn jedes Sprachspiel eigene Regeln hat, kann man dann noch von außen kritisieren? Eine Sekte könnte jeden Einwand mit „Das ist eben unser Sprachspiel“ abwehren.
+- **Widerspruch im *Tractatus*:** Nach seinem eigenen Maßstab sind auch die Sätze dieses Buches unsinnig. Wittgenstein wusste das und verglich sie mit einer Leiter, die man wegwirft, wenn man oben ist.
 - **Wirkung:** Der *Tractatus* prägte den Wiener Kreis, das Spätwerk die [Sprachphilosophie](../../denkrichtungen/erkenntnistheorie.qmd#sprachphilosophie), die Lehre vom Lernen und die Theologie.
 
 ## Lückentext

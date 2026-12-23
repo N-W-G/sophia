@@ -43,13 +43,15 @@ karten2:
 
 ## Leben
 
-Camus wurde in Algerien geboren, damals eine französische Kolonie. Der Vater fiel im Ersten Weltkrieg. Die Mutter war fast taub, konnte nicht lesen und arbeitete als Putzfrau. Ein Lehrer erkannte seine Begabung. Mit 17 erkrankte Camus an Tuberkulose. Im Krieg leitete er die verbotene Zeitung *Combat*. 1960 starb er bei einem Autounfall. In seiner Tasche steckte ein unfertiger Roman.
+Camus wurde in Algerien geboren, damals eine französische Kolonie. Der Vater fiel im Ersten Weltkrieg. Die Mutter war fast taub, konnte nicht lesen und arbeitete als Putzfrau. Dass Camus aufs Gymnasium kam, verdankte er einem Lehrer, der sein Talent erkannte. Ihm widmete er später seine Rede zum Nobelpreis. Mit 17 erkrankte er an Tuberkulose, und der Gedanke an einen frühen Tod begleitete ihn von da an.
+
+Im besetzten Frankreich leitete er die verbotene Zeitung *Combat*. 1957 bekam er den Nobelpreis für Literatur. 1960 starb er bei einem Autounfall, in seiner Tasche steckte ein unfertiger Roman.
 
 ## Grundgedanken
 
 ### Das Absurde
 
-Aufstehen, Bahn, Arbeit, Essen, Schlafen, jeden Tag. Plötzlich fragt man: *Warum?* Der Mensch will verstehen, die Welt antwortet nicht. Weder er noch sie ist absurd, sondern das Verhältnis zwischen beiden.
+Aufstehen, Bahn, Arbeit, Essen, Schlafen, und das jeden Tag. Eines Morgens fragt man plötzlich: *Warum?* Mit dieser Müdigkeit beginnt für Camus das Denken. Der Mensch will, dass die Welt einen Sinn ergibt, doch sie antwortet nicht. Absurd ist dabei weder der Mensch noch die Welt für sich, sondern das Verhältnis zwischen beiden: ein Rufen, auf das Schweigen folgt.
 
 ::: {.mehr titel="Genauer: War Camus Existenzialist?"}
 Man zählt ihn oft dazu, er selbst hat das 1945 in einem Interview abgelehnt. *Der Mythos des Sisyphos* richtet sich sogar gegen Philosophen der Existenz: Kierkegaard und Jaspers sähen das Absurde und sprängen dann doch zu Gott. Von Sartre trennt ihn, dass er an eine gemeinsame menschliche Natur glaubt, auf die sich die Revolte berufen kann. In einer Klausur schreibst du besser: „Camus steht der Existenzphilosophie nahe.“
@@ -57,7 +59,7 @@ Man zählt ihn oft dazu, er selbst hat das 1945 in einem Interview abgelehnt. *D
 
 ### Aushalten statt ausweichen
 
-Wer keinen Sinn findet, könnte aufgeben. Camus sagt Nein. Der Selbstmord löst die Frage nicht, er schafft den Fragenden ab. Auch die Hoffnung auf ein Jenseits hält er für ein Ausweichen. Man soll leben, *obwohl* es keine Antwort gibt, und zwar bewusst und so reich wie möglich.
+Was folgt daraus? Camus nennt den Selbstmord das einzige wirklich ernste philosophische Problem und weist ihn zurück: Er löst die Frage nicht, er schafft den Fragenden ab. Auch die Hoffnung auf ein Jenseits hält er für ein Ausweichen. Ehrlich ist nur, das Absurde auszuhalten und gerade deshalb bewusst und so reich wie möglich zu leben. Sein Held dafür ist Sisyphos, der ewig einen Stein auf den Berg rollen muss.
 
 > Wir müssen uns Sisyphos als einen glücklichen Menschen vorstellen.
 >
@@ -71,7 +73,9 @@ Wenn dich die Frage nach dem Weiterleben persönlich beschäftigt, sprich mit je
 
 ### Revolte und Solidarität
 
-Ein Sklave gehorcht lange. Eines Tages sagt er Nein. Damit sagt er auch Ja: Es gibt etwas in mir, das niemand verletzen darf. Und das gilt für alle. In *Die Pest* hilft Rieux nicht wegen eines Lohns im Himmel. Es sei eine Frage des Anstands.
+Wenn nichts einen letzten Sinn hat, ist dann alles erlaubt? In *Der Mensch in der Revolte* verneint Camus das. Ein Sklave gehorcht lange, bis er eines Tages Nein sagt. In diesem Nein steckt ein Ja: Es gibt etwas in mir, das niemand verletzen darf. Und was für mich gilt, gilt für alle Menschen. So führt die Revolte aus der Einsamkeit heraus: „Ich empöre mich, also sind wir.“ Sie verrät sich selbst, sobald sie für eine bessere Zukunft Menschen opfert.
+
+In *Die Pest* zeigt der Arzt Rieux, wie das aussieht. Er hilft den Kranken ohne Aussicht auf Lohn im Himmel und ohne Hoffnung auf endgültigen Sieg. Es sei einfach eine Frage des Anstands.
 
 ## Hauptwerke
 
@@ -80,7 +84,7 @@ Ein Sklave gehorcht lange. Eines Tages sagt er Nein. Damit sagt er auch Ja: Es g
 
 ## Kritik und Wirkung
 
-- **Sartre:** Camus wolle saubere Hände behalten und handle deshalb nicht.
+- **Sartre:** Camus wolle saubere Hände behalten und handle deshalb nicht. Camus hielt dagegen, dass kein Ziel in der Zukunft heutige Morde rechtfertigt. Daran zerbrach ihre Freundschaft.
 - **Algerien:** In *Der Fremde* bleibt der Getötete namenlos. Im Algerienkrieg suchte Camus einen Mittelweg und enttäuschte beide Seiten.
 - **Wirkung:** In der Corona-Zeit wurde *Die Pest* wieder viel gelesen.
 

@@ -42,9 +42,13 @@ Abgefragt wird nur, was jemand aufnimmt (Wunsch des Nutzers, damit es nicht zu v
 
 Der Nutzer will möglichst viele im Unterricht behandelte Philosophen und Theologen. Die Vorsokratiker haben bewusst eine gemeinsame Seite. Ebenso die Stoiker. Nächste sinnvolle Personen: Plotin, Fichte, Apel, Gutiérrez, Ratzinger, Zwingli, Montesquieu, Voltaire, Husserl, Gadamer, Horkheimer, Avicenna, Maimonides, Mengzi.
 
-`bekanntheit:` (Pflichtfeld unter `person:`) ist 1 (bekannteste), 2 oder 3 (weniger bekannt). Danach richtet sich, was Zeitstrahl und Personenliste in welcher Stufe zeigen. Wie auf einer Landkarte bringt Hineinzoomen im Zeitstrahl mehr Namen. Suche, Denkrichtung und „Nur Abitur“ gehen immer über alle Stufen.
+`bekanntheit:` (Pflichtfeld unter `person:`) ist 1 (bekannteste), 2 oder 3 (weniger bekannt). Danach richtet sich, was Zeitstrahl und Personenliste in welcher Stufe zeigen. Wie auf einer Landkarte bringt Hineinzoomen im Zeitstrahl mehr Namen. Der Zeitstrahl hat eine Spur je Bereich und füllt immer genau die Breite der Bühne; wie breit eine Epoche ist, ergibt sich aus der Zahl ihrer Personen (keine Pixelwerte in `epochen.yml`). Suche, Denkrichtung und „Nur Abitur“ gehen immer über alle Stufen.
 
 Ohne Porträt, weil kein in Deutschland sicher freies Bild bekannt ist: Rawls, Popper, Anselm, Camus, Kuhn, Gehlen, Plessner, Bultmann, Tillich, Metz, Buber, Foucault, Nozick, Jaspers, Nagarjuna. Bei Meister Eckhart ist gar kein echtes Bildnis überliefert.
+
+## Textstil
+
+Vorgabe des Nutzers: Texte sollen ausgefeilt wirken. Also keine aneinandergereihten Kurzsätze, sondern ein Gedankengang: Welches Problem hatte die Person, was ist die These, ein Beispiel, was folgt daraus. Leben und Denken verbinden. Einfaches Deutsch, Du-Form, Sätze um 12 bis 16 Wörter. Unter „Kritik und Wirkung“ Argumente mit möglicher Antwort statt Schlagworten. Nichts wiederholen, was in einer Vertiefung (`.mehr`) derselben Seite steht.
 
 ## Recht
 

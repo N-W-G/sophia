@@ -48,9 +48,9 @@ karten2:
 
 ## Leben
 
-Bonhoeffer wuchs in einer großen, gebildeten Familie in Berlin auf. Mit 21 war er Doktor der Theologie. 1930/31 studierte er in New York. In Harlem erlebte er die schwarzen Kirchengemeinden und den Rassismus gegen sie. Schon im April 1933 schrieb er gegen die Ausgrenzung der Juden. Ab 1935 bildete er in Finkenwalde Pfarrer der Bekennenden Kirche aus, bis die Gestapo das Seminar schloss.
+Bonhoeffer wuchs in einer großen, gebildeten Familie in Berlin auf. Mit 21 war er Doktor der Theologie. 1930/31 studierte er in New York. In Harlem erlebte er die schwarzen Kirchengemeinden und den Rassismus gegen sie, und zum ersten Mal wurde für ihn aus Theologie eine persönliche Sache. Schon im April 1933 schrieb er gegen die Ausgrenzung der Juden. Ab 1935 bildete er in Finkenwalde Pfarrer der Bekennenden Kirche aus, bis die Gestapo das Seminar schloss.
 
-Im Sommer 1939 hätte er in den USA bleiben können. Er kehrte nach wenigen Wochen zurück. Er arbeitete zum Schein für den militärischen Geheimdienst, tatsächlich für den Widerstand. Im April 1943 wurde er verhaftet, am 9. April 1945 im KZ Flossenbürg gehängt.
+Im Sommer 1939 hätte er in den USA bleiben können. Er kehrte nach wenigen Wochen zurück. Er arbeitete zum Schein für den militärischen Geheimdienst, tatsächlich für den Widerstand. Im April 1943 wurde er verhaftet. Am 9. April 1945 wurde er im KZ Flossenbürg gehängt, einen Monat vor Kriegsende.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Seine Rückkehr begründete er damit, dass er nach dem Krieg kein Recht habe, am Aufbau des christlichen Lebens in Deutschland mitzuwirken, wenn er die Prüfungen dieser Zeit nicht mit seinem Volk teile.
@@ -66,7 +66,9 @@ Im Januar 1943 verlobte er sich mit Maria von Wedemeyer. Zum Jahreswechsel 1944/
 >
 > *Nachfolge* (1937), Kapitel 1
 
-Luther hatte gelehrt: Der Mensch wird allein aus Gnade gerecht. Daraus war Bequemlichkeit geworden. Mir ist vergeben, also kann ich bleiben, wie ich bin. Teure Gnade dagegen verändert. Sie ist *teuer*, weil sie in die Nachfolge ruft, und *Gnade*, weil sie das Leben schenkt.
+Luther hatte gelehrt: Der Mensch wird allein aus Gnade gerecht. Daraus war mit der Zeit Bequemlichkeit geworden. Mir ist vergeben, also kann ich bleiben, wie ich bin. Bonhoeffer nennt das *billige Gnade*: Vergebung ohne Umkehr, ein Trost, den man sich selbst zuspricht.
+
+*Teure Gnade* dagegen verändert. Sie ist *teuer*, weil sie den Menschen in die Nachfolge Jesu ruft und ihn sein bisheriges Leben kosten kann. *Gnade* ist sie, weil sie ihm gerade so das Leben schenkt. Glaube und Gehorsam lassen sich für Bonhoeffer nicht trennen.
 
 ::: {.mehr titel="Genauer: Widerspricht das Luther?"}
 Bonhoeffer meint: Nein. Dass wir aus Gnade leben, ist die Antwort am *Ende* eines Weges, nicht die Ausrede am *Anfang*. Sein Merksatz lautet sinngemäß: Nur wer glaubt, gehorcht, und nur wer gehorcht, glaubt. Beides lässt sich nicht trennen. 1944 schrieb er allerdings, er sehe jetzt auch die Gefahren dieses Buches. Man lernt nicht glauben, indem man versucht, ein Heiliger zu werden, sondern mitten im irdischen Leben.
@@ -88,9 +90,9 @@ Der Widerstand plante, Hitler umzubringen. Bonhoeffer hielt das nicht für erlau
 
 ### Gott in einer mündigen Welt
 
-In den Briefen aus Tegel fragt Bonhoeffer, wer Christus für uns heute eigentlich ist. Die Menschen kommen in Wissenschaft, Kunst und Moral ohne Gott aus. Die Kirche soll sie nicht klein machen, damit sie Gott wieder brauchen. Sie soll Gott nicht an den Grenzen suchen, sondern in der Mitte des Lebens.
+In den Briefen aus dem Gefängnis Tegel fragt Bonhoeffer, wer Christus für uns heute eigentlich ist. Früher erklärte man mit Gott, was man nicht verstand. Je mehr die Menschen wissen und können, desto kleiner wird dieser *Lückenbüßer*. Bonhoeffer beklagt das nicht. Die Welt ist *mündig* geworden, und die Kirche soll die Menschen nicht klein machen, damit sie Gott wieder brauchen. Sie soll Gott nicht an den Grenzen suchen, sondern in der Mitte des Lebens.
 
-Gott lässt sich aus der Welt hinausdrängen ans Kreuz. Gerade so ist er bei uns. Der Mensch soll sein Leiden an der gottlosen Welt mitleiden. Mehr dazu unter [Der solidarische Gott](../../religion/gott.qmd#der-solidarische-gott).
+Welcher Gott ist das dann? Keiner, der von oben eingreift. Gott lässt sich aus der Welt hinausdrängen ans Kreuz, und gerade so ist er bei uns. Der Mensch soll sein Leiden an der gottlosen Welt mitleiden. Christsein heißt dann, *für andere da zu sein*. Mehr dazu unter [Der solidarische Gott](../../religion/gott.qmd#der-solidarische-gott).
 
 ::: {.mehr titel="Genauer: Religionsloses Christentum"}
 Mit *Religion* meint Bonhoeffer eine bestimmte Form: nur Innerlichkeit, nur Jenseits, ein Gott als Nothelfer. Er will Bibel und Gebet nicht abschaffen. Für die Zukunft nennt er zwei Dinge, die bleiben: Beten und das Tun des Gerechten. Fertig ausgearbeitet hat er das nicht, denn es sind Briefe. Deshalb berufen sich sehr verschiedene Theologien auf ihn.

@@ -41,7 +41,9 @@ karten2:
 
 ## Leben
 
-Metz wuchs in einem kleinen Ort in der Oberpfalz auf. Mit 16 Jahren wurde er am Kriegsende eingezogen. Eines Abends schickte man ihn mit einer Meldung fort. Als er zurückkam, waren die anderen seiner Kompanie tot. Diese Erfahrung hat er später oft erzählt. Er studierte bei [Karl Rahner](rahner.qmd), wurde 1954 Priester und lehrte von 1963 bis 1993 in Münster.
+Metz wuchs in einem kleinen katholischen Ort in der Oberpfalz auf. Mit 16 Jahren wurde er am Kriegsende eingezogen. Eines Abends schickte man ihn mit einer Meldung fort. Als er zurückkam, waren die anderen seiner Kompanie tot, fast alle so jung wie er. Diese Erfahrung hat er später oft erzählt, weil seine Theologie dort beginnt.
+
+Er studierte bei [Karl Rahner](rahner.qmd), wurde 1954 Priester und lehrte von 1963 bis 1993 in Münster. Von seinem Lehrer trennte ihn mit der Zeit eine Frage: Kann man vom Menschen reden, ohne von Geschichte und Politik zu reden?
 
 ::: {.mehr titel="Konflikt um eine Professur"}
 1979 sollte Metz nach München berufen werden. Der bayerische Kultusminister Hans Maier lehnte ab, und auch Erzbischof Joseph Ratzinger war gegen ihn. Rahner protestierte öffentlich. Vorher hatte Metz für die Synode der deutschen Bistümer in Würzburg den Text *Unsere Hoffnung* entworfen. Er enthält ein Bekenntnis zur Mitschuld gegenüber den Juden.
@@ -55,11 +57,11 @@ Metz wuchs in einem kleinen Ort in der Oberpfalz auf. Mit 16 Jahren wurde er am 
 >
 > *Glaube in Geschichte und Gesellschaft*, 1977
 
-Alles soll immer weitergehen: mehr Tempo, mehr Fortschritt. Religion unterbricht das. Wer um einen Toten trauert oder sich Zeit für jemanden nimmt, steigt für einen Moment aus.
+Alles soll immer weitergehen: mehr Tempo, mehr Wachstum, mehr Fortschritt. Wer nicht mitkommt, bleibt zurück und wird vergessen. Religion unterbricht diesen Lauf. Wer um einen Toten trauert oder sich Zeit für jemanden nimmt, steigt für einen Moment aus. Metz wirft den Kirchen vor, dass sie das verlernt haben. Sie seien zur *bürgerlichen Religion* geworden, die feierliche Anlässe schmückt und niemanden mehr stört.
 
 ### Gefährliche Erinnerung
 
-Geschichte wird meist von Siegern erzählt. Christen erinnern an einen, der verloren hat und hingerichtet wurde. Nimmt man das ernst, kann man auch die anderen Verlierer nicht vergessen.
+Geschichte wird meist von Siegern erzählt. Christen erinnern in jedem Gottesdienst an einen, der verloren hat und hingerichtet wurde. Nimmt man das ernst, kann man auch die anderen Verlierer der Geschichte nicht vergessen, und dann wird die Erinnerung unbequem. Theologie darf für Metz deshalb keine Privatsache sein. Er nennt sie *politische Theologie*: Sie fragt, was der Glaube für die Opfer in Gesellschaft und Geschichte bedeutet.
 
 ::: {.mehr titel="Genauer: Warum gefährlich?"}
 **Beispiel:** Eine Stadt feiert ihre Gründung. Jemand fragt, wer dafür vertrieben wurde. Die Stimmung kippt. Solche Erinnerungen stören, weil sie zeigen, dass es auch anders hätte kommen können und dass noch etwas offen ist.
@@ -71,7 +73,9 @@ Metz nennt das *Memoria passionis*, Gedächtnis des Leidens. Hoffnung gibt es f�
 
 ### Nach Auschwitz
 
-Christen gingen sonntags zur Messe, während ihre Nachbarn deportiert wurden. Eine Theologie, die das übergeht, ist für Metz unglaubwürdig. Eine Antwort auf die Frage, warum Gott das zuließ, gibt er nicht. Er hält sie für eine Frage, die man *Gott selbst* stellen muss, im Gebet und in der Klage.
+Christen gingen sonntags zur Messe, während ihre Nachbarn deportiert wurden. Metz erschrak darüber, wie selten die Theologie nach dem Krieg davon sprach. Eine Theologie, die das übergeht, ist für ihn unglaubwürdig, egal wie klug sie ist.
+
+Eine Antwort auf die Frage, warum Gott das zuließ, gibt er nicht. Jede Erklärung würde das Leid im Nachhinein in Ordnung bringen. Er hält die Theodizee für eine Frage, die man *Gott selbst* stellen muss, im Gebet und in der Klage, so wie Hiob und die Psalmen es tun.
 
 ::: {.mehr titel="Genauer: Compassion im Unterricht"}
 Jesu erster Blick, sagt Metz, galt dem Leid der anderen und nicht ihrer Sünde. Dafür benutzt er das Wort *Compassion*, weil „Mitleid“ zu sehr nach Gefühl klingt. Schulen haben daraus Projekte gemacht: Jugendliche arbeiten einige Wochen in Pflegeheimen oder Behinderteneinrichtungen und werten das im Unterricht aus.

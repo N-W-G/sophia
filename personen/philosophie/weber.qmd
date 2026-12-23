@@ -44,7 +44,9 @@ karten2:
 
 ## Leben
 
-Weber wurde mit 30 Jahren Professor. 1897 warf er seinen Vater nach einem heftigen Streit aus dem Haus. Der Vater starb kurz darauf, und Weber erkrankte seelisch so schwer, dass er jahrelang nicht lehren konnte. Seine wichtigsten Schriften entstanden trotzdem danach. Seine Frau Marianne war eine bekannte Frauenrechtlerin und gab nach seinem Tod vieles heraus. 1919 beriet er bei der Weimarer Verfassung. Er starb ein Jahr später an einer Lungenentzündung.
+Weber wurde mit 30 Jahren Professor und galt als großes Talent. 1897 warf er seinen Vater nach einem heftigen Streit aus dem Haus. Der Vater starb kurz darauf, und Weber erkrankte seelisch so schwer, dass er jahrelang nicht lehren konnte. Seine wichtigsten Schriften entstanden trotzdem erst danach. Seine Frau Marianne war eine bekannte Frauenrechtlerin und gab nach seinem Tod vieles heraus.
+
+Politik beschäftigte ihn sein Leben lang. 1919, mitten in den Unruhen nach dem Krieg, sprach er vor Studenten über *Politik als Beruf*, im selben Jahr beriet er bei der Weimarer Verfassung. Ein Jahr später starb er an einer Lungenentzündung.
 
 ::: {.mehr titel="Kritisch gesehen"}
 Weber war lange ein überzeugter Nationalist. In den 1890er Jahren sprach er abwertend über polnische Landarbeiter und forderte, die Grenze zu schließen. 1914 begrüßte er den Krieg, später kritisierte er die deutsche Kriegsführung. Außerdem setzte er sich für einen starken, vom Volk gewählten Reichspräsidenten ein. Welche Gefahr darin lag, zeigte sich erst nach seinem Tod.
@@ -53,6 +55,8 @@ Weber war lange ein überzeugter Nationalist. In den 1890er Jahren sprach er abw
 ## Grundgedanken
 
 ### Gesinnung und Verantwortung
+
+Weber wollte jungen Leuten, die von einer reinen Politik träumten, zeigen, worauf sie sich einlassen. Wer Politik macht, arbeitet am Ende immer auch mit Macht und Gewalt. Dabei kann man auf zwei Arten moralisch denken.
 
 **Beispiel:** Ein Land wird angegriffen und bittet um Waffen.
 
@@ -73,7 +77,9 @@ Weber sagt ausdrücklich, Gesinnungsethik sei *nicht* dasselbe wie Verantwortung
 
 ### Entzauberung und stahlhartes Gehäuse
 
-Früher bat man Geister um Regen, heute liest man den Wetterbericht. Man weiß nicht mehr über alles Bescheid, aber man *könnte* es nachschlagen. Damit verliert die Welt ihr Geheimnis und auch einen Sinn, der für alle gilt. Jeder muss selbst wählen, welchen Werten er folgt.
+Früher bat man Geister um Regen, heute liest man den Wetterbericht. Weber nennt das *Entzauberung der Welt*. Die meisten wissen zwar nicht, wie eine Straßenbahn funktioniert, aber sie sind überzeugt, dass man es nachschlagen *könnte*. Geheimnisvolle Mächte gibt es nicht mehr.
+
+Damit geht auch etwas verloren. Die Wissenschaft sagt, was ist, aber nicht, wie wir leben sollen. Ein Sinn, der für alle gilt, lässt sich aus ihr nicht ableiten. Jeder muss selbst wählen, welchen Werten er folgt, und diese Werte widersprechen einander wie früher die Götter.
 
 ::: {.mehr titel="Genauer: Vom Glauben zum Kapitalismus"}
 Nach [Calvin](../christentum/calvin.qmd) steht von Ewigkeit fest, wer gerettet wird. Das macht Angst: Gehöre *ich* dazu? Spätere Seelsorger rieten zu fleißiger Arbeit als Zeichen der Erwählung. Vergnügen war verpönt, also wurde der Gewinn neu investiert. Die Sorge um Güter sollte wie ein dünner Mantel sein, den man abwerfen kann. Daraus sei, so Weber, ein „stahlhartes Gehäuse“ geworden. Der Glaube ist verschwunden, der Zwang zur Arbeit ist geblieben.
@@ -83,7 +89,7 @@ Nach [Calvin](../christentum/calvin.qmd) steht von Ewigkeit fest, wer gerettet w
 
 ### Herrschaft
 
-Warum gehorchen Menschen? Weil es immer so war (*traditional*), weil sie an eine besondere Person glauben (*charismatisch*) oder weil es Regeln gibt (*legal*). In Wirklichkeit mischen sich diese Formen.
+Macht hat, wer seinen Willen durchsetzt, notfalls mit Gewalt. *Herrschaft* ist mehr: Hier finden Menschen es berechtigt, dass sie gehorchen. Weber fragt, warum, und findet drei Gründe. Es war immer so (*traditional*, etwa ein König), man glaubt an eine besondere Person (*charismatisch*, etwa ein Prophet), oder es gibt Regeln, die für alle gelten (*legal*, etwa ein Amt). In Wirklichkeit mischen sich diese Formen.
 
 ## Hauptwerke
 
@@ -92,7 +98,7 @@ Warum gehorchen Menschen? Weil es immer so war (*traditional*), weil sie an eine
 
 ## Kritik und Wirkung
 
-- **Leo Strauss:** Wer Werte für reine Wahl hält, kann am Ende nichts mehr verurteilen.
+- **Leo Strauss:** Wer Werte für reine Wahl hält, kann am Ende nichts mehr verurteilen. Weber würde antworten, dass die Wissenschaft diese Entscheidung nicht abnehmen kann, der Mensch sie aber treffen muss.
 - **Wirkung:** Grundlagen der Soziologie und bis heute fast jede Debatte über Moral in der Politik. Für die Schule ist er der passende Partner zu [Jonas](jonas.qmd).
 
 ## Lückentext

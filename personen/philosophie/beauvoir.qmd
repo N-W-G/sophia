@@ -42,7 +42,9 @@ karten2:
 
 ## Leben
 
-Beauvoir stammte aus einer bürgerlichen katholischen Familie, die ihr Geld verloren hatte. Mit 21 Jahren bestand sie die schwere Lehramtsprüfung in Philosophie als Zweitbeste, knapp hinter Sartre. Beide blieben ein Leben lang verbunden, ohne zu heiraten und ohne zusammenzuwohnen. Sie war Lehrerin und schrieb Romane, bis *Das andere Geschlecht* sie weltberühmt machte. Der Vatikan setzte es auf den Index. In den siebziger Jahren kämpfte sie für das Recht auf Abtreibung.
+Beauvoir stammte aus einer bürgerlichen katholischen Familie, die ihr Geld verloren hatte. Für die Tochter bedeutete das eine Chance: Ohne Mitgift musste sie einen Beruf lernen. Mit 21 Jahren bestand sie die schwere Lehramtsprüfung in Philosophie als Zweitbeste, knapp hinter Jean-Paul Sartre. Beide blieben ein Leben lang verbunden, ohne zu heiraten und ohne zusammenzuwohnen.
+
+Sie arbeitete als Lehrerin und schrieb Romane, bis *Das andere Geschlecht* sie 1949 weltberühmt machte. Das Buch löste einen Skandal aus, der Vatikan setzte es auf den Index. Feministin nannte sie sich selbst erst spät. In den siebziger Jahren kämpfte sie öffentlich für das Recht auf Abtreibung.
 
 ::: {.mehr titel="Kritik an ihrem Leben"}
 Beauvoir hatte Beziehungen zu jungen Schülerinnen, eine davon später auch Sartre. Mehrere Betroffene haben das als verletzend beschrieben. 1943 verlor sie wegen einer solchen Beschwerde zeitweise ihre Stelle. Das gehört zum Bild dazu, auch wenn ihre Argumente davon unabhängig zu prüfen sind.
@@ -56,11 +58,13 @@ Beauvoir hatte Beziehungen zu jungen Schülerinnen, eine davon später auch Sart
 >
 > *Das andere Geschlecht*, Beginn des zweiten Buches
 
-Körperliche Unterschiede gibt es. Was sie *bedeuten*, entscheidet die Gesellschaft. **Beispiel:** Das eine Kind bekommt Werkzeug, das andere eine Puppe. Das eine wird für Mut gelobt, das andere für Bravheit. Später heißt es, das liege in ihrer Natur.
+Beauvoir leugnet nicht, dass es körperliche Unterschiede gibt. Sie fragt, was aus ihnen folgt, und ihre Antwort lautet: von sich aus nichts. Erst eine Gesellschaft legt fest, was ein Körper *bedeutet* und welches Leben zu ihm passen soll.
+
+**Beispiel:** Das eine Kind bekommt Werkzeug, das andere eine Puppe. Das eine wird für Mut gelobt, das andere für Bravheit. Nach fünfzehn Jahren sind beide tatsächlich verschieden, und dann heißt es, das liege in ihrer Natur. Dahinter steht die Grundidee der Existenzphilosophie: Kein Mensch hat ein fertiges Wesen. Wenn das stimmt, gibt es auch kein festes Wesen „der Frau“.
 
 ### Die Andere
 
-Sagt jemand „der Mensch“, denkt man lange an einen Mann. Die Frau ist das Besondere, das erklärt werden muss. Andere Gruppen kennen das auch. Meist sieht aber jede Seite die andere als fremd. Hier wurde die Sicht der einen Seite zur einzigen.
+Wer von sich selbst spricht, braucht immer ein Gegenüber, von dem er sich abgrenzt. Normalerweise ist das wechselseitig: Für den Reisenden sind die Einheimischen fremd, für die Einheimischen ist er es. Zwischen Mann und Frau fehlt diese Wechselseitigkeit. Wo von „dem Menschen“ die Rede ist, war lange der Mann gemeint, und die Frau galt als das Besondere, das man erklären muss. Er ist der Maßstab, sie ist *die Andere*. Hier wurde die Sicht der einen Seite zur einzigen.
 
 ::: {.mehr titel="Genauer: Warum hat sich das gehalten?"}
 Frauen lebten verstreut, jede verbunden mit einem Mann, nicht als Gruppe mit gemeinsamer Geschichte. Außerdem bietet die Abhängigkeit auch Bequemlichkeit: Man muss sein Leben nicht selbst verantworten. Beauvoir hält zwei Dinge für nötig: eigene Arbeit mit eigenem Geld und eine gemeinsame Bewegung.
@@ -68,7 +72,9 @@ Frauen lebten verstreut, jede verbunden mit einem Mann, nicht als Gruppe mit gem
 
 ### Freiheit braucht andere
 
-Sartre sagt: Der Mensch ist zur Freiheit verurteilt. Beauvoir fragt nach: auch eine eingesperrte Sklavin? Freiheit braucht Möglichkeiten. Wer andere unterdrückt, zerstört eine Welt, die er selbst braucht. Deshalb darf man gegen Unterdrücker kämpfen, muss aber wissen, dass man auch dabei schuldig werden kann.
+Sartre sagt, der Mensch sei zur Freiheit verurteilt. Beauvoir fragt nach: Gilt das auch für eine eingesperrte Sklavin? Freiheit ist für sie mehr als eine innere Haltung. Sie braucht offene Möglichkeiten, und die hängen von anderen Menschen ab.
+
+Daraus gewinnt Beauvoir eine Ethik. Meine Pläne bekommen erst Sinn in einer Welt, in der andere frei darauf antworten können. Wer andere unterdrückt, zerstört also etwas, das er selbst braucht. Gegen Unterdrücker darf man kämpfen, sogar mit Gewalt. Man muss dabei aber wissen, dass man selbst schuldig werden kann. Eine Moral ohne solche Zweideutigkeit gibt es für sie nicht.
 
 ## Hauptwerke
 
@@ -78,7 +84,7 @@ Sartre sagt: Der Mensch ist zur Freiheit verurteilt. Beauvoir fragt nach: auch e
 ## Kritik und Wirkung
 
 - **Männlicher Maßstab?** Sie beschreibt Mutterschaft fast nur als Last. Differenzfeministinnen wollen das Weibliche aufwerten statt es zu überwinden.
-- **Wessen Erfahrung?** Sie schreibt vor allem über weiße bürgerliche Frauen.
+- **Wessen Erfahrung?** Sie schreibt vor allem über weiße bürgerliche Frauen. Schwarze Feministinnen wie Audre Lorde betonten später, dass Herkunft und Armut die Lage einer Frau genauso prägen.
 - **Wirkung:** Frauenbewegung, Genderforschung, [Fürsorgeethik](../../denkrichtungen/ethik.qmd#fürsorgeethik) als Gegenentwurf und [feministische Theologie](../../denkrichtungen/theologie.qmd#befreiungs--und-feministische-theologie).
 
 ## Lückentext

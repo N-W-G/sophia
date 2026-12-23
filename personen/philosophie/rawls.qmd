@@ -67,7 +67,9 @@ Eine Gesellschaft kann reich und gut organisiert sein. Ist sie ungerecht, muss m
 
 ### Der Schleier des Nichtwissens
 
-Wie findet man faire Regeln? Rawls schlägt ein Gedankenexperiment vor. Wir setzen uns zusammen und wählen die Grundordnung. Niemand weiß aber, wer er sein wird: reich oder arm, gesund oder krank, Mann oder Frau, gläubig oder nicht. Wer das nicht weiß, wählt Regeln, mit denen er *in jeder Lage* leben kann. [Probiere es selbst aus](../../gedankenexperimente/index.qmd#der-schleier-des-nichtwissens).
+Wie findet man faire Regeln, wenn jeder an sich denkt? Rawls schlägt ein Gedankenexperiment vor. Wir setzen uns zusammen und wählen die Grundordnung unserer Gesellschaft. Niemand weiß aber, wer er in ihr sein wird: reich oder arm, gesund oder krank, Mann oder Frau, gläubig oder nicht.
+
+Dieser *Schleier des Nichtwissens* macht aus Eigennutz Fairness. Wer nicht weiß, auf welchem Platz er landet, wählt Regeln, mit denen er *in jeder Lage* leben kann, auch in der schlechtesten. [Probiere es selbst aus](../../gedankenexperimente/index.qmd#der-schleier-des-nichtwissens).
 
 ::: {.mehr titel="Genauer: Was soll das leisten?"}
 Der Schleier ist kein Vorschlag, wirklich zu vergessen. Er ist eine Prüfung: Würdest du diese Regel auch wollen, wenn du auf der anderen Seite stündest? Er übersetzt damit [Kants](kant.qmd) Unparteilichkeit in ein Bild. Die Menschen im Urzustand sind bei Rawls nicht besonders gut. Sie denken an sich. Aber weil sie nicht wissen, wer „sie“ sind, müssen sie an alle denken.

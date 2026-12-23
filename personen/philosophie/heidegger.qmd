@@ -43,7 +43,7 @@ karten2:
 
 ## Leben
 
-Heidegger kam aus Meßkirch in Baden, der Vater war Küfer und Mesner. Er studierte zuerst katholische Theologie, dann Philosophie, und wurde Assistent von Edmund Husserl. In Marburg hörten ihn Hannah Arendt und Hans Jonas. Mit Arendt hatte der verheiratete Professor eine heimliche Beziehung. 1928 wurde er Husserls Nachfolger in Freiburg. Viel schrieb er in einer Hütte in Todtnauberg im Schwarzwald.
+Heidegger kam aus Meßkirch in Baden, der Vater war Küfer und Mesner. Er studierte zuerst katholische Theologie, dann Philosophie, und wurde Assistent von Edmund Husserl. In Marburg galt er schon als Geheimtipp, bevor er viel veröffentlicht hatte. Hannah Arendt und Hans Jonas hörten bei ihm. Mit Arendt hatte der verheiratete Professor eine heimliche Beziehung. 1927 machte ihn *Sein und Zeit* mit einem Schlag berühmt, ein Jahr später wurde er Husserls Nachfolger in Freiburg. Viel schrieb er in einer Hütte in Todtnauberg im Schwarzwald.
 
 ::: {.mehr titel="Heidegger und der Nationalsozialismus"}
 Im April 1933 wurde er Rektor der Universität Freiburg, am 1. Mai trat er in die NSDAP ein. In Reden feierte er den Aufbruch. 1934 gab er das Amt ab, blieb aber bis 1945 Parteimitglied. Danach durfte er bis 1951 nicht lehren.
@@ -57,7 +57,9 @@ Einen klaren Satz des Bedauerns hat er nie veröffentlicht. Seit 2014 erscheinen
 
 ### In der Welt sein
 
-Philosophen dachten sich oft einen Geist, der Dinge betrachtet. Heidegger beginnt anders. Wer hämmert, betrachtet den Hammer nicht, er *benutzt* ihn. Erst wenn der Stiel bricht, liegt da ein Gegenstand. Wir sind also immer schon mitten in einer Welt, die uns etwas bedeutet. Ausgesucht haben wir sie nicht: Wir sind *geworfen*.
+Seit Descartes stellten sich Philosophen gern einen Geist vor, der von außen auf Dinge blickt, und fragten dann, wie er sie erkennt. Heidegger hält schon das Bild für falsch. Wer hämmert, betrachtet den Hammer nicht, er *benutzt* ihn. Erst wenn der Stiel bricht, liegt da ein Gegenstand.
+
+Wir sind also immer schon mitten in einer Welt, die uns etwas bedeutet. Das nennt Heidegger *In-der-Welt-sein*, und den Menschen nennt er *Dasein*. Ausgesucht haben wir uns Zeit, Ort und Familie nicht: Wir sind *geworfen*. Trotzdem müssen wir etwas aus unseren Möglichkeiten machen, wir *entwerfen* uns.
 
 ::: {.mehr titel="Genauer: Sein und Seiendes"}
 Heideggers eigentliche Frage ist größer. Tische, Tiere, Zahlen und Menschen sind *Seiendes*. Aber was heißt es, *dass* sie sind? Das *Sein* ist selbst kein Ding unter Dingen. Diesen Unterschied nennt er die *ontologische Differenz*. Die Philosophie seit Platon habe ihn vergessen und das Sein wie ein höchstes Seiendes behandelt, etwa als Gott oder Substanz. Beim Menschen fängt er an, weil nur wir nach dem Sein fragen.
@@ -67,7 +69,7 @@ Heideggers eigentliche Frage ist größer. Tische, Tiere, Zahlen und Menschen si
 
 ### Das Man
 
-Wie lebe ich? Meistens so, wie *man* lebt. Man trägt das, man regt sich über jenes auf. Niemand hat es beschlossen, und niemand ist verantwortlich.
+Wie lebe ich? Meistens so, wie *man* lebt. Man trägt das, man regt sich über jenes auf. Niemand hat es beschlossen, und niemand ist verantwortlich, weil sich jeder auf die anderen verlässt. Das *Man* ist kein Fehler einzelner Menschen, so verbringen wir alle den größten Teil unserer Zeit. Es nimmt uns aber etwas ab, das nur wir selbst tun können: unser eigenes Leben zu führen.
 
 > Jeder ist der Andere und Keiner er selbst.
 >
@@ -79,7 +81,7 @@ Trends und Likes sind ein gutes Beispiel. Wer entscheidet, was „man“ gerade 
 
 ### Sein zum Tode
 
-Fast alles kann ein anderer für mich tun, nur nicht sterben. Der Tod ist *mein* Tod. Wer das nicht verdrängt, merkt: Meine Zeit ist begrenzt, also kommt es darauf an, was ich mit ihr anfange. Das nennt Heidegger *eigentlich* leben.
+Was könnte uns aus dem *Man* herausholen? Heidegger antwortet: der Gedanke an den eigenen Tod. Fast alles kann ein anderer für mich tun, nur nicht sterben. Meist reden wir darüber hinweg: *Man* stirbt eben, irgendwann. Wer das nicht mitmacht, merkt, dass seine Zeit begrenzt ist und dass es darauf ankommt, was er mit ihr anfängt. Das nennt Heidegger *eigentlich* leben.
 
 ::: {.mehr titel="Genauer und Kritik"}
 Gemeint ist nicht, ständig ans Sterben zu denken. **Einwände:** Heidegger sagt nicht, *wofür* man sich entscheiden soll. Entschlossen kann auch ein Fanatiker sein. [Emmanuel Levinas](../judentum/levinas.qmd) hält dagegen: Wichtiger als mein Tod ist der des anderen, denn er fordert mich.
@@ -87,7 +89,7 @@ Gemeint ist nicht, ständig ans Sterben zu denken. **Einwände:** Heidegger sagt
 
 ### Technik
 
-Der Rhein ist für das Kraftwerk ein Lieferant von Wasserdruck, der Wald ein Holzvorrat. Die Gefahr sind nicht einzelne Maschinen. Gefährlich ist, dass wir die Welt nur noch so sehen können.
+Für den Bauern war der Rhein ein Fluss, für den Dichter ein Bild der Heimat. Für das Kraftwerk ist er ein Lieferant von Wasserdruck, so wie der Wald ein Holzvorrat ist. Heidegger sieht darin das Wesen der modernen Technik: Alles wird zum *Bestand*, der auf Abruf bereitliegt, am Ende auch der Mensch, wenn man ihn „Humankapital“ nennt. Die Gefahr sind nicht einzelne Maschinen. Gefährlich ist, dass wir die Welt nur noch so sehen können und andere Zugänge wie die Kunst vergessen.
 
 ::: {.mehr titel="Hintergrund: Die Kehre"}
 Der Technikvortrag gehört zum späten Heidegger. Seit den 1930er Jahren verschiebt sich sein Blick, man spricht von der *Kehre*. In *Sein und Zeit* führt der Weg vom Menschen zum Sein. Später denkt er umgekehrt: Das Sein zeigt oder entzieht sich, in jeder Epoche anders, und der Mensch soll darauf hören. Umstritten ist, ob das ein Bruch ist oder derselbe Weg in anderer Richtung.
@@ -101,7 +103,8 @@ Der Technikvortrag gehört zum späten Heidegger. Seit den 1930er Jahren verschi
 ## Kritik und Wirkung
 
 - **Sprache:** Rudolf Carnap zeigte an seinen Sätzen über das *Nichts*, was er für sinnlose Metaphysik hielt.
-- **Ethik fehlt:** Heidegger lehnte es ab, eine zu schreiben.
+- **Ethik fehlt:** Heidegger lehnte es ab, eine zu schreiben. *Eigentlich* leben kann man auch als Verbrecher. Einen Maßstab dafür, *was* man wählen soll, gibt er nicht.
+- **Der andere kommt zu kurz:** [Levinas](../judentum/levinas.qmd) hielt ihm vor, er denke immer an den eigenen Tod und nie zuerst an den des anderen.
 - **Wirkung:** Sartre, Gadamer, Derrida, Theologie und Psychotherapie. Einordnung unter [Existenzphilosophie](../../denkrichtungen/anthropologie.qmd#existenzphilosophie).
 
 ## Lückentext

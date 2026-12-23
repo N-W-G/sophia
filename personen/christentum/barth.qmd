@@ -50,7 +50,9 @@ karten2:
 
 ## Leben
 
-Barth wurde in Basel als Sohn eines Theologen geboren. Von 1911 bis 1921 war er Pfarrer im Arbeiterdorf Safenwil. Er half, Gewerkschaften aufzubauen, und hieß deshalb „der rote Pfarrer“. Sein *Römerbrief* machte ihn berühmt und ohne Doktortitel zum Professor. In Bonn verweigerte er 1934 den unbeschränkten Eid auf Hitler und verlor 1935 seine Stelle. Danach lehrte er in Basel, bis er in den Ruhestand ging.
+Barth wurde in Basel als Sohn eines Theologen geboren und lernte bei den berühmtesten liberalen Theologen seiner Zeit. Von 1911 bis 1921 war er Pfarrer im Arbeiterdorf Safenwil. Er half, Gewerkschaften aufzubauen, und hieß deshalb „der rote Pfarrer“. Jeden Sonntag musste er predigen und merkte, dass ihm das Gelernte dafür nicht half. Also las er Paulus neu. Daraus entstand sein *Römerbrief*, der ihn berühmt und ohne Doktortitel zum Professor machte.
+
+In Bonn verweigerte er 1934 den unbeschränkten Eid auf Hitler und verlor 1935 seine Stelle. Danach lehrte er in Basel, bis er in den Ruhestand ging. Dort schrieb er an der *Kirchlichen Dogmatik*, die auf über 9000 Seiten wuchs und trotzdem unvollendet blieb.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Im Herbst 1914 unterschrieben 93 deutsche Gelehrte einen Aufruf, der den Krieg rechtfertigte. Darunter waren Theologen, die Barth verehrt hatte. Er sah darin den Bankrott ihrer ganzen Lehre: Wer Gott und Kultur so eng verbindet, segnet am Ende auch Kanonen.
@@ -62,7 +64,9 @@ Jeden Morgen hörte Barth Mozart. Er vermutete, dass die Engel unter sich Mozart
 
 ### Gott ist Gott
 
-Viele Theologen des 19. Jahrhunderts fragten nach der Religion im Menschen: nach Gefühl, Gewissen, Kultur. Barth hält das für einen Irrweg. Wer beim Menschen anfängt, kommt nie über den Menschen hinaus. Darin hat [Feuerbach](../philosophie/feuerbach.qmd) recht. Gott ist kein besseres Ich und kein höchster Wert. Er ist der *ganz Andere*. Er steht nicht am Ende unserer Suche, sondern kommt uns entgegen.
+Viele Theologen des 19. Jahrhunderts fragten nach der Religion im Menschen: nach Gefühl, Gewissen, Kultur. Barth hält das für einen Irrweg. Wer beim Menschen anfängt, kommt nie über den Menschen hinaus und betet am Ende seine eigenen Wünsche an. Darin gibt er [Feuerbach](../philosophie/feuerbach.qmd) recht.
+
+Gott ist für Barth kein besseres Ich und kein höchster Wert. Er ist der *ganz Andere*, und kein Weg führt von uns zu ihm. Auch die Religion ist kein solcher Weg, sie ist oft nur der Versuch, sich Gottes zu bemächtigen. Der Weg führt umgekehrt: Gott kommt uns entgegen.
 
 ::: {.mehr titel="Genauer: Religion ist Unglaube"}
 Der Satz steht in der *Kirchlichen Dogmatik* (§ 17). Er richtet sich nicht gegen andere Religionen, sondern zuerst gegen das Christentum. Wo Menschen sich Gott selbst ausdenken oder sich mit frommen Leistungen absichern, bauen sie einen Götzen. *Wahre* Religion gibt es nach Barth nur so, wie es einen gerechtfertigten Sünder gibt: durch Gnade.
@@ -78,7 +82,7 @@ Woher weiß Barth das alles, wenn der Mensch Gott nicht erkennen kann? Weil Gott
 2. die **Bibel**, die von ihm Zeugnis gibt,
 3. die **Predigt**, die dieses Zeugnis weitergibt.
 
-Die Bibel *ist* also nicht einfach Gottes Wort, sie *wird* es, wenn Gott durch sie spricht.
+Damit steht Barth zwischen zwei Lagern. Gegen die Fundamentalisten sagt er: Die Bibel ist von Menschen geschrieben und enthält Fehler. Gegen die Liberalen sagt er: Sie ist trotzdem mehr als ein altes Buch. Sie *ist* nicht einfach Gottes Wort, sie *wird* es, wenn Gott durch sie spricht.
 
 ::: {.mehr titel="Genauer: Vom Nein zum Ja"}
 Im *Römerbrief* betont Barth den Abstand. Später überwiegt das Ja. 1956 hielt er einen Vortrag über *Die Menschlichkeit Gottes*: Gott will gerade nicht ohne den Menschen sein. In der Lehre von der Erwählung wendet er sich gegen [Calvin](calvin.qmd). Gott hat nicht die einen zum Heil und die anderen zur Verdammnis bestimmt. In Christus nimmt er die Verwerfung auf sich selbst und erwählt den Menschen. Ob dann am Ende *alle* gerettet werden, ließ Barth offen.

@@ -65,7 +65,9 @@ karten2:
 
 ## Leben
 
-Kant wurde in Königsberg geboren, studierte und lehrte dort und entfernte sich nie weit von dort. Seine Eltern waren Pietisten. Erst mit 45 Jahren wurde er Professor, erst mit 57 erschien sein Hauptwerk. David Hume, schreibt er, habe seinen „dogmatischen Schlummer“ unterbrochen. Wegen seiner Religionsschrift untersagte ihm der preußische König 1794, sich weiter öffentlich über Religion zu äußern.
+Kant wurde in Königsberg als Sohn eines Riemermeisters geboren, studierte und lehrte dort und entfernte sich nie weit von der Stadt. Seine Eltern waren Pietisten. Langweilig war er trotzdem nicht: Er galt als witziger Gastgeber, und zu seinen Vorlesungen drängten sich die Studenten.
+
+Erst mit 45 Jahren wurde er Professor, erst mit 57 erschien sein Hauptwerk. David Hume, schreibt er, habe seinen „dogmatischen Schlummer“ unterbrochen. Wegen seiner Religionsschrift untersagte ihm der preußische König 1794, sich weiter öffentlich über Religion zu äußern.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Kants Vater war Riemermeister, stellte also Lederriemen und Geschirre her. Das Geschäft lief immer schlechter. Die Mutter starb, als Kant dreizehn war. Als Student verdiente er mit Billard etwas dazu. Von 1748 bis 1754 arbeitete er als Hauslehrer auf dem Land, erst bei einem Pfarrer in Judtschen, dann bei der Familie von Hülsen und bei Graf Keyserlingk. Ab 1755 lehrte er fünfzehn Jahre ohne festes Gehalt an der Universität. Seine Hörer bezahlten ihn direkt, deshalb hielt er im Schnitt zwanzig Stunden Vorlesung pro Woche. Seit 1766 arbeitete er zusätzlich als Unterbibliothekar. Rufe nach Erlangen und Jena lehnte er ab, weil er auf eine Stelle in Königsberg hoffte.
@@ -81,10 +83,12 @@ Der Rationalismus vertraut der Vernunft, der Empirismus den Sinnen. Kant verbind
 >
 > *Kritik der reinen Vernunft*, B 75
 
-Unser Erkenntnisvermögen formt mit, was wir erfahren. Raum und Zeit bringen wir als Formen der Anschauung mit, dazu Kategorien wie Ursache und Wirkung. Deshalb gelten Mathematik und Naturgesetze sicher, aber nur für *Erscheinungen*. Über die *Dinge an sich* wissen wir nichts.
+Bis dahin nahm man an, unsere Erkenntnis richte sich nach den Dingen. Kant versucht es umgekehrt und vergleicht das mit Kopernikus: Die Dinge, wie wir sie erfahren, richten sich nach unserem Erkenntnisvermögen. Raum und Zeit bringen wir als Formen der Anschauung mit, dazu Kategorien wie Ursache und Wirkung. Sie gleichen einer Brille, die wir nie absetzen können.
+
+Das hat zwei Folgen. Mathematik und Naturgesetze gelten sicher, denn alles, was wir je erfahren, ist schon so geformt. Sie gelten aber nur für *Erscheinungen*. Über die *Dinge an sich* wissen wir nichts.
 
 ::: {.mehr titel="Genauer"}
-Kant vergleicht seinen Ansatz mit Kopernikus: Vielleicht dreht sich nicht der Himmel, sondern der Zuschauer (B XVI). Wie der Verstand Erfahrung ordnet, zeigt ein Beispiel (B 235–238). Ein Haus kann ich vom Dach zum Keller ansehen oder umgekehrt. Bei einem Schiff, das flussabwärts treibt, ist die Reihenfolge festgelegt. Erst durch die Regel von Ursache und Wirkung unterscheide ich ein Geschehen von meinem bloßen Hinschauen. Auch 7 + 5 = 12 hält Kant für eine echte Erweiterung: Die Zwölf steckt nicht schon im Begriff der Summe, man muss sie an der Anschauung gewinnen, etwa an den Fingern (B 15–16). Kant meint nicht, dass jeder sich seine eigene Welt macht. Die Formen gelten für alle Menschen gleich.
+Zum Vergleich mit Kopernikus: Vielleicht dreht sich nicht der Himmel, sondern der Zuschauer (B XVI). Wie der Verstand Erfahrung ordnet, zeigt ein Beispiel (B 235–238). Ein Haus kann ich vom Dach zum Keller ansehen oder umgekehrt. Bei einem Schiff, das flussabwärts treibt, ist die Reihenfolge festgelegt. Erst durch die Regel von Ursache und Wirkung unterscheide ich ein Geschehen von meinem bloßen Hinschauen. Auch 7 + 5 = 12 hält Kant für eine echte Erweiterung: Die Zwölf steckt nicht schon im Begriff der Summe, man muss sie an der Anschauung gewinnen, etwa an den Fingern (B 15–16). Kant meint nicht, dass jeder sich seine eigene Welt macht. Die Formen gelten für alle Menschen gleich.
 :::
 
 ### Was soll ich tun?
@@ -110,7 +114,9 @@ Kant kennt zwei Arten des Scheiterns (*Grundlegung*, AA IV 424). Manche Maximen 
 
 ### Was darf ich hoffen?
 
-Kant hält alle theoretischen [Gottesbeweise](../../gottesbeweise/index.qmd) für gescheitert. Die Moral führt aber zu der Hoffnung, dass Tugend und Glück am Ende zusammenfinden. Dafür müssen wir Gott und Unsterblichkeit annehmen. In der Vorrede zur 2. Auflage der *Kritik der reinen Vernunft* heißt das: Er musste das Wissen aufheben, um zum Glauben Platz zu bekommen.
+Kant hält alle theoretischen [Gottesbeweise](../../gottesbeweise/index.qmd) für gescheitert, denn sie wollen etwas wissen, das jenseits aller Erfahrung liegt. Die Moral führt aber zu einer Hoffnung. Wir sollen gut sein, und doch geht es den Guten oft schlecht. Dass Tugend und Glück am Ende zusammenfinden, können wir nicht herbeiführen. Damit unser Handeln nicht sinnlos wird, müssen wir Gott und Unsterblichkeit annehmen. Kant nennt sie *Postulate*: Bewiesen sind sie nicht, vernünftig ist der Glaube daran trotzdem.
+
+In der Vorrede zur 2. Auflage der *Kritik der reinen Vernunft* heißt das: Er musste das Wissen aufheben, um zum Glauben Platz zu bekommen.
 
 ::: {.mehr titel="Genauer"}
 In der *Kritik der praktischen Vernunft* unterscheidet Kant zwei Bedeutungen von „höchstes Gut“ (AA V 110). Tugend ist das *oberste* Gut. *Vollendet* ist es erst, wenn Glück im passenden Verhältnis dazukommt. Daraus folgen zwei Schritte. Völlige Übereinstimmung mit dem Gesetz erreicht kein Mensch in diesem Leben, nur ein Fortschritt ohne Ende käme ihr nahe. Dafür nimmt Kant die Unsterblichkeit an (AA V 122). Und die Natur richtet sich nicht nach unserer Moral. Dass Glück und Tugend doch zusammenpassen, kann nur Gott sichern (AA V 124–125). Zwei Missverständnisse liegen nahe: Man soll nicht moralisch handeln, *um* belohnt zu werden. Und es gibt keine Pflicht, an Gott zu glauben; Kant nennt die Annahme ein Bedürfnis der Vernunft (AA V 125).

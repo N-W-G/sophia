@@ -41,7 +41,7 @@ karten2:
 
 ## Leben
 
-Nozick wuchs in Brooklyn als Sohn eines jüdischen Einwanderers aus Russland auf. Als Student war er Sozialist, bis ihn Argumente vom Gegenteil überzeugten. Mit 30 Jahren wurde er Professor in Harvard. Drei Jahre nach Rawls’ *Theorie der Gerechtigkeit* schrieb er die Antwort darauf und gewann den National Book Award. Danach wandte er sich anderen Themen zu.
+Nozick wuchs in Brooklyn als Sohn eines jüdischen Einwanderers aus Russland auf. Als Student war er Sozialist, bis ihn in Diskussionen die Argumente der Gegenseite überzeugten, ihm selbst zunächst zum Ärger. Mit 30 Jahren wurde er Professor in Harvard, wo auch John Rawls lehrte. Drei Jahre nach dessen *Theorie der Gerechtigkeit* veröffentlichte er 1974 die Antwort darauf und gewann den National Book Award. Danach wandte er sich anderen Themen zu.
 
 ## Grundgedanken
 
@@ -51,7 +51,7 @@ Nozick wuchs in Brooklyn als Sohn eines jüdischen Einwanderers aus Russland auf
 >
 > *Anarchy, State, and Utopia*, Vorwort, eigene Übersetzung
 
-Damit beginnt sein Buch. Wenn das stimmt, bleibt für den Staat wenig Platz. Er soll wie ein Nachtwächter aufpassen, mehr nicht.
+Mit diesem Satz beginnt sein Buch, und fast alles Weitere folgt daraus. Ein Recht ist für Nozick wie ein Zaun um jeden Menschen. Niemand darf ihn übersteigen, auch nicht für einen guten Zweck und auch nicht die Mehrheit. Dann bleibt für den Staat wenig Platz: Er darf vor Gewalt, Diebstahl und Betrug schützen und Verträge durchsetzen, wie ein Nachtwächter. Wer dagegen den einen nimmt, um den anderen zu geben, benutzt Menschen als Mittel.
 
 ::: {.mehr titel="Genauer: Steuern als Zwangsarbeit?"}
 Nimmt dir der Staat den Lohn für fünf Stunden, dann hast du diese Stunden für andere gearbeitet, ob du willst oder nicht. Nozick stellt solche Steuern deshalb neben Zwangsarbeit.
@@ -61,9 +61,9 @@ Nimmt dir der Staat den Lohn für fünf Stunden, dann hast du diese Stunden für
 
 ### Der Basketballspieler
 
-Alle haben gleich viel Geld. Nun wollen sehr viele den Star Wilt Chamberlain spielen sehen und zahlen ihm gern je 25 Cent. Am Ende ist er reich. Wo ist das Unrecht? Alle haben freiwillig gezahlt.
+Stell dir eine Gesellschaft vor, die du für vollkommen gerecht hältst, zum Beispiel weil alle gleich viel Geld haben. Nun wollen sehr viele den Basketballstar Wilt Chamberlain spielen sehen und zahlen ihm gern je 25 Cent extra. Am Ende ist er reich und die Gleichheit dahin. Wo ist das Unrecht geschehen? Alle haben freiwillig gezahlt, und jeder durfte über sein Geld verfügen.
 
-Nozick folgert: Gerecht ist nicht ein bestimmtes *Ergebnis*, sondern ein sauberer *Weg* dorthin. Das nennt er *Anspruchstheorie*.
+Nozick folgert: Freiheit stört jedes feste Muster. Wer Gleichheit erhalten will, müsste ständig eingreifen und Menschen verbieten, was sie freiwillig tun. Gerecht ist deshalb nicht ein bestimmtes *Ergebnis*, sondern ein sauberer *Weg* dorthin. Das nennt er *Anspruchstheorie*.
 
 ::: {.mehr titel="Genauer: Drei Regeln und ein Problem"}
 1. **Aneignung:** Was niemandem gehört, darf man sich nehmen, wenn andere dadurch nicht schlechter dastehen.
@@ -77,7 +77,7 @@ Nozick folgert: Gerecht ist nicht ein bestimmtes *Ergebnis*, sondern ein saubere
 
 ### Die Erlebnismaschine
 
-Eine Maschine gibt dir jedes Erlebnis, das du dir wünschst. Du merkst nicht, dass es nicht echt ist. Gehst du hinein? [Probiere es selbst aus](../../gedankenexperimente/index.qmd#die-erlebnismaschine). Die meisten zögern. Also zählt mehr als das gute Gefühl.
+Eine Maschine gibt dir jedes Erlebnis, das du dir wünschst: Freundschaft, Ruhm, ein großes Werk. Du merkst nicht, dass nichts davon echt ist. Gehst du für immer hinein? [Probiere es selbst aus](../../gedankenexperimente/index.qmd#die-erlebnismaschine). Die meisten zögern. Wenn nur das gute Gefühl zählte, wäre das unverständlich. Offenbar wollen wir etwas wirklich *tun* und jemand *sein* und nicht nur glauben, es wäre so. Damit wendet sich Nozick gegen den Hedonismus und den klassischen Utilitarismus.
 
 ## Hauptwerke
 

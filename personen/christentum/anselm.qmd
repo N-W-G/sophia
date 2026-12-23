@@ -44,7 +44,9 @@ karten2:
 
 ## Leben
 
-Anselm wurde in Aosta geboren, im heutigen Italien. Nach Streit mit dem Vater zog er durch Frankreich und wurde 1060 Mönch im Kloster Bec in der Normandie. Er leitete dort die Schule und später das ganze Kloster. 1093 wurde er gegen seinen Willen Erzbischof von Canterbury in England. Mit den Königen stritt er darüber, ob sie Bischöfe einsetzen dürfen, und musste zweimal ins Exil.
+Anselm wurde in Aosta geboren, im heutigen Italien. Nach Streit mit dem Vater zog er durch Frankreich und wurde 1060 Mönch im Kloster Bec in der Normandie, das für seine Schule berühmt war. Er leitete sie und später das ganze Kloster. Seine Bücher entstanden aus Gesprächen mit den Mönchen, die ihn um Gründe für ihren Glauben baten.
+
+1093 wurde er gegen seinen Willen Erzbischof von Canterbury in England. Mit den Königen stritt er darüber, ob sie Bischöfe einsetzen dürfen, und musste zweimal ins Exil.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Sein Schüler Eadmer hat das Leben aufgeschrieben. Er erzählt, dass Anselm lange nach dem *einen* Argument suchte und darüber Schlaf und Appetit verlor. Er wollte schon aufgeben und hielt den Gedanken für eine Versuchung des Teufels. Dann kam ihm die Lösung nachts beim Gebet. Als Lehrer war er für seine Zeit ungewöhnlich mild. Einem Abt, der seine Schüler schlug, sagte er: Wenn du einen jungen Baum von allen Seiten einengst, wächst er krumm. Seit 1720 trägt er in der katholischen Kirche den Titel Kirchenlehrer.
@@ -58,7 +60,9 @@ Sein Schüler Eadmer hat das Leben aufgeschrieben. Er erzählt, dass Anselm lang
 >
 > *Proslogion*, Kapitel 1 (eigene Übersetzung)
 
-Anselm zweifelt nicht an Gott. Aber ein Glaube, der nicht nachdenkt, kommt ihm nachlässig vor. Neu ist sein Verfahren: Er will so argumentieren, dass auch jemand folgen kann, der die Bibel nicht anerkennt.
+Anselm zweifelt nicht an Gott. Aber ein Glaube, der nicht nachdenkt, kommt ihm nachlässig vor: Wer jemanden liebt, will ihn auch verstehen. Sein Leitsatz heißt deshalb *fides quaerens intellectum*, Glaube, der nach Einsicht sucht. Der Glaube steht am Anfang, die Vernunft macht sich von dort auf den Weg.
+
+Neu ist sein Verfahren. Bisher belegte man theologische Sätze mit der Bibel und den Kirchenvätern. Anselm will so argumentieren, dass auch jemand folgen kann, der beides nicht anerkennt. Damit gilt er als „Vater der Scholastik“.
 
 ### Der Beweis im Gebet
 
@@ -84,7 +88,7 @@ Für die erste Lesart spricht, dass Anselm sagt, er würde nun auch dann einsehe
 
 ### Warum Gott Mensch wurde
 
-Wie kann der Tod eines Menschen andere retten? Anselm denkt in den Begriffen seiner Zeit. Wer die Ehre eines Herrn verletzt, schuldet Ausgleich, *satisfactio*. Je höher der Herr, desto größer die Schuld.
+Wie kann der Tod eines Menschen andere retten? Lange stellte man sich vor, der Teufel habe ein Anrecht auf die Menschen und sei ausgezahlt oder überlistet worden. Anselm findet das Gottes unwürdig. Er denkt in den Begriffen seiner Zeit: Wer die Ehre eines Herrn verletzt, schuldet Ausgleich, *satisfactio*. Je höher der Herr, desto größer die Schuld.
 
 1. Sünde verletzt die Ehre Gottes. Die Schuld ist unendlich groß.
 2. Einfach darüber hinwegzusehen, wäre ungerecht und ließe die Welt in Unordnung.
@@ -106,8 +110,8 @@ Anselm verdrängte damit eine ältere Vorstellung: Gott habe die Menschen dem Te
 
 ## Kritik und Wirkung
 
-- **Gaunilo, Thomas, Kant:** Aus einem Begriff folgt kein Dasein.
-- **Gottesbild:** Die Satisfaktionslehre klingt nach Lehnsherr und Ehre. Vielen ist das heute fremd.
+- **Gaunilo, Thomas, Kant:** Aus einem Begriff folgt kein Dasein. Wer sich hundert Taler genau vorstellt, hat noch keinen in der Tasche.
+- **Gottesbild:** Braucht Gott wirklich ein Opfer, um zu vergeben? Vielen ist das heute fremd. Zur Verteidigung sagt man: Anselms Gott will keine Rache. Er zahlt selbst, was der Mensch nicht zahlen kann.
 - **Wirkung:** Der Gottesbeweis wird seit über 900 Jahren verteidigt und angegriffen. Dass Theologie Gründe geben muss, ist zum Maßstab geworden.
 
 ## Lückentext

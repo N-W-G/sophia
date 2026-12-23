@@ -39,13 +39,13 @@ karten2:
 
 ## Leben
 
-Bacon stieg am englischen Hof bis zum Lordkanzler auf, dem höchsten Amt im Staat. 1621 wurde er wegen Bestechlichkeit verurteilt und verlor alle Ämter. Die letzten Jahre widmete er der Wissenschaft. Nach einer bekannten Erzählung stopfte er ein totes Huhn mit Schnee aus, um zu prüfen, ob Kälte es haltbar macht. Dabei holte er sich eine Erkältung und starb daran.
+Bacon stieg am englischen Hof bis zum Lordkanzler auf, dem höchsten Amt im Staat. Schon neben der Politik plante er eine vollständige Erneuerung der Wissenschaften, von der nur Teile fertig wurden. 1621 wurde er wegen Bestechlichkeit verurteilt und verlor alle Ämter, danach hatte er endlich Zeit für seine Forschung. Eine bekannte Erzählung lässt ihn sogar für ein Experiment sterben: Er stopfte ein totes Huhn mit Schnee aus, um zu prüfen, ob Kälte es haltbar macht, und holte sich dabei eine tödliche Erkältung.
 
 ## Grundgedanken
 
 ### Die vier Trugbilder
 
-Unser Verstand ist kein glatter Spiegel. Er verzerrt. Bacon nennt vier Arten von Trugbildern (*Idola*):
+Bevor man die Natur erforscht, muss man das eigene Werkzeug prüfen. Unser Verstand ist nämlich kein glatter Spiegel, er verzerrt, was er zeigt. Wer diese Fehler nicht kennt, hält seine Vorurteile für Erkenntnis. Bacon ordnet sie in vier Arten von Trugbildern (*Idola*):
 
 | Idol | Woher es kommt | Beispiel heute |
 |---|---|---|
@@ -64,11 +64,13 @@ Die *Höhle* erinnert an Platons Gleichnis. Bei Bacon hat aber jeder seine eigen
 >
 > *Novum Organum* I, § 3 (eigene Übersetzung nach der englischen Fassung)
 
-In der Antike galt reine Betrachtung als das Höchste. Bacon will Ergebnisse: Medizin, Ernte, Schifffahrt.
+In der Antike galt die reine Betrachtung als das Höchste, praktische Anwendung war etwas für Handwerker. Bacon dreht das um. Wissen soll das Leben der Menschen verbessern, durch Medizin, Ernte und Schifffahrt. Das berühmte „Wissen ist Macht“ ist eine Kurzform davon. Oft überhört man dabei den zweiten Teil: Beherrschen lässt sich die Natur nur, wenn man zuerst lernt, sich nach ihr zu richten.
 
 ### Die Natur befragen
 
-Man soll nicht von zwei Beispielen auf alles springen. Man sammelt geordnet Fälle, *mit* und *ohne* die gesuchte Eigenschaft, und schließt Schritt für Schritt aus. Die Forscherin gleicht der Biene. Sie sammelt und verarbeitet.
+Bis dahin schloss man gern von wenigen Beispielen auf ein großes Gesetz. Bacon will langsamer vorgehen. Man sammelt geordnet Fälle, in denen die gesuchte Eigenschaft vorkommt, und solche, in denen sie fehlt. Dann schließt man Schritt für Schritt aus, was nicht die Ursache sein kann. Dieses Verfahren heißt *Induktion*.
+
+Bacon hat dafür ein schönes Bild. Die reinen Sammler gleichen Ameisen, die nur anhäufen. Die reinen Denker gleichen Spinnen, die alles aus sich selbst herausziehen. Die gute Forscherin gleicht der Biene: Sie sammelt und verarbeitet das Gesammelte zu etwas Neuem.
 
 ::: {.mehr titel="Kritik"}
 Hume zeigt: Auch tausend Fälle beweisen kein Gesetz. Popper ergänzt, dass man ohne Vermutung gar nicht weiß, *was* man sammeln soll. Und Bacon unterschätzte die Mathematik, mit der Galilei zur selben Zeit Erfolg hatte. Siehe [Wissenschaftstheorie](../../denkrichtungen/erkenntnistheorie.qmd#wissenschaftstheorie).
@@ -82,6 +84,7 @@ Hume zeigt: Auch tausend Fälle beweisen kein Gesetz. Popper ergänzt, dass man 
 ## Kritik und Wirkung
 
 - **Herrschaft über die Natur:** Horkheimer und [Adorno](adorno.qmd) beginnen ihre *Dialektik der Aufklärung* mit Bacon. Wissen, das nur beherrschen will, richte sich am Ende auch gegen Menschen.
+- **Reicht Sammeln?** Forscher tragen nicht erst Tatsachen zusammen, sie beginnen mit einer Vermutung. [Popper](popper.qmd) hält Bacons Bild der Wissenschaft deshalb für falsch herum.
 - **Wirkung:** Die *Royal Society* in London berief sich auf ihn. Kant stellte seiner *Kritik der reinen Vernunft* ein Wort Bacons voran.
 
 ## Lückentext

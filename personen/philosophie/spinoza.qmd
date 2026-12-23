@@ -40,13 +40,15 @@ karten2:
 
 ## Leben
 
-Spinozas Familie stammte von Juden ab, die aus Portugal geflohen waren. 1656 schloss ihn die Gemeinde in Amsterdam mit einem harten Bann aus. Den genauen Grund kennt man nicht, vermutlich waren es seine Ansichten über Gott und die Bibel. Er lebte danach einfach und schliff Linsen für Brillen und Mikroskope. Eine Professur in Heidelberg lehnte er ab, um frei denken zu können. Er starb mit 44 Jahren an einer Lungenkrankheit.
+Spinozas Familie stammte von Juden ab, die aus Portugal geflohen waren. 1656 schloss ihn die Gemeinde in Amsterdam mit einem harten Bann aus. Den genauen Grund kennt man nicht, vermutlich waren es seine Ansichten über Gott und die Bibel. Er war damals 23 Jahre alt und schloss sich auch danach keiner anderen Religion an.
+
+Von da an lebte er einfach und schliff Linsen für Brillen und Mikroskope. Eine Professur in Heidelberg lehnte er ab, um frei denken zu können. Sein Hauptwerk, die *Ethik*, hielt er zurück, weil er um seine Sicherheit fürchtete. Es erschien erst nach seinem Tod. Er starb mit 44 Jahren an einer Lungenkrankheit.
 
 ## Grundgedanken
 
 ### Gott oder die Natur
 
-Eine Substanz ist etwas, das zum Dasein nichts anderes braucht. Nimmt man das ernst, kann es nur *eine* geben, denn alles Einzelne hängt von anderem ab. Diese eine nennt Spinoza *Gott oder die Natur*. Du bist, wie jeder Baum, so etwas wie eine Welle im Meer.
+Die *Ethik* ist aufgebaut wie ein Mathematikbuch, mit Definitionen, Lehrsätzen und Beweisen. Am Anfang steht der Begriff der *Substanz*: etwas, das zum Dasein nichts anderes braucht. Nimmt man das ernst, kann es nur *eine* geben, denn alles Einzelne hängt von anderem ab. Diese eine nennt Spinoza *Gott oder die Natur*. Gott steht der Welt also nicht als Schöpfer gegenüber, er *ist* das Ganze. Du bist, wie jeder Baum, so etwas wie eine Welle im Meer.
 
 Spinoza nennt die einzelnen Dinge *Modi*, also Weisen, in denen die eine Substanz da ist. Wir kennen sie von zwei Seiten, als *Denken* und als *Ausdehnung*. Das sind zwei ihrer *Attribute*. Geist und Körper sind deshalb nicht zwei Dinge wie bei [Descartes](descartes.qmd), sondern dasselbe, zweimal betrachtet.
 
@@ -60,7 +62,7 @@ Diese Lehre heißt *Pantheismus*. Um 1785 stritt halb Deutschland darüber, ob L
 
 ### Kein freier Wille
 
-Ein Stein fliegt, weil ihn jemand geworfen hat. Könnte er denken, meinte er, er fliege freiwillig. So geht es uns. Wir kennen unsere Wünsche, aber nicht, woher sie kommen.
+Wenn alles aus dem einen Ganzen folgt, bleibt für Zufall und freien Willen kein Platz. Spinoza gibt ein Beispiel: Ein Stein fliegt, weil ihn jemand geworfen hat. Könnte er denken, meinte er, er fliege freiwillig. So geht es uns. Wir kennen unsere Wünsche, aber nicht, woher sie kommen, und halten uns deshalb für frei. Eine Freiheit gibt es für Spinoza trotzdem: aus Einsicht zu leben statt aus blinden Antrieben.
 
 ::: {.mehr titel="Genauer und Kritik"}
 Das Bild vom Stein steht in einem Brief von 1674. Wenn alles notwendig ist, darf man dann noch loben und strafen? Spinoza meint, man könne sich vor gefährlichen Menschen schützen, ohne sie zu hassen. Kritiker fragen: Wenn auch mein Nachdenken notwendig abläuft, wie kann ich mich dann für mehr Einsicht *entscheiden*? Weiter unter [Freiheit und Determinismus](../../denkrichtungen/anthropologie.qmd#freiheit-und-determinismus).
@@ -68,7 +70,9 @@ Das Bild vom Stein steht in einem Brief von 1674. Wenn alles notwendig ist, darf
 
 ### Gefühle verstehen
 
-Zorn und Angst machen uns zu Getriebenen. Bekämpfen hilft wenig. Spinoza erklärt sie aus einem Grundstreben: Jedes Ding will sich in seinem Sein erhalten (*Conatus*, *Ethik* III, Lehrsatz 6). Freude spüren wir, wenn unsere Kraft wächst, Trauer, wenn sie abnimmt. Ein Gefühl wird nur durch ein stärkeres Gefühl überwunden. Und es verliert an Macht, wenn ich verstehe, woher es kommt. Die höchste Freude ist, sich selbst als Teil des Ganzen zu begreifen.
+Zorn und Angst machen uns zu Getriebenen. Die meisten Moralisten schimpfen darüber. Spinoza will Gefühle weder verlachen noch beklagen, er will sie *verstehen*. Er erklärt sie aus einem Grundstreben: Jedes Ding will sich in seinem Sein erhalten (*Conatus*, *Ethik* III, Lehrsatz 6). Freude spüren wir, wenn unsere Kraft wächst, Trauer, wenn sie abnimmt.
+
+Mit Vorsätzen allein kommt man gegen ein Gefühl nicht an, es wird nur durch ein stärkeres Gefühl überwunden. Es verliert aber an Macht, wenn ich verstehe, woher es kommt. Die höchste Freude ist, sich selbst als Teil des Ganzen zu begreifen. Spinoza nennt sie die *geistige Liebe zu Gott*.
 
 > Aber alles Vortreffliche ist ebenso schwierig wie selten.
 >
@@ -82,6 +86,7 @@ Zorn und Angst machen uns zu Getriebenen. Bekämpfen hilft wenig. Spinoza erklä
 ## Kritik und Wirkung
 
 - **Jacobi:** Zu Ende gedacht führt diese Philosophie zu Schicksalsglauben ohne persönlichen Gott.
+- **Verantwortung?** Wenn alles notwendig geschieht, kann man niemandem etwas vorwerfen. Spinoza sieht darin einen Gewinn: weniger Hass.
 - **Zu kühl?** Macht Einsicht wirklich immer freier? Man kann etwas verstehen und trotzdem daran leiden.
 - **Wirkung:** Lessing, Goethe, [Hegel](hegel.qmd), Einstein. Außerdem gilt er als Vater der modernen Bibelkritik und als früher Verteidiger der Meinungsfreiheit.
 

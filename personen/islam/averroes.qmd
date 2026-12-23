@@ -40,7 +40,9 @@ karten2:
 
 ## Leben
 
-Averroes kam aus einer Familie von Richtern in Córdoba. Damals lebten dort Muslime, Juden und Christen, und die Stadt war berühmt für ihre Gelehrten. Er wurde selbst Richter und dann Leibarzt des Kalifen. Der soll ihn angeregt haben, Aristoteles verständlich zu erklären. Um 1195 fiel er in Ungnade. Er wurde nach Lucena verbannt, und philosophische Schriften wurden verbrannt. Kurz vor seinem Tod durfte er zurück.
+Averroes, arabisch *Ibn Ruschd*, kam aus einer Familie von Richtern in Córdoba. Damals lebten dort Muslime, Juden und Christen, und die Stadt war berühmt für ihre Gelehrten. Er wurde selbst Richter und dann Leibarzt des Kalifen. Der soll ihn angeregt haben, die schwierigen Schriften des Aristoteles verständlich zu erklären. Daraus wurde sein Lebenswerk: Zu fast allen Büchern schrieb er Kommentare, manche gleich in drei Fassungen.
+
+Um 1195 fiel er in Ungnade. Er wurde nach Lucena verbannt, und philosophische Schriften wurden verbrannt. Kurz vor seinem Tod durfte er zurück. In der islamischen Welt wurde er danach wenig gelesen, im christlichen Europa dagegen so viel, dass er dort nur „der Kommentator“ hieß.
 
 ## Grundgedanken
 
@@ -50,7 +52,7 @@ Averroes kam aus einer Familie von Richtern in Córdoba. Damals lebten dort Musl
 >
 > *Die entscheidende Abhandlung*, eigene Übersetzung aus dem Englischen
 
-Wenn der Koran wahr ist und ein Beweis stimmt, *können* sie sich nicht widersprechen. Sieht es doch so aus, hat man den Vers zu wörtlich genommen.
+Viele hielten Philosophie und Offenbarung für Gegner. Für Averroes kann das nicht sein. Wenn der Koran wahr ist und ein Beweis stimmt, *können* sie sich nicht widersprechen, denn beide sprechen über dieselbe Wirklichkeit. Sieht es doch so aus, hat man den Vers zu wörtlich genommen und muss nach seinem tieferen Sinn suchen. Die Vernunft darf also mitentscheiden, wie die Schrift zu verstehen ist.
 
 ::: {.mehr titel="Genauer: Wer darf deuten?"}
 Menschen lassen sich verschieden überzeugen: manche durch strenge Beweise, manche durch Debatten, die meisten durch Bilder und Geschichten. Der Koran spricht nach Averroes alle drei an.
@@ -66,7 +68,7 @@ Im 13. Jahrhundert warf man seinen lateinischen Anhängern in Paris vor, sie leh
 
 ### Darf man philosophieren?
 
-Averroes fragt das als Richter. Der Koran ruft dazu auf, über Himmel und Erde nachzudenken. Dafür braucht man gutes Werkzeug, also Logik. Ob es von Griechen stammt, ist egal. Auch beim Messer fragt niemand, welche Religion der Schmied hatte.
+Averroes stellt die Frage wie ein Richter: Ist Philosophie nach dem religiösen Gesetz verboten, erlaubt oder geboten? Seine Antwort überrascht: Für alle, die es können, ist sie Pflicht. Der Koran ruft ja dazu auf, über Himmel und Erde nachzudenken, und wer das gründlich tun will, braucht gutes Werkzeug, also Logik. Dass sie von heidnischen Griechen stammt, ist egal. Auch beim Messer fragt niemand, welche Religion der Schmied hatte.
 
 ### Der Streit mit al-Ghazali
 

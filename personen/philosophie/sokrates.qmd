@@ -54,7 +54,9 @@ Als Schwerbewaffneter kämpfte Sokrates bei Potidaia, Delion und Amphipolis (*Ap
 
 ### Wissen, dass man nicht weiß
 
-Das Orakel von Delphi soll gesagt haben, niemand sei weiser als Sokrates. Er prüfte das an Politikern, Dichtern und Handwerkern. Sie hielten sich für wissend und waren es nicht. Sein eigener Vorsprung bestand nur darin, dass er sich nichts vormachte.
+Das Orakel von Delphi soll gesagt haben, niemand sei weiser als Sokrates. Er konnte das nicht glauben und prüfte es an Politikern, Dichtern und Handwerkern. Sie hielten sich für wissend und waren es nicht. Sein eigener Vorsprung bestand nur darin, dass er sich nichts vormachte.
+
+Das ist mehr als Bescheidenheit. Wer glaubt, schon alles zu wissen, fragt nicht mehr. Erst wer die eigene Unwissenheit bemerkt, kann anfangen zu suchen. Beliebt machte sich Sokrates mit dieser Prüfung nicht.
 
 ::: {.mehr titel="Genauer"}
 Sokrates behauptet nicht, dass er gar nichts weiß. Er sagt zum Beispiel, es sei schlecht, Unrecht zu tun (*Apologie* 29b). Ihm fehlt das Wissen über die wichtigsten Dinge, und das gibt er zu. Den Orakelspruch deutet er so: Menschliche Weisheit ist wenig wert, und er selbst dient dem Gott nur als Beispiel (23a–b). Diese Haltung prägt auch seinen Umgang mit dem Tod. Wer den Tod fürchtet, tut so, als wüsste er, dass der Tod ein Übel ist. Das weiß aber niemand (29a). Ein häufiges Missverständnis lautet: Dann ist jede Meinung gleich gut. Sokrates folgert das Gegenteil. Gerade weil wir uns irren können, müssen wir unsere Meinungen prüfen.
@@ -62,7 +64,9 @@ Sokrates behauptet nicht, dass er gar nichts weiß. Er sagt zum Beispiel, es sei
 
 ### Fragen statt lehren
 
-Ein sokratisches Gespräch beginnt mit einer *Was ist …?*-Frage. Der Partner gibt eine Definition, Sokrates zeigt an Gegenbeispielen, dass sie nicht hält (*Elenchos*). Oft endet das Gespräch in der *Aporie*. Weil die Einsicht aus dem Partner selbst kommen muss, vergleicht sich Sokrates mit einer Hebamme (*Maieutik*).
+Was ist Mut? Was ist Gerechtigkeit? Ein sokratisches Gespräch beginnt mit einer solchen *Was ist …?*-Frage. Der Partner gibt eine Definition, und Sokrates zeigt an Gegenbeispielen, dass sie nicht hält (*Elenchos*). Oft endet das Gespräch in der *Aporie*, der Ratlosigkeit. Verloren ist damit nichts, denn ein falsches Wissen ist verschwunden.
+
+Weil die Einsicht aus dem Partner selbst kommen muss, vergleicht sich Sokrates mit einer Hebamme (*Maieutik*): Er bringt nichts hervor, er hilft nur bei der Geburt.
 
 ::: {.mehr titel="Genauer"}
 Ein gutes Beispiel ist der *Laches*. Was ist Tapferkeit? Der Feldherr Laches antwortet: auf seinem Posten bleiben und nicht fliehen (190e). Sokrates erinnert an die Spartaner bei Plataiai. Sie wichen zurück, drehten um und siegten (191c). Laches hat also nur einen Fall genannt, nicht das Gemeinsame aller Fälle. Sein zweiter Versuch: Tapferkeit ist eine Beharrlichkeit der Seele (192b). Aber dumme Beharrlichkeit schadet, und Tapferkeit soll etwas Gutes sein (192d). So geht es weiter, bis alle ratlos sind. Das Bild der Hebamme stammt aus dem *Theaitetos* (149a–151d). Dort prüft Sokrates auch, ob der geborene Gedanke lebensfähig ist. Seine Fragen sind also kein Trick, um eine vorher feststehende Antwort herauszulocken.
@@ -70,7 +74,7 @@ Ein gutes Beispiel ist der *Laches*. Was ist Tapferkeit? Der Feldherr Laches ant
 
 ### Tugend ist Wissen
 
-Niemand schadet sich absichtlich. Weil Unrecht der eigenen Seele schadet, tut nach Sokrates niemand wissentlich Unrecht. Wer das Gute kennt, handelt gut. Deshalb hält er Unrechttun für schlimmer als Unrechtleiden.
+Warum tun Menschen Unrecht? Sokrates gibt eine erstaunliche Antwort: aus Irrtum. Niemand schadet sich absichtlich, und wer Unrecht tut, schadet dem Wichtigsten, das er hat, der eigenen Seele. Wer das wirklich verstanden hätte, würde es nicht tun. Tugend ist deshalb eine Art Wissen und lässt sich prüfen und lernen. Und deshalb hält Sokrates Unrechttun für schlimmer als Unrechtleiden. Mit seinem eigenen Tod hat er danach gehandelt.
 
 ::: {.mehr titel="Genauer"}
 Im *Protagoras* prüft Sokrates die übliche Ansicht, dass Lust uns gegen besseres Wissen verführt (352d–e). Er vergleicht das mit dem Sehen: Nahes wirkt größer als Fernes. Ebenso überschätzen wir die nahe Lust und unterschätzen den späteren Schaden. Wer richtig messen könnte, würde sich nicht täuschen lassen (356c–e). Wer schlecht handelt, hat sich demnach verrechnet. Das heißt nicht, dass Unrecht folgenlos bleiben soll. Im *Gorgias* möchte Sokrates weder Unrecht tun noch leiden; müsste er wählen, würde er es lieber leiden (469c). Am schlimmsten steht es für ihn um den, der Unrecht tut und nicht bestraft wird, denn die Strafe befreit die Seele von einem Übel (479d).

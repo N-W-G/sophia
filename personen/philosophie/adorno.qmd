@@ -46,13 +46,17 @@ karten2:
 
 ## Leben
 
-Adorno wuchs in Frankfurt auf, der Vater war Weinhändler jüdischer Herkunft, die Mutter Sängerin. Er wollte Komponist werden und nahm in Wien Unterricht bei Alban Berg. Die Nationalsozialisten entzogen ihm die Lehrerlaubnis. Er ging nach England und 1938 in die USA. 1949 kam er zurück und leitete mit Horkheimer das Institut für Sozialforschung. Den Studenten von 1968 war er zu wenig radikal, sie störten seine Vorlesung. Er starb im Sommer 1969 im Urlaub in der Schweiz.
+Adorno wuchs in Frankfurt in einem Haus voller Musik auf. Der Vater war Weinhändler jüdischer Herkunft, die Mutter Sängerin. Er wollte Komponist werden und nahm in Wien Unterricht bei Alban Berg. Die Nationalsozialisten entzogen ihm die Lehrerlaubnis, er ging nach England und 1938 in die USA. Dass er überlebt hatte, während andere ermordet wurden, bestimmte sein ganzes weiteres Denken.
+
+1949 kam er zurück und leitete mit Max Horkheimer das Institut für Sozialforschung. Die Studentenbewegung von 1968 berief sich auf ihn, fand ihn dann aber zu wenig radikal und störte seine Vorlesung. Er starb im Sommer 1969 im Urlaub in der Schweiz.
 
 ## Grundgedanken
 
 ### Wie Aufklärung umschlägt
 
-Warum versinkt die Menschheit in Barbarei, obwohl sie so viel weiß? Aufklärung wollte den Menschen die Furcht nehmen. Sie lernte, die Natur zu beherrschen. Dabei wurde alles zu Material: die Natur, dann die anderen, zuletzt man selbst. Eine Vernunft, die nur noch fragt *Wie geht das?* und nie *Wozu?*, kann auch Vernichtungslager organisieren.
+Horkheimer und Adorno schreiben mitten im Zweiten Weltkrieg und stellen eine bittere Frage: Warum versinkt die Menschheit in Barbarei, obwohl sie so viel weiß wie nie zuvor? Ihre Antwort lautet, dass die Barbarei kein Rückfall *hinter* die Aufklärung ist. Sie steckt als Möglichkeit in ihr selbst.
+
+Aufklärung wollte den Menschen die Furcht vor der Natur nehmen und lernte, sie zu beherrschen. Dabei wurde nach und nach alles zu Material: erst die Natur, dann die anderen Menschen, zuletzt man selbst. Übrig bleibt eine *instrumentelle Vernunft*, die nur noch fragt, *wie* etwas geht, und nie, *wozu*. Sie kann eine Fabrik organisieren und ebenso ein Vernichtungslager. Aufgeben wollen die beiden die Vernunft trotzdem nicht. Sie soll über ihre eigene Gefahr nachdenken.
 
 ::: {.mehr titel="Genauer: Odysseus"}
 Odysseus will den Gesang der Sirenen hören und überleben. Er lässt sich an den Mast binden. Seinen Ruderern verstopft er die Ohren. Er siegt durch List und zahlt dafür: Er darf dem Glück nicht folgen, das er hört. Die anderen arbeiten und wissen nichts davon. Darin sehen Adorno und Horkheimer das Muster unserer Zivilisation.
@@ -62,7 +66,7 @@ Odysseus will den Gesang der Sirenen hören und überleben. Er lässt sich an de
 
 ### Kulturindustrie
 
-Filme, Schlager und Serien entstehen nach Rezept. Sie versprechen Abwechslung und liefern immer dasselbe. Wer abends erschöpft zuschaut, erholt sich nur, um morgen wieder zu funktionieren.
+Kunst könnte zeigen, dass ein anderes Leben möglich wäre. Was die Unterhaltungsindustrie liefert, tut das Gegenteil. Filme, Schlager und Serien entstehen nach Rezept, sie versprechen Abwechslung und bringen immer dasselbe. Wer abends erschöpft zuschaut, erholt sich nur, um morgen wieder zu funktionieren. Adorno spricht absichtlich von *Kulturindustrie* und nicht von Massenkultur: Sie kommt nicht aus dem Volk, sie wird für Kunden hergestellt.
 
 ::: {.mehr titel="Heute"}
 Ein Algorithmus zeigt dir, was dem ähnelt, was du schon mochtest. Adorno fände sich bestätigt. **Einwand:** Zuschauer sind nicht so passiv, wie er meint. Sein Urteil über den Jazz gilt heute als hochmütig und schlecht informiert.
@@ -74,7 +78,9 @@ Ein Algorithmus zeigt dir, was dem ähnelt, was du schon mochtest. Adorno fände
 >
 > *Minima Moralia*, Nr. 18
 
-Erziehung soll Menschen befähigen, nicht mitzumachen: selbst zu denken und fremdes Leid nicht kalt zu übersehen. Der Satz, nach Auschwitz ein Gedicht zu schreiben sei barbarisch, wurde heftig diskutiert. Später nahm er ihn teilweise zurück: Das Leiden habe ein Recht auf Ausdruck.
+Der Satz klingt hoffnungslos, meint aber etwas Genaues: In einer Gesellschaft, die auf Unrecht beruht, kann sich niemand als Einzelner ganz heraushalten. Man kann nur versuchen, möglichst wenig mitzumachen.
+
+Darauf soll auch die Erziehung zielen. Die erste Forderung an sie lautet, dass Auschwitz sich nicht wiederholt. Dazu müssen Menschen lernen, selbst zu denken und fremdes Leid nicht kalt zu übersehen. Der ebenso bekannte Satz, nach Auschwitz ein Gedicht zu schreiben sei barbarisch, wurde heftig diskutiert. Später nahm Adorno ihn teilweise zurück: Das Leiden habe ein Recht auf Ausdruck.
 
 ## Hauptwerke
 
@@ -83,7 +89,7 @@ Erziehung soll Menschen befähigen, nicht mitzumachen: selbst zu denken und frem
 
 ## Kritik und Wirkung
 
-- **Kein Ausweg:** Wenn alles falsch ist, was soll man tun? Georg Lukács spottete, er wohne im „Grand Hotel Abgrund“.
+- **Kein Ausweg:** Wenn alles falsch ist, was soll man tun? Georg Lukács spottete, er wohne im „Grand Hotel Abgrund“. Habermas fragte, woher die Kritik ihren Maßstab nimmt, wenn auch die Vernunft verdorben ist.
 - **Schwer verständlich:** Adorno hielt glatte Sprache für verdächtig. Popper hielt das für Eitelkeit.
 - **Wirkung:** Politische Bildung, Medienkritik, Musik- und Kunsttheorie. Mehr unter [Kritische Theorie](../../denkrichtungen/staat.qmd#kritische-theorie).
 

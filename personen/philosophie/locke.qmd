@@ -77,7 +77,7 @@ George Berkeley fragt zurück: Kenne ich Größe und Gestalt nicht *auch* nur du
 >
 > *Zweite Abhandlung*, § 6 (eigene Übersetzung)
 
-Warum braucht man dann einen Staat? Weil jeder Richter in eigener Sache wäre. Es fehlen ein festes Gesetz, ein unparteiischer Richter und jemand, der das Urteil durchsetzt. Diese Aufgabe überträgt man der Regierung, aber nur zu diesem Zweck.
+Auch Locke denkt sich den Staat weg, kommt aber zu einem freundlicheren Bild als Hobbes. Rechte hat man nicht erst, weil ein Staat sie verleiht, man bringt sie mit. Warum braucht man dann einen Staat? Weil jeder Richter in eigener Sache wäre. Es fehlen ein festes Gesetz, ein unparteiischer Richter und jemand, der das Urteil durchsetzt. Diese Aufgabe überträgt man der Regierung, aber nur zu diesem Zweck.
 
 ### Eigentum durch Arbeit
 
@@ -91,7 +91,7 @@ Mit dem Geld ändert sich alles. Gold verdirbt nicht, also darf ich davon belieb
 
 ### Begrenzte Macht und Widerstand
 
-Die Regierung hat ihre Macht nur *geliehen*, als Vertrauen (*trust*). Wer Gesetze macht, soll sie nicht auch ausführen, sonst nimmt er sich selbst davon aus. Bricht die Regierung das Vertrauen, fällt die Macht an das Volk zurück.
+Daraus ergibt sich, was eine Regierung darf. Sie hat ihre Macht nur *geliehen*, als Vertrauen (*trust*). Wer Gesetze macht, soll sie nicht auch ausführen, sonst nimmt er sich selbst davon aus. Und wer ohne Zustimmung Steuern erhebt oder Menschen willkürlich einsperrt, bricht den Vertrag. Dann fällt die Macht an das Volk zurück, und es darf sich eine neue Regierung geben.
 
 ::: {.mehr titel="Genauer: Führt das nicht ständig zu Aufruhr?"}
 Locke sagt Nein. Menschen ertragen lange viele Fehler. Erst eine ganze Reihe von Übergriffen, die alle in dieselbe Richtung gehen, bringt sie zum Aufstand. Und der eigentliche Rebell sei der Herrscher, der das Recht bricht. In der amerikanischen Unabhängigkeitserklärung von 1776 klingt das deutlich nach. Dort heißen die Rechte „Leben, Freiheit und das Streben nach Glück“.

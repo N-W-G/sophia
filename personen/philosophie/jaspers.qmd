@@ -47,13 +47,17 @@ karten2:
 
 ## Leben
 
-Jaspers war von Geburt an krank an den Bronchien, oft schwach und rechnete mit einem kurzen Leben. Er teilte seine Kraft streng ein und wurde 86. In Heidelberg war er erst Psychiater, dann Professor für Philosophie. Weil er sich nicht von seiner jüdischen Frau Gertrud trennte, musste er 1937 gehen und durfte nicht mehr veröffentlichen. Beide hatten Gift bereitliegen. Ihre Deportation war für den 14. April 1945 geplant, am 1. April kamen die Amerikaner. 1948 wechselte er nach Basel.
+Jaspers war von Geburt an krank an den Bronchien, oft schwach und rechnete mit einem kurzen Leben. Er teilte seine Kraft streng ein und wurde 86. In Heidelberg war er erst Psychiater, dann Professor für Philosophie. Aus der Klinik brachte er die Überzeugung mit, dass man einen Menschen nie ganz erklären kann.
+
+Weil er sich nicht von seiner jüdischen Frau Gertrud trennte, musste er 1937 gehen und durfte bald nicht mehr veröffentlichen. Beide hatten Gift bereitliegen. Ihre Deportation war für den 14. April 1945 geplant, am 1. April kamen die Amerikaner. Nach dem Krieg war er eine der wenigen moralischen Stimmen, denen man im In- und Ausland zuhörte. 1948 wechselte er nach Basel.
 
 ## Grundgedanken
 
 ### Grenzsituationen
 
-Die meisten Probleme lassen sich lösen oder umgehen. Bei manchen geht das nicht: Du wirst sterben. Du wirst leiden. Du wirst dich durchsetzen müssen und schuldig werden. Man kann davor die Augen schließen. Wer sie öffnet, fragt sich plötzlich ernsthaft, worauf es ankommt.
+Die meisten Probleme lassen sich lösen oder umgehen. Bei manchen geht das nicht: Du wirst sterben. Du wirst leiden. Du wirst dich durchsetzen müssen und schuldig werden. Jaspers nennt sie *Grenzsituationen*. Sie sind wie eine Wand, an der alles Planen scheitert.
+
+Man kann davor die Augen schließen. Wer sie öffnet, verliert seine gewohnten Sicherheiten und fragt sich plötzlich ernsthaft, worauf es ankommt. Gerade darin liegt für Jaspers eine Chance: Erst an der Grenze werden wir wirklich wir selbst.
 
 ::: {.mehr titel="Genauer: Ein Beispiel"}
 Ein Freund stirbt bei einem Unfall. Vorher ging es um Noten und Pläne. Jetzt wirkt vieles davon lächerlich, anderes wird wichtig. Eine Lösung gibt es nicht. Verändert ist nur, *wie* du lebst. Diese Bewegung nennt Jaspers *Existenz*.
@@ -63,13 +67,15 @@ Ein Freund stirbt bei einem Unfall. Vorher ging es um Noten und Pläne. Jetzt wi
 
 ### Wahrheit braucht andere
 
-Allein kann ich mir alles einreden. Erst wenn jemand ehrlich widerspricht, prüfe ich mich. Jaspers nennt das einen *liebenden Kampf*: Beide kämpfen, aber nicht um den Sieg, sondern um Klarheit.
+Allein kann ich mir alles einreden. Erst wenn jemand ehrlich widerspricht, prüfe ich mich. Deshalb ist Philosophie für Jaspers kein einsames Grübeln, sie lebt von *Kommunikation*. Ein gutes Gespräch nennt er einen *liebenden Kampf*: Beide schonen einander nicht, aber keiner will siegen. Sie kämpfen gemeinsam um Klarheit. Aus diesem Grund war ihm auch die politische Freiheit so wichtig.
 
 > Ungewiß zwar ist es, ob in der Freiheit die Wahrheit sich verwirklicht. Gewiß aber ist, daß unter Zensur sie verkehrt wird.
 >
 > *Lebensfragen der deutschen Politik*, 1963
 
 ### Vier Arten von Schuld
+
+1945 lag Deutschland in Trümmern, und die ganze Welt fragte nach der Schuld. Im Winter 1945/46 hielt Jaspers in Heidelberg eine Vorlesung darüber, vor Studenten, von denen viele gerade aus dem Krieg kamen. Er wollte weder anklagen noch freisprechen, sondern erst einmal unterscheiden.
 
 | Schuld | Worum es geht | Wer urteilt? |
 |---|---|---|

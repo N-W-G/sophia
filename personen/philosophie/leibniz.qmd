@@ -44,22 +44,26 @@ karten2:
 
 ## Leben
 
-Leibniz gilt als einer der letzten Universalgelehrten. Er erfand unabhängig von Newton die Differentialrechnung, baute eine Rechenmaschine und beschrieb das Rechnen mit 0 und 1. Vierzig Jahre stand er im Dienst der Herzöge von Hannover und sollte deren Familiengeschichte schreiben. Er wollte die Kirchen versöhnen und interessierte sich für China. Er hinterließ viele tausend Briefe. Zu seiner Beerdigung kam vom Hof fast niemand.
+Leibniz gilt als einer der letzten Universalgelehrten. Er erfand unabhängig von Newton die Differentialrechnung, baute eine Rechenmaschine und beschrieb das Rechnen mit 0 und 1, auf dem heute jeder Computer beruht. Sein Geld verdiente er anders: Vierzig Jahre stand er im Dienst der Herzöge von Hannover und sollte deren Familiengeschichte schreiben, die nie fertig wurde.
+
+Überall suchte er nach Zusammenhang und Ausgleich. Er wollte die getrennten Kirchen versöhnen und interessierte sich für das Denken Chinas. Ein großes Hauptwerk hinterließ er nicht, dafür viele tausend Briefe. Zu seiner Beerdigung kam vom Hof fast niemand.
 
 ## Grundgedanken
 
 ### Nichts ohne Grund
 
-Warum gibt es überhaupt etwas und nicht vielmehr nichts? Alles in der Welt könnte auch anders sein. Der Grund für das Ganze muss deshalb außerhalb liegen, in einem notwendigen Wesen. Daraus wird ein [kosmologischer Beweis](../../gottesbeweise/index.qmd#der-kosmologische-beweis).
+Warum gibt es überhaupt etwas und nicht vielmehr nichts? Leibniz stellt diese Frage, weil er von einem Grundsatz überzeugt ist: Nichts geschieht ohne *zureichenden Grund*. Jedes Ding in der Welt hat seinen Grund in einem anderen, und alle könnten auch anders sein. So kommt man nie an ein Ende. Der Grund für das Ganze muss deshalb außerhalb liegen, in einem Wesen, das notwendig existiert. Daraus wird ein [kosmologischer Beweis](../../gottesbeweise/index.qmd#der-kosmologische-beweis).
 
 ### Die beste aller möglichen Welten
+
+Auch Gott handelt nicht grundlos. Warum hat er dann gerade diese Welt geschaffen? Leibniz antwortet mit einem Argument, das er in der *Theodizee* gegen Zweifler verteidigt:
 
 1. Gott ist allwissend: Er kennt alle möglichen Welten.
 2. Gott ist gut: Er will die beste.
 3. Gott ist allmächtig: Er kann sie schaffen.
 4. Also ist die wirkliche Welt die beste mögliche.
 
-Und das Übel? Eine Welt ganz ohne Mangel wäre selbst Gott. Und manches Gute, etwa Freiheit oder Mut, gibt es nicht ohne die Möglichkeit des Schlechten.
+Und das Übel? Leibniz leugnet es nicht. Er sagt, dass eine Welt ganz ohne Mangel selbst Gott wäre, und dass manches Gute, etwa Freiheit oder Mut, ohne die Möglichkeit des Schlechten nicht zu haben ist. Wir sehen nur einen kleinen Ausschnitt des Bildes und halten den dunklen Fleck für einen Fehler.
 
 ::: {.mehr titel="Genauer: Kritik"}
 - **Zu abstrakt:** Einem leidenden Kind hilft es nicht, dass die Rechnung im Ganzen aufgeht.
@@ -71,7 +75,7 @@ Und das Übel? Eine Welt ganz ohne Mangel wäre selbst Gott. Und manches Gute, e
 
 ### Monaden
 
-Was sich teilen lässt, besteht aus Teilen. Am Ende muss es Unteilbares geben. Atome sind das nicht, denn alles Ausgedehnte ist teilbar. Also ist das Letzte etwas Unausgedehntes, eher wie eine Seele. Jede *Monade* ist einmalig und nimmt das Universum aus ihrem Blickwinkel wahr, manche dunkel wie im Schlaf, manche bewusst.
+Woraus besteht die Welt im Letzten? Was sich teilen lässt, besteht aus Teilen, also muss es am Ende Unteilbares geben. Materielle Atome können das nicht sein, denn alles Ausgedehnte ist weiter teilbar. Das Letzte ist deshalb etwas Unausgedehntes, eher wie eine Seele. Leibniz nennt es *Monade*. Jede Monade ist einmalig und nimmt das Universum aus ihrem eigenen Blickwinkel wahr, so wie eine Stadt von jeder Seite anders aussieht. Manche tun es dunkel wie im Schlaf, manche bewusst.
 
 Monaden haben „keine Fenster“: Keine wirkt auf eine andere. Warum hebt sich dann mein Arm, wenn ich es will? Leibniz vergleicht Seele und Körper mit zwei Uhren, die von Anfang an so gut gebaut sind, dass sie immer gleich gehen. Gott hat alle Monaden im Voraus aufeinander abgestimmt. Das nennt er *prästabilierte Harmonie*.
 
@@ -87,6 +91,8 @@ Stell dir eine Maschine vor, die denkt, so groß, dass man hineingehen kann. Man
 ## Kritik und Wirkung
 
 - **Fensterlos:** Wenn Monaden nicht aufeinander wirken, ist jede Begegnung nur Schein. Das finden viele unglaubwürdig.
+- **Voltaire** verspottete die beste aller Welten in *Candide*, nachdem 1755 ein Erdbeben Lissabon zerstört hatte. Leibniz hatte allerdings nie behauptet, dass alles gut *sei*, nur dass jede andere mögliche Welt im Ganzen schlechter wäre.
+- **Trost oder Zynismus?** Wer leidet, dem hilft der Blick aufs Ganze wenig.
 - **Wirkung:** Christian Wolff machte daraus die Schulphilosophie der deutschen Aufklärung. Die moderne Logik spricht wieder von *möglichen Welten*.
 
 ## Lückentext

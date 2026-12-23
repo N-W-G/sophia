@@ -54,7 +54,9 @@ Thomas war das jüngste von mindestens neun Geschwistern. Seine Eltern hofften, 
 
 ### Glaube und Vernunft
 
-Im 13. Jahrhundert wurden die Schriften des [Aristoteles](../philosophie/aristoteles.qmd) in Westeuropa neu bekannt, auch durch arabische und jüdische Gelehrte. Manche hielten sie für gefährlich. Thomas nahm sie auf: Wahrheit kann der Wahrheit nicht widersprechen. Die Vernunft trägt weit, und der Glaube führt weiter.
+Im 13. Jahrhundert wurden die Schriften des [Aristoteles](../philosophie/aristoteles.qmd) in Westeuropa neu bekannt, auch durch arabische und jüdische Gelehrte. Hier erklärte jemand die ganze Welt, ohne die Bibel zu brauchen. Manche hielten das für gefährlich und wollten es verbieten. Thomas nahm Aristoteles auf, denn Vernunft und Offenbarung kommen für ihn beide von Gott, und Wahrheit kann der Wahrheit nicht widersprechen.
+
+Beide haben aber verschiedene Reichweiten. *Dass* es Gott gibt, kann die Vernunft erkennen. Dass er dreieinig ist und Mensch wurde, weiß nur der Glaube. Die Gnade zerstört die Natur nicht, sie vollendet sie. Dieser Satz fasst sein ganzes Denken zusammen.
 
 ::: {.mehr titel="Genauer"}
 Thomas begründet die Einheit beider in der *Summa contra gentiles* (I,7). Gott hat dem Menschen die Vernunft gegeben, und von Gott kommt auch die Offenbarung. Widersprächen sie sich, würde Gott Falsches lehren. Taucht ein Widerspruch auf, muss also irgendwo ein Denkfehler stecken. Dass Gott existiert, zählt Thomas nicht zu den Glaubensartikeln, sondern zu deren Vorstufen (*praeambula*). Wer den Beweis nicht versteht, darf es trotzdem glauben (*S.th.* I, 2, 2 ad 1). Ein Beispiel für die Grenze der Vernunft: Ob die Welt einen Anfang hatte, lässt sich nach Thomas nicht beweisen. Das weiß man nur aus dem Glauben (*S.th.* I, 46, 2). Ein Missverständnis ist, er wolle den ganzen Glauben beweisen. Schlechte Beweise, warnt er an dieser Stelle, geben Ungläubigen nur Anlass zum Spott.
@@ -62,7 +64,7 @@ Thomas begründet die Einheit beider in der *Summa contra gentiles* (I,7). Gott 
 
 ### Die fünf Wege
 
-Thomas geht nicht vom Begriff Gottes aus, sondern von der Erfahrung.
+Thomas kennt Anselms Beweis und lehnt ihn ab: Aus einem Begriff folgt noch keine Wirklichkeit. Er beginnt deshalb bei der Erfahrung, bei dem, was jeder sehen kann, und fragt nach dem Grund dafür.
 
 1. **Bewegung:** Was bewegt wird, wird von etwas anderem bewegt. Die Reihe braucht einen ersten Beweger.
 2. **Wirkursache:** Nichts verursacht sich selbst. Es gibt eine erste Ursache.
@@ -78,7 +80,7 @@ Die ersten drei Wege gehören zu den kosmologischen Beweisen, der fünfte zu den
 
 ### Naturrecht und Tugend
 
-Der Mensch hat von Natur aus bestimmte Neigungen: am Leben zu bleiben, Kinder großzuziehen, die Wahrheit über Gott zu suchen, in Gemeinschaft zu leben. Die Vernunft erkennt daran, was gut für ihn ist. Ein menschliches Gesetz, das dem Naturrecht widerspricht, ist kein wirkliches Gesetz mehr.
+Woher wissen wir, was gut ist? Gott hat die Welt vernünftig geordnet, und der Mensch kann diese Ordnung mit seiner Vernunft erkennen. Er findet sie in seinen natürlichen Neigungen: am Leben zu bleiben, Kinder großzuziehen, die Wahrheit über Gott zu suchen, in Gemeinschaft zu leben. Das nennt Thomas *Naturrecht*. Es gilt für alle Menschen, auch für Nichtchristen. Ein menschliches Gesetz, das ihm widerspricht, ist kein wirkliches Gesetz mehr.
 
 Die Tugendlehre des Aristoteles übernimmt Thomas und ergänzt sie um Glaube, Hoffnung und Liebe. Vollkommenes Glück gibt es erst in der Anschauung Gottes.
 

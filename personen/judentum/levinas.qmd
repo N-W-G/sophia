@@ -45,7 +45,9 @@ karten2:
 
 ## Leben
 
-Levinas wurde in Kaunas geboren. Er studierte in Straßburg und hörte 1928 in Freiburg Husserl und [Heidegger](../philosophie/heidegger.qmd), der ihn begeisterte. Umso mehr traf es ihn, dass Heidegger sich 1933 den Nationalsozialisten anschloss. Als französischer Soldat geriet er 1940 in deutsche Gefangenschaft und überlebte im Lager bei Fallingbostel. Seine Eltern und Brüder wurden in Litauen ermordet. Er schwor, nie wieder deutschen Boden zu betreten. Lange leitete er in Paris eine jüdische Schule, bevor er Professor wurde.
+Levinas wurde in Kaunas in Litauen geboren und wuchs mit der hebräischen Bibel und der russischen Literatur auf. Er studierte in Straßburg und hörte 1928 in Freiburg Husserl und [Heidegger](../philosophie/heidegger.qmd), der ihn begeisterte. Umso mehr traf es ihn, dass Heidegger sich 1933 den Nationalsozialisten anschloss.
+
+Als französischer Soldat geriet er 1940 in deutsche Gefangenschaft und überlebte im Lager bei Fallingbostel. Seine Eltern und Brüder wurden in Litauen ermordet. Er schwor, nie wieder deutschen Boden zu betreten. Lange leitete er in Paris eine jüdische Schule, bevor er Professor wurde. Sein Denken fragt immer wieder, was der Philosophie gefehlt hat, dass sie das nicht verhindern konnte.
 
 ## Grundgedanken
 
@@ -53,7 +55,7 @@ Levinas wurde in Kaunas geboren. Er studierte in Straßburg und hörte 1928 in F
 
 Du gehst an einem Menschen vorbei, der auf dem Boden sitzt. Solange du geradeaus schaust, geht es. Dann treffen sich eure Blicke, und du *musst* dich verhalten. Auch Weitergehen ist jetzt eine Antwort.
 
-Genau diesen Moment meint Levinas. Das *Antlitz* ist nackt und verletzlich. Es sagt ohne Worte: Töte mich nicht.
+Genau diesen Moment meint Levinas mit dem *Antlitz*. Das Gesicht des anderen ist nackt und verletzlich. Es bittet und befiehlt zugleich, ohne Worte: Töte mich nicht. Lass mich nicht allein. Bevor ich überlegt habe, ob ich zuständig bin, bin ich schon gemeint.
 
 ::: {.mehr titel="Genauer: Warum kein Aussehen?"}
 Wer die Farbe der Augen bemerkt, betrachtet schon. Antlitz heißt für Levinas gerade das, was sich nicht betrachten und einordnen lässt. Der andere ist immer mehr, als ich von ihm weiß. Dieses *Mehr* nennt er *das Unendliche*. Darin hinterlässt auch Gott eine Spur.
@@ -63,11 +65,13 @@ Wer die Farbe der Augen bemerkt, betrachtet schon. Antlitz heißt für Levinas g
 
 ### Zuerst Ethik
 
-Die Philosophie fragt meist zuerst, was es gibt, und erst danach, was man tun soll. Levinas dreht das um. Bevor ich denke, bin ich schon angesprochen. Verantwortung habe ich mir nicht ausgesucht.
+Die Philosophie fragt meist zuerst, was es gibt, und erst danach, was man tun soll. Levinas hält diese Reihenfolge für gefährlich. Wer alles in *ein* System einordnet, macht auch den anderen Menschen zu einem Teil davon, den man verwalten oder opfern kann. Dieses Denken nennt er *Totalität*.
+
+Er dreht die Reihenfolge deshalb um: Die Ethik ist die *erste Philosophie*. Bevor ich denke und erkenne, bin ich schon angesprochen. Verantwortung ist darum kein Vertrag, den ich unterschreibe. Ich finde sie vor, so wie ich mich selbst vorfinde.
 
 ### Nicht auf Augenhöhe
 
-Bei [Buber](buber.qmd) begegnen sich zwei als gleich. Levinas widerspricht: *Ich* bin verantwortlich. Ob du es auch bist, ist deine Sache. Mit dem Gegenrechnen hört die Ethik für ihn auf.
+Bei [Buber](buber.qmd) begegnen sich zwei als gleich. Levinas verdankt ihm viel, widerspricht aber an dieser Stelle. *Ich* bin für dich verantwortlich. Ob du es auch für mich bist, ist deine Sache, ich darf es nicht zur Bedingung machen. Gern zitiert er dazu einen Satz aus Dostojewskis *Brüdern Karamasow*: Jeder ist vor allen schuldig, und ich mehr als alle anderen. Wo das Gegenrechnen beginnt, hört die Ethik für ihn auf.
 
 ::: {.mehr titel="Genauer: Und die anderen anderen?"}
 Wären nur wir zwei auf der Welt, müsste ich dir alles geben. Es gibt aber immer *den Dritten*. Wem helfe ich zuerst? Nun muss ich abwägen. So entstehen Gesetze, Gerichte und Staaten. Sie sind nötig, sollen aber nicht vergessen, wofür es sie gibt: für einzelne Gesichter.

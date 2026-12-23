@@ -38,7 +38,7 @@ karten2:
 
 ## Leben
 
-Plessner studierte Medizin, Zoologie und Philosophie. 1933 verlor er seine Stelle in Köln, weil sein Vater jüdischer Herkunft war. Er ging über Istanbul in die Niederlande nach Groningen. Während der deutschen Besatzung wurde er wieder entlassen und musste sich verstecken. Nach dem Krieg kehrte er zurück und lehrte in Göttingen Soziologie.
+Plessner studierte Medizin, Zoologie und Philosophie, und diese Mischung merkt man seinem Denken an: Er wollte den Menschen als Lebewesen verstehen, ohne ihn auf Biologie zu verkürzen. 1933 verlor er seine Stelle in Köln, weil sein Vater jüdischer Herkunft war. Über Istanbul kam er in die Niederlande und lehrte in Groningen. Während der deutschen Besatzung wurde er erneut entlassen und musste sich verstecken. Nach dem Krieg kehrte er zurück und lehrte in Göttingen Soziologie.
 
 ## Grundgedanken
 
@@ -50,13 +50,17 @@ Plessner studierte Medizin, Zoologie und Philosophie. 1933 verlor er seine Stell
 | **Tier** | lebt aus einer Mitte, reagiert und handelt | die Katze springt nach der Maus |
 | **Mensch** | lebt aus der Mitte *und* weiß darum | „Wie sehe ich beim Springen aus?“ |
 
-Der Mensch kann auf sich blicken wie ein anderer. Das nennt Plessner *exzentrisch*, wörtlich: außerhalb der Mitte.
+Alles Lebendige hat eine Grenze zu seiner Umwelt und verhält sich zu ihr. Plessner fragt, *wie* es das tut, und findet drei Stufen. Das Tier lebt aus seiner Mitte heraus, aber es weiß nichts davon. Der Mensch lebt genauso aus dieser Mitte und kann sich dabei zugleich von außen betrachten, als wäre er ein anderer. Diese Stellung nennt Plessner *exzentrisch*, wörtlich: außerhalb der Mitte.
+
+Darin liegen Würde und Mühe zugleich. Wir können über uns lachen, uns schämen, eine Rolle spielen und uns ändern. Dafür sind wir nie einfach nur da. Ein Tier lebt sein Leben, der Mensch muss seines *führen*.
 
 ::: {.mehr titel="Genauer: Leib und Körper"}
 Du *bist* dein Leib, wenn du tanzt und nicht nachdenkst. Du *hast* einen Körper, wenn du ihn trainierst, schminkst oder im Spiegel prüfst. Beides gehört immer zusammen. Damit umgeht Plessner den Streit, ob der Mensch aus einem oder zwei Teilen besteht. Vergleiche [Leib und Seele](../../denkrichtungen/anthropologie.qmd#leib-und-seele). Zum heutigen Umgang damit passt [Selbstoptimierung](../../religion/mensch.qmd#selbstoptimierung).
 :::
 
 ### Die drei Grundgesetze
+
+Aus der exzentrischen Stellung folgen für Plessner drei Eigenschaften, die sich bei allen Menschen und in allen Kulturen finden. Jede klingt wie ein Widerspruch, denn genau so lebt der Mensch.
 
 1. **Natürliche Künstlichkeit:** Weil der Mensch nicht einfach lebt, sondern sein Leben führen muss, braucht er von Natur aus Kultur.
 2. **Vermittelte Unmittelbarkeit:** Was mir direkt erscheint, ist durch Sprache und Bewusstsein vermittelt.

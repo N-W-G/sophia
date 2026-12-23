@@ -2,6 +2,7 @@
 title: "Personen"
 subtitle: "Jede Person hat eine eigene Seite mit Leben, Grundgedanken, Hauptwerken, Lückentext und Karteikarten."
 toc: false
+page-layout: full
 ---
 
 ## Philosophie

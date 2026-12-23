@@ -37,11 +37,13 @@ karten2:
 
 ## Leben
 
-Kuhn schrieb in Harvard an seiner Doktorarbeit in Physik, als er einen Kurs über alte Wissenschaft geben sollte. Er las die *Physik* des Aristoteles und fand sie zuerst schlicht dumm. Dann verstand er: Aristoteles stellte andere Fragen. *Bewegung* hieß für ihn jede Veränderung, auch das Reifen einer Frucht. Von da an wollte Kuhn wissen, wie Weltbilder wechseln.
+Kuhn schrieb in Harvard an seiner Doktorarbeit in Physik, als er einen Kurs über die Geschichte der Naturwissenschaft geben sollte. Er las dafür die *Physik* des Aristoteles und fand sie zunächst schlicht dumm. Wie konnte ein so kluger Mann so viel Falsches über Bewegung schreiben? Dann verstand er, dass Aristoteles andere Fragen stellte. *Bewegung* hieß für ihn jede Veränderung, auch das Reifen einer Frucht. Aus der Sicht seiner Zeit war sein Buch sinnvoll. Dieses Erlebnis ließ Kuhn nicht mehr los. Er wechselte zur Wissenschaftsgeschichte und wollte wissen, wie ganze Weltbilder entstehen und wieder verschwinden.
 
 ## Grundgedanken
 
 ### Wie eine Revolution abläuft
+
+In Schulbüchern sieht Wissenschaft wie ein Haus aus, auf das jede Generation einen Stein legt. Kuhn hält dagegen: Forschung läuft in Phasen. Die meiste Zeit arbeitet eine Gemeinschaft innerhalb eines *Paradigmas*. Damit meint er anerkannte Musterlösungen und die Grundannahmen, die dahinterstehen. Sie legen fest, welche Fragen sinnvoll sind und was als Antwort gilt.
 
 | Phase | Was geschieht | Beispiel |
 |---|---|---|
@@ -56,7 +58,9 @@ Das ist nicht nur Sturheit. Ohne Vertrauen in einen Rahmen käme man nie in die 
 
 ### Eine andere Welt
 
-Nach einer Revolution sehen Forschende, wo vorher eine Ente war, einen Hasen. *Masse* bedeutet bei Newton etwas anderes als bei Einstein. Deshalb reden Anhänger verschiedener Paradigmen leicht aneinander vorbei.
+Ein neues Paradigma ergänzt das alte nicht einfach, es ordnet alles neu. Kuhn vergleicht das mit einem Kippbild: Wo man vorher eine Ente sah, sieht man nun einen Hasen, obwohl sich keine Linie verändert hat. Selbst gleiche Wörter bedeuten dann Verschiedenes. *Masse* ist bei Newton immer gleich groß, bei Einstein hängt sie mit der Energie zusammen.
+
+Deshalb reden Anhänger verschiedener Paradigmen leicht aneinander vorbei, und es gibt keinen neutralen Maßstab, der den Streit sofort entscheidet. Kuhn nennt das *Inkommensurabilität*. Verständigen kann man sich trotzdem, so wie man auch eine fremde Sprache lernen kann.
 
 ::: {.mehr titel="Genauer: Gibt es dann noch Fortschritt?"}
 Kuhn sagt: Ja, spätere Theorien lösen mehr Rätsel. Nur solle man nicht behaupten, sie kämen *der Wahrheit* immer näher. Er vergleicht es mit der Evolution. Sie bringt Neues hervor, ohne ein Ziel zu haben. Kritiker fragen: Warum funktionieren Flugzeuge und Impfungen, wenn unsere Theorien die Wirklichkeit nicht wenigstens ungefähr treffen?
@@ -71,6 +75,7 @@ Kuhn sagt: Ja, spätere Theorien lösen mehr Rätsel. Nur solle man nicht behaup
 
 - **Unklares Wort:** Margaret Masterman zählte 21 Bedeutungen von *Paradigma* in seinem Buch.
 - **Zu schwarz-weiß:** Viele Fächer kennen mehrere Ansätze nebeneinander.
+- **Gibt es dann noch Fortschritt?** Wenn sich Paradigmen nicht vergleichen lassen, wirkt der Wechsel wie eine Bekehrung. Kuhn wehrte sich dagegen: Genauigkeit und Einfachheit seien durchaus gute Gründe, sie erzwingen die Entscheidung nur nicht.
 - **Wirkung:** Theologen wie [Hans Küng](../christentum/kueng.qmd) übertrugen das Modell auf die Religionsgeschichte. Zum Abiturthema passt der Vergleich mit [Feyerabend](feyerabend.qmd) und [Popper](popper.qmd).
 
 ## Lückentext

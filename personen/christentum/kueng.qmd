@@ -43,13 +43,17 @@ karten2:
 
 ## Leben
 
-Küng studierte in Rom und wurde 1954 Priester. Mit 32 Jahren war er Professor in Tübingen und kurz darauf Berater beim Konzil. Nachdem er 1979 die Lehrerlaubnis verloren hatte, behielt er einen eigenen Lehrstuhl außerhalb der Fakultät. Priester blieb er bis zuletzt. 1993 verabschiedete das Parlament der Weltreligionen in Chicago die von ihm entworfene *Erklärung zum Weltethos*.
+Küng kam aus der Schweiz, studierte in Rom und wurde 1954 Priester. Mit 32 Jahren war er Professor in Tübingen und kurz darauf Berater beim Zweiten Vatikanischen Konzil. Er hoffte auf eine Kirche, die sich gründlich erneuert, und kritisierte sie umso schärfer, als diese Erneuerung ins Stocken kam. Sein Buch *Unfehlbar?* stellte 1970 eine zentrale Lehre über den Papst in Frage.
+
+1979 entzog ihm Rom die Lehrerlaubnis. Die Universität gab ihm einen eigenen Lehrstuhl außerhalb der Fakultät, Priester blieb er bis zuletzt. Danach wandte er sich den Weltreligionen zu. 1993 verabschiedete das Parlament der Weltreligionen in Chicago die von ihm entworfene *Erklärung zum Weltethos*.
 
 ## Grundgedanken
 
 ### Existiert Gott?
 
-Küng nimmt die Religionskritik ernst. Feuerbach, Marx und Freud haben gezeigt, dass Religion missbraucht werden und kindlich sein kann. *Bewiesen* haben sie nicht, dass es Gott nicht gibt. Der Atheismus ist möglich, der Glaube auch. Man entscheidet sich, aber nicht blind.
+Küng wollte zeigen, dass man heute glauben kann, ohne den Verstand abzugeben. Dafür nimmt er die Religionskritik ernst. Feuerbach, Marx und Freud haben gezeigt, dass Religion missbraucht werden und kindlich sein kann. *Bewiesen* haben sie aber nicht, dass es Gott nicht gibt: Dass ich mir etwas wünsche, heißt weder, dass es existiert, noch, dass es nicht existiert.
+
+Umgekehrt lässt sich auch Gott nicht beweisen. Atheismus und Glaube sind also beide möglich. Man muss sich entscheiden, aber nicht blind, denn für diese Entscheidung kann man Gründe nennen.
 
 ::: {.mehr titel="Genauer: Glaube als vernünftiges Vertrauen"}
 1. Jeder muss sich zur Wirklichkeit stellen: mit Vertrauen oder mit Misstrauen.
@@ -65,7 +69,9 @@ Küng nimmt die Religionskritik ernst. Feuerbach, Marx und Freud haben gezeigt, 
 >
 > *Projekt Weltethos* (1990), S. 171
 
-In fast allen Traditionen findet sich die **Goldene Regel**: Was du nicht willst, dass man dir tut, das tu auch keinem anderen. Dazu kommen vier alte Gebote: nicht töten, nicht stehlen, nicht lügen, Sexualität nicht missbrauchen.
+Küng sucht, was die Religionen trotz aller Unterschiede gemeinsam haben. Beim Glauben an Gott oder ein Leben nach dem Tod gehen sie weit auseinander, bei den Grundregeln des Zusammenlebens viel weniger. In fast allen Traditionen findet sich die **Goldene Regel**: Was du nicht willst, dass man dir tut, das tu auch keinem anderen. Dazu kommen vier alte Gebote: nicht töten, nicht stehlen, nicht lügen, Sexualität nicht missbrauchen.
+
+Eine neue Einheitsreligion will er daraus nicht machen. Jede Tradition soll dieses *Weltethos* aus ihren eigenen Quellen begründen, und auch Nichtglaubende können ihm zustimmen.
 
 ::: {.mehr titel="Genauer: Kritik"}
 - **Zu allgemein:** „Nicht töten“ sagen alle. Aber was gilt bei Krieg, Abtreibung und Sterbehilfe?
@@ -83,6 +89,8 @@ Zum Vergleich: Die Menschenrechte begründen Ähnliches als *Recht*. Küng will 
 ## Kritik und Wirkung
 
 - **Kirche:** Den einen gilt er als mutiger Reformer, den anderen als eitel und ungehorsam. Vollständig rehabilitiert wurde er nicht.
+- **Weltethos zu dünn?** Auf „nicht töten“ einigen sich alle. Gestritten wird über Einzelfälle wie Sterbehilfe oder Krieg, und da hilft die Liste wenig. Küng würde sagen: Ohne gemeinsame Grundlage kommt man nicht einmal ins Gespräch.
+- **Religionen eingeebnet?** Manche fürchten, Religion werde auf Moral verkürzt.
 - **Wirkung:** Die Stiftung Weltethos arbeitet mit vielen Schulen. Das Thema passt zu [Plurale Gesellschaft](../../religion/kirche.qmd#plurale-gesellschaft) und [Religionskritik](../../denkrichtungen/theologie.qmd#religionskritik).
 
 ## Lückentext

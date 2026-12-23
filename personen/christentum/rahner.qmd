@@ -41,13 +41,15 @@ karten2:
 
 ## Leben
 
-Rahner trat mit 18 Jahren in den Jesuitenorden ein, wie schon sein Bruder Hugo. In Freiburg besuchte er Seminare bei [Heidegger](../philosophie/heidegger.qmd). 1962 stellte ihn Rom unter Vorzensur. Im selben Jahr berief ihn Papst Johannes XXIII. zum Berater des Konzils. Er lehrte in Innsbruck, München und Münster und schrieb rund 4000 Veröffentlichungen. Seine Sätze sind berüchtigt. Sein Bruder soll gescherzt haben, er werde Karls Werke im Alter einmal ins Deutsche übersetzen.
+Rahner trat mit 18 Jahren in den Jesuitenorden ein, wie schon sein Bruder Hugo. In Freiburg besuchte er Seminare bei [Heidegger](../philosophie/heidegger.qmd), seine philosophische Doktorarbeit fiel dort durch. Er wechselte zur Theologie und lehrte später in Innsbruck, München und Münster.
+
+1962 stellte ihn Rom unter Vorzensur, er durfte also nichts ohne Erlaubnis veröffentlichen. Noch im selben Jahr berief ihn Papst Johannes XXIII. zum Berater des Konzils, und viele seiner Gedanken gingen in dessen Texte ein. Er schrieb rund 4000 Veröffentlichungen. Seine Sätze sind berüchtigt: Sein Bruder soll gescherzt haben, er werde Karls Werke im Alter einmal ins Deutsche übersetzen.
 
 ## Grundgedanken
 
 ### Der Mensch als Frage
 
-Warum fragen wir immer weiter? Kein Erfolg, kein Wissen und keine Liebe genügt ganz. Wer eine Grenze bemerkt, ist mit seinem Denken schon darüber hinaus. Dieses *Mehr* ist kein Gegenstand. Es gleicht dem Horizont: Wir sehen alles vor ihm, ihn selbst bekommen wir nie zu fassen. Rahner nennt es Gott.
+Rahner beginnt nicht bei Gott, sondern beim Menschen. Warum fragen wir immer weiter? Kein Erfolg, kein Wissen und keine Liebe genügt ganz. Wer eine Grenze bemerkt, ist mit seinem Denken schon darüber hinaus. Dieses *Mehr* ist kein Gegenstand. Es gleicht dem Horizont: Wir sehen alles vor ihm, ihn selbst bekommen wir nie zu fassen. Rahner nennt es das *heilige Geheimnis* oder Gott. Weil er fragt, was im Menschen Erkenntnis und Glauben überhaupt möglich macht, spricht man von *transzendentaler Theologie*.
 
 Bleibt der Mensch dabei unter sich? Nein, sagt Rahner. Eine „reine Natur“ ohne Gott hat es nie gegeben. Gott bietet sich jedem Menschen von Anfang an selbst an. Dieses Angebot prägt das Dasein schon, bevor jemand Ja oder Nein sagt. Rahner nennt es das *übernatürliche Existenzial*: *Existenzial*, weil es zu jedem Leben gehört, *übernatürlich*, weil es Geschenk bleibt und kein Anspruch ist.
 
@@ -57,7 +59,7 @@ Nicht im üblichen Sinn. Rahner will zeigen, dass jeder Gott im Grunde schon *mi
 
 ### Anonyme Christen
 
-Gott will, dass *alle* gerettet werden (1 Tim 2,4). Was ist dann mit den Milliarden, die nie von Jesus gehört haben? Rahner meint: Wer seinem Gewissen folgt und selbstlos liebt, sagt Ja zu Gottes Gnade, auch ohne es so zu nennen.
+Wenn Gottes Angebot jedem gilt, hat das eine weite Folge. Die Bibel sagt, Gott wolle, dass *alle* gerettet werden (1 Tim 2,4). Die Kirche sagt, Rettung komme durch Christus. Was ist dann mit den Milliarden, die nie von ihm gehört haben? Rahner bringt beides zusammen: Wer seinem Gewissen folgt und selbstlos liebt, sagt Ja zu Gottes Gnade, auch ohne es so zu nennen. Er lebt schon aus dem, was Christen ausdrücklich bekennen.
 
 ::: {.mehr titel="Genauer: Vorteil und Problem"}
 **Vorteil:** Damit fällt der alte Satz „Außerhalb der Kirche kein Heil“ in seiner engen Form.
@@ -71,7 +73,7 @@ Gott will, dass *alle* gerettet werden (1 Tim 2,4). Was ist dann mit den Milliar
 >
 > *Frömmigkeit heute und morgen* (1966)
 
-Früher trug die Umgebung den Glauben mit. Heute muss er aus eigener Erfahrung kommen. Gemeint sind keine Visionen, sondern Momente, in denen man etwa vergibt, ohne etwas davon zu haben.
+Früher wurde man in den Glauben hineingeboren, Dorf und Familie trugen ihn mit. Rahner sah, dass diese Zeit zu Ende geht. Wer dann noch glaubt, braucht einen eigenen Grund, eine eigene Erfahrung. Damit meint er keine Visionen. Es sind unscheinbare Momente, in denen man etwa vergibt, ohne etwas davon zu haben, oder jemandem treu bleibt, obwohl es niemand sieht. Wer sich fragt, woher er das nimmt, ist Gott nach Rahner schon begegnet.
 
 ## Hauptwerke
 
@@ -80,7 +82,8 @@ Früher trug die Umgebung den Glauben mit. Heute muss er aus eigener Erfahrung k
 
 ## Kritik und Wirkung
 
-- **Hans Urs von Balthasar** fürchtete, das Kreuz und der Ernst des Bekenntnisses würden überflüssig.
+- **Hans Urs von Balthasar** fürchtete, das Kreuz und der Ernst des Bekenntnisses würden überflüssig. Warum sollte jemand noch Christ werden, wenn er es ohne Taufe schon ist?
+- **Zu sehr vom Menschen her?** Metz vermisste die Geschichte: Es gibt nicht *den* Menschen, sondern Opfer und Täter.
 - **Wirkung:** Kaum ein anderer hat die katholische Theologie nach dem [Konzil](../../religion/kirche.qmd#volk-gottes-unterwegs) so geprägt.
 
 ## Lückentext

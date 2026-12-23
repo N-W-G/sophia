@@ -45,7 +45,9 @@ karten2:
 
 ## Leben
 
-Foucault kam aus einer Arztfamilie in Poitiers. Als schwuler junger Mann erlebte er früh, wie es ist, als *nicht normal* zu gelten. Seit 1970 lehrte er am berühmten Collège de France. Nebenbei gründete er eine Gruppe, die Gefangene über ihre Haft berichten ließ. Er starb 1984 an den Folgen von AIDS.
+Foucault kam aus einer Arztfamilie in Poitiers und sollte selbst Arzt werden. Als schwuler junger Mann erlebte er früh, wie es ist, als *nicht normal* zu gelten. Er studierte Philosophie und Psychologie, arbeitete in einer psychiatrischen Klinik und fragte sich, mit welchem Recht dort zwischen gesund und krank unterschieden wird. Aus dieser Frage wurden seine Bücher.
+
+Seit 1970 lehrte er am berühmten Collège de France. Nebenbei gründete er eine Gruppe, die Gefangene über ihre Haft berichten ließ. Er starb 1984 an den Folgen von AIDS.
 
 ::: {.mehr titel="Umstrittenes"}
 1978 berichtete er begeistert über die Revolution im Iran und unterschätzte, was danach kam. 1977 unterschrieb er mit anderen französischen Intellektuellen eine Petition zum Sexualstrafrecht und trat für ein niedrigeres Schutzalter ein. Das wird ihm bis heute scharf vorgeworfen. Der Vorwurf von 2021, er habe selbst Kinder missbraucht, wurde nie belegt.
@@ -57,7 +59,7 @@ Foucault kam aus einer Arztfamilie in Poitiers. Als schwuler junger Mann erlebte
 
 Stell dir ein rundes Gefängnis vor. In der Mitte steht ein Turm mit dunklen Fenstern. Du weißt nie, ob gerade jemand schaut. Also benimmst du dich immer. Irgendwann braucht der Turm gar keinen Wärter mehr.
 
-Dieses *Panopticon* hat [Bentham](bentham.qmd) entworfen. Foucault sieht darin ein Bild für die moderne Gesellschaft: Wir überwachen uns selbst.
+Dieses *Panopticon* hat [Bentham](bentham.qmd) entworfen. Foucault sieht darin ein Bild für die moderne Gesellschaft. Früher zeigte sich Macht laut und selten, etwa bei einer öffentlichen Hinrichtung. Heute wirkt sie leise und dauernd: Sie beobachtet, vergleicht und übt ein, bis wir uns selbst überwachen. Er nennt das *Disziplin*. Sie sperrt niemanden ein und formt trotzdem, wie wir sitzen, arbeiten und uns selbst beurteilen.
 
 ::: {.mehr titel="Genauer: Und die Schule?"}
 Sitzordnung, Stundenplan, Klingel, Noten, Akten: Vieles davon kam in derselben Zeit auf wie Kasernen und Fabriken. Die *Prüfung* verbindet beides. Sie macht Einzelne sichtbar und vergleicht sie.
@@ -75,7 +77,7 @@ Sitzordnung, Stundenplan, Klingel, Noten, Akten: Vieles davon kam in derselben Z
 >
 > *Der Wille zum Wissen*, 1976
 
-Macht ist also nicht nur der König, der Nein sagt. Sie zeigt sich auch darin, was als gesunder Körper gilt oder welche Berufe man sich zutraut. Sie *macht* etwas aus uns.
+Meist stellen wir uns Macht wie einen Besitz vor: Der König hat sie, das Volk nicht, und sie sagt Nein. Foucault findet das zu einfach. Macht steckt in jeder Beziehung, zwischen Ärztin und Patient, Lehrer und Klasse, Eltern und Kind. Und sie verbietet nicht nur, sie *bringt hervor*. Sie prägt, was als gesunder Körper gilt, was man für wahr hält oder welche Berufe man sich zutraut. Macht und Wissen gehören für ihn deshalb eng zusammen.
 
 ::: {.mehr titel="Genauer: Kann man sich wehren?"}
 > Wo es Macht gibt, gibt es Widerstand.
@@ -89,7 +91,7 @@ Macht ist also nicht nur der König, der Nein sagt. Sie zeigt sich auch darin, w
 
 ### Was gilt als normal?
 
-Wer verrückt oder kriminell ist, scheint eine Frage der Tatsachen zu sein. Foucault zeigt, dass sich die Grenzen verschoben haben. Er sagt nicht, dass es keine Krankheiten gibt. Er fragt, *wer* einteilen darf und was das mit den Eingeteilten macht.
+Wer verrückt oder kriminell ist, scheint eine Frage der Tatsachen zu sein. Foucault geht in die Archive und zeigt, dass sich die Grenzen immer wieder verschoben haben. Was heute eine Krankheit heißt, war einmal Sünde oder einfach Eigenart. Er behauptet damit nicht, dass es keine Krankheiten gibt. Er fragt, *wer* einteilen darf, seit wann und was das mit den Eingeteilten macht. Wer die Geschichte einer Ordnung kennt, sieht, dass sie auch anders sein könnte.
 
 ## Hauptwerke
 

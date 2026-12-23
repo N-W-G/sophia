@@ -37,7 +37,9 @@ karten2:
 
 ## Leben
 
-Morus lebte als junger Mann eine Zeit lang bei Kartäusermönchen, wurde dann aber Anwalt. Seine Töchter ließ er genauso gut ausbilden wie Jungen, was damals auffiel. Erasmus von Rotterdam war sein Freund und widmete ihm das *Lob der Torheit*. 1529 machte ihn Heinrich VIII. zum Lordkanzler. Als der König sich von Rom trennte, um neu heiraten zu können, trat Morus zurück. Er schwieg, statt zuzustimmen, saß über ein Jahr im Tower und wurde 1535 enthauptet.
+Morus lebte als junger Mann eine Zeit lang bei Kartäusermönchen, wurde dann aber Anwalt und gründete eine Familie. Seine Töchter ließ er genauso gut ausbilden wie Jungen, was damals auffiel. Erasmus von Rotterdam war sein Freund und widmete ihm das *Lob der Torheit*. *Utopia* erschien 1516, als er gerade überlegte, ob er in den Dienst des Königs treten sollte.
+
+Er tat es und stieg auf. 1529 machte ihn Heinrich VIII. zum Lordkanzler. Als der König sich von Rom trennte, um neu heiraten zu können, trat Morus zurück. Er verweigerte den Eid auf die neue Ordnung und schwieg über seine Gründe. Über ein Jahr saß er im Tower, 1535 wurde er enthauptet.
 
 ::: {.mehr titel="Der Heilige und die Ketzer"}
 1935 sprach ihn der Papst heilig. Seit 2000 ist er Patron der Politiker, weil er seinem Gewissen folgte. Als Lordkanzler ließ er allerdings selbst Anhänger der Reformation verfolgen. In seiner Amtszeit wurden sechs Menschen als Ketzer verbrannt. Die Gewissensfreiheit, auf die er sich berief, gestand er ihnen nicht zu.
@@ -53,9 +55,11 @@ England hängt Diebe, und trotzdem wird gestohlen. Raphael, der Reisende im Buch
 >
 > *Utopia*, Buch 1 (eigene Übersetzung nach der englischen Fassung)
 
-Wer den Leuten das Land nimmt und sie dann fürs Stehlen bestraft, macht sie erst zu Dieben. Strafe hilft nicht, wo Not die Ursache ist.
+Das Land wurde damals eingezäunt, weil Wolle mehr einbrachte als Getreide. Die Bauern verloren ihre Felder und zogen bettelnd umher. Wer den Leuten das Land nimmt und sie dann fürs Stehlen bestraft, macht sie erst zu Dieben. Strafe hilft nicht, wo Not die Ursache ist. Raphael zieht daraus einen radikalen Schluss: Solange es Privateigentum gibt, wird es keine gerechte Gesellschaft geben.
 
 ### Die Insel ohne Eigentum
+
+Im zweiten Buch erzählt Raphael deshalb von einer Insel, auf der es anders zugeht. *Utopia* ist ein griechisches Wortspiel und bedeutet „Nicht-Ort“. Es klingt aber auch wie *Eutopia*, der gute Ort.
 
 - Alle arbeiten sechs Stunden. Das reicht, weil niemand untätig ist und niemand Luxus herstellt.
 - Jeder holt sich aus Lagern, was er braucht. Geld gibt es nicht.
@@ -82,6 +86,8 @@ Eine Utopie muss kein Bauplan sein. Sie zeigt, dass es auch anders ginge, und ma
 ## Kritik und Wirkung
 
 - **Ernst Bloch** verteidigte die Utopie als *konkrete Hoffnung*. Daran knüpft [Moltmann](../christentum/moltmann.qmd) an.
+- **Traum oder Albtraum?** In Utopia darf niemand ohne Erlaubnis reisen, alle tragen ähnliche Kleidung, und es gibt Sklaven. Gleichheit wird hier mit Freiheit bezahlt.
+- **Ernst gemeint?** Der Erzähler heißt Hythlodaeus, etwa „Possenreißer“, und die Figur Morus widerspricht ihm am Ende. Bis heute ist umstritten, wie viel davon Morus selbst wollte.
 - **Wirkung:** eine ganze Gattung von Büchern, von [Bacons](bacon.qmd) *Neu-Atlantis* bis zur Science-Fiction.
 
 ## Lückentext

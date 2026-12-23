@@ -46,7 +46,9 @@ karten2:
 
 ## Leben
 
-Hegel studierte in Tübingen Theologie und wohnte mit Hölderlin und Schelling zusammen. Alle drei begeisterten sich für die Französische Revolution. Er war Hauslehrer, Redakteur einer Zeitung und Leiter eines Gymnasiums in Nürnberg. In Jena beendete er 1806 die *Phänomenologie*, als Napoleon die Stadt besetzte. Er schrieb einem Freund, er habe die „Weltseele“ zu Pferd gesehen. Ab 1818 lehrte er in Berlin und war der berühmteste Philosoph Deutschlands.
+Hegel studierte in Tübingen Theologie und wohnte mit Hölderlin und Schelling zusammen. Alle drei begeisterten sich für die Französische Revolution, und die Frage, wie Freiheit in der Geschichte wirklich wird, ließ ihn nie mehr los. Bis zum Ruhm dauerte es lange. Er war Hauslehrer, Redakteur einer Zeitung und Leiter eines Gymnasiums in Nürnberg.
+
+In Jena beendete er 1806 die *Phänomenologie des Geistes*, als Napoleon die Stadt besetzte. Er schrieb einem Freund, er habe die „Weltseele“ zu Pferd gesehen. Ab 1818 lehrte er in Berlin und war der berühmteste Philosoph Deutschlands.
 
 ## Grundgedanken
 
@@ -56,7 +58,7 @@ Hegel studierte in Tübingen Theologie und wohnte mit Hölderlin und Schelling z
 >
 > *Phänomenologie des Geistes*, Vorrede
 
-Wer nur einen Ausschnitt sieht, sieht falsch. **Beispiel Freiheit:**
+Wer nur einen Ausschnitt sieht, sieht falsch. Jeder einzelne Standpunkt ist einseitig, und wenn man ihn ernst nimmt und zu Ende denkt, stößt er auf seinen Gegensatz. Diese Bewegung nennt Hegel *Dialektik*. Am Ende steht kein fauler Kompromiss, sondern eine Einsicht, in der beide Seiten *aufgehoben* sind: überwunden, bewahrt und auf eine höhere Stufe gebracht. **Beispiel Freiheit:**
 
 1. *Freiheit heißt: Ich tue, was ich will.* Dann stoße ich ständig mit anderen zusammen.
 2. *Also braucht es Gesetze.* Die fühlen sich zunächst wie Zwang an, also wie Unfreiheit.
@@ -70,7 +72,9 @@ Das Bild aus der Vorrede: Die Knospe verschwindet, wenn die Blüte hervorbricht,
 
 ### Herr und Knecht
 
-Ich weiß erst wirklich, wer ich bin, wenn ein anderer mich *anerkennt*. Zwei Menschen kämpfen darum. Der eine gibt aus Todesangst nach und wird Knecht. Nun geschieht etwas Unerwartetes. Der Herr genießt nur und wird abhängig. Der Knecht arbeitet, formt die Welt und entdeckt in seinem Werk sich selbst. Echte Anerkennung gibt es nur unter Gleichen.
+Ich weiß erst wirklich, wer ich bin, wenn ein anderer mich *anerkennt*. Hegel erzählt das wie eine Geschichte: Zwei Menschen treffen aufeinander, jeder will anerkannt werden, ohne den anderen anzuerkennen. Sie kämpfen. Der eine gibt aus Todesangst nach und wird Knecht.
+
+Nun geschieht etwas Unerwartetes. Der Herr hat gesiegt, aber die Anerkennung eines Knechtes ist ihm nichts wert, und weil er nur genießt, wird er abhängig. Der Knecht dagegen arbeitet, formt die Welt und entdeckt in seinem Werk sich selbst. Echte Anerkennung gibt es deshalb nur unter Gleichen.
 
 ::: {.mehr titel="Wirkung"}
 Marx las hier die Geschichte der Arbeit, [Beauvoir](beauvoir.qmd) das Verhältnis von Mann und Frau, Frantz Fanon den Kolonialismus. Axel Honneth hat daraus eine Theorie der *Anerkennung* gemacht: Hinter vielen Konflikten steckt nicht nur Geld, sondern Missachtung.
@@ -78,7 +82,9 @@ Marx las hier die Geschichte der Arbeit, [Beauvoir](beauvoir.qmd) das Verhältni
 
 ### Freiheit in Geschichte und Staat
 
-Im alten Orient wusste sich nur einer als frei, in Griechenland und Rom einige. Erst im Christentum und in der Neuzeit setzt sich durch, dass *alle* frei sind. Freiheit braucht Einrichtungen, in denen man sie leben kann: Familie, Gesellschaft, Staat.
+Für Hegel hat die Geschichte eine Richtung: Sie ist der „Fortschritt im Bewusstsein der Freiheit“ (*Philosophie der Geschichte*, Einleitung). Im alten Orient wusste sich nur einer als frei, in Griechenland und Rom einige. Erst im Christentum und in der Neuzeit setzt sich durch, dass *alle* frei sind.
+
+Freiheit bleibt aber ein leeres Wort, solange sie nur im Kopf ist. Sie braucht Einrichtungen, in denen man sie leben kann: Familie, bürgerliche Gesellschaft und Staat. Hegel nennt das *Sittlichkeit* und stellt es über Kants Moral, die nur auf den einzelnen Willen schaut.
 
 ::: {.mehr titel="Kritik"}
 - **Eurozentrisch:** Hegel sprach Afrika eine eigene Geschichte ab. Solche Urteile sind falsch und haben die Kolonialherrschaft gestützt.
@@ -107,6 +113,8 @@ Die Menschwerdung ist für Hegel kein bloßer Mythos, sondern die Wahrheit über
 
 - **Nach seinem Tod** spaltete sich die Schule. Die „Rechtshegelianer“ verteidigten Staat und Kirche, die „Linkshegelianer“ wie [Feuerbach](feuerbach.qmd) und [Marx](marx.qmd) kritisierten beides.
 - **Dunkle Sprache:** Selbst Fachleute streiten über einzelne Sätze.
+- **Fortschritt um jeden Preis?** Wenn die Geschichte vernünftig verläuft, scheinen auch ihre Opfer gerechtfertigt. Nach Auschwitz hielt [Adorno](adorno.qmd) das für unerträglich.
+- **Der Einzelne:** [Kierkegaard](kierkegaard.qmd) vermisste im System den Menschen, der leben und sich entscheiden muss.
 - **Wirkung:** Fast die ganze Philosophie danach antwortet auf ihn. Mehr unter [Idealismus](../../denkrichtungen/metaphysik.qmd#idealismus).
 
 ## Lückentext

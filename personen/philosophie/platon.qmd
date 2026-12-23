@@ -52,7 +52,9 @@ karten2:
 
 ## Leben
 
-Platon stammte aus einer vornehmen Athener Familie. Der Tod seines Lehrers [Sokrates](sokrates.qmd) erschütterte sein Vertrauen in die Politik. Um 387 v. Chr. gründete er die Akademie, die mit Unterbrechungen bis in die Spätantike bestand. In Syrakus versuchte er, Herrscher für seine politischen Gedanken zu gewinnen, und scheiterte.
+Platon stammte aus einer vornehmen Athener Familie und hätte Politiker werden sollen. Dann verurteilte ausgerechnet die Demokratie seinen Lehrer [Sokrates](sokrates.qmd) zum Tod, den er für den gerechtesten Menschen hielt. Das erschütterte sein Vertrauen in die Politik. Von da an fragte er, wie ein Staat aussehen müsste, in dem so etwas nicht geschieht.
+
+Um 387 v. Chr. gründete er die Akademie, die mit Unterbrechungen bis in die Spätantike bestand. In Syrakus versuchte er, Herrscher für seine politischen Gedanken zu gewinnen, und scheiterte. Er schrieb fast nur Dialoge. In den meisten führt Sokrates das Gespräch.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Platon tritt in seinen Dialogen nie selbst als Sprecher auf, wird aber erwähnt. In der *Apologie* bürgt er mit Freunden für eine Geldstrafe von dreißig Minen (38b). Beim Tod des Sokrates fehlte er, er war wohl krank (*Phaidon* 59b). Nach Syrakus reiste er dreimal. Beim zweiten und dritten Mal ging es um den jungen Tyrannen Dionysios II., und zeitweise hielt dieser ihn fest. Unsere wichtigste Quelle dafür ist der *Siebte Brief*, dessen Echtheit umstritten ist. Zur Akademie sollen auch zwei Frauen gehört haben, Lastheneia und Axiothea. Unsicher sind zwei bekannte Geschichten: dass Platon als Sklave verkauft wurde und dass er eigentlich Aristokles hieß.
@@ -62,7 +64,9 @@ Platon tritt in seinen Dialogen nie selbst als Sprecher auf, wird aber erwähnt.
 
 ### Die Ideenlehre
 
-Viele Dinge sind schön, aber keines ist es vollkommen und für immer. Was macht sie alle schön? Platon antwortet: die Teilhabe an der *Idee* des Schönen. Ideen entstehen nicht, vergehen nicht und lassen sich nur denken. Die Sinne liefern bloß Meinung (*doxa*), das Denken Wissen (*episteme*).
+Viele Dinge sind schön, aber keines ist es vollkommen und für immer. Was macht sie alle schön? Und woher wissen wir, was ein Kreis ist, obwohl jeder gezeichnete Kreis kleine Fehler hat? Platon antwortet: Es gibt das Schöne selbst und den Kreis selbst, er nennt sie *Ideen*. Die Dinge haben an ihnen nur *teil*, wie Abbilder an einem Urbild.
+
+Ideen entstehen nicht, vergehen nicht und lassen sich nur denken. Weil sich alles Sichtbare ständig ändert, liefern die Sinne bloß Meinung (*doxa*), erst das Denken führt zu Wissen (*episteme*).
 
 ::: {.mehr titel="Genauer"}
 Im *Phaidon* (74a–75b) nimmt Platon das Gleiche als Beispiel. Zwei Hölzer erscheinen einmal gleich, ein andermal ungleich. Das Gleiche selbst ist nie ungleich. Trotzdem messen wir die Hölzer daran und merken, dass sie dahinter zurückbleiben. Also müssen wir den Maßstab schon kennen, bevor wir die Hölzer sehen. Eine Idee ist deshalb kein Einfall im Kopf. Sie besteht nach Platon unabhängig davon, ob jemand an sie denkt. Platon sah selbst Schwierigkeiten. Im *Parmenides* wird der junge Sokrates gefragt, ob es auch Ideen von Haar und Schmutz gibt (130c). Und wenn große Dinge durch die Idee der Größe groß sind, braucht man dann für die Dinge und die Idee zusammen noch eine weitere Idee, und so fort (132a–b)?
@@ -70,7 +74,9 @@ Im *Phaidon* (74a–75b) nimmt Platon das Gleiche als Beispiel. Zwei Hölzer ers
 
 ### Das Höhlengleichnis
 
-Gefangene sitzen gefesselt in einer Höhle und halten Schatten an der Wand für die Wirklichkeit. Einer wird befreit, geblendet und nach oben gezwungen. Dort sieht er erst Spiegelbilder, dann die Dinge, zuletzt die Sonne.
+Gefangene sitzen seit ihrer Kindheit gefesselt in einer Höhle und halten Schatten an der Wand für die Wirklichkeit. Einer wird befreit, geblendet und nach oben gezwungen. Dort sieht er erst Spiegelbilder, dann die Dinge, zuletzt die Sonne. Bildung heißt für Platon also nicht, jemandem Wissen einzufüllen. Sie dreht den ganzen Menschen um, und das tut zuerst weh.
+
+Die Geschichte endet nicht oben. Der Befreite muss zurück in die Höhle, um den anderen zu helfen. Er stolpert im Dunkeln, sie lachen ihn aus und würden ihn am liebsten töten. Wer an Sokrates denkt, denkt richtig.
 
 | Bild | Bedeutung |
 |---|---|
@@ -86,7 +92,7 @@ Das Gleichnis beginnt in der *Politeia* bei 514a. Oft wird übersehen, dass die 
 
 ### Seele und Staat
 
-Die Seele hat drei Teile, der Staat drei Stände. Beide sind gerecht, wenn jeder Teil das Seine tut.
+Was ist Gerechtigkeit? Um das beim Menschen zu erkennen, schaut Platon auf etwas Größeres mit derselben Bauart, auf den Staat. Die Seele hat drei Teile, der Staat drei Stände. Beide sind gerecht, wenn jeder Teil das Seine tut und die Vernunft führt. Im Staat sollen deshalb *Philosophen* regieren, weil sie das Gute kennen und an der Macht selbst kein Interesse haben.
 
 | Seelenteil | Stand | Tugend |
 |---|---|---|

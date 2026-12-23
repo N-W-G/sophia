@@ -33,13 +33,13 @@ karten2:
 
 ## Leben
 
-Über ihn ist fast nichts gesichert. Er lebte wohl im 2. und 3. Jahrhundert in Indien und war Mönch. Legenden erzählen, er habe heilige Schriften aus dem Reich der Schlangenwesen (*Naga*) geholt. Daher zeigen ihn Bilder oft mit Schlangen über dem Kopf. In Tibet, China und Japan wird er bis heute studiert.
+Über Nagarjuna ist fast nichts gesichert. Er lebte wohl im 2. und 3. Jahrhundert in Indien und war Mönch. Legenden erzählen, er habe heilige Schriften aus dem Reich der Schlangenwesen (*Naga*) geholt, daher zeigen ihn Bilder oft mit Schlangen über dem Kopf. Zu seiner Zeit hatten buddhistische Gelehrte die Welt in letzte Bausteine zerlegt und stritten über deren Wesen. Nagarjuna hielt das für einen Rückfall: Wer nach einem festen Kern sucht, habe den Buddha nicht verstanden. In Tibet, China und Japan wird er bis heute studiert.
 
 ## Grundgedanken
 
 ### Leer heißt abhängig
 
-Nimm einen Tisch. Er hängt ab vom Holz, vom Baum, von der Tischlerin und davon, dass jemand ihn „Tisch“ nennt. Nimmt man das alles weg, bleibt kein Tisch *an sich*.
+Nimm einen Tisch. Er hängt vom Holz ab, vom Baum, von der Tischlerin und davon, dass jemand ihn „Tisch“ nennt und als Tisch benutzt. Nimmt man das alles weg, bleibt kein Tisch *an sich* übrig. So ist es nach Nagarjuna mit allem, auch mit dir. *Leer* heißt deshalb nicht, dass es die Dinge nicht gibt. Sie sind leer von einem eigenen, unabhängigen Wesen.
 
 > Es ist niemals ein *dharma*, der nicht durch Bedingungen entstanden wäre. Deshalb sind alle *dharmas* nicht ohne Leeres.
 >
@@ -53,11 +53,11 @@ Hätten die Dinge einen festen Kern, könnte sich nichts ändern. Ein Samen blie
 
 ### Zwei Wahrheiten
 
-Im Alltag gibt es dich, mich und den Bus um acht. Diese Wahrheit gilt, und ohne sie kann man die andere gar nicht lehren. Genau untersucht, findet man aber nirgends etwas, das ganz für sich besteht.
+Aber es gibt den Tisch doch, ich kann mich daran stoßen. Nagarjuna widerspricht nicht. Er unterscheidet zwei Ebenen. Auf der alltäglichen Ebene gibt es dich, mich und den Bus um acht, und wer das leugnet, verpasst den Bus. Untersucht man die Dinge genau, findet man aber nirgends etwas, das ganz für sich besteht. Das ist die höchste Wahrheit. Beide gehören zusammen: Ohne die alltägliche Sprache könnte man die höchste gar nicht lehren.
 
 ### Auch die Leerheit ist leer
 
-Wer daraus eine neue große Theorie macht, hat ihn missverstanden. Leerheit ist wie eine Medizin: Sie soll das Festhalten heilen und dann selbst verschwinden.
+Nun liegt eine Falle nahe: Man könnte die Leerheit selbst für das geheime Wesen der Welt halten. Dann hätte man wieder etwas Festes gefunden. Nagarjuna sagt deshalb, auch die Leerheit sei leer. Sie gleicht einer Medizin, die das Festhalten heilen und danach selbst verschwinden soll. Wer sie zur neuen großen Theorie macht, dem ist nach seinem Urteil nicht zu helfen.
 
 ::: {.mehr titel="Kritik: Ist das Nihilismus?"}
 Das warf man ihm schon in Indien vor. Wenn alles leer ist, gibt es auch kein Gut und Böse und keine Lehre des [Buddha](buddha.qmd). Nagarjuna antwortet: Umgekehrt. Nur wenn die Dinge voneinander abhängen, haben Taten überhaupt Folgen.
@@ -73,6 +73,7 @@ Das warf man ihm schon in Indien vor. Wenn alles leer ist, gibt es auch kein Gut
 ## Kritik und Wirkung
 
 - **Schwer greifbar:** Er gibt an, selbst keine These zu vertreten. Manche halten das für einen Trick.
+- **Ist dann alles egal?** Wenn alles leer ist, scheinen auch Gut und Böse leer zu sein. Nagarjuna widerspricht: Gerade weil nichts feststeht, hat jede Tat Folgen, und Leid lässt sich ändern.
 - **Wirkung:** Grundlage des tibetischen Buddhismus und wichtig für Zen. In Japan knüpfte die Kyoto-Schule an und verband ihn mit Heidegger.
 
 ## Lückentext
