@@ -23,7 +23,7 @@ karten:
   sokrates-schriften: ["Welche Schriften hat Sokrates verfasst?", "Keine. Wir kennen ihn vor allem durch Platon und Xenophon."]
   sokrates-maieutik: ["Was ist Maieutik?", "Hebammenkunst: Durch Fragen hilft Sokrates dem anderen, eine Einsicht selbst hervorzubringen. Er liefert keine fertigen Lehren."]
   sokrates-nichtwissen: ["Was meint das sokratische Nichtwissen?", "Sokrates bildet sich nicht ein zu wissen, was er nicht weiß. Darin ist er den anderen voraus (*Apologie* 21d). Der bekannte Satz „Ich weiß, dass ich nichts weiß“ steht so nicht bei Platon."]
-  sokrates-anklage: ["Weshalb wurde Sokrates 399 v. Chr. angeklagt?", "Wegen Missachtung der Götter der Stadt und Verderbens der Jugend."]
+  sokrates-anklage: ["Weshalb wurde Sokrates 399 v. Chr. angeklagt?", "Er missachte die Götter der Stadt, führe neue göttliche Wesen ein und verderbe die Jugend."]
 karten2:
   sokrates-elenchos: ["Was geschieht beim *Elenchos*?", "Sokrates prüft eine Behauptung, bis sich ein Widerspruch zeigt. Scheinwissen wird so aufgedeckt."]
   sokrates-aporie: ["Was ist eine Aporie?", "Ausweglosigkeit: Das Gespräch endet ohne Antwort, aber mit der Einsicht, dass man es nicht weiß."]
@@ -36,7 +36,11 @@ karten2:
 
 Sokrates war der Sohn eines Steinmetzen und einer Hebamme. Er kämpfte als Soldat für Athen und verbrachte danach seine Tage damit, auf Plätzen und in Sporthallen mit anderen zu diskutieren. Geld nahm er dafür nicht. Das unterschied ihn von den Sophisten, den bezahlten Lehrern der Redekunst.
 
-399 v. Chr. wurde er angeklagt, die Götter der Stadt zu missachten und die Jugend zu verderben. Das Gericht verurteilte ihn zum Tod. Freunde boten ihm die Flucht an, er lehnte ab.
+399 v. Chr. wurde er angeklagt, die Götter der Stadt zu missachten, neue göttliche Wesen einzuführen und die Jugend zu verderben. Das Gericht verurteilte ihn zum Tod. Freunde boten ihm die Flucht an, er lehnte ab.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Als Schwerbewaffneter kämpfte Sokrates bei Potidaia, Delion und Amphipolis (*Apologie* 28e). In Platons *Symposion* erzählt Alkibiades, Sokrates habe ihm in der Schlacht das Leben gerettet, als er verwundet war (220d–e). Auch im Staatsdienst blieb er eigensinnig. 406 v. Chr. sollten mehrere Feldherren gemeinsam abgeurteilt werden. Das war gesetzwidrig, und Sokrates widersprach nach eigener Aussage als Einziger der leitenden Ratsmitglieder. Später befahlen ihm die Dreißig Tyrannen, Leon von Salamis zur Hinrichtung zu holen. Er ging einfach nach Hause (*Apologie* 32b–d). Der Schuldspruch von 399 fiel knapp aus: Hätten dreißig Richter anders gestimmt, wäre er freigekommen (36a). Verheiratet war er mit Xanthippe. Platon nennt drei Söhne.
+:::
 
 ## Grundgedanken
 
@@ -44,13 +48,25 @@ Sokrates war der Sohn eines Steinmetzen und einer Hebamme. Er kämpfte als Solda
 
 Das Orakel von Delphi soll gesagt haben, niemand sei weiser als Sokrates. Er prüfte das an Politikern, Dichtern und Handwerkern. Sie hielten sich für wissend und waren es nicht. Sein eigener Vorsprung bestand nur darin, dass er sich nichts vormachte.
 
+::: {.mehr titel="Genauer"}
+Sokrates behauptet nicht, dass er gar nichts weiß. Er sagt zum Beispiel, es sei schlecht, Unrecht zu tun (*Apologie* 29b). Ihm fehlt das Wissen über die wichtigsten Dinge, und das gibt er zu. Den Orakelspruch deutet er so: Menschliche Weisheit ist wenig wert, und er selbst dient dem Gott nur als Beispiel (23a–b). Diese Haltung prägt auch seinen Umgang mit dem Tod. Wer den Tod fürchtet, tut so, als wüsste er, dass der Tod ein Übel ist. Das weiß aber niemand (29a). Ein häufiges Missverständnis lautet: Dann ist jede Meinung gleich gut. Sokrates folgert das Gegenteil. Gerade weil wir uns irren können, müssen wir unsere Meinungen prüfen.
+:::
+
 ### Fragen statt lehren
 
 Ein sokratisches Gespräch beginnt mit einer *Was ist …?*-Frage. Der Partner gibt eine Definition, Sokrates zeigt an Gegenbeispielen, dass sie nicht hält (*Elenchos*). Oft endet das Gespräch in der *Aporie*. Weil die Einsicht aus dem Partner selbst kommen muss, vergleicht sich Sokrates mit einer Hebamme (*Maieutik*).
 
+::: {.mehr titel="Genauer"}
+Ein gutes Beispiel ist der *Laches*. Was ist Tapferkeit? Der Feldherr Laches antwortet: auf seinem Posten bleiben und nicht fliehen (190e). Sokrates erinnert an die Spartaner bei Plataiai. Sie wichen zurück, drehten um und siegten (191c). Laches hat also nur einen Fall genannt, nicht das Gemeinsame aller Fälle. Sein zweiter Versuch: Tapferkeit ist eine Beharrlichkeit der Seele (192b). Aber dumme Beharrlichkeit schadet, und Tapferkeit soll etwas Gutes sein (192d). So geht es weiter, bis alle ratlos sind. Das Bild der Hebamme stammt aus dem *Theaitetos* (149a–151d). Dort prüft Sokrates auch, ob der geborene Gedanke lebensfähig ist. Seine Fragen sind also kein Trick, um eine vorher feststehende Antwort herauszulocken.
+:::
+
 ### Tugend ist Wissen
 
 Niemand schadet sich absichtlich. Weil Unrecht der eigenen Seele schadet, tut nach Sokrates niemand wissentlich Unrecht. Wer das Gute kennt, handelt gut. Deshalb hält er Unrechttun für schlimmer als Unrechtleiden.
+
+::: {.mehr titel="Genauer"}
+Im *Protagoras* prüft Sokrates die übliche Ansicht, dass Lust uns gegen besseres Wissen verführt (352d–e). Er vergleicht das mit dem Sehen: Nahes wirkt größer als Fernes. Ebenso überschätzen wir die nahe Lust und unterschätzen den späteren Schaden. Wer richtig messen könnte, würde sich nicht täuschen lassen (356c–e). Wer schlecht handelt, hat sich demnach verrechnet. Das heißt nicht, dass Unrecht folgenlos bleiben soll. Im *Gorgias* möchte Sokrates weder Unrecht tun noch leiden; müsste er wählen, würde er es lieber leiden (469c). Am schlimmsten steht es für ihn um den, der Unrecht tut und nicht bestraft wird, denn die Strafe befreit die Seele von einem Übel (479d).
+:::
 
 ## Hauptwerke
 
@@ -67,7 +83,7 @@ Niemand schadet sich absichtlich. Weil Unrecht der eigenen Seele schadet, tut na
 ## Lückentext
 
 ::: {.lueckentext extra="Rhetorik|Sparta|Aristoteles|Glück"}
-Sokrates lebte in [Athen]{.luecke} und hinterließ keine Schriften. Was wir über ihn wissen, stammt vor allem von seinem Schüler [Platon]{.luecke}. Seine Gesprächskunst nannte er [Maieutik]{.luecke auch="Mäeutik|Hebammenkunst"}, weil er Einsichten nur ans Licht hilft. Endet ein Gespräch ohne Ergebnis, spricht man von einer [Aporie]{.luecke}. Nach dem ethischen Intellektualismus ist Tugend eine Form von [Wissen]{.luecke auch="Erkenntnis"}. Seine Verteidigungsrede heißt [Apologie]{.luecke}.
+Sokrates lebte in [Athen]{.luecke} und hinterließ keine Schriften. Was wir über ihn wissen, stammt vor allem von seinem Schüler [Platon]{.luecke}. Bei Platon vergleicht er seine Gesprächskunst mit der Hebammenkunst, griechisch [Maieutik]{.luecke auch="Mäeutik"}, weil er Einsichten nur ans Licht hilft. Endet ein Gespräch ohne Ergebnis, spricht man von einer [Aporie]{.luecke}. Nach dem ethischen Intellektualismus ist Tugend eine Form von [Wissen]{.luecke auch="Erkenntnis"}. Seine Verteidigungsrede heißt [Apologie]{.luecke}.
 :::
 
 ## Karteikarten

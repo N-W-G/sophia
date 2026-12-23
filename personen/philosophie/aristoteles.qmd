@@ -43,17 +43,29 @@ karten2:
 
 Aristoteles kam mit siebzehn Jahren an die Akademie [Platons](platon.qmd) und blieb zwanzig Jahre. Danach unterrichtete er den späteren Alexander den Großen. 335 v. Chr. gründete er in Athen seine eigene Schule, das Lykeion. Als sich nach Alexanders Tod die Stimmung gegen Makedonien wandte, verließ er die Stadt.
 
+::: {.mehr titel="Mehr aus dem Leben"}
+Nach Platons Tod ging Aristoteles nach Assos an der Küste der heutigen Türkei. Dort herrschte sein Freund Hermeias. Wahrscheinlich begann er hier, Meerestiere zu erforschen. Etwa drei Jahre später zog er auf die Insel Lesbos und arbeitete mit Theophrast weiter. Er heiratete Pythias, die Nichte des Hermeias; ihre Tochter hieß ebenfalls Pythias. 343 v. Chr. holte ihn König Philipp nach Makedonien. Sein Schüler Alexander war damals dreizehn. Am Ende seines Lebens floh Aristoteles nach Chalkis auf Euböa und starb dort ein Jahr später. Er wolle nicht zulassen, dass sich Athen ein zweites Mal an der Philosophie vergeht, soll er gesagt haben. Das ist eine antike Anekdote, keine gesicherte Aussage.
+:::
+
 ## Grundgedanken
 
 ### Das Wesen liegt in den Dingen
 
 Aristoteles geht von dem aus, was man beobachten kann. Jedes Ding ist geformter Stoff: Die Statue ist Bronze in einer bestimmten Gestalt. Die Form existiert nicht in einem eigenen Reich. Veränderung heißt, dass etwas *Mögliches* zu etwas *Wirklichem* wird: aus der Eichel die Eiche.
 
-Um etwas zu erklären, fragt man nach vier Ursachen: Woraus ist es? Was ist es? Wer hat es hervorgebracht? Wozu ist es da? Die letzte Frage zeigt sein *teleologisches* Denken, denn alles in der Natur ist auf ein Ziel hin angelegt.
+Um etwas zu erklären, fragt man nach vier Ursachen: Woraus ist es? Was ist es? Wer hat es hervorgebracht? Wozu ist es da? Die letzte Frage zeigt sein *teleologisches* Denken, denn Lebewesen und ihre Teile sind für ihn auf ein Ziel hin angelegt.
+
+::: {.mehr titel="Genauer"}
+In der *Physik* (II 8, 198b) prüft Aristoteles einen Einwand. Regen fällt nicht, damit das Korn wächst. Könnten dann nicht auch die Zähne nur zufällig so gewachsen sein, dass die vorderen schneiden und die hinteren mahlen? Er antwortet: Was immer oder meistens so geschieht, ist kein Zufall. Zähne wachsen regelmäßig in dieser Anordnung, also gehört ihr Nutzen zur Erklärung. Das heißt nicht, dass jemand die Zähne geplant hat. Gemeint ist ein Ziel, das im Lebewesen selbst liegt. Auch braucht nicht alles einen Zweck: Eine Mondfinsternis hat nach Aristoteles keine Zweckursache (*Metaphysik* VIII 4, 1044b). Die vier Ursachen sind also vier Arten von Erklärung, nicht vier Ereignisse nacheinander.
+:::
 
 ### Das gelingende Leben
 
 Jedes Handeln zielt auf ein Gut. Damit das Streben nicht leer bleibt, muss es ein Ziel geben, das wir nur um seiner selbst willen wollen: die *Eudaimonia*. Worin besteht sie? Aristoteles fragt nach der besonderen Leistung des Menschen (*ergon*). Leben teilt er mit Pflanzen, Wahrnehmung mit Tieren. Eigentümlich ist ihm die Vernunft. Das gute Leben ist deshalb die *Tätigkeit der Seele gemäß der Tugend*, und zwar ein ganzes Leben lang. Freunde, Gesundheit und ein gewisser Wohlstand gehören dazu.
+
+::: {.mehr titel="Genauer"}
+Das Ergon-Argument steht in *NE* I 6 (1097b–1098a; in anderen Ausgaben I 7). Aristoteles erklärt es am Kitharaspieler: Seine Aufgabe ist das Spielen, die des guten Kitharaspielers das gute Spielen. Ebenso lebt der gute Mensch gut, wenn er seine Vernunft gut gebraucht. Ein einzelner schöner Tag reicht dafür nicht, so wie eine Schwalbe noch keinen Frühling macht (1098a). *Eudaimonia* ist daher keine gute Laune, sondern beschreibt ein ganzes Leben. Ganz in unserer Hand liegt sie nicht. Ohne Freunde oder Mittel lässt sich vieles Gute nicht tun (1099a–b). König Priamos verlor im Alter alles; niemand nennt ihn glücklich (1100a). Kritisch kann man fragen: Hat der Mensch überhaupt eine Aufgabe, so wie ein Musiker eine hat?
+:::
 
 ### Tugend als Mitte
 
@@ -66,6 +78,10 @@ Tugenden sind nicht angeboren. Wie ein Handwerk lernt man sie durch Übung.
 | Stumpfheit | Besonnenheit | Zügellosigkeit |
 
 Die Mitte ist kein Durchschnitt. Sie hängt von Person und Lage ab; sie zu treffen, verlangt Klugheit (*phronesis*). Manches hat keine Mitte: Mord und Neid sind immer schlecht.
+
+::: {.mehr titel="Genauer"}
+Die Mitte „für uns“ erklärt Aristoteles am Essen (1106a–b). Sind zehn Minen (ein Gewicht) viel und zwei wenig, dann sind sechs die rechnerische Mitte. Für den Ringer Milon wäre das zu wenig, für einen Anfänger zu viel. Tugend heißt deshalb nicht, immer mäßig zu fühlen. Auch starker Zorn kann richtig sein, wenn er die richtige Person trifft, im richtigen Maß, zur richtigen Zeit und aus dem richtigen Grund (1109a). Für den Alltag gibt Aristoteles Ratschläge: Meide das schlimmere Extrem. Kenne deine eigene Neigung und steuere dagegen, so wie man krummes Holz gerade biegt. Sei besonders vorsichtig bei dem, was Lust macht (1109a–b).
+:::
 
 ## Hauptwerke
 

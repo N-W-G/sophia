@@ -46,11 +46,19 @@ karten2:
 
 Platon stammte aus einer vornehmen Athener Familie. Der Tod seines Lehrers [Sokrates](sokrates.qmd) erschütterte sein Vertrauen in die Politik. Um 387 v. Chr. gründete er die Akademie, die mit Unterbrechungen bis in die Spätantike bestand. In Syrakus versuchte er, Herrscher für seine politischen Gedanken zu gewinnen, und scheiterte.
 
+::: {.mehr titel="Mehr aus dem Leben"}
+Platon tritt in seinen Dialogen nie selbst als Sprecher auf, wird aber erwähnt. In der *Apologie* bürgt er mit Freunden für eine Geldstrafe von dreißig Minen (38b). Beim Tod des Sokrates fehlte er, er war wohl krank (*Phaidon* 59b). Nach Syrakus reiste er dreimal. Beim zweiten und dritten Mal ging es um den jungen Tyrannen Dionysios II., und zeitweise hielt dieser ihn fest. Unsere wichtigste Quelle dafür ist der *Siebte Brief*, dessen Echtheit umstritten ist. Zur Akademie sollen auch zwei Frauen gehört haben, Lastheneia und Axiothea. Unsicher sind zwei bekannte Geschichten: dass Platon als Sklave verkauft wurde und dass er eigentlich Aristokles hieß.
+:::
+
 ## Grundgedanken
 
 ### Die Ideenlehre
 
 Viele Dinge sind schön, aber keines ist es vollkommen und für immer. Was macht sie alle schön? Platon antwortet: die Teilhabe an der *Idee* des Schönen. Ideen entstehen nicht, vergehen nicht und lassen sich nur denken. Die Sinne liefern bloß Meinung (*doxa*), das Denken Wissen (*episteme*).
+
+::: {.mehr titel="Genauer"}
+Im *Phaidon* (74a–75b) nimmt Platon das Gleiche als Beispiel. Zwei Hölzer erscheinen einmal gleich, ein andermal ungleich. Das Gleiche selbst ist nie ungleich. Trotzdem messen wir die Hölzer daran und merken, dass sie dahinter zurückbleiben. Also müssen wir den Maßstab schon kennen, bevor wir die Hölzer sehen. Eine Idee ist deshalb kein Einfall im Kopf. Sie besteht nach Platon unabhängig davon, ob jemand an sie denkt. Platon sah selbst Schwierigkeiten. Im *Parmenides* wird der junge Sokrates gefragt, ob es auch Ideen von Haar und Schmutz gibt (130c). Und wenn große Dinge durch die Idee der Größe groß sind, braucht man dann für die Dinge und die Idee zusammen noch eine weitere Idee, und so fort (132a–b)?
+:::
 
 ### Das Höhlengleichnis
 
@@ -64,6 +72,10 @@ Gefangene sitzen gefesselt in einer Höhle und halten Schatten an der Wand für 
 | Dinge im Freien | die Ideen |
 | Sonne | die Idee des Guten |
 
+::: {.mehr titel="Genauer"}
+Das Gleichnis beginnt in der *Politeia* bei 514a. Oft wird übersehen, dass die Schatten nicht von echten Dingen stammen. Hinter einer Mauer tragen Menschen künstliche Figuren an einem Feuer vorbei (514b–515a). Die Gefangenen sehen also Abbilder von Nachbildungen. Sokrates sagt ausdrücklich, sie seien uns ähnlich (515a). Bildung heißt danach nicht, Wissen in eine leere Seele zu füllen, so als setzte man blinden Augen das Sehen ein. Die Fähigkeit ist schon da, die ganze Seele muss sich nur umwenden (518b–d). Auch die Rückkehr gehört dazu. Wer das Licht gesehen hat, würde gern oben bleiben. Die Gründer des Staates sollen ihn aber zwingen, wieder hinabzusteigen und zu regieren (519c–520a).
+:::
+
 ### Seele und Staat
 
 Die Seele hat drei Teile, der Staat drei Stände. Beide sind gerecht, wenn jeder Teil das Seine tut.
@@ -75,6 +87,10 @@ Die Seele hat drei Teile, der Staat drei Stände. Beide sind gerecht, wenn jeder
 | Begierde | Bauern und Handwerker | Besonnenheit, die alle Stände brauchen |
 
 Die Gerechtigkeit ist die vierte Tugend: die richtige Ordnung des Ganzen.
+
+::: {.mehr titel="Genauer"}
+Warum hat die Seele Teile? Platon argumentiert so: Dasselbe kann nicht zugleich und in derselben Hinsicht Gegensätzliches tun. Ein Durstiger will aber trinken und hält sich zugleich zurück. Also wirken in ihm zwei Kräfte (439a–d). Den dritten Teil zeigt die Geschichte von Leontios: Er will Leichen anstarren, schämt sich und wird wütend auf seine Gier (439e–440a). Der Zorn steht hier gegen die Begierde. „Das Seine tun“ meint vor allem die innere Ordnung, nicht nur den Beruf (443c–d). Die Wächter leben übrigens nicht im Luxus: Privatbesitz ist ihnen bis auf das Nötigste verboten (416d). Geeignete Frauen sollen dieselbe Ausbildung bekommen und können ebenfalls regieren (451e–452a, 540c).
+:::
 
 ## Hauptwerke
 

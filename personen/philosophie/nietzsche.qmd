@@ -46,6 +46,10 @@ karten2:
 
 Nietzsche war Sohn eines lutherischen Pfarrers. Mit 24 Jahren wurde er Professor für klassische Philologie in Basel. Zehn Jahre später gab er die Stelle wegen seiner Krankheit auf und lebte als freier Schriftsteller in der Schweiz, Italien und Frankreich. Anfang 1889 brach er in Turin zusammen und blieb bis zu seinem Tod geistig umnachtet. Seine Schwester verwaltete den Nachlass und fälschte Teile davon.
 
+::: {.mehr titel="Mehr aus dem Leben"}
+Nietzsche war vier Jahre alt, als sein Vater starb. Er wuchs in Naumburg bei Mutter, Schwester, Großmutter und zwei Tanten auf und besuchte das Internat Schulpforta. Lange war er mit Richard Wagner befreundet. Migräne, Sehstörungen und Erbrechen zwangen ihn 1879, die Professur aufzugeben. Danach lebte er staatenlos und zog oft um: im Sommer meist nach Sils Maria, im Winter ans Mittelmeer. 1882 machte er Lou Salomé einen Heiratsantrag, sie lehnte ab. Oft wird erzählt, er habe in Turin ein geschlagenes Pferd umarmt. Das ist nicht gesichert; die Geschichte taucht erst 1900 in einem Zeitungsbericht auf. Sicher ist, dass ihn sein Freund Franz Overbeck aus Turin abholte.
+:::
+
 ## Grundgedanken
 
 ### Der Tod Gottes
@@ -56,13 +60,25 @@ Nietzsche war Sohn eines lutherischen Pfarrers. Mit 24 Jahren wurde er Professor
 
 Der „tolle Mensch“ jubelt nicht. Er ist entsetzt, weil niemand die Folgen begreift: Ohne Gott gibt es keinen vorgegebenen Sinn und keine selbstverständliche Moral mehr. Die Gefahr heißt *Nihilismus*.
 
+::: {.mehr titel="Genauer"}
+Der tolle Mensch spricht nicht zu Gläubigen. Auf dem Markt stehen Leute, die *nicht* an Gott glauben und ihn auslachen. Sie halten die Sache für erledigt. Er dagegen fragt, wer uns den Schwamm gab, um den ganzen Horizont wegzuwischen, und ob es noch ein Oben und Unten gibt. Am Ende wirft er seine Laterne zu Boden und sagt: „Ich komme zu früh“ (§ 125). Der Gedanke steht schon in § 108: Gottes *Schatten* wird noch lange zu sehen sein. Damit lassen sich Überzeugungen deuten, die weiterleben, obwohl ihr Grund fehlt. In § 343 klingt Nietzsche anders. Für die freien Geister ist das Ereignis auch eine Befreiung. Nietzsche will also weder beweisen, dass es Gott nicht gibt, noch klagt er nur.
+:::
+
 ### Woher kommt die Moral?
 
-Nietzsche fragt nicht, ob Moral gilt, sondern wie sie entstanden ist. In der *Herrenmoral* nannten sich die Vornehmen gut und die anderen schlecht. Die Schwachen konnten sich nicht wehren und rächten sich mit Werten: Nun galten Stärke und Stolz als böse, Demut und Mitleid als gut. Diese Umwertung habe im Christentum gesiegt.
+Nietzsche fragt, wie die Moral entstanden ist, um dann zu prüfen, was sie wert ist. In der *Herrenmoral* nannten sich die Vornehmen gut und die anderen schlecht. Die Schwachen konnten sich nicht wehren und rächten sich mit Werten: Nun galten Stärke und Stolz als böse, Demut und Mitleid als gut. Diese Umwertung habe im Christentum gesiegt.
+
+::: {.mehr titel="Genauer"}
+Nietzsche beginnt mit der Sprache (*GM* I 4): „Schlecht“ hieß ursprünglich dasselbe wie „schlicht“ und bezeichnete den einfachen Mann. In I 10 beschreibt er den Umschlag. Die Vornehmen sagen zuerst Ja zu sich selbst; „schlecht“ ist nur ein Nebengedanke. Das Ressentiment sagt zuerst Nein zum anderen, und erst daraus entsteht sein „gut“. Dazu passt das Bild in I 13: Lämmer nennen Raubvögel böse und sich selbst gut. Nietzsche findet das verständlich. Falsch sei aber, der Stärke vorzuwerfen, dass sie sich als Stärke zeigt, als könnte sie auch anders. Die Herkunft ist für ihn nur Vorarbeit. Eigentlich will er wissen, was unsere moralischen Werte selbst *wert* sind (Vorrede 6). Alle Wertungen verwirft er dabei nicht: „Jenseits von Gut und Böse“ heiße nicht „Jenseits von Gut und Schlecht“ (I 17).
+:::
 
 ### Übermensch und ewige Wiederkunft
 
 Wer den Nihilismus überwindet, trägt keine alten Pflichten mehr und kämpft auch nicht nur dagegen an. Er spielt wie ein Kind und schafft neue Werte. Ob ihm das gelingt, zeigt eine Frage: Würdest du dein Leben noch einmal wollen, und noch unzählige Male, ohne Änderung?
+
+::: {.mehr titel="Genauer"}
+In der Vorrede zum *Zarathustra* steht dem Übermenschen ein Gegenbild gegenüber: der *letzte Mensch*. Er sucht nur Wärme und Behagen, meidet jedes Wagnis und hält das für Glück. Die Menge will ausgerechnet ihn haben. Der Übermensch ist keine neue Tierart. In *Ecce Homo* spottet Nietzsche über Gelehrte, die ihn darwinistisch verstehen („Warum ich so gute Bücher schreibe“, 1). Die ewige Wiederkunft führt in der *Fröhlichen Wissenschaft* (§ 341) ein Dämon ein, der nachts in die Einsamkeit schleicht. Würdest du ihn verfluchen oder seine Botschaft göttlich nennen? Man muss dafür nicht glauben, dass sich die Welt wirklich wiederholt. Die Frage wirkt schon als Gedanke: Sie legt Gewicht auf jede Entscheidung.
+:::
 
 ## Hauptwerke
 
