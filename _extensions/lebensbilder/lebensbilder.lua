@@ -29,7 +29,7 @@ end
 
 local function abhaengigkeiten()
   quarto.doc.add_html_dependency({
-    name = "lebensbilder", version = "0.1.0",
+    name = "lebensbilder", version = "0.2.0",
     stylesheets = { "lebensbilder.css" },
     scripts = { { path = "lebensbilder.js", afterBody = true } },
   })

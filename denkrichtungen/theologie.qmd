@@ -4,12 +4,16 @@ subtitle: "Wie Christinnen und Christen über Gott nachdenken, und was dagegen e
 karten:
   theo-patristik: ["Was ist die Patristik?", "Die Theologie der Kirchenväter in den ersten Jahrhunderten (bis etwa 8. Jh.). Sie formuliert Grundlehren wie die Dreifaltigkeit. Wichtigster Vertreter im Westen: Augustinus."]
   theo-scholastik: ["Was kennzeichnet die Scholastik?", "Glaubensfragen werden an Schulen und Universitäten mit Mitteln der Logik geklärt: Frage, Einwände, Antwort. Vertreter: Anselm von Canterbury, Thomas von Aquin."]
-  theo-dialektisch: ["Was betont die dialektische Theologie?", "Gott ist der ganz Andere. Der Mensch erkennt ihn nur, weil Gott sich offenbart, nicht durch Vernunft oder Kultur. Hauptvertreter: Karl Barth."]
   theo-feuerbach: ["Was besagt Feuerbachs Projektionsthese?", "Der Mensch überträgt sein eigenes Wesen und seine Wünsche auf ein Wesen außerhalb. Nicht Gott schuf den Menschen, sondern der Mensch Gott."]
   theo-marx: ["Wie deutet Marx die Religion?", "Als „Opium des Volks“: Sie tröstet über elende Verhältnisse hinweg und ist zugleich ein Protest gegen sie."]
-  theo-freud: ["Wie erklärt Freud Religion?", "Als Illusion, die einem Wunsch entspringt: der kindlichen Sehnsucht nach einem schützenden Vater (*Die Zukunft einer Illusion*, 1927)."]
   theo-theodizee: ["Was fragt die Theodizee?", "Wie kann ein allmächtiger, allwissender und guter Gott das Leid in der Welt zulassen? Der Begriff stammt von Leibniz (1710)."]
+karten2:
+  theo-dialektisch: ["Was betont die dialektische Theologie?", "Gott ist der ganz Andere. Der Mensch erkennt ihn nur, weil Gott sich offenbart, nicht durch Vernunft oder Kultur. Hauptvertreter: Karl Barth."]
+  theo-freud: ["Wie erklärt Freud Religion?", "Als Illusion, die einem Wunsch entspringt: der kindlichen Sehnsucht nach einem schützenden Vater (*Die Zukunft einer Illusion*, 1927)."]
   theo-bonhoeffer: ["Was meint Bonhoeffer mit billiger und teurer Gnade?", "Billige Gnade vergibt ohne Folgen für das Leben. Teure Gnade ruft in die Nachfolge (*Nachfolge*, 1937)."]
+  theo-projektion-kritik: ["Was lässt sich gegen die Projektionsthese einwenden?", "Dass sich jemand etwas wünscht, beweist nicht, dass es das nicht gibt. Die Entstehung eines Glaubens entscheidet nicht über seine Wahrheit."]
+  theo-freier-wille: ["Wie antwortet die Verteidigung mit dem freien Willen auf die Theodizee, und was bleibt offen?", "Das Böse kommt von frei handelnden Geschöpfen. Offen bleibt das Leid durch Krankheiten und Naturkatastrophen."]
+  theo-jonas: ["Welche Folgerung zieht Hans Jonas aus Auschwitz für den Gottesbegriff?", "Gott kann nicht als allmächtig gedacht werden, wenn er gut und verstehbar bleiben soll."]
 ---
 
 ## Worum es geht

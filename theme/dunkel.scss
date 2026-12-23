@@ -1,0 +1,35 @@
+/*-- scss:defaults --*/
+$body-bg: #111822;
+$body-color: #dfe7ee;
+$primary: #74cdc8;
+$link-color: #74cdc8;
+$navbar-bg: #1b2430;
+$navbar-fg: #dfe7ee;
+$navbar-hl: #74cdc8;
+$footer-bg: #111822;
+$footer-fg: #a5b4c1;
+$sidebar-bg: #111822;
+$form-select-indicator-color: #a5b4c1;
+
+/*-- scss:rules --*/
+:root {
+  color-scheme: dark;
+  --so-grund: #1b2430;
+  --so-flaeche: #232e3c;
+  --so-flaeche2: #2d3a4a;
+  --so-linie: #364556;
+  --so-leise: #a5b4c1;
+  --so-akzent: #74cdc8;
+  --so-auf-akzent: #0d1c20;
+  --so-philosophie: #74cdc8;
+  --so-christentum: #eb9fc6;
+  --so-fokus: #e5b965;
+  --so-gut: #7ed0a0;
+  --so-schlecht: #f39c8d;
+  --so-antwort: #e5b965;
+  --so-schatten: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .28);
+  --so-himmel:
+    radial-gradient(60rem 38rem at 88% -8%, #40294a 0%, transparent 70%),
+    radial-gradient(56rem 42rem at -6% 12%, #123c46 0%, transparent 68%),
+    radial-gradient(60rem 44rem at 70% 108%, #3a2a30 0%, transparent 70%);
+}

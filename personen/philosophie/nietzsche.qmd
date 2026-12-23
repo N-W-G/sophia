@@ -32,10 +32,13 @@ karten:
   nietzsche-nihilismus: ["Was ist Nihilismus bei Nietzsche?", "Die obersten Werte entwerten sich, es fehlt die Antwort auf das Warum. Er ist die Folge des Todes Gottes und soll überwunden werden."]
   nietzsche-uebermensch: ["Was ist der Übermensch?", "Ein Ziel, kein biologischer Typ: der Mensch, der sich selbst überwindet, eigene Werte schafft und das Leben bejaht."]
   nietzsche-verwandlungen: ["Welche drei Verwandlungen des Geistes nennt Zarathustra?", "Kamel (trägt fremde Pflichten: „Du sollst“), Löwe (erkämpft Freiheit: „Ich will“), Kind (schafft neue Werte)."]
+karten2:
   nietzsche-ressentiment: ["Was ist Ressentiment?", "Der aufgestaute Groll der Unterlegenen, die sich nicht durch Taten wehren können. In der *Genealogie* wird er schöpferisch und erzeugt eine neue Moral."]
   nietzsche-herren-sklaven: ["Unterschied zwischen Herren- und Sklavenmoral?", "Herrenmoral geht von sich aus: gut = vornehm, stark; schlecht = gewöhnlich. Sklavenmoral geht vom Feind aus: böse = die Starken; gut = demütig, mitleidig."]
   nietzsche-wiederkunft: ["Welche Frage stellt der Gedanke der ewigen Wiederkunft?", "Könntest du wollen, dass dein Leben sich genau so unendlich oft wiederholt? Er prüft, ob man das Leben bejaht (*amor fati*)."]
   nietzsche-wille-zur-macht-buch: ["Warum ist *Der Wille zur Macht* kein Werk Nietzsches?", "Das Buch wurde nach seinem Zusammenbruch aus Notizen zusammengestellt, unter Mitwirkung seiner Schwester Elisabeth Förster-Nietzsche."]
+  nietzsche-genealogie: ["Was untersucht eine Genealogie der Moral?", "Unter welchen Bedingungen Menschen die Werte „gut“ und „böse“ erfanden, und was diese Werte selbst wert sind."]
+  nietzsche-wille-zur-macht: ["Was meint Nietzsche mit „Wille zur Macht“?", "Leben will nicht nur überleben, sondern wachsen, gestalten und sich steigern. Gemeint ist nicht bloß politische Herrschaft."]
 ---
 
 ## Leben

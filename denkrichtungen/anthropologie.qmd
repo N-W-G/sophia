@@ -4,10 +4,14 @@ subtitle: "Was ist der Mensch?"
 karten:
   anthro-dualismus: ["Was ist das Leib-Seele-Problem?", "Die Frage, wie Bewusstsein und Körper zusammenhängen. Der Dualismus nimmt zwei Substanzen an und muss erklären, wie sie aufeinander wirken."]
   anthro-gehlen: ["Was meint Gehlen mit „Mängelwesen“?", "Dem Menschen fehlen Instinkte und Spezialorgane. Er gleicht das durch Handeln, Kultur und Institutionen aus."]
-  anthro-plessner: ["Was ist exzentrische Positionalität bei Plessner?", "Der Mensch lebt nicht nur aus seiner Mitte heraus wie das Tier, sondern kann sich von außen betrachten."]
   anthro-sartre: ["Was bedeutet „Die Existenz geht der Essenz voraus“?", "Der Mensch ist zuerst da und macht sich dann durch seine Entscheidungen zu dem, was er ist. Es gibt keine vorgegebene Natur (Sartre)."]
-  anthro-freiheit: ["Warum ist der Mensch nach Sartre „zur Freiheit verurteilt“?", "Er hat sich nicht selbst geschaffen, ist aber für alles verantwortlich, was er tut. Auch nicht zu wählen, ist eine Wahl."]
   anthro-kompatibilismus: ["Was behauptet der Kompatibilismus?", "Freiheit und Determinismus sind vereinbar: Frei ist, wer tut, was er selbst will, auch wenn dieser Wille Ursachen hat."]
+karten2:
+  anthro-plessner: ["Was ist exzentrische Positionalität bei Plessner?", "Der Mensch lebt nicht nur aus seiner Mitte heraus wie das Tier, sondern kann sich von außen betrachten."]
+  anthro-freiheit: ["Warum ist der Mensch nach Sartre „zur Freiheit verurteilt“?", "Er hat sich nicht selbst geschaffen, ist aber für alles verantwortlich, was er tut. Auch nicht zu wählen, ist eine Wahl."]
+  anthro-searle: ["Was soll Searles chinesisches Zimmer zeigen?", "Wer Zeichen nur nach Regeln verarbeitet, versteht sie nicht. Ein Programm allein hat also noch keinen Geist."]
+  anthro-scheler: ["Was bedeutet Weltoffenheit bei Max Scheler?", "Der Mensch ist nicht an Triebe und eine feste Umwelt gebunden. Durch den Geist kann er Dinge sachlich betrachten."]
+  anthro-beauvoir: ["Was meint de Beauvoir mit „Man kommt nicht als Frau zur Welt, man wird es“?", "Was als weiblich gilt, ist nicht naturgegeben, sondern wird durch Erziehung und Gesellschaft gemacht."]
 ---
 
 ## Worum es geht

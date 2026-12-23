@@ -5,16 +5,19 @@ kartenstapel: "Gottesbeweise"
 karten:
   gb-a-priori: ["Welcher Gottesbeweis kommt ohne Erfahrung aus (*a priori*)?", "Der ontologische. Er geht nur vom Begriff Gottes aus. Kosmologischer und teleologischer Beweis setzen bei der Erfahrung an (*a posteriori*)."]
   gb-anselm: ["Wie argumentiert Anselm von Canterbury?", "Gott ist das, worüber hinaus nichts Größeres gedacht werden kann. Existierte er nur im Verstand, könnte man etwas Größeres denken: dasselbe, aber wirklich. Also existiert Gott wirklich."]
-  gb-gaunilo: ["Was wendet Gaunilo gegen Anselm ein?", "So ließe sich auch eine vollkommene Insel herbeibeweisen. Anselm antwortet: Der Gedanke gilt nur für das, worüber hinaus nichts Größeres gedacht werden kann, nicht für Inseln."]
-  gb-kant-onto: ["Wie kritisiert Kant den ontologischen Beweis?", "Sein ist kein reales Prädikat: Existenz fügt dem Begriff einer Sache nichts hinzu. Hundert wirkliche Taler enthalten nicht mehr als hundert mögliche."]
   gb-kosmologisch: ["Wovon geht der kosmologische Beweis aus?", "Von der Existenz der Welt: Alles Bedingte, Bewegte oder Zufällige braucht einen Grund. Die Reihe muss in etwas enden, das nicht mehr begründet werden muss."]
-  gb-kosmo-kritik: ["Nenne zwei Einwände gegen den kosmologischen Beweis.", "1. Kausalität gilt nur innerhalb der Erfahrung (Kant). 2. Die Welt als Ganzes könnte ohne Ursache sein (Hume, Russell)."]
   gb-teleologisch: ["Wovon geht der teleologische Beweis aus?", "Von Ordnung und Zweckmäßigkeit in der Natur. Sie verweist auf einen planenden Geist. Bekannt ist Paleys Vergleich mit einer Uhr."]
-  gb-darwin: ["Warum trifft Darwin den teleologischen Beweis?", "Variation und natürliche Auslese erklären Anpassung ohne Planer."]
-  gb-feinabstimmung: ["Was ist das Argument der Feinabstimmung?", "Schon kleine Änderungen der Naturkonstanten hätten Leben unmöglich gemacht. Das spreche für Absicht. Gegner verweisen etwa auf viele Universen."]
   gb-moralisch: ["Wie argumentiert Kants moralischer „Beweis“?", "Das höchste Gut verlangt, dass Tugend und Glück zusammenfallen. Nur Gott könnte das sichern. Deshalb postuliert die praktische Vernunft Gott. Das ist kein Wissen, sondern ein Vernunftglaube."]
   gb-pascal: ["Ist Pascals Wette ein Gottesbeweis?", "Nein. Sie zeigt nicht, dass Gott existiert, sondern dass es klug sei, auf ihn zu setzen: Gewinnt man, gewinnt man alles, verliert man, fast nichts."]
+karten2:
+  gb-gaunilo: ["Was wendet Gaunilo gegen Anselm ein?", "So ließe sich auch eine vollkommene Insel herbeibeweisen. Anselm antwortet: Der Gedanke gilt nur für das, worüber hinaus nichts Größeres gedacht werden kann, nicht für Inseln."]
+  gb-kant-onto: ["Wie kritisiert Kant den ontologischen Beweis?", "Sein ist kein reales Prädikat: Existenz fügt dem Begriff einer Sache nichts hinzu. Hundert wirkliche Taler enthalten nicht mehr als hundert mögliche."]
+  gb-kosmo-kritik: ["Nenne zwei Einwände gegen den kosmologischen Beweis.", "1. Kausalität gilt nur innerhalb der Erfahrung (Kant). 2. Die Welt als Ganzes könnte ohne Ursache sein (Hume, Russell)."]
+  gb-darwin: ["Warum trifft Darwin den teleologischen Beweis?", "Variation und natürliche Auslese erklären Anpassung ohne Planer."]
+  gb-feinabstimmung: ["Was ist das Argument der Feinabstimmung?", "Schon kleine Änderungen der Naturkonstanten hätten Leben unmöglich gemacht. Das spreche für Absicht. Gegner verweisen etwa auf viele Universen."]
   gb-euthyphron: ["Welche Frage stellt das Euthyphron-Dilemma?", "Ist etwas gut, weil Gott es will, oder will Gott es, weil es gut ist? Im ersten Fall wirkt Moral willkürlich, im zweiten ist sie unabhängig von Gott."]
+  gb-plantinga: ["Wie erneuert Plantinga den ontologischen Beweis, und wo setzt die Kritik an?", "Ist ein notwendiges Wesen möglich, dann existiert es. Fraglich ist, warum man diese Möglichkeit annehmen soll."]
+  gb-kalam: ["Wie lautet das Kalam-Argument?", "Was zu existieren beginnt, hat eine Ursache. Das Universum begann zu existieren. Also hat es eine Ursache."]
 ---
 
 ## Überblick

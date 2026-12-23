@@ -54,11 +54,15 @@ personen, karten, ids = [], [], set()
 
 
 def sammle_karten(meta, stapel, gruppe, seite, quelle):
-    for kid, (vorne, hinten) in (meta.get("karten") or {}).items():
-        if kid in ids:
-            fehler.append(f"{quelle}: Karten-ID „{kid}“ gibt es schon")
-        ids.add(kid)
-        karten.append({"id": kid, "v": md(vorne), "r": md(hinten), "stapel": stapel, "gruppe": gruppe, "seite": seite})
+    """`karten:` ist Stufe 1 (Grundlagen), `karten2:` Stufe 2 (Vertiefung)."""
+    thema = Path(seite).stem if Path(seite).stem != "index" else Path(seite).parent.name
+    for stufe, feld in ((1, "karten"), (2, "karten2")):
+        for kid, (vorne, hinten) in (meta.get(feld) or {}).items():
+            if kid in ids:
+                fehler.append(f"{quelle}: Karten-ID „{kid}“ gibt es schon")
+            ids.add(kid)
+            karten.append({"id": kid, "v": md(vorne), "r": md(hinten), "thema": thema, "stufe": stufe,
+                           "stapel": stapel, "gruppe": gruppe, "seite": seite})
 
 
 for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):

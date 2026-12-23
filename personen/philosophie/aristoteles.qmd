@@ -25,14 +25,18 @@ person:
       extern: {name: "Übersetzung von Kirchmann beim Internet Archive", url: "https://archive.org/details/MN40043ucmf_0"}
 karten:
   aristoteles-eudaimonia: ["Was meint Aristoteles mit *Eudaimonia*?", "Das gelingende Leben, oft mit „Glückseligkeit“ übersetzt. Kein Gefühl, sondern eine Tätigkeit über das ganze Leben. Sie ist das höchste Gut, weil wir sie nie um etwas anderen willen wollen."]
-  aristoteles-ergon: ["Wie begründet das Ergon-Argument, worin das gute Leben besteht?", "Gut ist etwas, wenn es seine eigentümliche Aufgabe (*ergon*) gut erfüllt. Die des Menschen ist die vernunftgemäße Tätigkeit der Seele. Also besteht das gute Leben darin, sie gut auszuüben."]
   aristoteles-mesotes: ["Was besagt die Mesotes-Lehre?", "Eine Charaktertugend ist die Mitte zwischen Übermaß und Mangel, bezogen auf uns und bestimmt durch Vernunft. Beispiel: Tapferkeit zwischen Tollkühnheit und Feigheit."]
   aristoteles-gewoehnung: ["Wie erwirbt man nach Aristoteles Charaktertugenden?", "Durch Gewöhnung: Gerecht wird man, indem man gerecht handelt."]
   aristoteles-tugendarten: ["Welche zwei Arten von Tugend unterscheidet Aristoteles?", "Verstandestugenden (durch Belehrung, z. B. Klugheit) und Charaktertugenden (durch Gewöhnung, z. B. Tapferkeit)."]
-  aristoteles-ursachen: ["Welche vier Ursachen unterscheidet Aristoteles?", "Stoffursache, Formursache, Wirkursache und Zweckursache."]
   aristoteles-politikon: ["Was bedeutet *zoon politikon*?", "Der Mensch ist von Natur ein Wesen, das in der Gemeinschaft der Polis lebt und sich nur dort entfaltet."]
+karten2:
+  aristoteles-ergon: ["Wie begründet das Ergon-Argument, worin das gute Leben besteht?", "Gut ist etwas, wenn es seine eigentümliche Aufgabe (*ergon*) gut erfüllt. Die des Menschen ist die vernunftgemäße Tätigkeit der Seele. Also besteht das gute Leben darin, sie gut auszuüben."]
+  aristoteles-ursachen: ["Welche vier Ursachen unterscheidet Aristoteles?", "Stoffursache, Formursache, Wirkursache und Zweckursache."]
   aristoteles-beweger: ["Was ist der unbewegte Beweger?", "Die erste Ursache aller Bewegung, die selbst nicht bewegt wird (*Metaphysik* XII). Thomas von Aquin knüpft in seinem ersten Weg daran an."]
   aristoteles-hylemorphismus: ["Was besagt der Hylemorphismus?", "Jedes natürliche Ding besteht aus Stoff (*hyle*) und Form (*morphe*). Die Seele ist die Form des Körpers und kein getrenntes Ding."]
+  aristoteles-platonkritik: ["Was kritisiert Aristoteles an Platons Ideen?", "Von den Dingen getrennte Ideen verdoppeln die Welt nur und erklären weder Veränderung noch Entstehen. Die Form ist im Ding selbst."]
+  aristoteles-lebensformen: ["Welche drei Lebensformen vergleicht die *Nikomachische Ethik* (I, 3)?", "Das Leben des Genusses, das politische und das betrachtende (theoretische) Leben."]
+  aristoteles-mitte-grenze: ["Gibt es für Aristoteles bei jeder Handlung eine richtige Mitte?", "Nein. Manches ist in sich schlecht, etwa Ehebruch, Diebstahl oder Mord (*NE* II, 6)."]
 ---
 
 ## Leben

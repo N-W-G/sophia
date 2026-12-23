@@ -26,7 +26,7 @@ function Pandoc(doc)
   })
   if benutzt then
     quarto.doc.add_html_dependency({
-      name = "lueckentext", version = "0.1.0",
+      name = "lueckentext", version = "0.2.0",
       stylesheets = { "lueckentext.css" },
       scripts = { { path = "lueckentext.js", afterBody = true } },
     })

@@ -30,13 +30,16 @@ person:
 karten:
   platon-ideen: ["Was sind Platons Ideen?", "Ewige, unveränderliche Urbilder, die nur das Denken erfasst. Die sichtbaren Dinge sind ihre Abbilder und haben an ihnen teil (*Methexis*)."]
   platon-hoehle: ["Wofür steht im Höhlengleichnis der Aufstieg ans Licht?", "Für Bildung: den mühsamen Weg von der Meinung über Schatten zur Erkenntnis der Ideen. Die Sonne steht für die Idee des Guten."]
-  platon-hoehle-rueckkehr: ["Warum kehrt der Befreite in die Höhle zurück, und was erwartet ihn?", "Er soll den anderen helfen. Sie verspotten ihn und würden ihn am liebsten töten. Das spielt auf das Schicksal des Sokrates an."]
   platon-seele: ["Welche drei Seelenteile unterscheidet Platon?", "Vernunft, Mut (das Muthafte) und Begierde."]
   platon-tugenden: ["Welche vier Tugenden nennt die *Politeia*?", "Weisheit, Tapferkeit, Besonnenheit und Gerechtigkeit. Später heißen sie Kardinaltugenden."]
   platon-gerechtigkeit: ["Was ist Gerechtigkeit nach der *Politeia*?", "Jeder Teil tut das Seine, in der Seele wie im Staat, und die Vernunft führt."]
+karten2:
+  platon-hoehle-rueckkehr: ["Warum kehrt der Befreite in die Höhle zurück, und was erwartet ihn?", "Er soll den anderen helfen. Sie verspotten ihn und würden ihn am liebsten töten. Das spielt auf das Schicksal des Sokrates an."]
   platon-philosophenherrschaft: ["Wer soll nach Platon regieren und warum?", "Philosophen, weil sie die Idee des Guten erkennen und nicht nach Macht streben."]
   platon-anamnesis: ["Was bedeutet *Anamnesis*?", "Wiedererinnerung: Die Seele hat die Ideen vor der Geburt geschaut. Lernen ist Erinnern."]
   platon-dualismus: ["Welche Position vertritt Platon zum Verhältnis von Leib und Seele?", "Dualismus: Die Seele ist vom Körper verschieden und überlebt ihn."]
+  platon-gleichnisse: ["Welche drei Gleichnisse der *Politeia* gehören zusammen, und was zeigen sie?", "Sonne: Die Idee des Guten macht Erkenntnis möglich. Linie: die Stufen des Erkennens. Höhle: der Bildungsweg."]
+  platon-popper: ["Was wirft Karl Popper Platon vor?", "Sein Staat ist eine geschlossene Gesellschaft: Wenige bestimmen, Kritik und Veränderung sind nicht vorgesehen (*Die offene Gesellschaft und ihre Feinde*, 1945)."]
 ---
 
 ## Leben

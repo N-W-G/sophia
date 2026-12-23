@@ -7,6 +7,12 @@ toc: false
 ::: {.karteikarten quelle="_daten/karten.json"}
 :::
 
+## Themen und Stufen
+
+Du bestimmst, wozu du Karten bekommst. Am Ende jeder Personen- und Themenseite kannst du ihre Karten aufnehmen, oder du wählst hier aus. In den Einstellungen lässt sich das auch automatisch erledigen, sobald du eine Seite gelesen hast.
+
+Jedes Thema beginnt mit Stufe 1, den Grundlagen. Wenn du vier von fünf dieser Karten mindestens dreimal in Folge gewusst hast, fragt dich die Seite, ob Stufe 2 dazukommen soll. Du kannst auch von Hand wechseln oder ein Thema pausieren. Der Lernstand bleibt dabei erhalten.
+
 ## So funktioniert die Wiederholung
 
 Jede Karte wandert durch Fächer. Wenn du sie weißt, rückt sie ein Fach weiter und kommt erst nach einer Pause wieder: nach 1, 3, 7 und 14 Tagen. Wenn du sie nicht weißt, beginnt sie von vorn. Nach fünf richtigen Antworten in Folge gilt sie als gelernt und wird nicht mehr abgefragt.

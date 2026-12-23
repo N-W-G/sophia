@@ -43,12 +43,15 @@ karten:
   kant-selbstzweck: ["Wie lautet die Selbstzweckformel sinngemäß?", "Behandle die Menschheit in dir und in jedem anderen jederzeit zugleich als Zweck, niemals bloß als Mittel."]
   kant-hypothetisch: ["Hypothetischer oder kategorischer Imperativ: Was ist der Unterschied?", "Hypothetisch gilt nur, wenn man ein Ziel hat („Wenn du gesund bleiben willst, dann …“). Kategorisch gilt unbedingt."]
   kant-maxime: ["Was ist eine Maxime?", "Ein persönlicher Grundsatz, nach dem jemand handelt."]
+  kant-aufklaerung: ["Wie bestimmt Kant Aufklärung?", "Als Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit."]
+karten2:
   kant-autonomie: ["Was bedeutet Autonomie bei Kant?", "Selbstgesetzgebung: Der Wille gibt sich durch Vernunft selbst das Gesetz. Darauf beruht die Würde des Menschen."]
   kant-wende: ["Was ist die kopernikanische Wende in der Erkenntnistheorie?", "Nicht unsere Erkenntnis richtet sich nach den Gegenständen, sondern die Gegenstände (als Erscheinungen) richten sich nach unserem Erkenntnisvermögen."]
   kant-ding-an-sich: ["Unterschied zwischen Erscheinung und Ding an sich?", "Erscheinung: das Ding, wie es uns unter den Bedingungen von Raum, Zeit und Kategorien gegeben ist. Ding an sich: das Ding unabhängig davon. Es ist nicht erkennbar."]
   kant-synthetisch: ["Was ist ein synthetisches Urteil a priori?", "Ein Urteil, das unser Wissen erweitert und trotzdem unabhängig von Erfahrung gilt. Kants Beispiel: „Alles, was geschieht, hat eine Ursache.“"]
   kant-postulate: ["Welche drei Postulate der praktischen Vernunft nennt Kant?", "Freiheit, Unsterblichkeit der Seele und Dasein Gottes."]
-  kant-aufklaerung: ["Wie bestimmt Kant Aufklärung?", "Als Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit."]
+  kant-widerspruch: ["Auf welche zwei Weisen kann eine Maxime am kategorischen Imperativ scheitern?", "Man kann sie nicht als allgemeines Gesetz *denken* (falsches Versprechen), oder man kann sie nicht als Gesetz *wollen* (anderen nie helfen)."]
+  kant-rigorismus: ["Was wirft man Kant mit dem Wort Rigorismus vor?", "Pflichten gelten bei ihm ohne Ausnahme. 1797 lehnt er sogar die Lüge ab, die einen Freund vor einem Mörder schützt."]
 ---
 
 ## Leben

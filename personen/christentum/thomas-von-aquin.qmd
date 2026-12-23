@@ -23,10 +23,13 @@ karten:
   thomas-fuenf-wege: ["Von welchen fünf Beobachtungen gehen die fünf Wege aus?", "1. Bewegung, 2. Wirkursachen, 3. Möglichkeit und Notwendigkeit, 4. Stufen der Vollkommenheit, 5. Zielgerichtetheit der Natur."]
   thomas-glaube-vernunft: ["Wie verhalten sich Glaube und Vernunft bei Thomas?", "Beide stammen von Gott und können sich nicht widersprechen. Manches erkennt die Vernunft allein (dass Gott ist), anderes nur der Glaube (die Dreifaltigkeit)."]
   thomas-gnade-natur: ["Wie fasst Thomas das Verhältnis von Gnade und Natur zusammen?", "Die Gnade hebt die Natur nicht auf, sondern vollendet sie (*Summa theologiae* I, 1, 8)."]
-  thomas-naturrecht: ["Was ist das Naturrecht nach Thomas?", "Der Anteil des vernünftigen Menschen am ewigen Gesetz Gottes. Oberster Grundsatz: Das Gute ist zu tun, das Böse zu meiden."]
   thomas-tugenden: ["Welche Tugenden fügt Thomas den vier Kardinaltugenden hinzu?", "Die drei theologischen Tugenden Glaube, Hoffnung und Liebe. Sie werden von Gott geschenkt."]
+karten2:
+  thomas-naturrecht: ["Was ist das Naturrecht nach Thomas?", "Der Anteil des vernünftigen Menschen am ewigen Gesetz Gottes. Oberster Grundsatz: Das Gute ist zu tun, das Böse zu meiden."]
   thomas-analogie: ["Wie können wir nach Thomas über Gott sprechen?", "Analog: „Gut“ bedeutet bei Gott weder genau dasselbe wie bei Menschen noch etwas völlig anderes, sondern etwas Ähnliches bei größerer Verschiedenheit."]
   thomas-anselm: ["Warum lehnt Thomas Anselms Gottesbeweis ab?", "Aus dem Begriff Gottes im Verstand folgt nicht, dass Gott wirklich ist. Wir kennen Gottes Wesen nicht und müssen deshalb bei den Wirkungen ansetzen."]
+  thomas-artikel: ["Wie ist ein Artikel der *Summa theologiae* aufgebaut?", "Frage, Einwände, Gegenargument (*sed contra*), eigene Antwort (*respondeo*), Erwiderung auf jeden Einwand."]
+  thomas-naturrecht-kritik: ["Welcher Einwand trifft das Naturrecht besonders?", "Humes Gesetz: Aus dem, was die Natur des Menschen ist, folgt nicht ohne Weiteres, was er tun soll."]
 ---
 
 ## Leben

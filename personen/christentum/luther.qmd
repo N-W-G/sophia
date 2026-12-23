@@ -32,11 +32,15 @@ karten:
   luther-rechtfertigung: ["Was besagt Luthers Rechtfertigungslehre?", "Der Mensch wird vor Gott gerecht allein aus Gnade durch den Glauben, nicht durch gute Werke. Gute Werke sind Folge des Glaubens, nicht seine Bedingung."]
   luther-sola: ["Welche vier „Allein“-Formeln fassen die Reformation zusammen?", "Allein die Schrift (*sola scriptura*), allein die Gnade (*sola gratia*), allein der Glaube (*sola fide*), allein Christus (*solus Christus*)."]
   luther-doppelthese: ["Wie lautet die Doppelthese der Freiheitsschrift sinngemäß?", "Ein Christ ist ein freier Herr über alles und niemandem untertan. Ein Christ ist ein dienstbarer Knecht aller und jedem untertan."]
+  luther-priestertum: ["Was ist das Priestertum aller Getauften?", "Alle Getauften haben unmittelbaren Zugang zu Gott. Ein Pfarrer unterscheidet sich durch sein Amt, nicht durch einen höheren Stand."]
+  luther-ablass: ["Was kritisiert Luther am Ablasshandel?", "Man kann sich von Sündenstrafen nicht freikaufen. Der Ablass wiegt Menschen in falscher Sicherheit und ersetzt echte Reue."]
+karten2:
   luther-simul: ["Was bedeutet *simul iustus et peccator*?", "Zugleich gerecht und Sünder: Der Glaubende ist vor Gott gerecht gesprochen und bleibt doch, auf sich selbst gesehen, Sünder."]
   luther-zwei-reiche: ["Was besagt die Zwei-Reiche-Lehre?", "Gott regiert geistlich durch das Evangelium und weltlich durch Recht und Obrigkeit. Beides darf nicht vermischt werden."]
-  luther-priestertum: ["Was ist das Priestertum aller Getauften?", "Alle Getauften haben unmittelbaren Zugang zu Gott. Ein Pfarrer unterscheidet sich durch sein Amt, nicht durch einen höheren Stand."]
   luther-erasmus: ["Worüber stritt Luther mit Erasmus?", "Über den freien Willen: Erasmus hält daran fest, dass der Mensch an seinem Heil mitwirken kann. Luther bestreitet das."]
-  luther-ablass: ["Was kritisiert Luther am Ablasshandel?", "Man kann sich von Sündenstrafen nicht freikaufen. Der Ablass wiegt Menschen in falscher Sicherheit und ersetzt echte Reue."]
+  luther-gerechtigkeit: ["Wie versteht Luther die „Gerechtigkeit Gottes“ in Röm 1,17?", "Nicht als die Gerechtigkeit, mit der Gott straft, sondern als die, die er dem Glaubenden schenkt."]
+  luther-bauernkrieg: ["Wie verhält sich Luther im Bauernkrieg 1525?", "Er ruft die Fürsten auf, die Aufstände niederzuschlagen. Christliche Freiheit versteht er geistlich, nicht als politische Forderung."]
+  luther-juden: ["Warum gehört Luthers Spätschrift von 1543 zu jeder Beschäftigung mit ihm?", "In *Von den Juden und ihren Lügen* fordert er, Synagogen anzuzünden und Juden zu vertreiben. Die Nationalsozialisten beriefen sich darauf."]
 ---
 
 ## Leben

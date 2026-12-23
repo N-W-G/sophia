@@ -1,60 +1,67 @@
 /*-- scss:defaults --*/
-// Nur Systemschriften: es wird nichts von fremden Servern geladen
-$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-$headings-font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
-$headings-font-weight: 600;
-$primary: #155e63;
-$link-color: #155e63;
-$body-color: #1f2a33;
-$body-bg: #ffffff;
-$navbar-bg: #17333a;
-$navbar-fg: #e8eff0;
-$navbar-hl: #ffffff;
-$footer-bg: #eef2f3;
-$footer-fg: #4d5b63;
-$sidebar-bg: #f6f8f9;
-$border-radius: 5px;
+// Gemeinsame Gestaltung. Farben: hell.scss und dunkel.scss. Schrift: theme/schrift (Figtree, OFL, vom eigenen Server)
+$font-family-sans-serif: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-weight: 700;
+$border-radius: 12px;
+$border-radius-sm: 10px;
+$border-radius-lg: 18px;
+$btn-border-radius: 99px;
+$btn-border-radius-sm: 99px;
 
 /*-- scss:rules --*/
-:root {
-  --so-grund: #ffffff;
-  --so-flaeche: #eef2f3;
-  --so-flaeche2: #e2e9eb;
-  --so-linie: #ced8db;
-  --so-leise: #55646c;
-  --so-akzent: #155e63;
-  --so-philosophie: #155e63;
-  --so-christentum: #7c2f5b;
-  --so-fokus: #e0a030;
-  --so-gut: #2f7a4b;
-  --so-schlecht: #b03a2a;
-  --so-titel: #{$headings-font-family};
-}
-main.content { line-height: 1.65; }
-h1.title { font-size: 2.3rem; letter-spacing: -.01em; }
-main h2 { margin-top: 2.4rem; border: 0; padding: 0; }
-.quarto-title .subtitle.lead, .subtitle.lead { font-size: 1.12rem; font-weight: 400; color: var(--so-leise); opacity: 1; }
-.navbar-title { font-family: var(--so-titel); font-size: 1.35rem; }
-blockquote, .blockquote { border-left: 3px solid var(--so-akzent); color: $body-color; font-family: var(--so-titel); font-size: 1.08rem; }
-blockquote p:last-child { margin-bottom: 0; }
-main table { font-size: .95rem; }
-main table td, main table th { vertical-align: top; }
+:root { --so-rund: 20px; --so-rund-klein: 12px; --so-titel: inherit; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: var(--so-himmel); pointer-events: none; }
+main.content { line-height: 1.68; }
+h1.title { font-size: clamp(2rem, 4.5vw, 2.8rem); font-weight: 800; letter-spacing: -.025em; text-wrap: balance; }
+main h2, main h3, main h4, .pe-popup h2 { letter-spacing: -.012em; font-weight: 700; opacity: 1; }
+main h2 { margin-top: 2.6rem; border: 0; padding: 0; }
+.quarto-title .subtitle.lead, .subtitle.lead { font-size: 1.15rem; font-weight: 400; color: var(--so-leise); opacity: 1; }
+:focus-visible { outline: 3px solid var(--so-fokus); outline-offset: 2px; }
+
+// Rahmen der Seite
+#quarto-header { background: transparent; }
+#quarto-header .navbar { background: color-mix(in srgb, var(--so-grund) 86%, transparent) !important; backdrop-filter: blur(14px); border-bottom: 1px solid var(--so-linie); }
+.navbar-title { font-size: 1.35rem; font-weight: 800; letter-spacing: -.02em; }
+.navbar .nav-link { border-radius: 99px; padding: .35rem .8rem !important; }
+.navbar .nav-link.active { background: var(--so-flaeche2); font-weight: 600; }
+.nav-footer, #quarto-sidebar, .sidebar.sidebar-navigation, #quarto-margin-sidebar { background: transparent !important; }
+.nav-footer.nav-footer { border-top: 1px solid var(--so-linie) !important; }
+.quarto-color-scheme-toggle { font-size: 1.25rem; }
+#quarto-sidebar.sidebar.collapse.show, #quarto-sidebar.sidebar.collapsing { background: var(--so-grund) !important; }
+
+// Flächen
+blockquote, .blockquote { border: 0; border-radius: var(--so-rund); background: var(--so-flaeche2); color: inherit; padding: 1.1rem 1.4rem; font-size: 1.12rem; font-weight: 500; }
+blockquote p:last-child { margin-bottom: 0; font-size: .92rem; font-weight: 400; color: var(--so-leise); }
+.callout.callout { border: 0; border-radius: var(--so-rund); overflow: hidden; background: var(--so-grund); box-shadow: var(--so-schatten); }
+.callout.callout > .callout-header { background: var(--so-flaeche2) !important; color: inherit; }
+#quarto-sidebar.sidebar, .sidebar.sidebar-navigation, #TOC ul, nav[role=doc-toc] ul > li > a { border-color: var(--so-linie) !important; }
+nav[role=doc-toc] ul > li > a.active { border-color: var(--so-akzent) !important; }
+details > summary { color: inherit; }
+main table.table { font-size: .95rem; --bs-table-bg: transparent; background: var(--so-grund); border-collapse: separate; border-spacing: 0; border-radius: var(--so-rund); box-shadow: var(--so-schatten); overflow: hidden; border: 0; }
+main table.table td, main table.table th { vertical-align: top; padding: .7rem 1rem; border-color: var(--so-linie); }
+main table.table tbody tr:last-child td { border-bottom: 0; }
+.btn-outline-secondary { --bs-btn-color: var(--so-leise); --bs-btn-border-color: var(--so-linie); --bs-btn-hover-bg: var(--so-flaeche2); --bs-btn-hover-color: var(--so-akzent); --bs-btn-hover-border-color: var(--so-akzent); --bs-btn-active-bg: var(--so-flaeche2); --bs-btn-active-color: var(--so-akzent); font-weight: 500; }
+.form-control, .form-select { background-color: var(--so-grund); border-color: var(--so-linie); }
 
 // Kette aus Argument, Erwiderung und Gegenerwiderung
-.zug { border-left: 4px solid var(--zug); background: var(--so-flaeche); border-radius: 0 6px 6px 0; padding: .8rem 1.1rem .8rem; margin: .7rem 0; }
+.zug { background: color-mix(in srgb, var(--zug) 9%, var(--so-grund)); border-radius: var(--so-rund); padding: 1rem 1.3rem; margin: .8rem 0; }
 .zug > p:last-child { margin-bottom: 0; }
-.argument { --zug: #155e63; }
-.einwand { --zug: #b03a2a; margin-left: clamp(0rem, 3vw, 2rem); }
-.antwort { --zug: #8a5a06; margin-left: clamp(0rem, 6vw, 4rem); }
-.zug::before { display: block; font-size: .84rem; font-weight: 600; color: var(--zug); margin-bottom: .15rem; }
+.argument { --zug: var(--so-akzent); }
+.einwand { --zug: var(--so-schlecht); margin-left: clamp(0rem, 3vw, 2rem); }
+.antwort { --zug: var(--so-antwort); margin-left: clamp(0rem, 6vw, 4rem); }
+.zug::before { display: block; font-size: .86rem; font-weight: 700; color: var(--zug); margin-bottom: .2rem; }
 .argument::before { content: "Argument"; }
 .einwand::before { content: "Erwiderung"; }
 .antwort::before { content: "Antwort auf die Erwiderung"; }
 
 // Startseite
-.wege { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1.4rem 2rem; margin: 2rem 0; }
+.wege { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1.1rem; margin: 2rem 0; }
 .wege h2 { font-size: 1.25rem; margin: 0 0 .3rem; }
-.wege > * { border-top: 3px solid var(--so-akzent); padding-top: .8rem; }
+.wege h2 a { text-decoration: none; }
+.wege h2 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--so-rund); }
+.wege p { margin: 0; }
+.wege > * { position: relative; background: var(--so-grund); border-radius: var(--so-rund); box-shadow: var(--so-schatten); padding: 1.3rem 1.4rem 1.4rem; transition: transform .18s ease; }
+.wege > *:hover { transform: translateY(-3px); }
 
-@media (max-width: 700px) { main table { display: block; overflow-x: auto; } h1.title { font-size: 1.9rem; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } }
+@media (max-width: 700px) { main table.table { display: block; overflow-x: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } .wege > * { transition: none; } }

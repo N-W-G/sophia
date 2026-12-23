@@ -6,11 +6,15 @@ karten:
   ethik-deontologie: ["Was ist deontologische Ethik?", "Pflichtethik (griechisch *deon* = das Gesollte): Ob eine Handlung richtig ist, hängt von ihr selbst und vom Willen ab, nicht von den Folgen. Hauptvertreter: Kant."]
   ethik-teleologie: ["Was ist teleologische Ethik?", "Zielethik (griechisch *telos* = Ziel): Richtig ist, was zu einem guten Ziel führt. Beispiele: Utilitarismus, Aristoteles."]
   ethik-utilitarismus: ["Wie lautet das Prinzip des Utilitarismus?", "Richtig ist die Handlung, die das größte Glück der größten Zahl fördert. Vertreter: Bentham, Mill."]
-  ethik-bentham-mill: ["Worin unterscheiden sich Bentham und Mill?", "Bentham misst Freude nur nach Menge (Dauer, Stärke …). Mill unterscheidet auch nach Qualität: Geistige Freuden zählen mehr."]
   ethik-hedonismus: ["Was lehrt Epikur über Lust?", "Lust ist das höchste Gut, gemeint ist aber vor allem Freiheit von Schmerz und innere Ruhe (*Ataraxie*), nicht Genuss ohne Grenzen."]
+karten2:
+  ethik-bentham-mill: ["Worin unterscheiden sich Bentham und Mill?", "Bentham misst Freude nur nach Menge (Dauer, Stärke …). Mill unterscheidet auch nach Qualität: Geistige Freuden zählen mehr."]
   ethik-stoa: ["Worin besteht für die Stoa das gute Leben?", "Im Leben gemäß der Vernunft und der Natur. Was nicht in unserer Macht steht, soll uns gleichgültig sein."]
   ethik-verantwortung: ["Was fordert Hans Jonas’ Prinzip Verantwortung?", "So zu handeln, dass die Folgen mit dauerhaftem menschlichem Leben auf der Erde vereinbar sind."]
   ethik-hume: ["Was besagt Humes Gesetz?", "Aus dem, was ist, folgt nicht logisch, was sein soll."]
+  ethik-nutzen-kritik: ["Nenne zwei Einwände gegen den Utilitarismus.", "1. Einzelne könnten für das Glück der Mehrheit geopfert werden. 2. Folgen sind schwer vorherzusehen und Glück ist kaum messbar."]
+  ethik-schopenhauer: ["Worauf gründet Schopenhauer die Moral?", "Auf Mitleid, nicht auf Vernunft: Das Leid des anderen wird mir unmittelbar zum Motiv."]
+  ethik-diskurs: ["Wann ist eine Norm nach der Diskursethik gültig?", "Wenn alle Betroffenen ihr in einem fairen Gespräch zustimmen könnten (Habermas, Apel)."]
 ---
 
 ## Worum es geht

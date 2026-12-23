@@ -27,10 +27,13 @@ karten:
   augustinus-herz: ["Wie beschreibt Augustinus zu Beginn der *Bekenntnisse* die Suche des Menschen?", "Unruhig ist unser Herz, bis es ruht in Gott (*Confessiones* I,1)."]
   augustinus-boeses: ["Was ist das Böse nach Augustinus?", "Kein eigenes Wesen, sondern ein Mangel an Gutem (*privatio boni*). Damit widerspricht er den Manichäern, die ein böses Prinzip neben Gott annehmen."]
   augustinus-erbsuende: ["Was bedeutet Erbsünde bei Augustinus?", "Seit Adams Fall sind alle Menschen in Schuld verstrickt und können sich nicht aus eigener Kraft zum Guten wenden."]
+  augustinus-kirchenvater: ["Zu welcher Epoche der Theologie gehört Augustinus?", "Zur Patristik, der Zeit der Kirchenväter. Er gilt als einer der vier großen lateinischen Kirchenväter."]
+karten2:
   augustinus-pelagius: ["Worum ging der Streit mit Pelagius?", "Pelagius: Der Mensch kann aus eigener Kraft das Gute tun. Augustinus: Ohne Gottes Gnade kann er es nicht."]
   augustinus-staaten: ["Was unterscheidet *civitas Dei* und *civitas terrena*?", "Die Gottesliebe bis zur Selbstverachtung begründet die eine, die Selbstliebe bis zur Gottesverachtung die andere. Beide sind in der Geschichte vermischt; der Gottesstaat ist nicht einfach die Kirche."]
   augustinus-zeit: ["Was ist Zeit nach Buch XI der *Bekenntnisse*?", "Eine Ausdehnung des Geistes: Vergangenes ist als Erinnerung gegenwärtig, Gegenwärtiges als Anschauen, Zukünftiges als Erwartung."]
-  augustinus-kirchenvater: ["Zu welcher Epoche der Theologie gehört Augustinus?", "Zur Patristik, der Zeit der Kirchenväter. Er gilt als einer der vier großen lateinischen Kirchenväter."]
+  augustinus-ideen: ["Wie verändert Augustinus Platons Ideenlehre?", "Die Ideen bestehen nicht für sich, sondern sind Gedanken im Geist Gottes. Nach ihnen hat Gott die Welt geschaffen."]
+  augustinus-wille: ["Woher kommt das böse Handeln, wenn Gott gut ist?", "Aus dem Missbrauch des freien Willens: Der Mensch wendet sich vom höheren Gut ab und einem niedrigeren zu (*De libero arbitrio*)."]
 ---
 
 ## Leben

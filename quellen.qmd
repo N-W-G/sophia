@@ -26,4 +26,6 @@ Alle Texte zum Lesen und Herunterladen sind in Deutschland gemeinfrei. Das Urheb
 - [Nietzsche Source](http://www.nietzschesource.org/) (digitale kritische Ausgabe)
 - [Kants Schriften im Bonner Kant-Korpus](https://korpora.org/kant/)
 
+Schrift: [Figtree](https://github.com/erikdkennedy/figtree) von Erik Kennedy, [SIL Open Font License 1.1](theme/schrift/LICENSE.txt).
+
 Die Zusammenfassungen sind für diese Seite geschrieben. Lebensdaten wurden mit Wikipedia und Wikidata abgeglichen. Einen Fehler gefunden? Melde ihn über [GitHub](https://github.com/N-W-G/sophia/issues).

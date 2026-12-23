@@ -5,10 +5,13 @@ karten:
   erk-rationalismus: ["Was behauptet der Rationalismus?", "Sicheres Wissen stammt aus der Vernunft, nicht aus den Sinnen. Vertreter: Descartes, Spinoza, Leibniz."]
   erk-empirismus: ["Was behauptet der Empirismus?", "Alle Erkenntnis beginnt mit der Erfahrung; der Geist ist anfangs leer. Vertreter: Locke, Berkeley, Hume."]
   erk-cogito: ["Wie kommt Descartes zu einer ersten Gewissheit?", "Durch methodischen Zweifel: Er bezweifelt alles. Sicher bleibt, dass er denkt und deshalb existiert (*cogito, ergo sum*)."]
-  erk-induktion: ["Was ist das Induktionsproblem?", "Aus noch so vielen Einzelfällen folgt nicht logisch ein allgemeines Gesetz (Hume). Wir erwarten Regelmäßigkeit aus Gewohnheit."]
   erk-falsifikation: ["Was fordert Poppers Falsifikationismus?", "Wissenschaftliche Sätze müssen an der Erfahrung scheitern können. Man kann sie nie beweisen, nur widerlegen oder vorläufig bewähren."]
+karten2:
+  erk-induktion: ["Was ist das Induktionsproblem?", "Aus noch so vielen Einzelfällen folgt nicht logisch ein allgemeines Gesetz (Hume). Wir erwarten Regelmäßigkeit aus Gewohnheit."]
   erk-paradigma: ["Was ist ein Paradigma bei Thomas Kuhn?", "Das gemeinsame Muster aus Theorien, Methoden und Beispielen, in dem Forschung stattfindet. In Revolutionen löst eines das andere ab."]
   erk-feyerabend: ["Was meint Feyerabend mit „Anything goes“?", "Es gibt keine Methode, die für alle Fälle gilt. Fortschritt entstand oft durch Regelbruch (*Wider den Methodenzwang*)."]
+  erk-skepsis: ["Wozu dient der Zweifel bei den antiken Skeptikern, wozu bei Descartes?", "Skeptiker: Er führt zur Enthaltung vom Urteil und zur Seelenruhe. Descartes: Er ist ein Mittel, um Gewissheit zu finden."]
+  erk-konsens: ["Woran bindet Habermas die Wahrheit?", "An Verständigung: Als wahr darf gelten, worauf sich alle in einem herrschaftsfreien Gespräch einigen könnten."]
 ---
 
 ## Worum es geht

@@ -17,7 +17,10 @@
 --      :::
 --      :::
 --
--- JSON-Format: [{"id", "v" (HTML vorne), "r" (HTML hinten), "stapel", "gruppe"?, "seite"? (Link ab Projektwurzel)}]
+-- Stufen: {.karte #vok-haus stufe=2}. Abgefragt werden nur Themen, die man aufgenommen hat, zuerst Stufe 1.
+--
+-- JSON-Format: [{"id", "v" (HTML vorne), "r" (HTML hinten), "stapel", "thema"? (fester Schlüssel, sonst stapel),
+--               "stufe"? (1, 2 …), "gruppe"?, "seite"? (Link ab Projektwurzel)}]
 --
 -- Einstellungen in _quarto.yml:
 --   karteikarten:
@@ -49,7 +52,7 @@ local function aus_seite(el, stapel)
       for _, b in ipairs(k.content) do
         if b.t == "HorizontalRule" and ziel == vorne then ziel = hinten else ziel:insert(b) end
       end
-      karten[#karten + 1] = { id = k.identifier, v = html(vorne), r = html(hinten), stapel = stapel or "Karten" }
+      karten[#karten + 1] = { id = k.identifier, v = html(vorne), r = html(hinten), stapel = stapel or "Karten", stufe = tonumber(k.attributes.stufe) or 1 }
     end,
   })
   return karten
@@ -80,7 +83,7 @@ function Pandoc(doc)
   })
   -- Auf jeder Seite laden: die Navigationsleiste zeigt überall, wie viele Karten fällig sind
   quarto.doc.add_html_dependency({
-    name = "karteikarten", version = "0.1.0",
+    name = "karteikarten", version = "0.2.0",
     stylesheets = { "karteikarten.css" },
     scripts = { { path = "karteikarten.js", afterBody = true } },
   })

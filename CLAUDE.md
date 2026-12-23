@@ -17,12 +17,18 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 
 ## Person hinzufügen
 
-1. `personen/<bereich>/<id>.qmd` nach dem Muster von `kant.qmd` anlegen (Front Matter `person:` und `karten:`). Zeitstrahl, Listen, Pop-up und Karteikarten entstehen daraus von selbst.
+1. `personen/<bereich>/<id>.qmd` nach dem Muster von `kant.qmd` anlegen (Front Matter `person:`, `karten:` = Stufe 1 Grundlagen, `karten2:` = Stufe 2 Vertiefung). Zeitstrahl, Listen, Pop-up und Karteikarten entstehen daraus von selbst.
 2. Neue Denkrichtung: Eintrag in `richtungen.yml` **und** Überschrift mit passendem Anker in `denkrichtungen/`.
 3. Neuer Volltext: Eintrag in `texte.yml`, PDF nach `texte/`.
 4. Name in den Tabellen unter `denkrichtungen/` und `gottesbeweise/` verlinken.
 
-Karten-IDs nie umbenennen: An ihnen hängt der Lernstand (`localStorage`, Schlüssel `karteikarten:sophia:v1`).
+Karten-IDs nie umbenennen: An ihnen hängt der Lernstand (`localStorage`, Schlüssel `karteikarten:sophia:v1`). Dasselbe gilt für Dateinamen von Seiten mit Karten, denn daraus entsteht der Themenschlüssel. Karten dürfen die Stufe wechseln.
+
+Abgefragt wird nur, was jemand aufnimmt (Wunsch des Nutzers, damit es nicht zu viele werden). Aufbau des Lernstands: Kopf von `karteikarten.js`.
+
+## Gestaltung
+
+`theme/sophia.scss` gilt für beide Ansichten, Farben stehen nur in `hell.scss` und `dunkel.scss` (`--so-*`). In Extensions immer diese Variablen benutzen, für Text auf Akzentfarbe `--so-auf-akzent`. Vorgabe des Nutzers: weiche Kanten, farbiger Hintergrund, nicht altbacken. Schrift Figtree liegt im Repo. Nach CSS-/JS-Änderungen an einer Extension deren Version in `.lua` und `_extension.yml` erhöhen, sonst liefert der Browser-Cache die alte Datei.
 
 Nächste sinnvolle Personen (Zentralabitur Philosophie NRW 2029): Hume, Rousseau, Sartre, Nussbaum, Feyerabend, Habermas. Außerdem Descartes, Anselm, Mill, Feuerbach, Bonhoeffer, Barth.
 
@@ -31,7 +37,7 @@ Nächste sinnvolle Personen (Zentralabitur Philosophie NRW 2029): Hume, Rousseau
 - **Volltexte:** Nur, was in Deutschland gemeinfrei ist: Autor **und** Übersetzer seit über 70 Jahren tot (§ 64 UrhG). Bei Wikisource gilt für Transkriptionen CC BY-SA. Sonst nur verlinken. Beispiel: Platons *Gastmahl* von Kassner († 1959) ist bis Ende 2029 geschützt.
 - **Zitate** wörtlich am Original prüfen, mit Fundstelle.
 - **Keine Fremdressourcen** laden (Schriften, Skripte, MathJax). `tools/check_site.py` bricht sonst ab. Deshalb kein `$…$` in Texten.
-- **Speichern** dürfen nur die Karteikarten, und erst wenn jemand lernt. Darauf beruhen `datenschutz.qmd` und der Verzicht auf ein Cookie-Banner. Quartos Reiter-Skript wird deshalb von `scripts/ohne_speicher.py` (post-render) geleert; Quarto-Tabsets funktionieren hier nicht.
+- **Speichern** dürfen nur die Karteikarten (erst nach einer eigenen Aktion) und Quartos Hell/Dunkel-Schalter (erst beim Umschalten). Darauf beruhen `datenschutz.qmd` und der Verzicht auf ein Cookie-Banner. Quartos Reiter-Skript wird deshalb von `scripts/ohne_speicher.py` (post-render) geleert; Quarto-Tabsets funktionieren hier nicht.
 - Impressum: Name und Anschrift trägt der Nutzer selbst ein, nie ungefragt einsetzen.
 - Kein Zugriff aufs NAS oder Heimnetz (Entscheidung des Nutzers). Lernstand wandert per Sicherungsdatei.
 

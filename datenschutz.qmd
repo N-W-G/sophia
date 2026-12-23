@@ -7,9 +7,11 @@ Diese Seite setzt keine Cookies, misst keine Besuche, zeigt keine Werbung und l�
 
 ## Was in deinem Browser gespeichert wird
 
-Wenn du bei den Karteikarten eine Karte bewertest oder eine Einstellung änderst, legt die Seite deinen Lernstand im lokalen Speicher deines Browsers ab (`localStorage`, Eintrag `karteikarten:sophia:v1`). Er enthält für jede Karte das Fach, das Datum der nächsten Wiederholung, den Tag der ersten Abfrage und die Zahl der Antworten.
+**Karteikarten:** Wenn du ein Thema aufnimmst, eine Karte bewertest oder eine Einstellung änderst, legt die Seite deinen Lernstand im lokalen Speicher deines Browsers ab (`localStorage`, Eintrag `karteikarten:sophia:v1`). Er enthält deine ausgewählten Themen mit ihrer Stufe, deine Einstellungen und für jede Karte das Fach, das Datum der nächsten Wiederholung, den Tag der ersten Abfrage und die Zahl der Antworten. Hast du *Themen von selbst aufnehmen* eingeschaltet, wird auch ein Thema vermerkt, dessen Seite du bis zum Ende gelesen hast.
 
-Der Lernstand wird nicht übertragen. Auch der Betreiber der Seite kann ihn nicht sehen. Die Speicherung ist nötig, damit die Karteikarten funktionieren, die du benutzen möchtest. Dafür ist keine Einwilligung erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
+**Helle oder dunkle Ansicht:** Die Seite richtet sich nach deinem Gerät. Erst wenn du selbst umschaltest, merkt sich der Browser deine Wahl (Eintrag `quarto-color-scheme`).
+
+Beide Einträge bleiben, bis du sie löschst. Sie werden nicht übertragen, auch der Betreiber der Seite kann sie nicht sehen. Die Speicherung ist nötig, damit die Funktionen arbeiten, die du ausdrücklich benutzt. Dafür ist keine Einwilligung erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
 
 Du kannst den Lernstand jederzeit löschen: auf der Seite [Karteikarten](karteikarten.qmd) unter *Einstellungen, Erinnerung und Sicherung* oder über die Einstellungen deines Browsers.
 
@@ -21,10 +23,14 @@ Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kel
 
 Rechtsgrundlage ist das berechtigte Interesse an einer sicheren und zuverlässigen Bereitstellung der Seite (Art. 6 Abs. 1 Buchst. f DSGVO). Dabei können Daten in die USA übertragen werden. Näheres steht in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
+## Wenn du Kontakt aufnimmst
+
+Schreibst du dem Betreiber, wird deine Nachricht mit deinen Kontaktdaten nur benutzt, um sie zu beantworten, und danach gelöscht, sofern keine gesetzliche Pflicht zur Aufbewahrung besteht. Rechtsgrundlage ist das berechtigte Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 Buchst. f DSGVO). Beiträge auf GitHub sind öffentlich. Schreib dort bitte nichts Persönliches hinein.
+
 ## Links zu anderen Seiten
 
 Einige Werke sind bei anderen Anbietern verlinkt. Erst wenn du einen solchen Link anklickst, baut dein Browser eine Verbindung dorthin auf. Dann gelten die Regeln des jeweiligen Anbieters.
 
 ## Deine Rechte
 
-Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch. Du kannst dich außerdem bei einer Datenschutzaufsicht beschweren, in Nordrhein-Westfalen bei der [Landesbeauftragten für Datenschutz und Informationsfreiheit](https://www.ldi.nrw.de/). Verantwortlich ist die im [Impressum](impressum.qmd) genannte Person.
+Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Einer Verarbeitung aufgrund berechtigter Interessen kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, **widersprechen** (Art. 21 DSGVO). Du kannst dich außerdem bei einer Datenschutzaufsicht beschweren, in Nordrhein-Westfalen bei der [Landesbeauftragten für Datenschutz und Informationsfreiheit](https://www.ldi.nrw.de/). Verantwortlich ist die im [Impressum](impressum.qmd) genannte Person.

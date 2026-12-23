@@ -7,6 +7,7 @@ project:
   post-render: scripts/ohne_speicher.py
   resources:
     - texte/*.pdf
+    - theme/schrift/*
   render:
     - "*.qmd"
     - "personen/**/*.qmd"
@@ -60,7 +61,11 @@ website:
 format:
   html:
     # Kein Bootswatch-Theme: viele davon laden Schriften von Google-Servern
-    theme: [default, theme/sophia.scss]
+    theme:
+      light: [default, theme/sophia.scss, theme/hell.scss]
+      dark: [default, theme/sophia.scss, theme/dunkel.scss]
+    respect-user-color-scheme: true
+    css: theme/schrift.css
     toc: true
     toc-title: "Auf dieser Seite"
     toc-depth: 2

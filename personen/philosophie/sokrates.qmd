@@ -22,11 +22,14 @@ person:
 karten:
   sokrates-schriften: ["Welche Schriften hat Sokrates verfasst?", "Keine. Wir kennen ihn vor allem durch Platon und Xenophon."]
   sokrates-maieutik: ["Was ist Maieutik?", "Hebammenkunst: Durch Fragen hilft Sokrates dem anderen, eine Einsicht selbst hervorzubringen. Er liefert keine fertigen Lehren."]
+  sokrates-nichtwissen: ["Was meint das sokratische Nichtwissen?", "Sokrates bildet sich nicht ein zu wissen, was er nicht weiß. Darin ist er den anderen voraus (*Apologie* 21d). Der bekannte Satz „Ich weiß, dass ich nichts weiß“ steht so nicht bei Platon."]
+  sokrates-anklage: ["Weshalb wurde Sokrates 399 v. Chr. angeklagt?", "Wegen Missachtung der Götter der Stadt und Verderbens der Jugend."]
+karten2:
   sokrates-elenchos: ["Was geschieht beim *Elenchos*?", "Sokrates prüft eine Behauptung, bis sich ein Widerspruch zeigt. Scheinwissen wird so aufgedeckt."]
   sokrates-aporie: ["Was ist eine Aporie?", "Ausweglosigkeit: Das Gespräch endet ohne Antwort, aber mit der Einsicht, dass man es nicht weiß."]
-  sokrates-nichtwissen: ["Was meint das sokratische Nichtwissen?", "Sokrates bildet sich nicht ein zu wissen, was er nicht weiß. Darin ist er den anderen voraus (*Apologie* 21d). Der bekannte Satz „Ich weiß, dass ich nichts weiß“ steht so nicht bei Platon."]
   sokrates-intellektualismus: ["Was behauptet der ethische Intellektualismus?", "Wer das Gute wirklich erkennt, tut es auch. Niemand tut freiwillig Unrecht; Fehlverhalten beruht auf Unwissenheit."]
-  sokrates-anklage: ["Weshalb wurde Sokrates 399 v. Chr. angeklagt?", "Wegen Missachtung der Götter der Stadt und Verderbens der Jugend."]
+  sokrates-kriton: ["Warum flieht Sokrates im *Kriton* nicht aus dem Gefängnis?", "Unrecht darf man auch nicht mit Unrecht vergelten. Wer sein Leben lang in Athen blieb, hat den Gesetzen zugestimmt."]
+  sokrates-akrasia: ["Was wendet Aristoteles gegen den ethischen Intellektualismus ein?", "Es gibt Willensschwäche (*Akrasia*): Man kann das Bessere kennen und trotzdem das Schlechtere tun."]
 ---
 
 ## Leben

@@ -2,7 +2,13 @@
  *
  * Jede Karte liegt in einem Fach 0…ZIEL. Gewusst: ein Fach weiter, nächste Frage nach ABSTAND[Fach] Tagen.
  * Nicht gewusst: zurück auf 0. Im Zielfach gilt sie als gelernt und wird nicht mehr abgefragt.
- * Weil jede Stufe einen neuen Tag braucht, zählt nur verteiltes Wiederholen, nicht fünfmal hintereinander.
+ * Weil jedes Fach einen neuen Tag braucht, zählt nur verteiltes Wiederholen, nicht fünfmal hintereinander.
+ *
+ * Themen und Stufen: Abgefragt wird nur, was man aufgenommen hat. Ein Thema beginnt mit Stufe 1. Sitzt sie
+ * (BEREIT_ANTEIL der Karten in Fach BEREIT_FACH oder höher), bietet die Seite Stufe 2 an.
+ *
+ * Aufbau des Lernstands: { v, einst: {ziel, neu, auto?}, karten: { id: {f Fach, d fällig, n Antworten, r richtige,
+ * s erster Tag, aus? (Karte pausiert)} }, themen?: { thema: {s Stufe (0 = pausiert), w? Angebot erst wieder ab} } }
  *
  * Der Lernstand liegt nur im localStorage dieses Browsers und wird erst angelegt, wenn die erste Karte bewertet
  * oder eine Einstellung geändert wird. Alle Zugriffe laufen über `speicher`, damit der Ort austauschbar bleibt.
@@ -12,6 +18,7 @@
   const KEY = `karteikarten:${EINST.projekt}:v1`;
   const ABSTAND = [0, 1, 3, 7, 14, 30, 60, 90];
   const VORGABE = { ziel: 5, neu: 10 };
+  const BEREIT_FACH = 3, BEREIT_ANTEIL = 0.8, SPAETER_TAGE = 7, LESEZEIT = 30000;
 
   /* ---------- Speicher ---------- */
   const speicher = {
@@ -32,7 +39,9 @@
     return !!s && s.v === 1 && s.karten && typeof s.karten === 'object' && !Array.isArray(s.karten)
       && ganz(s.einst?.ziel, 3, 7) && ganz(s.einst?.neu, 1, 999)
       && Object.values(s.karten).every((k) => k && ganz(k.f, 0, 7) && /^\d{4}-\d\d-\d\d$/.test(k.d) && ganz(k.n, 0, 1e6) && ganz(k.r, 0, 1e6)
-        && (k.s === undefined || /^\d{4}-\d\d-\d\d$/.test(k.s)));
+        && (k.s === undefined || /^\d{4}-\d\d-\d\d$/.test(k.s)))
+      && (s.themen === undefined || (!!s.themen && typeof s.themen === 'object' && !Array.isArray(s.themen)
+        && Object.values(s.themen).every((x) => x && ganz(x.s, 0, 9) && (x.w === undefined || /^\d{4}-\d\d-\d\d$/.test(x.w)))));
   }
   let stand = speicher.lies();
   // In einem zweiten Tab gelernt: Stand übernehmen, statt ihn später zu überschreiben
@@ -46,6 +55,35 @@
   const istNeu = (k) => !stand.karten[k.id];
   const gelernt = (k) => (stand.karten[k.id]?.f ?? 0) >= stand.einst.ziel;
   const faellig = (k) => !istNeu(k) && !gelernt(k) && stand.karten[k.id].d <= tag();
+
+  /* ---------- Themen und Stufen ---------- */
+  const thema = (k) => k.thema || k.stapel;
+  const stufeVon = (k) => k.stufe || 1;
+  // Themen, die jemand vor Einführung der Stufen gelernt hat, gelten als aufgenommen
+  function stufe(menge) {
+    const x = stand.themen?.[thema(menge[0])];
+    return x ? x.s : Math.max(0, ...menge.filter((k) => !istNeu(k)).map(stufeVon));
+  }
+  const hoechste = (menge) => Math.max(...menge.map(stufeVon));
+  const frei = (menge) => { const s = stufe(menge); return menge.filter((k) => stufeVon(k) <= s); };
+  function setzeStufe(menge, s) {
+    stand.themen = { ...stand.themen, [thema(menge[0])]: { s } };
+    for (const k of menge) {
+      const x = stand.karten[k.id];
+      if (x) { if (stufeVon(k) <= s) delete x.aus; else x.aus = 1; }
+    }
+    speicher.schreibe(stand); zeigeZahl();
+  }
+  function bereit(menge) {
+    const s = stufe(menge);
+    if (!s || s >= hoechste(menge) || (stand.themen?.[thema(menge[0])]?.w || '') > tag()) return false;
+    const m = menge.filter((k) => stufeVon(k) === s);
+    return m.filter((k) => (stand.karten[k.id]?.f ?? 0) >= Math.min(BEREIT_FACH, stand.einst.ziel)).length >= BEREIT_ANTEIL * m.length;
+  }
+  function spaeter(menge) {
+    stand.themen = { ...stand.themen, [thema(menge[0])]: { s: stufe(menge), w: tag(SPAETER_TAGE) } };
+    speicher.schreibe(stand);
+  }
 
   function bewerte(karte, gewusst) {
     const heute = tag();
@@ -83,9 +121,10 @@
   // Zahl fälliger Karten am Link in der Navigationsleiste. Kommt ohne Kartendaten aus: neue Karten zählen nicht mit.
   function zeigeZahl() {
     if (!EINST.seite) return;
-    const n = Object.values(stand.karten).filter((k) => k.f < stand.einst.ziel && k.d <= tag()).length;
+    const n = Object.values(stand.karten).filter((k) => !k.aus && k.f < stand.einst.ziel && k.d <= tag()).length;
+    const ziel = new URL(EINST.wurzel + EINST.seite, location.href).pathname; // Quarto macht die Links beim Laden absolut
     document.querySelectorAll('.navbar a.nav-link').forEach((a) => {
-      if (!a.getAttribute('href')?.replace(/^(\.\.?\/)+/, '').startsWith(EINST.seite)) return;
+      if (a.pathname !== ziel) return;
       a.querySelector('.kk-zahl')?.remove();
       if (n) a.append(el('span', { class: 'kk-zahl', title: `${karten(n)} zum Wiederholen` }, String(n)));
     });
@@ -108,32 +147,95 @@
       return `${g} gelernt, ${a} in Arbeit, ${menge.length - g - a} neu`;
     };
 
-    function uebersicht() {
-      const dran = heuteDran(alle);
-      const teile = [];
-      const naechste = alle.filter((k) => !istNeu(k) && !gelernt(k)).map((k) => stand.karten[k.id].d).sort()[0];
-      const fertig = alle.every(gelernt) ? 'Alle Karten sind gelernt.'
-        : naechste ? `Für heute ist alles erledigt. Die nächste Wiederholung ist am ${naechste.split('-').reverse().join('.')}.` : 'Für heute ist alles erledigt.';
-      teile.push(el('div', { class: 'kk-kopf' },
+    const themen = [...new Set(alle.map(thema))].map((x) => alle.filter((k) => thema(k) === x));
+    const aktive = () => themen.flatMap(frei);
+    const umfang = (menge) => { const n = menge.filter((k) => stufeVon(k) === 1).length; return karten(n) + (menge.length > n ? `, später ${menge.length - n} weitere` : ''); };
+    const waehle = (menge, s) => { setzeStufe(menge, s); uebersicht(); };
+
+    function angebot(menge) {
+      const s = stufe(menge), n = menge.filter((k) => stufeVon(k) === s + 1).length;
+      return el('div', { class: 'kk-angebot', role: 'status' },
+        el('p', {}, el('strong', {}, `${menge[0].stapel}: Stufe ${s} sitzt.`), ` Möchtest du Stufe ${s + 1} dazunehmen? Das sind ${karten(n)} mehr.`),
+        el('div', { class: 'kk-knoepfe' }, knopf(`Stufe ${s + 1} starten`, () => waehle(menge, s + 1), 'btn-primary'),
+          knopf('Noch nicht', () => { spaeter(menge); uebersicht(); })));
+    }
+
+    function kopf(menge) {
+      const dran = heuteDran(menge);
+      const naechste = menge.filter((k) => !istNeu(k) && !gelernt(k)).map((k) => stand.karten[k.id].d).sort()[0];
+      const fertig = menge.every(gelernt) ? 'Alle aufgenommenen Karten sind gelernt.'
+        : naechste > tag() ? `Für heute ist alles erledigt. Die nächste Wiederholung ist am ${naechste.split('-').reverse().join('.')}.` : 'Für heute ist alles erledigt.';
+      return el('div', { class: 'kk-kopf' },
         el('p', { class: 'kk-heute' }, dran.length ? `Heute: ${karten(dran.length)}` : fertig),
-        leiste(alle), el('p', { class: 'kk-klein' }, standtext(alle)),
+        leiste(menge), el('p', { class: 'kk-klein' }, standtext(menge)),
         el('div', { class: 'kk-knoepfe' },
           dran.length ? knopf('Heutige Karten lernen', () => runde(dran), 'btn-primary') : null,
-          knopf('Alle abfragen', () => runde(alle)))));
-      if (!einzeln) {
-        const gruppen = [...new Set(alle.map((k) => k.gruppe || ''))];
-        for (const g of gruppen) {
-          const stapel = [...new Set(alle.filter((k) => (k.gruppe || '') === g).map((k) => k.stapel))];
-          teile.push(g ? el('h2', {}, g) : null, el('div', { class: 'kk-stapel' }, ...stapel.map((s) => {
-            const menge = alle.filter((k) => k.stapel === s), d = heuteDran(menge);
-            return el('div', { class: 'kk-zeile' }, el('strong', {}, s), el('div', {}, leiste(menge), el('span', { class: 'kk-klein' }, standtext(menge))),
-              el('div', { class: 'kk-knoepfe' }, knopf(d.length ? `Heute ${d.length}` : 'Heute 0', () => runde(d), 'btn-sm btn-primary', { disabled: !d.length, 'aria-label': `${s}: heutige Karten lernen` }),
-                knopf('Alle', () => runde(menge), 'btn-sm btn-outline-secondary', { 'aria-label': `${s}: alle Karten abfragen` })));
+          knopf('Alle abfragen', () => runde(menge))));
+    }
+
+    function stufenwahl(menge) {
+      const s = stufe(menge), n = hoechste(menge);
+      return el('select', { class: 'form-select form-select-sm kk-stufe', 'aria-label': `${menge[0].stapel}: Umfang`, onchange: (e) => waehle(menge, +e.target.value) },
+        ...Array.from({ length: n }, (_, i) => el('option', { value: i + 1, selected: s === i + 1 }, i ? `Stufe 1 bis ${i + 1}` : 'Stufe 1')),
+        el('option', { value: 0 }, 'Pausieren'));
+    }
+
+    function uebersicht() {
+      const teile = [];
+      const an = themen.filter(stufe), aus = themen.filter((m) => !stufe(m));
+      teile.push(...an.filter(bereit).map(angebot));
+      if (einzeln) {
+        const m = themen[0];
+        teile.push(stufe(m) ? el('div', {}, kopf(frei(m)), el('div', { class: 'kk-fuss' }, stufenwahl(m)))
+          : el('div', { class: 'kk-kopf' },
+            el('p', { class: 'kk-heute' }, 'Karten zu diesem Thema lernen?'),
+            el('p', { class: 'kk-klein' }, `${umfang(m)}. Du beginnst mit den Grundlagen (Stufe 1).`),
+            el('div', { class: 'kk-knoepfe' }, knopf('Zu meinen Karten nehmen', () => waehle(m, 1), 'btn-primary'))));
+        buehne.replaceChildren(...teile);
+        return;
+      }
+      teile.push(an.length ? kopf(aktive()) : el('div', { class: 'kk-kopf' },
+        el('p', { class: 'kk-heute' }, 'Noch keine Themen ausgewählt'),
+        el('p', {}, 'Abgefragt wird nur, was du aufnimmst. Wähle unten ein Thema, oder lies zuerst eine Seite: Am Ende kannst du ihre Karten dazunehmen.')));
+      if (an.length) {
+        teile.push(el('h2', {}, 'Meine Themen'), el('div', { class: 'kk-stapel' }, ...an.map((m) => {
+          const f = frei(m), d = heuteDran(f), s = m[0].stapel;
+          return el('div', { class: 'kk-zeile' }, el('strong', {}, s), el('div', {}, leiste(f), el('span', { class: 'kk-klein' }, standtext(f))),
+            stufenwahl(m),
+            el('div', { class: 'kk-knoepfe' }, knopf(`Heute ${d.length}`, () => runde(d), 'btn-sm btn-primary', { disabled: !d.length, 'aria-label': `${s}: ${d.length} heutige Karten lernen` }),
+              knopf('Alle', () => runde(f), 'btn-sm btn-outline-secondary', { 'aria-label': `${s}: alle Karten abfragen` })));
+        })));
+      }
+      if (aus.length) {
+        teile.push(el('h2', {}, an.length ? 'Weitere Themen' : 'Themen'));
+        for (const g of [...new Set(aus.map((m) => m[0].gruppe || ''))]) {
+          if (g) teile.push(el('h3', {}, g));
+          teile.push(el('div', { class: 'kk-auswahl' }, ...aus.filter((m) => (m[0].gruppe || '') === g).map((m) => {
+            const pausiert = stand.themen?.[thema(m[0])]?.s === 0;
+            return el('div', { class: 'kk-thema' },
+              m[0].seite ? el('a', { href: EINST.wurzel + m[0].seite }, m[0].stapel) : el('strong', {}, m[0].stapel),
+              el('span', { class: 'kk-klein' }, pausiert ? 'pausiert' : umfang(m)),
+              knopf(pausiert ? 'Fortsetzen' : 'Aufnehmen', () => waehle(m, Math.max(1, ...m.filter((k) => !istNeu(k)).map(stufeVon))), 'btn-sm btn-outline-secondary', { 'aria-label': `${m[0].stapel} ${pausiert ? 'fortsetzen' : 'aufnehmen'}` }));
           })));
         }
-        teile.push(verwaltung());
       }
-      buehne.replaceChildren(...teile.filter(Boolean));
+      teile.push(verwaltung());
+      buehne.replaceChildren(...teile);
+    }
+
+    // Nur wenn eingeschaltet: Thema aufnehmen, sobald seine Seite gelesen ist. Pausierte Themen bleiben pausiert.
+    function nachDemLesen() {
+      const m = themen[0];
+      if (!einzeln || !stand.einst.auto || stand.themen?.[thema(m[0])] || stufe(m)) return;
+      const seit = Date.now();
+      const auge = new IntersectionObserver((x) => {
+        if (!x.some((y) => y.isIntersecting) || document.hidden) return;
+        const rest = LESEZEIT - (Date.now() - seit);
+        if (rest > 0) { auge.disconnect(); setTimeout(() => auge.observe(wurzel), rest); return; }
+        auge.disconnect();
+        if (!stufe(m)) { waehle(m, 1); buehne.prepend(el('p', { class: 'kk-angebot', role: 'status' }, 'Thema aufgenommen: Du hast die Seite gelesen.')); }
+      });
+      auge.observe(wurzel);
     }
 
     function runde(menge) {
@@ -145,6 +247,7 @@
           el('p', { class: 'kk-heute' }, nr ? `Runde beendet: ${richtig} von ${nr} auf Anhieb gewusst.` : 'Runde abgebrochen.'),
           falsch.size ? el('p', {}, falsch.size === 1 ? 'Eine Karte beginnt wieder bei Fach 0 und kommt morgen erneut dran.' : `${falsch.size} Karten beginnen wieder bei Fach 0 und kommen morgen erneut dran.`) : null,
           el('div', { class: 'kk-knoepfe' }, knopf('Zurück zur Übersicht', uebersicht, 'btn-primary'))));
+        buehne.append(...themen.filter((m) => menge.some((k) => thema(k) === thema(m[0])) && bereit(m)).map(angebot));
         buehne.querySelector('button').focus();
       };
       let offen = false, umdrehen, urteil;
@@ -178,7 +281,7 @@
         buehne.replaceChildren(
           el('div', { class: 'kk-oben' }, el('span', {}, falsch.has(k.id) ? 'Noch einmal' : `Karte ${Math.min(nr + 1, gesamt)} von ${gesamt}`),
             el('span', {}, `Fach ${fach} von ${stand.einst.ziel}`), knopf('Beenden', ende, 'btn-sm btn-outline-secondary')),
-          el('div', { class: 'kk-karte', 'aria-live': 'polite' }, el('div', { class: 'kk-stapelname' }, k.stapel), el('div', { class: 'kk-vorne', html: k.v }), hinten),
+          el('div', { class: 'kk-karte', 'aria-live': 'polite' }, el('div', { class: 'kk-stapelname' }, k.stapel + (k.stufe ? ` · Stufe ${k.stufe}` : '')), el('div', { class: 'kk-vorne', html: k.v }), hinten),
           unten,
           el('p', { class: 'kk-klein kk-tasten' }, 'Tasten: Leertaste dreht um, 1 = nicht gewusst, 2 = gewusst.',
             k.seite && !einzeln ? el('a', { href: EINST.wurzel + k.seite, target: '_blank' }, 'Nachlesen') : null));
@@ -199,6 +302,8 @@
         el('div', { class: 'kk-felder' },
           wahl('Gelernt nach', [3, 4, 5, 6, 7].map((n) => [n, `${n}-mal gewusst`]), 'ziel'),
           wahl('Neue Karten pro Tag', [[5, '5'], [10, '10'], [20, '20'], [50, '50'], [999, 'alle']], 'neu')),
+        el('label', { class: 'kk-haken' }, el('input', { type: 'checkbox', class: 'form-check-input', checked: !!stand.einst.auto, onchange: (e) => { if (e.target.checked) stand.einst.auto = true; else delete stand.einst.auto; speicher.schreibe(stand); } }),
+          'Themen von selbst aufnehmen, wenn ich ihre Seite bis zum Ende gelesen habe'),
         el('p', {}, 'Diese Seite kann dich nicht von selbst benachrichtigen. Der Kalendereintrag erinnert dich jeden Tag um 18 Uhr; die Uhrzeit änderst du im Kalender.'),
         knopf('Erinnerung für den Kalender', () => datei('karteikarten-erinnerung.ics', 'text/calendar', ics())),
         el('p', {}, 'Dein Lernstand liegt nur in diesem Browser. Mit der Sicherung nimmst du ihn auf ein anderes Gerät mit.'),
@@ -208,7 +313,7 @@
             try {
               const s = JSON.parse(await e.target.files[0].text());
               if (!pruefe(s)) throw 0;
-              stand = { v: 1, karten: s.karten, einst: { ziel: s.einst.ziel, neu: s.einst.neu } };
+              stand = { v: 1, karten: s.karten, einst: { ziel: s.einst.ziel, neu: s.einst.neu, ...(s.einst.auto === true && { auto: true }) }, ...(s.themen && { themen: s.themen }) };
               speicher.schreibe(stand); zeigeZahl(); uebersicht();
             } catch { meldung.textContent = 'Diese Datei ist keine gültige Sicherung. Dein Lernstand ist unverändert.'; }
           } })),
@@ -228,6 +333,7 @@
     }
 
     uebersicht();
+    nachDemLesen();
   }
 
   const start = () => { zeigeZahl(); document.querySelectorAll('.kk').forEach(starte); };

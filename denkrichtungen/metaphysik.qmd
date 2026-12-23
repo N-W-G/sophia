@@ -5,7 +5,10 @@ karten:
   meta-begriff: ["Womit beschäftigt sich die Metaphysik?", "Mit den Grundstrukturen der Wirklichkeit: Sein, Substanz, Ursache, Zeit, Freiheit, Gott. Die Lehre vom Seienden heißt Ontologie."]
   meta-materialismus: ["Was behauptet der Materialismus?", "Alles Wirkliche ist materiell oder beruht auf Materiellem. Vertreter: Demokrit, La Mettrie, Marx."]
   meta-idealismus: ["Was behauptet der Idealismus?", "Geist oder Ideen sind grundlegend, die materielle Welt hängt davon ab. Vertreter: Platon (Ideen), Berkeley, Hegel."]
+karten2:
   meta-universalien: ["Worum geht es im Universalienstreit?", "Ob Allgemeinbegriffe wie „Mensch“ wirklich existieren (Realismus) oder nur Namen sind (Nominalismus)."]
+  meta-substanzen: ["Wie viele Substanzen nehmen Descartes, Spinoza und Leibniz an?", "Descartes: Denkendes und Ausgedehntes (dazu Gott). Spinoza: nur eine, Gott oder die Natur. Leibniz: unendlich viele Monaden."]
+  meta-dialektik: ["Was ist Dialektik bei Hegel?", "Eine Bewegung durch Widersprüche: Eine Position erweist sich als einseitig und wird in einer umfassenderen *aufgehoben*."]
 ---
 
 ## Worum es geht

@@ -7,7 +7,11 @@ karten:
   staat-locke: ["Welche Aufgabe hat der Staat bei Locke?", "Er schützt Leben, Freiheit und Eigentum. Verletzt er sie, dürfen die Bürger Widerstand leisten."]
   staat-rousseau: ["Was ist der Gemeinwille (*volonté générale*) bei Rousseau?", "Der auf das Gemeinwohl gerichtete Wille des Volkes. Er ist nicht die Summe der Einzelinteressen (*volonté de tous*)."]
   staat-rawls: ["Was ist der Schleier des Nichtwissens?", "Ein Gedankenexperiment von Rawls: Man wählt Regeln der Gesellschaft, ohne zu wissen, welche Stellung man darin hat."]
+karten2:
   staat-nussbaum: ["Was kritisiert Nussbaum an Vertragstheorien?", "Sie gehen von etwa gleich starken Partnern aus und übergehen Menschen mit Behinderung, Menschen in armen Ländern und Tiere. Maßstab sollen Grundfähigkeiten sein, die allen zustehen."]
+  staat-differenz: ["Wann sind Ungleichheiten nach Rawls gerecht?", "Wenn sie den am schlechtesten Gestellten am meisten nützen (Differenzprinzip) und Ämter allen offenstehen."]
+  staat-nozick: ["Was hält Nozick gegen Rawls?", "Wer Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen."]
+  staat-hume-vertrag: ["Was wendet Hume gegen die Vertragstheorie ein?", "Kaum ein Staat ist durch einen Vertrag entstanden, und niemand wurde je nach seiner Zustimmung gefragt."]
 ---
 
 ## Worum es geht

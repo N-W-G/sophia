@@ -8,7 +8,7 @@ import { join } from "node:path";
 
 const [url, scriptPath, shotPath, width = "1280"] = process.argv.slice(2);
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
-const port = 9300 + Math.floor(Math.random() * 500);
+const port = 20000 + (process.pid % 20000); // je Prozess verschieden, damit parallele Tests sich nicht stören
 const profile = mkdtempSync(join(tmpdir(), "cdp-"));
 const chrome = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`,
   "--no-first-run", `--window-size=${width},900`, "about:blank"], { stdio: "ignore" });
