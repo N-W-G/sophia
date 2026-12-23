@@ -123,8 +123,8 @@
     if (!EINST.seite) return;
     const n = Object.values(stand.karten).filter((k) => !k.aus && k.f < stand.einst.ziel && k.d <= tag()).length;
     const ziel = new URL(EINST.wurzel + EINST.seite, location.href).pathname; // Quarto macht die Links beim Laden absolut
-    document.querySelectorAll('.navbar a.nav-link').forEach((a) => {
-      if (a.pathname !== ziel) return;
+    document.querySelectorAll('.navbar a.nav-link, .navbar a.dropdown-item').forEach((a) => {
+      if (a.pathname !== ziel || a.hash) return;
       a.querySelector('.kk-zahl')?.remove();
       if (n) a.append(el('span', { class: 'kk-zahl', title: `${karten(n)} zum Wiederholen` }, String(n)));
     });
@@ -298,7 +298,7 @@
         ...werte.map(([w, t]) => el('option', { value: w, selected: stand.einst[feld] === w }, t))));
       const datei = (name, typ, inhalt) => { const a = el('a', { href: URL.createObjectURL(new Blob([inhalt], { type: typ })), download: name }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); };
       let sicher = false;
-      return el('details', { class: 'kk-verwaltung' }, el('summary', {}, 'Einstellungen, Erinnerung und Sicherung'),
+      return el('details', { class: 'kk-verwaltung', id: 'einstellungen', open: location.hash === '#einstellungen' }, el('summary', {}, 'Einstellungen, Erinnerung und Sicherung'),
         el('div', { class: 'kk-felder' },
           wahl('Gelernt nach', [3, 4, 5, 6, 7].map((n) => [n, `${n}-mal gewusst`]), 'ziel'),
           wahl('Neue Karten pro Tag', [[5, '5'], [10, '10'], [20, '20'], [50, '50'], [999, 'alle']], 'neu')),
@@ -336,6 +336,7 @@
     nachDemLesen();
   }
 
-  const start = () => { zeigeZahl(); document.querySelectorAll('.kk').forEach(starte); };
+  addEventListener('hashchange', () => { if (location.hash === '#einstellungen') { const d = document.querySelector('.kk-verwaltung'); if (d) { d.open = true; d.scrollIntoView(); } } });
+  const start = () => { zeigeZahl(); document.querySelectorAll('.kk').forEach(starte); if (location.hash === '#einstellungen') document.querySelector('.kk-verwaltung')?.scrollIntoView(); };
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', start) : start();
 })();

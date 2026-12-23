@@ -1,5 +1,6 @@
 ---
 title: "Thomas von Aquin"
+order: 1225
 person:
   id: thomas-von-aquin
   geboren: 1225

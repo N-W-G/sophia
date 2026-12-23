@@ -13,6 +13,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 SITE = Path(__file__).resolve().parent.parent / "_site"
 fehler, extern, seiten = [], {}, {}
+PER_SKRIPT = {"leisten", "einstellungen"}  # Menüeinträge, die rahmen.js und karteikarten.js bedienen
 
 
 class Seite(HTMLParser):
@@ -55,7 +56,7 @@ for name, p in seiten.items():
             pfad += "index.html"
         if not (SITE / pfad).exists():
             fehler.append(f"{name}: toter Link {l}")
-        elif ziel.fragment and pfad in seiten and unquote(ziel.fragment) not in seiten[pfad].ids:
+        elif ziel.fragment and ziel.fragment not in PER_SKRIPT and pfad in seiten and unquote(ziel.fragment) not in seiten[pfad].ids:
             fehler.append(f"{name}: Anker fehlt {l}")
 
 for css in SITE.rglob("*.css"):

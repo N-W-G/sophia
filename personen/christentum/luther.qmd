@@ -1,5 +1,6 @@
 ---
 title: "Martin Luther"
+order: 1483
 person:
   id: luther
   geboren: 1483

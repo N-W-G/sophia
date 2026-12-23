@@ -1,5 +1,6 @@
 ---
 title: "Platon"
+order: -428
 person:
   id: platon
   geboren: -428

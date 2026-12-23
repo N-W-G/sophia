@@ -1,5 +1,6 @@
 ---
 title: "Augustinus"
+order: 354
 person:
   id: augustinus
   geboren: 354

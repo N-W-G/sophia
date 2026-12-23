@@ -11,7 +11,9 @@ Diese Seite setzt keine Cookies, misst keine Besuche, zeigt keine Werbung und l�
 
 **Helle oder dunkle Ansicht:** Die Seite richtet sich nach deinem Gerät. Erst wenn du selbst umschaltest, merkt sich der Browser deine Wahl (Eintrag `quarto-color-scheme`).
 
-Beide Einträge bleiben, bis du sie löschst. Sie werden nicht übertragen, auch der Betreiber der Seite kann sie nicht sehen. Die Speicherung ist nötig, damit die Funktionen arbeiten, die du ausdrücklich benutzt. Dafür ist keine Einwilligung erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
+**Eingeklappte Leisten:** Klappst du eine Seitenleiste ein, merkt sich der Browser das ebenfalls (Eintrag `sophia:leisten`).
+
+Diese Einträge bleiben, bis du sie löschst. Sie werden nicht übertragen, auch der Betreiber der Seite kann sie nicht sehen. Die Speicherung ist nötig, damit die Funktionen arbeiten, die du ausdrücklich benutzt. Dafür ist keine Einwilligung erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
 
 Du kannst den Lernstand jederzeit löschen: auf der Seite [Karteikarten](karteikarten.qmd) unter *Einstellungen, Erinnerung und Sicherung* oder über die Einstellungen deines Browsers.
 
@@ -33,4 +35,4 @@ Einige Werke sind bei anderen Anbietern verlinkt. Erst wenn du einen solchen Lin
 
 ## Deine Rechte
 
-Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Einer Verarbeitung aufgrund berechtigter Interessen kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, **widersprechen** (Art. 21 DSGVO). Du kannst dich außerdem bei einer Datenschutzaufsicht beschweren, in Nordrhein-Westfalen bei der [Landesbeauftragten für Datenschutz und Informationsfreiheit](https://www.ldi.nrw.de/). Verantwortlich ist die im [Impressum](impressum.qmd) genannte Person.
+Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Einer Verarbeitung aufgrund berechtigter Interessen kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, **widersprechen** (Art. 21 DSGVO). Du kannst dich außerdem bei einer Datenschutzaufsicht beschweren, in Nordrhein-Westfalen bei der [Landesbeauftragten für Datenschutz und Informationsfreiheit](https://www.ldi.nrw.de/). Verantwortlich ist, wer diese Seite betreibt: das GitHub-Konto [N-W-G](https://github.com/N-W-G), siehe [Impressum](impressum.qmd).

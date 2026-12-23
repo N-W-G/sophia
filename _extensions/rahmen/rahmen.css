@@ -1,0 +1,66 @@
+/* Kein Kopfbalken: Der Seitenname scrollt mit, das Werkzeugfeld schwebt rechts oben */
+#quarto-header.fixed-top { position: absolute; transform: none !important; background: none; box-shadow: none; }
+#quarto-header .navbar { background: none !important; border: 0; box-shadow: none !important; min-height: 0; padding: .55rem 0 .35rem; }
+#quarto-header .quarto-secondary-nav { display: none; }
+#quarto-header .navbar-brand-container { margin: 0 !important; }
+.ra-feld { position: fixed; top: .5rem; right: .9rem; z-index: 1040; display: flex; align-items: center; gap: .1rem; padding: .15rem .3rem; border-radius: 99px; background: var(--so-grund, #fff); box-shadow: var(--so-schatten, 0 2px 8px rgba(0, 0, 0, .15)); border: 1px solid var(--so-linie, #ddd); }
+.ra-feld button, .ra-feld .ra-menue .dropdown-toggle { display: inline-flex; align-items: center; justify-content: center; width: 2.3rem; height: 2.3rem; padding: 0 !important; border: 0; border-radius: 99px; background: none; color: inherit; font-size: 1.12rem; line-height: 1; }
+.ra-feld button:hover, .ra-feld .dropdown-toggle:hover, .ra-feld .dropdown-toggle.show { background: var(--so-flaeche2, #eee); color: var(--so-akzent, inherit); }
+.ra-feld #quarto-search { margin: 0 !important; padding: 0; width: auto; min-width: 0; display: flex; }
+.ra-feld #quarto-search .aa-DetachedSearchButtonIcon, .ra-feld #quarto-search .aa-SubmitIcon { color: inherit; width: 1.15rem; height: 1.15rem; margin: 0; }
+.ra-feld #quarto-search .aa-DetachedSearchButtonPlaceholder, .ra-feld #quarto-search .aa-DetachedSearchButtonQuery { display: none; }
+.ra-menue { list-style: none; margin: 0; padding: 0; }
+.ra-menue .dropdown-toggle::after { display: none; }
+.ra-menue .bi-list { font-size: 1.5rem; }
+.ra-menue .menu-text:empty { display: none; }
+.ra-menue .dropdown-menu { position: absolute; right: 0; left: auto; margin-top: .5rem; padding: .5rem; min-width: 15.5rem; max-height: calc(100vh - 5rem); overflow-y: auto; border: 1px solid var(--so-linie, #ddd); border-radius: var(--so-rund, 16px); background: var(--so-grund, #fff); box-shadow: var(--so-schatten, none); }
+.ra-menue .dropdown-item { display: flex; align-items: center; gap: .75rem; padding: .42rem .8rem; border-radius: 10px; color: inherit; }
+.ra-menue .dropdown-item:hover, .ra-menue .dropdown-item:focus { background: var(--so-flaeche2, #eee); color: inherit; }
+.ra-menue .dropdown-item.active { background: none; color: var(--so-akzent, inherit); font-weight: 700; }
+.ra-menue .dropdown-item .bi { color: var(--so-akzent, inherit); font-size: 1.1rem; width: 1.3rem; }
+.ra-menue .dropdown-divider { border-color: var(--so-linie, #ddd); opacity: 1; }
+
+/* Sonne und Mond (Bootstrap Icons): gezeigt wird, wohin der Knopf wechselt */
+.quarto-color-scheme-toggle .bi::before { background-image: none !important; width: auto; height: auto; content: "\f495" !important; }
+body.quarto-dark .quarto-color-scheme-toggle .bi::before { content: "\f5a1" !important; }
+
+/* Laschen am Rand und verstellbares Raster */
+.ra-lasche { position: fixed; top: 50%; z-index: 1030; transform: translateY(-50%); display: none; align-items: center; justify-content: center; width: 24px; height: 66px; padding: 0; border: 1px solid var(--so-linie, #ddd); background: var(--so-grund, #fff); color: var(--so-leise, #666); font-size: .85rem; box-shadow: var(--so-schatten, none); }
+.ra-lasche:hover { color: var(--so-akzent, inherit); }
+.ra-links { left: var(--ra-links, 0); border-left: 0; border-radius: 0 14px 14px 0; }
+.ra-rechts { right: var(--ra-rechts, 0); border-right: 0; border-radius: 14px 0 0 14px; }
+.ra-schleier, .ra-schublade { display: none !important; }
+@media (min-width: 992px) {
+  .ra-lasche { display: flex; }
+  body.docked { --ra-links: 270px; --ra-rechts: 235px; }
+  body.docked.ra-ohne-links { --ra-links: 0px; } body.docked.ra-ohne-rechts { --ra-rechts: 0px; }
+  body.docked .page-columns, body.docked.slimcontent .page-columns, body.docked.fullcontent .page-columns {
+    grid-template-columns:
+      [screen-start] var(--ra-links)
+      [screen-start-inset page-start page-start-inset body-start-outset body-start] minmax(2.4rem, 1fr)
+      [body-content-start] minmax(0, var(--ra-breite, 880px))
+      [body-content-end] minmax(2.4rem, 1fr)
+      [body-end body-end-outset] var(--ra-rechts)
+      [page-end-inset page-end screen-end-inset] 0
+      [screen-end];
+  }
+  body.docked:has(.page-layout-full) { --ra-breite: 1300px; }
+  body.ra-ohne-links #quarto-sidebar, body.ra-ohne-rechts #quarto-margin-sidebar { display: none !important; }
+  body.docked #quarto-sidebar { border: 0 !important; }
+  body #quarto-margin-sidebar { padding-top: 3.6rem; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) { body.docked { --ra-links: 225px; --ra-rechts: 190px; } }
+@media (max-width: 991.98px) {
+  .ra-feld .ra-schublade { display: inline-flex !important; }
+  #quarto-sidebar.sidebar { display: none !important; }
+  body.ra-offen #quarto-sidebar.sidebar { display: block !important; position: fixed !important; inset: 0 auto 0 0 !important; width: min(20rem, 84vw) !important; height: 100% !important; max-height: none !important; margin: 0; padding: 1rem 1.2rem 2rem !important; overflow-y: auto; z-index: 1050; background: var(--so-grund, #fff) !important; box-shadow: 0 0 40px rgba(0, 0, 0, .35); border-radius: 0 var(--so-rund, 16px) var(--so-rund, 16px) 0; }
+  body.ra-offen .ra-schleier { display: block !important; position: fixed; inset: 0; z-index: 1045; background: rgba(20, 14, 6, .5); }
+}
+.navbar-brand { padding-left: .5rem; }
+.ra-feld > * { order: 1; } .ra-feld > .ra-schublade { order: 0; } .ra-feld > #quarto-search { order: 2; } .ra-feld > .ra-menue { order: 3; }
+.ra-feld #quarto-search, .ra-feld #quarto-search .aa-Autocomplete, .ra-feld #quarto-search .aa-DetachedSearchButton { align-items: center; justify-content: center; }
+.ra-feld #quarto-search svg { display: block; transform: none; position: static; }
+/* Punkt am Menü, wenn Karteikarten fällig sind (die Zahl selbst steht am Menüeintrag) */
+.ra-menue .dropdown-toggle { position: relative; }
+.ra-menue li:has(.kk-zahl) > .dropdown-toggle::before { content: ""; position: absolute; top: .3rem; right: .3rem; width: .6rem; height: .6rem; border-radius: 99px; background: var(--so-schlecht, #b03a2a); }
+@media (min-width: 992px) { body.docked .page-layout-full main.content { padding-right: 2.4rem; } }

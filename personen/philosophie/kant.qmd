@@ -1,5 +1,6 @@
 ---
 title: "Immanuel Kant"
+order: 1724
 person:
   id: kant
   geboren: 1724

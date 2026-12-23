@@ -75,6 +75,8 @@ for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):
     if fehlt:
         fehler.append(f"{quelle}: es fehlt {', '.join(fehlt)}")
         continue
+    if meta.get("order") != p["geboren"]:
+        fehler.append(f"{quelle}: „order: {p['geboren']}“ fehlt (Reihenfolge in der Seitenleiste)")
     if p["epoche"] not in {e["id"] for e in epochen}:
         fehler.append(f"{quelle}: unbekannte Epoche {p['epoche']}")
     fehler += [f"{quelle}: unbekannte Richtung {r}" for r in p["richtungen"] if r not in richtungen]

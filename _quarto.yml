@@ -8,6 +8,7 @@ project:
   resources:
     - texte/*.pdf
     - theme/schrift/*
+    - theme/bild/*
   render:
     - "*.qmd"
     - "personen/**/*.qmd"
@@ -27,30 +28,57 @@ website:
   search:
     location: navbar
     type: overlay
+  # Kein Balken: _extensions/rahmen macht daraus ein schwebendes Feld mit Hell/Dunkel, Suche und ☰
   navbar:
-    left:
-      - {text: "Zeitstrahl", href: zeitstrahl.qmd}
-      - {text: "Personen", href: personen/index.qmd}
-      - {text: "Denkrichtungen", href: denkrichtungen/index.qmd}
-      - {text: "Gottesbeweise", href: gottesbeweise/index.qmd}
-      - {text: "Quiz", href: quiz/index.qmd}
-      - {text: "Karteikarten", href: karteikarten.qmd}
+    collapse: false
+    right:
+      - icon: list
+        aria-label: "Menü"
+        menu:
+          - {text: "Startseite", icon: house, href: "index.qmd"}
+          - {text: "Zeitstrahl", icon: clock-history, href: "zeitstrahl.qmd"}
+          - {text: "Personen", icon: people, href: "personen/index.qmd"}
+          - {text: "Denkrichtungen", icon: signpost-split, href: "denkrichtungen/index.qmd"}
+          - {text: "Gottesbeweise", icon: chat-square-quote, href: "gottesbeweise/index.qmd"}
+          - {text: "Quiz", icon: input-cursor-text, href: "quiz/index.qmd"}
+          - {text: "Karteikarten", icon: stack, href: "karteikarten.qmd"}
+          - text: "---"
+          - {text: "Karteikarten einstellen", icon: gear, href: "karteikarten.qmd#einstellungen"}
+          - {text: "Leisten ein- und ausklappen", icon: layout-three-columns, href: "#leisten"}
+          - text: "---"
+          - {text: "Quellen", icon: journal-text, href: "quellen.qmd"}
+          - {text: "Datenschutz", icon: shield-check, href: "datenschutz.qmd"}
+          - {text: "Impressum", icon: info-circle, href: "impressum.qmd"}
   sidebar:
-    - id: denkrichtungen
-      style: docked
-      contents:
-        - denkrichtungen/index.qmd
-        - section: "Philosophie"
-          contents:
-            - denkrichtungen/metaphysik.qmd
-            - denkrichtungen/erkenntnistheorie.qmd
-            - denkrichtungen/ethik.qmd
-            - denkrichtungen/anthropologie.qmd
-            - denkrichtungen/staat.qmd
-        - section: "Theologie"
-          contents:
-            - denkrichtungen/theologie.qmd
-            - gottesbeweise/index.qmd
+    style: docked
+    collapse-level: 1
+    contents:
+      - zeitstrahl.qmd
+      - section: "Personen"
+        href: personen/index.qmd
+        contents:
+          - section: "Philosophie"
+            contents: "personen/philosophie/*.qmd"
+          - section: "Christliche Theologie"
+            contents: "personen/christentum/*.qmd"
+      - section: "Denkrichtungen"
+        href: denkrichtungen/index.qmd
+        contents:
+          - denkrichtungen/metaphysik.qmd
+          - denkrichtungen/erkenntnistheorie.qmd
+          - denkrichtungen/ethik.qmd
+          - denkrichtungen/anthropologie.qmd
+          - denkrichtungen/staat.qmd
+          - denkrichtungen/theologie.qmd
+      - gottesbeweise/index.qmd
+      - section: "Quiz"
+        href: quiz/index.qmd
+        contents:
+          - quiz/wer-war-das.qmd
+          - quiz/werke.qmd
+          - quiz/denkrichtungen.qmd
+          - quiz/gottesbeweise.qmd
+      - karteikarten.qmd
   page-footer:
     left: "Texte dieser Seite: eigene Zusammenfassungen. Alle Volltexte sind gemeinfrei."
     right:
@@ -65,14 +93,14 @@ format:
       light: [default, theme/sophia.scss, theme/hell.scss]
       dark: [default, theme/sophia.scss, theme/dunkel.scss]
     respect-user-color-scheme: true
-    css: theme/schrift.css
+    css: [theme/schrift.css, theme/pergament.css]
     toc: true
     toc-title: "Auf dieser Seite"
     toc-depth: 2
     link-external-newwindow: true
     smooth-scroll: true
 
-filters: [lebensbilder, karteikarten, lueckentext]
+filters: [rahmen, lebensbilder, karteikarten, lueckentext]
 
 karteikarten:
   projekt: sophia

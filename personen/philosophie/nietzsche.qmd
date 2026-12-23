@@ -1,5 +1,6 @@
 ---
 title: "Friedrich Nietzsche"
+order: 1844
 person:
   id: nietzsche
   geboren: 1844

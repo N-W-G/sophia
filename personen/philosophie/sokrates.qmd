@@ -1,5 +1,6 @@
 ---
 title: "Sokrates"
+order: -469
 person:
   id: sokrates
   geboren: -469

@@ -1,5 +1,6 @@
 ---
 title: "Aristoteles"
+order: -384
 person:
   id: aristoteles
   geboren: -384

@@ -1,0 +1,18 @@
+/* Pergament: Kacheln und Kanten aus tools/pergament.py */
+body { --pergament: url("bild/pergament-hell.webp"); --bahn: rgba(166, 122, 58, .17); --oben: url("bild/kante-oben-hell.svg"); --unten: url("bild/kante-unten-hell.svg"); background-image: var(--pergament); background-size: 900px; }
+body.quarto-dark { --pergament: url("bild/pergament-dunkel.webp"); --bahn: rgba(255, 208, 140, .075); --oben: url("bild/kante-oben-dunkel.svg"); --unten: url("bild/kante-unten-dunkel.svg"); }
+html, body { overflow-x: clip; }
+
+/* Jeder zweite Abschnitt liegt auf einer eigenen Bahn mit gerissenem Rand, über die ganze Fensterbreite */
+main.content > section.level2 { position: relative; padding: 1.2rem 0 1.6rem; margin: 0; }
+main.content > section.level2 > h2 { margin-top: 1rem; }
+/* border-image malt die Fläche über den Abschnitt hinaus bis an den Fensterrand */
+main.content > section.level2:nth-of-type(even) { margin: 18px 0; padding: 1.6rem 0 1.8rem; border-image: linear-gradient(var(--bahn) 0 0) fill 0 / 0 / 0 100vw; }
+main.content > section.level2:nth-of-type(even)::before,
+main.content > section.level2:nth-of-type(even)::after { content: ""; position: absolute; left: -100vw; right: -100vw; height: 18px; pointer-events: none; background: var(--oben) repeat-x; }
+main.content > section.level2:nth-of-type(even)::before { top: -18px; }
+main.content > section.level2:nth-of-type(even)::after { bottom: -18px; background-image: var(--unten); }
+/* Kanten versetzen, damit nicht jeder Riss gleich aussieht */
+main.content > section.level2:nth-of-type(4n)::before { background-position-x: 430px; } main.content > section.level2:nth-of-type(4n)::after { background-position-x: 790px; }
+main.content > section.level2:nth-of-type(8n+6)::before { background-position-x: 910px; } main.content > section.level2:nth-of-type(8n+6)::after { background-position-x: 240px; }
+body.quarto-dark .callout-icon::before { filter: brightness(2.2) saturate(.6); }

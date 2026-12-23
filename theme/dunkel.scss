@@ -1,35 +1,31 @@
 /*-- scss:defaults --*/
-$body-bg: #111822;
-$body-color: #dfe7ee;
-$primary: #74cdc8;
-$link-color: #74cdc8;
-$navbar-bg: #1b2430;
-$navbar-fg: #dfe7ee;
-$navbar-hl: #74cdc8;
-$footer-bg: #111822;
-$footer-fg: #a5b4c1;
-$sidebar-bg: #111822;
-$form-select-indicator-color: #a5b4c1;
+$body-bg: #261f18;
+$body-color: #f0e6d3;
+$primary: #93d3c7;
+$link-color: #93d3c7;
+$navbar-bg: #261f18;
+$navbar-fg: #f0e6d3;
+$navbar-hl: #93d3c7;
+$footer-bg: #261f18;
+$footer-fg: #c9b99f;
+$sidebar-bg: #261f18;
+$form-select-indicator-color: #c9b99f;
 
 /*-- scss:rules --*/
 :root {
   color-scheme: dark;
-  --so-grund: #1b2430;
-  --so-flaeche: #232e3c;
-  --so-flaeche2: #2d3a4a;
-  --so-linie: #364556;
-  --so-leise: #a5b4c1;
-  --so-akzent: #74cdc8;
-  --so-auf-akzent: #0d1c20;
-  --so-philosophie: #74cdc8;
-  --so-christentum: #eb9fc6;
-  --so-fokus: #e5b965;
-  --so-gut: #7ed0a0;
-  --so-schlecht: #f39c8d;
-  --so-antwort: #e5b965;
-  --so-schatten: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .28);
-  --so-himmel:
-    radial-gradient(60rem 38rem at 88% -8%, #40294a 0%, transparent 70%),
-    radial-gradient(56rem 42rem at -6% 12%, #123c46 0%, transparent 68%),
-    radial-gradient(60rem 44rem at 70% 108%, #3a2a30 0%, transparent 70%);
+  --so-grund: #332a20;
+  --so-flaeche: #3e3428;
+  --so-flaeche2: #4a3e30;
+  --so-linie: #5d4f3d;
+  --so-leise: #c9b99f;
+  --so-akzent: #93d3c7;
+  --so-auf-akzent: #14201d;
+  --so-philosophie: #93d3c7;
+  --so-christentum: #f2abc2;
+  --so-fokus: #edc47a;
+  --so-gut: #a0d6a5;
+  --so-schlecht: #f6aa96;
+  --so-antwort: #edc47a;
+  --so-schatten: 0 1px 2px rgba(0, 0, 0, .35), 0 8px 22px rgba(0, 0, 0, .28);
 }

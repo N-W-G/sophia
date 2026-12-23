@@ -5,8 +5,6 @@ toc: false
 
 Sophia ist ein privates, nicht kommerzielles Lernprojekt.
 
-<!-- VOM BETREIBER AUSZUFÜLLEN: Name und Anschrift, siehe CLAUDE.md, Abschnitt „Recht“ -->
-
 **Kontakt:** über [GitHub](https://github.com/N-W-G/sophia/issues)
 
 ## Inhalte
