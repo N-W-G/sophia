@@ -1,0 +1,186 @@
+---
+title: "André Comte-Sponville"
+person:
+  id: comte-sponville
+  nachname: Comte-Sponville
+  geboren: 1952
+  lebensdaten: "geb. 1952"
+  orte: "Paris"
+  epoche: moderne
+  richtungen: [religionskritik, tugendethik]
+  kurz: "Glaubt nicht an Gott, hält das aber für eine Überzeugung und nicht für Wissen. Er sucht eine Spiritualität ohne Religion."
+  abstract: "Comte-Sponville nennt sich einen nicht dogmatischen und treuen Atheisten. Nicht dogmatisch heißt: Dass es keinen Gott gibt, lässt sich nicht beweisen, nur begründet glauben. Treu heißt: Er hält an Werten fest, die auch aus dem Christentum stammen. Mit sechs Argumenten erklärt er, warum er nicht an Gott glaubt."
+  werke:
+    - titel: "Ermutigung zum unzeitgemäßen Leben"
+      jahr: "1995 (frz. Petit traité des grandes vertus), deutsch 1996"
+      inhalt: "Das Buch machte ihn weit über Frankreich hinaus bekannt. Es stellt Tugenden von der Höflichkeit bis zur Liebe vor und fragt, was sie heute bedeuten."
+    - titel: "Woran glaubt ein Atheist? Spiritualität ohne Gott"
+      jahr: "2006 (frz. L’esprit de l’athéisme), deutsch 2008"
+      inhalt: "**Abiturtext, Kapitel 2 in Auszügen.** Drei Fragen, drei Kapitel: Kann man auf Religion verzichten? Gibt es Gott? Welche Spiritualität haben Atheisten?"
+    - titel: "Kann Kapitalismus moralisch sein?"
+      jahr: "2004 (frz.), deutsch 2009"
+      inhalt: "Die Wirtschaft folgt eigenen Regeln und ist von sich aus weder moralisch noch unmoralisch. Moralisch handeln können nur Menschen."
+    - titel: "Glück ist das Ziel, Philosophie der Weg"
+      jahr: "2000 (frz. Présentations de la philosophie), deutsch 2010"
+      inhalt: "Kurze Einführungen in große Themen der Philosophie. Gut als Einstieg."
+  verwandt:
+    - {name: "Epikur", art: aehnlich, text: "Von ihm übernimmt er die Zuspitzung des Übels: Will Gott es nicht verhindern, oder kann er es nicht?"}
+    - {name: "Baruch de Spinoza", art: aehnlich, text: "Beide suchen das Ewige in der Natur selbst und nicht in einem Gott jenseits von ihr."}
+    - {name: "Sigmund Freud", art: aehnlich, text: "Das sechste Argument stützt sich auf Freuds Begriff der Illusion: ein Glaube, der aus einem Wunsch entsteht."}
+    - {name: "Blaise Pascal", art: kritik, text: "Pascal rät, auf Gott zu setzen, weil man nur gewinnen kann. Comte-Sponville lehnt das ab: Denken ist kein Glücksspiel."}
+    - {name: "Gottfried Wilhelm Leibniz", art: kritik, text: "Für Leibniz hat alles einen zureichenden Grund, auch die Welt. Comte-Sponville hält es für möglich, dass sie sich nicht erklären lässt."}
+    - {name: "Hans Jonas", art: kritik, text: "Jonas gibt nach Auschwitz Gottes Allmacht auf, um seine Güte zu retten. Comte-Sponville findet diesen schwachen Gott noch weniger verständlich."}
+karten:
+  comte-sponville-atheist: ["Wie nennt Comte-Sponville seine eigene Haltung?", "Einen nicht dogmatischen und treuen Atheismus. Er weiß nicht, dass es Gott nicht gibt, er glaubt es. Und er bleibt Werten treu, die auch aus dem Christentum stammen."]
+  comte-sponville-sechs: ["Welche sechs Argumente nennt Comte-Sponville?", "1. Die Gottesbeweise sind schwach. 2. Gott ist nicht zu erfahren. 3. Er erklärt nichts, weil er selbst unverständlich ist. 4. Es gibt zu viel Übel. 5. Der Mensch ist zu mittelmäßig. 6. Gott entspricht zu genau unseren Wünschen."]
+  comte-sponville-gruppen: ["Wie teilt er die sechs Argumente ein?", "Die ersten drei führen dazu, nicht an Gott zu glauben. Die letzten drei führen weiter: zu glauben, dass es ihn nicht gibt."]
+  comte-sponville-gottesbegriff: ["Welchen Gottesbegriff setzt er voraus?", "Ein ewiges, geistiges Wesen jenseits der Natur, das die Welt bewusst geschaffen hat: vollkommen, allwissend, allmächtig, gut und gerecht."]
+  comte-sponville-illusion: ["Was ist eine Illusion nach Freud, auf den er sich beruft?", "Ein Glaube, der aus einem Wunsch entsteht. Er muss nicht falsch sein, ist aber verdächtig."]
+  comte-sponville-agnostiker: ["Atheist und Agnostiker: Was ist der Unterschied?", "Beide wissen nicht, ob es Gott gibt. Der Atheist glaubt, dass es ihn nicht gibt. Der Agnostiker lässt die Frage offen."]
+karten2:
+  comte-sponville-kosmologisch: ["Was wendet er gegen den kosmologischen Beweis ein?", "Vielleicht lässt sich nicht alles erklären. Und selbst wenn es etwas Notwendiges gäbe, wäre es noch keine Person, also nicht Gott."]
+  comte-sponville-verborgen: ["Was sagt er zu der Antwort, Gott verberge sich, um uns die Freiheit zu lassen?", "Unwissen macht nicht freier als Wissen. Und ein guter Vater versteckt sich nicht vor seinen leidenden Kindern."]
+  comte-sponville-uebel: ["Was genau ist sein Argument aus dem Übel?", "Nicht dass es überhaupt Übel gibt, sondern dass es so maßlos viel ist. Dass eine endliche Welt unvollkommen ist, könnte man noch verstehen."]
+  comte-sponville-jonas: ["Warum überzeugt ihn der ohnmächtige Gott von Hans Jonas nicht?", "Ein Gott, der stark genug war, die Welt zu schaffen, aber zu schwach, ein Kind zu retten, ist für ihn nicht verständlicher."]
+  comte-sponville-wette: ["Was wendet er gegen Pascals Wette ein?", "Denken ist kein Glücksspiel. Wer nach der Wahrheit fragt, darf sich nicht nach dem eigenen Vorteil richten."]
+  comte-sponville-einwand: ["Welcher Einwand trifft das Wunsch-Argument?", "Woher ein Glaube kommt, entscheidet nicht, ob er wahr ist. Auch Erwünschtes kann es geben."]
+---
+
+## Leben
+
+Comte-Sponville wurde in Paris geboren und katholisch erzogen. Als Jugendlicher glaubte er aus Überzeugung, mit etwa achtzehn Jahren verlor er den Glauben. Er studierte an der École normale supérieure und lehrte bis 1998 an der Universität Paris 1 (Panthéon-Sorbonne). Seitdem ist er freier Autor. Von 2008 bis 2016 gehörte er dem nationalen Ethikrat Frankreichs an.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+In der Schulzeit prägte ihn ein Seelsorger, der ihm Pascal und Kierkegaard zu lesen gab. Er betete viel und dachte sogar daran, Priester zu werden. Der Mai 1968 weckte sein Interesse an der Politik. Danach war er etwa zehn Jahre in der Kommunistischen Partei. An der Hochschule gehörte Louis Althusser zu seinen Lehrern.
+
+Zunächst unterrichtete er an Gymnasien, ab 1984 an der Universität. 1995 wurde sein Buch über die Tugenden ein großer Erfolg und in 24 Sprachen übersetzt. Drei Jahre später gab er die Stelle an der Universität auf, um zu schreiben und Vorträge zu halten.
+
+Als Vorbilder nennt er Epikur, die Stoiker, Montaigne und Spinoza.
+:::
+
+## Grundgedanken
+
+### Glauben, dass es keinen Gott gibt
+
+Für Comte-Sponville kann niemand wissen, ob es Gott gibt. Wer behauptet, es zu wissen, irrt sich, ob gläubig oder nicht. Möglich ist nur eine begründete Überzeugung.
+
+| Haltung | Aussage |
+|---|---|
+| gläubig | Ich glaube, dass es Gott gibt. |
+| atheistisch | Ich glaube, dass es Gott nicht gibt. |
+| agnostisch | Ich lasse die Frage offen. |
+
+::: {.mehr titel="Genauer"}
+Comte-Sponville nutzt eine Unterscheidung von [Kant](kant.qmd). *Meinen* ist unsicher und weiß das auch. *Glauben* reicht mir selbst, aber nicht als Beweis für andere. *Wissen* ist für alle begründet. Die Gottesfrage lässt nur das Zweite zu, auf beiden Seiten.
+
+Daraus folgt eine Haltung im Streit. Gefährlich ist nicht der Glaube, sondern der Fanatismus: Jemand hält seinen Glauben für Wissen und will ihn anderen aufzwingen. Das kann auch Atheisten passieren.
+
+Auch eine *Offenbarung* hilft nach seiner Ansicht nicht weiter. Sie überzeugt nur den, der schon glaubt, dass Gott in ihr spricht.
+:::
+
+### Treue statt Glaube
+
+Kann eine Gesellschaft ohne Religion leben? Ja, sagt Comte-Sponville, aber nicht ohne *Gemeinschaft* und nicht ohne *Treue*. Mit Treue meint er: Wir geben die Werte weiter, die frühere Generationen entdeckt haben, auch wenn wir ihren Glauben nicht mehr teilen. Nächstenliebe und Gerechtigkeit bleiben richtig, ob es Gott gibt oder nicht.
+
+::: {.mehr titel="Genauer"}
+Der Gedanke richtet sich gegen zwei Seiten. Manche Gläubige sagen, ohne Gott sei alles erlaubt. Comte-Sponville widerspricht: Wer nur aus Angst vor Strafe Gutes tut, handelt nicht moralisch, sondern vorsichtig.
+
+Gegen den *Nihilismus* sagt er: Wenn Gott wegfällt, fallen die Werte nicht mit. Wer an gar nichts mehr festhält, hat dem Fanatismus nichts entgegenzusetzen.
+
+**Rückfrage:** Woher nimmt die Treue ihre Kraft, wenn der Grund weggefallen ist, aus dem die Werte einmal lebten? Christliche Theologie antwortet: Die Würde des Menschen hat einen festeren Halt, wenn Gott sie ihm gibt. Comte-Sponville hält das nicht für nötig.
+:::
+
+### Spiritualität ohne Gott
+
+Der Mensch hat Geist, auch wenn es Gott nicht gibt. Deshalb brauchen auch Atheisten Spiritualität. Sie bezieht sich auf das Unendliche und Ewige. Das liegt für Comte-Sponville aber nicht jenseits der Welt. Es ist das All selbst, zu dem wir gehören.
+
+::: {.mehr titel="Genauer"}
+Man nennt das eine Spiritualität der *Immanenz*: Sie bleibt innerhalb der Welt. *Transzendenz* wäre etwas, das sie übersteigt. Comte-Sponville denkt an seltene Augenblicke der Stille, in denen man sich mit allem verbunden fühlt. Er selbst meditiert.
+
+„Geist“ ist für ihn kein eigenes Ding neben dem Körper, sondern eine Fähigkeit: denken, wollen, sich etwas vorstellen, scherzen. Er schreibt sie dem Gehirn zu.
+
+**Einwand:** Ist das noch Spiritualität oder nur ein starkes Gefühl? Christlich gedacht ist sie eine Beziehung zu einem Gegenüber. Das All antwortet nicht. Für Comte-Sponville ist das kein Mangel. Er sucht keine Antwort, sondern Einverständnis mit dem, was ist.
+:::
+
+### Der Abiturtext: Woran glaubt ein Atheist?
+
+Verlangt sind Auszüge aus Kapitel 2, „Gibt es Gott?“. Welche Seiten das genau sind, sagen die Vorgaben nicht.
+
+::: {.callout-note title="Woher diese Darstellung stammt"}
+Das Buch ist urheberrechtlich geschützt und nicht frei im Netz. Der Gedankengang hier beruht auf Zusammenfassungen und einem Fachaufsatz, die das französische Original auswerten. Nichts davon ist ein Zitat aus der deutschen Ausgabe. Im Unterricht gilt der Text selbst.
+:::
+
+**Zuerst klärt er den Begriff.** Mit „Gott“ meint er ein ewiges, geistiges Wesen jenseits der Natur, das die Welt bewusst und willentlich geschaffen hat. Es ist vollkommen, allwissend, allmächtig, gut und gerecht.
+
+**Dann nennt er sechs Argumente.** Keines soll ein Beweis sein.
+
+| | Argument | Kern |
+|---|---|---|
+| 1 | **Schwache Beweise** | Kein Gottesbeweis überzeugt. |
+| 2 | **Schwache Erfahrung** | Gäbe es Gott, müsste man mehr von ihm merken. |
+| 3 | **Unverständliche Erklärung** | Gott erklärt ein Rätsel durch ein größeres. |
+| 4 | **Zu viel Übel** | Das Leid ist maßlos. |
+| 5 | **Mittelmäßiger Mensch** | Einem vollkommenen Schöpfer traut man mehr zu. |
+| 6 | **Wunsch** | Gott ist genau das, was wir uns wünschen. |
+
+Die ersten drei begründen, *nicht an Gott zu glauben*. Die letzten drei begründen, *zu glauben, dass es ihn nicht gibt*.
+
+::: {.mehr titel="Genauer: Argumente 1 bis 3"}
+**1. Die Beweise.** Er prüft drei [Gottesbeweise](../../gottesbeweise/index.qmd). Der ontologische überzeuge nur, wer schon überzeugt ist. Den kosmologischen hält er für den stärksten. Aber muss sich alles erklären lassen? Und etwas *Notwendiges* wäre noch keine *Person*. Gegen den physikotheologischen führt er die Evolution an: Ordnung entsteht auch durch Zufall und Auslese.
+
+**2. Die Erfahrung.** Als Schüler hat er viel gebetet und nie eine Antwort gespürt. Oft heißt es, Gott verberge sich, damit wir frei bleiben. Dagegen sagt er: Wissen macht freier als Unwissen. Und welcher Vater versteckt sich vor seinen Kindern, während sie in Auschwitz ermordet werden?
+
+**3. Die Erklärung.** Warum gibt es überhaupt etwas? Wer „wegen Gott“ sagt, erklärt Unverstandenes durch etwas noch Unverständlicheres. Ehrlicher sei es, vor dem Geheimnis der Welt zu schweigen.
+:::
+
+::: {.mehr titel="Genauer: Argumente 4 bis 6"}
+**4. Das Übel.** Er geht von der alten Frage aus, die Epikur zugeschrieben wird: Will Gott das Übel nicht verhindern, oder kann er es nicht? Mit Simone Weil räumt er ein, dass eine Welt, die nicht Gott ist, unvollkommen sein muss. Aber muss es *so viel* Übel geben? Auch der ohnmächtige Gott von Hans Jonas hilft ihm nicht: Er soll das All geschaffen haben, aber kein Kind retten können?
+
+**5. Der Mensch.** Als Ebenbild Gottes ist er schwer vorstellbar, dafür ist er zu mittelmäßig. Als Verwandter der Affen ist er dagegen erstaunlich. Das soll kein Menschenhass sein.
+
+**6. Der Wunsch.** Wir möchten nicht sterben, unsere Toten wiedersehen und geliebt werden. Genau das verspricht der Glaube, und das macht ihn verdächtig. Comte-Sponville sagt offen, dass er sich Gott wünschen würde. Mit Freud nennt er den Glauben eine *Illusion*. Das heißt nicht, dass er falsch sein muss.
+:::
+
+**So kannst du antworten**
+
+- **Zu 1:** Glaube beruht für die meisten Christen nicht auf Beweisen. Dass sie fehlen, trifft ihn nur zum Teil.
+- **Zu 2:** Andere berichten von Erfahrungen mit Gott. Und christlich gesehen hat er sich gezeigt, nämlich in Jesus.
+- **Zu 3:** Christlicher Glaube will vor allem vertrauen und keine Lücke in der Physik füllen.
+- **Zu 4:** Das ist wohl das stärkste Argument. Antworten stehen unter [Theodizee](../../denkrichtungen/theologie.qmd#theodizee).
+- **Zu 5:** Auch die Bibel kennt den fehlbaren Menschen. Ebenbild heißt Auftrag und Beziehung, nicht Vollkommenheit.
+- **Zu 6:** Die Herkunft eines Glaubens entscheidet nicht über seine Wahrheit. Auch Atheismus kann einem Wunsch entspringen.
+
+**Typische Prüfungsfragen**
+
+1. Gib den Gedankengang des Auszugs wieder.
+2. Vergleiche das Argument aus dem Wunsch mit Feuerbach oder Freud.
+3. Stelle dar, wie christliche Theologie auf das Argument aus dem Übel antwortet.
+4. Erörtere, ob ein Atheismus überzeugt, der sich selbst als Glauben versteht.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Eigene Erfahrung als Argument:** Der Theologe Tomas Orylski wendet ein: Wenn einer Gott nicht spürt, folgt daraus nichts für alle anderen.
+- **Der verborgene Gott:** Nach Orylski trifft Comte-Sponville einen Gott, der sich *nur* verbirgt. Das Christentum rede aber auch vom Gott, der sich offenbart.
+- **Welche Allmacht?** Wer Gott vom Kreuz her versteht, stellt sich seine Macht anders vor: als Liebe, die mitleidet.
+- **Reicht die Natur?** Gefragt wird auch, ob man die Vernunft ganz aus Materie erklären und ihr trotzdem Wahrheit zutrauen kann.
+- **Von der anderen Seite:** Der Atheist Michel Onfray hält ihn für zu nah am Christentum und nennt ihn einen „christlichen Atheisten“.
+
+## Lückentext
+
+::: {.lueckentext extra="Wissen|Hoffnung|Allmacht|Kant"}
+Comte-Sponville sagt nicht, er wisse, dass es Gott nicht gibt. Er [glaubt]{.luecke} es. Wer die Frage offen lässt, heißt [Agnostiker]{.luecke}. Sein erstes Argument ist die Schwäche der [Gottesbeweise]{.luecke auch="Beweise"}. Das zweite ist die fehlende [Erfahrung]{.luecke} Gottes. Am vierten Argument stört ihn das Übermaß an [Übel]{.luecke auch="Leid"}. Das fünfte spricht von der [Mittelmäßigkeit]{.luecke} des Menschen. Das sechste nennt den Glauben mit [Freud]{.luecke} eine Illusion, die aus einem [Wunsch]{.luecke} entsteht. Den Werten der Religion will er trotzdem die [Treue]{.luecke} halten.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="André Comte-Sponville"}
+:::
+
+## Zum Weiterlesen
+
+[Notizen zu Kapitel 2](https://lechatsurmonepaule.over-blog.fr/2015/10/andre-comte-sponville-l-esprit-de-l-atheisme-notes-de-lecture-sur-le-chapitre-ii.html) der Originalausgabe (französisch) und ein [theologischer Aufsatz](https://journals.lub.lu.se/STK/article/view/7183) von Tomas Orylski zu den sechs Argumenten (schwedisch)

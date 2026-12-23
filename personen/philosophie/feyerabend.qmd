@@ -1,0 +1,243 @@
+---
+title: "Paul Feyerabend"
+person:
+  id: feyerabend
+  nachname: Feyerabend
+  geboren: 1924
+  gestorben: 1994
+  lebensdaten: "1924–1994"
+  orte: "Wien, Berkeley, Zürich"
+  epoche: moderne
+  richtungen: [wissenschaftstheorie]
+  kurz: "Bestreitet, dass es eine feste Methode gibt, der alle gute Wissenschaft folgt."
+  abstract: "Paul Feyerabend untersucht, wie Forschung wirklich abläuft. Er findet keine Regel, die nicht irgendwann mit Gewinn verletzt wurde. Deshalb verteidigt er viele Methoden und viele Theorien nebeneinander. Sein Hauptbeispiel ist Galilei, der gegen den Augenschein und gegen anerkannte Theorien dachte. Berühmt wurde Feyerabend mit dem Satz „Anything goes“, der oft falsch verstanden wird. In einer freien Gesellschaft soll Wissenschaft nach seiner Ansicht nicht mehr Macht haben als andere Traditionen."
+  werke:
+    - titel: "Explanation, Reduction, and Empiricism"
+      jahr: "1962"
+      inhalt: "Aufsatz auf Englisch. Feyerabend führt hier den Begriff der *Inkommensurabilität* ein: Die Grundbegriffe zweier Theorien passen manchmal nicht zueinander."
+    - titel: "Wider den Methodenzwang"
+      jahr: "1975 (engl. Against Method), deutsch 1976"
+      inhalt: "Sein Hauptwerk und Abiturtext. Feyerabend zeigt vor allem an Galilei, dass Forschung feste Regeln immer wieder verletzt hat. Eine kürzere Fassung erschien schon 1970 als Aufsatz, sie ist frei zugänglich."
+      extern: {name: "Aufsatz von 1970 (englisch), University of Minnesota", url: "https://conservancy.umn.edu/handle/11299/184649"}
+    - titel: "Erkenntnis für freie Menschen"
+      jahr: "1978 (engl. Science in a Free Society), deutsch 1979"
+      inhalt: "Antwort auf Kritiker und politische Folgerung: Bürgerinnen und Bürger sollen über die Rolle der Wissenschaft mitentscheiden."
+    - titel: "Wissenschaft als Kunst"
+      jahr: "1984"
+      inhalt: "Vergleicht die Entwicklung der Wissenschaft mit der Entwicklung von Stilen in der Kunst."
+    - titel: "Irrwege der Vernunft"
+      jahr: "1987 (engl. Farewell to Reason), deutsch 1989"
+      inhalt: "Aufsätze gegen die Vorstellung, eine einzige Form von Vernunft gelte für alle Kulturen."
+    - titel: "Zeitverschwendung"
+      jahr: "1995 (nach seinem Tod)"
+      inhalt: "Autobiografie. Hier berichtet er auch über Jugend und Krieg."
+  verwandt:
+    - {name: "Thomas S. Kuhn", art: aehnlich, text: "Auch Kuhn geht von der wirklichen Geschichte der Wissenschaft aus und nicht von einem Ideal. Beide sprechen ab 1962 von Inkommensurabilität, meinen damit aber nicht genau dasselbe."}
+    - {name: "John Stuart Mill", art: aehnlich, text: "Mill verteidigt in „Über die Freiheit“ die Vielfalt der Meinungen, weil sie Irrtümer aufdeckt. Feyerabend überträgt das auf wissenschaftliche Theorien."}
+    - {name: "Ludwig Wittgenstein", art: aehnlich, text: "Für den späten Wittgenstein hängt Bedeutung am Gebrauch der Wörter. Feyerabend nimmt daraus mit, dass Begriffe sich mit der Theorie ändern, in der sie gebraucht werden."}
+    - {name: "Karl Popper", art: kritik, text: "Popper verlangt, dass Theorien streng geprüft und bei Widerlegung aufgegeben werden. Feyerabend hält dagegen: Nach dieser Regel wären gute Theorien zu früh gestorben."}
+    - {name: "Imre Lakatos", art: kritik, text: "Der Freund wollte zeigen, dass sich Fortschritt vernünftig beurteilen lässt, wenn man ganze Forschungsprogramme betrachtet. Feyerabend meint, dass diese Maßstäbe niemandem mehr sagen, was er tun soll."}
+karten:
+  feyerabend-these: ["Was ist Feyerabends Hauptthese in „Wider den Methodenzwang“?", "Es gibt keine feste Methode, die immer gilt. Jede Regel wurde schon verletzt, und oft war das für den Fortschritt nötig."]
+  feyerabend-anything-goes: ["Was meint „Anything goes“?", "Wer unbedingt eine Regel will, die für die ganze Geschichte der Wissenschaft gilt, dem bleibt nur diese leere. Es ist keine Anweisung, beliebig zu forschen."]
+  feyerabend-kontrainduktion: ["Was ist Kontrainduktion?", "Man entwickelt absichtlich Hypothesen, die gut bestätigten Theorien oder anerkannten Tatsachen widersprechen."]
+  feyerabend-pluralismus: ["Warum braucht Wissenschaft nach Feyerabend mehrere Theorien?", "Fehler einer Theorie werden oft erst sichtbar, wenn man sie mit einer anderen vergleicht."]
+  feyerabend-inkommensurabilitaet: ["Was heißt „inkommensurabel“?", "Die Grundbegriffe einer Theorie lassen sich in der anderen nicht bilden. Beide haben kein gemeinsames Maß."]
+  feyerabend-turm: ["Worum geht es beim Turmargument?", "Ein Stein fällt am Turm senkrecht herab. Daraus schloss man, dass die Erde ruht. Galilei deutet dieselbe Beobachtung neu."]
+karten2:
+  feyerabend-klarstellung: ["Wie stellt Feyerabend „Anything goes“ später selbst klar?", "Der Satz sei kein Grundsatz von ihm. So rufe erschrocken ein Rationalist, der sich die Geschichte genauer ansieht."]
+  feyerabend-konsistenz: ["Was ist die Konsistenzbedingung und was spricht gegen sie?", "Neue Hypothesen sollen zu anerkannten Theorien passen. Das schützt nach Feyerabend die ältere Theorie, nicht die bessere."]
+  feyerabend-natuerliche-interpretation: ["Was sind natürliche Interpretationen?", "Deutungen, die so eng mit einer Beobachtung verwachsen sind, dass man sie nicht mehr als Deutung bemerkt."]
+  feyerabend-tatsachen: ["Warum ist ein Widerspruch zu Tatsachen noch keine Widerlegung?", "Tatsachen enthalten selbst ältere Annahmen. Der Fehler kann also auch in der Beschreibung der Tatsache liegen."]
+  feyerabend-brown: ["Was zeigt das Beispiel der Brownschen Bewegung?", "Dass sie dem zweiten Hauptsatz in seiner alten Form widerspricht, wurde erst durch eine andere Theorie erkennbar, die kinetische Theorie der Wärme."]
+  feyerabend-staat: ["Was fordert Feyerabend politisch?", "Staat und Wissenschaft sollen getrennt sein, wie Staat und Kirche. Laien sollen Fachleute kontrollieren."]
+  feyerabend-alles-beliebig: ["Schafft Feyerabend alle Methoden ab?", "Nein. Regeln können nützlich sein, aber jede hat Grenzen. Man muss im einzelnen Fall sehen, welche passt."]
+---
+
+## Leben
+
+Paul Feyerabend wird 1924 in Wien geboren. Als Schüler begeistert er sich für Physik, Theater und Gesang. Im Zweiten Weltkrieg ist er Soldat der Wehrmacht. 1945 trifft ihn eine Kugel in die Wirbelsäule. Seitdem geht er am Stock und hat Schmerzen.
+
+Nach dem Krieg studiert er in Wien, zuerst Geschichte, dann Physik und Philosophie. 1951 promoviert er bei Viktor Kraft. Danach arbeitet er in London bei Karl Popper, von dem er sich später scharf abgrenzt. Ab 1958 lehrt er im kalifornischen Berkeley, ab 1980 auch an der ETH Zürich. 1975 macht ihn *Against Method* weltbekannt. Er stirbt 1994 in Genolier in der Schweiz an einem Hirntumor.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+**Jugend und Wehrmacht:** Fast alles, was man über diese Zeit weiß, stammt aus Feyerabends eigener Autobiografie. Er gehört der Hitlerjugend an. 1942 macht er Abitur, kommt zum Reichsarbeitsdienst und dann zur Wehrmacht, zu den Pionieren. Er meldet sich zur Offiziersausbildung, nach eigener Aussage in der Hoffnung, so nicht an die Front zu müssen. Ab Ende 1943 ist er trotzdem an der Ostfront. 1944 erhält er das Eiserne Kreuz zweiter Klasse und wird Leutnant. 1945 wird er auf dem Rückzug aus Polen schwer verwundet.
+
+Er schreibt auch, dass seine Einheit Zivilisten tötete. Die Besatzung und den Krieg habe er damals als lästig empfunden, nicht als moralische Frage. Er erwähnt sogar, dass er kurz an die SS dachte, und zwar aus ästhetischen Gründen. Im Alter blickt er kritisch auf diese Gleichgültigkeit zurück.
+
+**Popper und Lakatos:** 1948 lernt Feyerabend beim Forum in Alpbach Karl Popper kennen. 1952 geht er zu ihm nach London. Eine Stelle als Poppers Assistent lehnt er ab. Mit Imre Lakatos, einem anderen Popper-Schüler, verbindet ihn eine enge Freundschaft. Beide planen ein Buch, in dem Lakatos die Methode verteidigt und Feyerabend sie angreift. Lakatos stirbt 1974. So erscheint nur Feyerabends Teil. Er widmet ihn dem Freund.
+
+**Berkeley:** In den 1960er Jahren kommen dort viele Studierende aus Familien, deren Kultur an der Universität kaum vorkommt. Feyerabend fragt sich, mit welchem Recht er ihnen sagt, wie man zu denken hat.
+
+**Nach dem Erfolg:** Die harten Kritiken zu *Against Method* treffen ihn sehr. Er wird depressiv und wünscht sich zeitweise, er hätte das Buch nie geschrieben.
+:::
+
+## Grundgedanken
+
+### Wissenschaft ohne feste Methode
+
+Viele Philosophen suchten nach *der* wissenschaftlichen Methode. Sie sollte erklären, warum Wissenschaft Erfolg hat. Feyerabend prüft das an der Geschichte. Sein Ergebnis: Zu jeder Regel gibt es Fälle, in denen Forscher sie verletzten und gerade dadurch weiterkamen.
+
+Wer trotzdem eine Regel will, die immer passt, dem bleibt nur eine:
+
+> anything goes.
+>
+> *Against Method* (Aufsatz von 1970), S. 26
+
+::: {.mehr titel="Genauer"}
+Der Satz „Anything goes“ (etwa: alles geht) wird oft als Aufruf zur Beliebigkeit gelesen. Feyerabend hat dem widersprochen. In einem späteren Vorwort erklärt er, das sei kein Grundsatz, den er selbst vertrete. So rufe erschrocken ein Rationalist, der sich die Geschichte der Wissenschaft genauer ansieht.
+
+Das Argument läuft also so:
+
+1. Der Rationalist sucht eine Regel, die für alle Forschung gilt.
+2. Die Geschichte zeigt zu jeder inhaltlichen Regel eine nützliche Ausnahme.
+3. Ausnahmslos gilt daher nur eine Regel, die nichts mehr verbietet: „Anything goes“.
+4. Eine solche Regel ist leer. Die Suche nach *der* Methode ist gescheitert.
+
+Feyerabend will Methoden damit nicht abschaffen. Regeln helfen oft. Aber jede hat Grenzen, und wo sie liegen, erkennt man erst in der Forschung selbst. Er nennt seine Haltung *Anarchismus*, meint damit aber die Erkenntnis, nicht die Politik. Lieber noch wollte er als leichtsinniger Dadaist gelten, also als jemand, der sich selbst nicht zu ernst nimmt.
+:::
+
+### Kontrainduktion: gegen die Tatsachen denken
+
+Die übliche Regel heißt *Induktion*: Man sammelt Beobachtungen und bildet eine Theorie, die zu ihnen passt. Feyerabend stellt eine Gegenregel auf, die *Kontrainduktion*. Man soll auch Hypothesen entwickeln, die anerkannten Theorien oder sogar anerkannten Tatsachen widersprechen.
+
+Der Grund: Unsere eigenen Vorurteile sehen wir nicht, solange wir in ihnen stecken. Wir brauchen einen Standpunkt außerhalb. Eine fremde, scheinbar falsche Theorie kann dieser Standpunkt sein.
+
+::: {.mehr titel="Genauer"}
+Kontrainduktion soll die Induktion nicht ersetzen. Feyerabend will keine neue Regel an die Stelle der alten setzen. Er will zeigen, dass auch das Gegenteil einer scheinbar selbstverständlichen Regel vernünftig sein kann.
+
+Dahinter steht eine Ansicht über Beobachtung: Sie ist nie ganz rein. In jede Beobachtung gehen Annahmen ein, durch die Sprache, durch die Sinne und durch Messgeräte. Man nennt das *Theoriebeladenheit*. Wer eine Theorie nur an den bekannten Tatsachen misst, misst sie also auch an alten, ungeprüften Annahmen.
+
+Ein Vergleich hilft: Die Regeln der eigenen Sprache bemerkt man oft erst, wenn man eine fremde lernt. Genauso macht eine andere Theorie sichtbar, was man bisher für selbstverständlich hielt. Woher die andere Theorie kommt, ist dabei zweitrangig. Auch alte oder verworfene Ideen können helfen. So war die Bewegung der Erde schon in der Antike vertreten worden, lange bevor Kopernikus sie erneuerte.
+:::
+
+### Inkommensurabilität: kein gemeinsames Maß
+
+Man könnte denken, dass jede neue Theorie die alte einfach erweitert. Feyerabend widerspricht. Manchmal ändern sich dabei die Grundbegriffe so stark, dass man sie nicht mehr ineinander übersetzen kann. Solche Theorien nennt er *inkommensurabel*, das heißt ohne gemeinsames Maß.
+
+Beispiel Masse: Bei Newton hat ein Körper seine Masse für sich allein. In der Relativitätstheorie hängt sie, wie Feyerabend sie versteht, vom Bezugssystem ab. Das Wort ist dasselbe, der Begriff nicht.
+
+::: {.mehr titel="Genauer"}
+Selbst einfache Sätze sind betroffen. „Der Ball fällt“ klingt neutral. In der mittelalterlichen Impetuslehre treibt eine innere Kraft den Ball an. Bei Newton zieht ihn die Schwerkraft der Erde. Wer den Satz sagt, meint je nach Theorie etwas anderes.
+
+*Inkommensurabel* heißt aber nicht *unvergleichbar*. Man kann Theorien weiterhin danach beurteilen, ob ihre neuen Vorhersagen eintreffen. Man kann nur nicht so tun, als ließe sich die alte Theorie aus der neuen logisch ableiten.
+
+Feyerabend und Thomas S. Kuhn verwenden den Ausdruck beide seit 1962. Bei Kuhn umfasst er mehr, nämlich auch andere Probleme, andere Methoden und eine andere Sicht der Welt. Feyerabend meint enger das Verhältnis der Grundbegriffe umfassender Theorien.
+
+Der Gedanke richtet sich gegen ein beliebtes Bild vom Fortschritt: dass Wissen wie ein Haufen Steine wächst, auf den immer nur neue gelegt werden.
+:::
+
+### Galilei und das Turmargument
+
+Gegen Kopernikus sprach ein starkes Argument. Lässt man einen Stein von einem Turm fallen, landet er am Fuß des Turms. Würde die Erde sich drehen, müsste der Turm in der Zwischenzeit weitergewandert sein. Der Stein müsste weit entfernt aufschlagen. Also, so schlossen die Anhänger des Aristoteles, ruht die Erde.
+
+Galilei bestreitet die Beobachtung nicht. Er bestreitet ihre Deutung. Wir sehen nur, wie der Stein sich *im Verhältnis zum Turm* bewegt. Drehen sich Turm, Stein und Beobachter gemeinsam mit der Erde, sehen wir davon nichts.
+
+::: {.mehr titel="Genauer"}
+Das Turmargument lebt von einer versteckten Annahme: Was sich bewegt, das sieht man auch. Feyerabend nennt so etwas eine *natürliche Interpretation*. Sie ist mit der Wahrnehmung so eng verwachsen, dass sie wie ein Teil von ihr wirkt.
+
+Galilei macht diese Annahme sichtbar und ersetzt sie durch eine neue:
+
+| | Alte Deutung | Neue Deutung |
+|:---|:---|:---|
+| Was sieht man? | die wirkliche Bewegung | nur Bewegung im Verhältnis zu etwas anderem |
+| Gemeinsame Bewegung | müsste auffallen | bleibt unbemerkt |
+| Der Stein am Turm | beweist die ruhende Erde | passt zu ruhender und bewegter Erde |
+
+Nach Feyerabend siegt Galilei dabei nicht nur durch Beweise. Er überredet auch. Er tut so, als hätten alle die neue Deutung schon immer gekannt und müssten sich nur erinnern. Auch auf das Fernrohr konnte er sich nicht einfach berufen, denn es war damals umstritten, ob man seinen Bildern vom Himmel trauen darf.
+
+Daraus folgt für Feyerabend nicht, dass Galilei unrecht hatte. Im Gegenteil: Er brachte die Wissenschaft voran, und zwar gerade, weil er sich nicht an die Regeln hielt, die man heute als wissenschaftlich lobt.
+
+Das Turmargument steht nicht in den Kapiteln, die für das Abitur verlangt sind. Kapitel 5 führt aber darauf hin, und es ist das beste Beispiel für die ganze These.
+:::
+
+### Wissenschaft in einer freien Gesellschaft
+
+Wenn Wissenschaft keine besondere Methode hat, woher kommt dann ihr Vorrang? Feyerabend meint: Sie ist eine Tradition unter mehreren. Er fordert deshalb, Staat und Wissenschaft zu trennen, so wie Staat und Kirche getrennt sind. Über Fragen, die alle betreffen, sollen die Bürgerinnen und Bürger entscheiden und nicht allein die Fachleute.
+
+::: {.mehr titel="Genauer"}
+Feyerabend sieht eine Gefahr. Früher half die Wissenschaft, sich von der Macht der Kirche zu befreien. Heute kann sie selbst zu einer Macht werden, die keinen Widerspruch duldet. Eine Meinung gilt dann schon als erledigt, wenn sie „unwissenschaftlich“ heißt.
+
+Er denkt dabei auch an andere Kulturen. Sie hätten Wissen über Heilen, Natur und Zusammenleben, das oft nicht geprüft, sondern verdrängt wurde.
+
+Hier setzt der stärkste Einwand an. Wer alle Traditionen gleich behandelt, kann schwer erklären, warum eine Impfung etwas anderes ist als ein Zauberspruch. Feyerabend antwortet, dass man im einzelnen Fall durchaus prüfen und urteilen kann. Nur soll das Urteil nicht schon vorher feststehen, weil das Wort *Wissenschaft* darüber steht.
+
+In seinen späten Schriften rückt er selbst vom einfachen Relativismus ab, also von der Ansicht, jede Meinung sei gleich wahr.
+:::
+
+### Der Abiturtext: Wider den Methodenzwang, Kapitel 1, 2, 3 und 5
+
+*Zur Zuverlässigkeit:* Das Buch ist geschützt und lag für diese Übersicht nicht vor. Sie stützt sich auf Feyerabends eigene Inhaltsübersicht der englischen Ausgabe von 1975 und seinen Aufsatz von 1970 zum selben Thema. Gleiche sie vor der Prüfung mit dem Buch ab.
+
+Verlangt sind vier kurze Kapitel. Sie bilden zusammen *ein* Argument: Es gibt keine feste Methode (1). Es kann sogar gut sein, gegen anerkannte Theorien und Tatsachen zu denken (2). Kapitel 3 begründet das für die Theorien, Kapitel 5 für die Tatsachen.
+
+| Kapitel | Frage | Antwort |
+|:---|:---|:---|
+| 1 | Gibt es eine feste Methode? | Nein. Jede Regel wurde mit Gewinn verletzt. |
+| 2 | Was wäre das Gegenteil der üblichen Regel? | Kontrainduktion: Hypothesen gegen Theorien und gegen Tatsachen. |
+| 3 | Darf man anerkannten *Theorien* widersprechen? | Ja. Nur so findet man Tatsachen, die sie widerlegen. |
+| 5 | Darf man anerkannten *Tatsachen* widersprechen? | Ja. Keine Theorie passt zu allen Tatsachen, und Tatsachen enthalten alte Annahmen. |
+
+::: {.mehr titel="Genauer"}
+**Kapitel 1 – Keine Regel ohne Verletzung.** Feyerabend beginnt mit der Vorstellung einer festen, bindenden Methode. Dann hält er die Geschichte dagegen. Der antike Atomismus, die kopernikanische Wende und die Wellentheorie des Lichts entstanden, weil jemand sich nicht an selbstverständliche Regeln hielt. Das war kein Versehen, sondern nötig. Zu jeder Regel lassen sich Umstände denken, in denen man besser ihr Gegenteil tut. Auch Argumente wirken nicht immer. Beim Wechsel großer Ansichten spielen Interessen und Überredung mit:
+
+> Interessen, Macht, Propaganda und Gehirnwäschemethoden spielen in der Entwicklung der Erkenntnis und der Wissenschaft eine viel größere Rolle, als allgemein angenommen.
+>
+> *Wider den Methodenzwang*, S. 38 der Ausgabe von 1976
+
+Ein zweiter Gedanke kommt dazu: Verstehen kommt oft erst nach dem Tun. Kinder benutzen Wörter spielend, bevor sie ihren Sinn erfassen. Ebenso wird eine neue Theorie oft erst *vernünftig*, wenn man lange mit ihr gearbeitet hat. Am Ende steht „Anything goes“.
+
+**Kapitel 2 – Kontrainduktion.** Die übliche Regel lautet: Die Erfahrung misst den Erfolg der Theorien. Feyerabend prüft die Gegenregel in zwei Teilen. Man soll Hypothesen bilden, die *Theorien* widersprechen, und Hypothesen, die *Tatsachen* widersprechen. Der erste Teil wird in Kapitel 3 begründet. Für den zweiten Teil gilt: Annahmen, die in unseren Beobachtungen stecken, entdeckt man nicht von innen. Man braucht einen äußeren Maßstab, also ein anderes Begriffssystem.
+
+**Kapitel 3 – Gegen die Konsistenzbedingung.** Diese Bedingung verlangt, dass neue Hypothesen zu anerkannten Theorien passen. Feyerabend nennt sie unvernünftig. Sie bewahrt die ältere Theorie, nicht die bessere. Wäre die neue Theorie zuerst da gewesen, müsste nach derselben Regel die alte weichen.
+
+Der wichtigste Punkt: Tatsachen und Theorien sind nicht unabhängig voneinander. Manche Tatsachen findet man nur mit Hilfe einer anderen Theorie. Sein Beispiel ist die *Brownsche Bewegung*, das Zittern winziger Teilchen in einer Flüssigkeit. Sie widerspricht dem zweiten Hauptsatz der Wärmelehre in seiner alten Form. Das konnte man aber erst erkennen, als es die kinetische Theorie gab, nach der Wärme Bewegung kleinster Teilchen ist. Daraus folgt: Vielfalt der Theorien nützt der Wissenschaft, Einheitlichkeit schwächt ihre Kritikfähigkeit. Einheitlichkeit schadet außerdem der freien Entwicklung des Einzelnen. Hier beruft sich Feyerabend auf John Stuart Mill.
+
+**Kapitel 5 – Theorien und Tatsachen passen nie ganz.** Keine Theorie stimmt mit allen Tatsachen ihres Gebiets überein. Feyerabend unterscheidet zwei Arten von Schwierigkeiten:
+
+- *Abweichungen in Zahlen:* Die Messwerte passen nicht genau. So war es bei Kopernikus zur Zeit Galileis, bei Newtons Gravitation und bei Bohrs Atommodell.
+- *Fehler in der Sache:* Die Theorie widerspricht etwas, das jeder sehen kann. Nach Newtons Theorie der Lichtstrahlen dürfte ein Spiegel eigentlich kein klares Bild geben, weil seine Oberfläche für die Strahlen zu rau ist. Newton half sich mit einer Zusatzannahme.
+
+Würde man alle Theorien verwerfen, die Tatsachen widersprechen, bliebe keine übrig. Außerdem muss der Fehler nicht bei der Theorie liegen. Tatsachen sind mit Hilfe älterer Anschauungen beschrieben. Ein Widerspruch kann daher ein Zeichen von Fortschritt sein. Er zeigt, dass eine neue Theorie auf alte, verborgene Annahmen stößt. Das ist der Übergang zu Galilei in Kapitel 6.
+
+**Zentrale Begriffe:** Methodenzwang, erkenntnistheoretischer Anarchismus, Induktion und Kontrainduktion, Konsistenzbedingung, Theorienvielfalt (*Proliferation*), Zusatzannahme *ad hoc*, Theoriebeladenheit der Beobachtung.
+
+**Typische Prüfungsfragen:**
+
+1. Stelle dar, wie Feyerabend begründet, dass keine Regel der Forschung immer gilt.
+2. Erkläre an einem Beispiel, warum man nach Feyerabend mehrere Theorien nebeneinander braucht.
+3. Vergleiche Feyerabend mit Popper: Was soll geschehen, wenn eine Beobachtung einer Theorie widerspricht?
+4. Beurteile: Macht Feyerabend Wissenschaft beliebig?
+5. Erörtere, was seine These für den Anspruch der Naturwissenschaften auf Objektivität bedeutet.
+
+**Tipp zu Frage 4:** Trenne zwei Behauptungen. „Keine Regel gilt ausnahmslos“ ist etwas anderes als „Jede Ansicht ist gleich gut“. Die erste vertritt Feyerabend im Text. Die zweite folgt daraus nicht von selbst.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Widerspruch in sich:** Feyerabend argumentiert mit Belegen und Gründen gegen feste Regeln. Kritiker fragen, ob er damit nicht selbst Regeln des Argumentierens voraussetzt. Er antwortet, dass er die Regeln der Gegenseite nur benutzt, um ihr zu zeigen, wohin sie führen.
+- **Kampf gegen einen Strohmann:** Manche wenden ein, dass kaum jemand eine so starre Methode vertreten habe, wie Feyerabend sie angreift. Dass Regeln Ausnahmen haben, wüssten auch seine Gegner.
+- **Vorwurf der Wissenschaftsfeindlichkeit:** Die Physiker Theo Theocharis und Mihalis Psimopoulos zählten ihn 1987 in der Zeitschrift *Nature* zu den Philosophen, die dem Ansehen der Wissenschaft schaden.
+- **Gleichsetzung von Wissenschaft und Glaube:** Der Historiker Michael Hagner verteidigt Feyerabend gegen den Vorwurf, ein Vordenker des heutigen Populismus zu sein. Zugleich hält er es für problematisch, dass Feyerabend Götter und Bakterien auf eine Stufe stellen kann.
+- **Macht in der Wissenschaft:** Dass Interessen und Überredung in der Forschung mitspielen, wird heute kaum noch bestritten. Offen bleibt, ob das nur die *Entstehung* von Theorien betrifft oder auch ihre *Geltung*.
+- **Wirkung:** Feyerabend gehört mit Popper, Kuhn und Lakatos zu den meistdiskutierten Wissenschaftstheoretikern des 20. Jahrhunderts. Wer heute untersucht, wie Forschung im Alltag wirklich arbeitet, stellt Fragen, die auch er gestellt hat.
+
+## Lückentext
+
+::: {.lueckentext extra="Newton|Induktion|Beweis|Konsens"}
+Feyerabend bestreitet, dass es eine feste [Methode]{.luecke} der Wissenschaft gibt. Hypothesen gegen anerkannte Theorien und Tatsachen zu entwickeln, nennt er [Kontrainduktion]{.luecke}. Die Forderung, dass neue Hypothesen zu anerkannten Theorien passen sollen, heißt [Konsistenzbedingung]{.luecke}. Lassen sich die Grundbegriffe zweier Theorien nicht ineinander übersetzen, sind sie [inkommensurabel]{.luecke}. Das wichtigste Beispiel ist [Galilei]{.luecke}, der das [Turmargument]{.luecke} neu deutet. Für die Vielfalt der Meinungen beruft sich Feyerabend auf John Stuart [Mill]{.luecke}. Sein Freund und Gegner war Imre [Lakatos]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Paul Feyerabend"}
+:::
+
+## Zum Weiterlesen
+
+[Paul Feyerabend](https://plato.stanford.edu/entries/feyerabend/) und [Inkommensurabilität](https://plato.stanford.edu/entries/incommensurability/) in der Stanford Encyclopedia of Philosophy (englisch), Feyerabends [Aufsatz „Against Method“ von 1970](https://conservancy.umn.edu/handle/11299/184649) (englisch) und Michael Hagners [Rückblick auf *Wider den Methodenzwang*](https://doks.zeitgeschichte-digital.de/doks/files/975/ZF_2_2017_369_375_Hagner.pdf) (PDF). Auf dieser Seite: [Wissenschaftstheorie](../../denkrichtungen/erkenntnistheorie.qmd#wissenschaftstheorie)

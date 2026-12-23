@@ -1,0 +1,155 @@
+---
+title: "Die Kirche und ihr Auftrag"
+subtitle: "Was Kirche ist, was sie tut und wie sie zum Staat und zur vielfältigen Gesellschaft steht."
+karten:
+  rel-kirche-grundvollzuege: ["Welche Grundvollzüge hat die Kirche?", "Martyria (Zeugnis), Liturgia (Gottesdienst), Diakonia (Dienst am Menschen). Oft kommt Koinonia (Gemeinschaft) als vierter dazu."]
+  rel-kirche-volk: ["Was sagt das Bild vom Volk Gottes?", "Alle Getauften gehören dazu und tragen die Kirche, nicht nur die Geweihten. Und sie ist unterwegs, also noch nicht am Ziel (Lumen gentium)."]
+  rel-kirche-regimente: ["Was unterscheidet Luthers zwei Regimente?", "Geistlich: Gott regiert durch Wort und Geist, ohne Zwang. Weltlich: Gott regiert durch Recht und Obrigkeit, notfalls mit Gewalt, damit Frieden bleibt."]
+  rel-kirche-anlass: ["Was war der Anlass für Luthers Obrigkeitsschrift von 1523?", "Herzog Georg von Sachsen hatte Luthers Neues Testament verboten und verlangt, es abzuliefern. Luther sagt: Über den Glauben hat die Obrigkeit nicht zu bestimmen."]
+  rel-kirche-barmen: ["Wogegen richtet sich die Barmer Theologische Erklärung (1934)?", "Gegen die Deutschen Christen und den Anspruch des NS-Staates auf die Kirche. Sie hört allein auf Jesus Christus."]
+  rel-kirche-priestertum: ["Was heißt Priestertum aller Getauften?", "Jeder Christ hat unmittelbaren Zugang zu Gott. Evangelisch unterscheidet sich das Pfarramt nur durch die Aufgabe, katholisch kommt eine eigene Weihe hinzu."]
+karten2:
+  rel-kirche-barmen5: ["Was sagt Barmen 5 zum Staat?", "Er soll in der noch nicht erlösten Welt für Recht und Frieden sorgen. Er darf aber nicht das ganze Leben ordnen wollen, und die Kirche darf kein Staatsorgan werden."]
+  rel-kirche-missbrauch: ["Wie wurde die Lehre von den zwei Regimenten missbraucht?", "Man trennte beide Bereiche ganz. Die Politik bekam eigene Gesetze, und Christen schwiegen zum Unrecht. Luther kannte aber Grenzen des Gehorsams (Apg 5,29)."]
+  rel-kirche-subsistit: ["Wie bestimmt Lumen gentium 8 das Verhältnis zu anderen Kirchen?", "Die Kirche Christi ist in der katholischen Kirche verwirklicht. Auch außerhalb gibt es Elemente der Heiligung und der Wahrheit."]
+  rel-kirche-gs76: ["Was sagt Gaudium et spes 76 zu Staat und Kirche?", "Beide sind auf ihrem Gebiet unabhängig, dienen aber denselben Menschen."]
+  rel-kirche-sakramente: ["Wie viele Sakramente gibt es?", "Katholisch sieben. Evangelisch zwei: Taufe und Abendmahl."]
+---
+
+## Worum es geht
+
+Kirche ist mehr als ein Gebäude und mehr als eine Behörde. Christen verstehen sie als Gemeinschaft, die Jesu Botschaft weiterträgt. Auf dieser Seite geht es um ihr Selbstverständnis in beiden Konfessionen, um Luthers zwei Regimente und um ihren Platz in einer Gesellschaft, in der viele nicht mehr dazugehören.
+
+## Grundvollzüge
+
+Die erste Gemeinde bleibt nach Apg 2,42–45 bei der Lehre, der Gemeinschaft, dem Brotbrechen und dem Gebet und teilt ihren Besitz. Daraus leitet man ab, was Kirche tut:
+
+| Grundvollzug | heißt | Beispiel |
+|---|---|---|
+| **Martyria** | Zeugnis geben | Predigt, Religionsunterricht |
+| **Liturgia** | Gott feiern | Gottesdienst, Taufe |
+| **Diakonia** | Menschen dienen | Caritas, Diakonie, Tafel |
+| **Koinonia** | Gemeinschaft leben | Gemeinde, Jugendgruppe |
+
+::: {.mehr titel="Genauer"}
+**Herkunft:** Benedikt XVI. nennt in *Deus caritas est* (2005, Nr. 25) drei Grundaufgaben: Verkündigung, Feier der Sakramente und Dienst der Liebe. Sie bedingen einander. *Koinonia* gilt entweder als vierter Vollzug oder als das, was alle drei verbindet.
+
+**Diakonie ist kein Zusatz.** Eine Kirche, die nur feiert, verfehlt ihren Auftrag. Nach Mt 25,31–46 begegnet man Christus in den Hungrigen, Fremden und Gefangenen.
+
+**Evangelische Bestimmung:** Nach dem Augsburger Bekenntnis (1530, Artikel 7) ist Kirche dort, wo das Evangelium rein gepredigt wird und die Sakramente recht gereicht werden. Mehr braucht es zur Einheit nicht. Einrichtungen und Ämter können verschieden sein.
+
+**In der Klausur** eignen sich die Vollzüge als Prüfraster: Welche erkennt man im Beispiel, welcher fehlt?
+:::
+
+## Volk Gottes unterwegs
+
+*In den katholischen Vorgaben für den Leistungskurs genannt.*
+
+Das Zweite Vatikanische Konzil beschreibt die Kirche in *Lumen gentium* (1964) als **Volk Gottes**. Das Bild sagt dreierlei:
+
+- **Alle** Getauften tragen die Kirche, nicht nur die Hierarchie.
+- Sie ist **unterwegs** und noch nicht am Ziel.
+- Sie braucht deshalb immer wieder **Erneuerung**.
+
+Älter ist das Bild vom *Leib Christi*: viele Glieder, jedes wird gebraucht (1 Kor 12,12–27).
+
+::: {.mehr titel="Genauer"}
+**Zeichen und Werkzeug:** *Lumen gentium* 1 nennt die Kirche gleichsam ein Sakrament. Sie soll die Menschen mit Gott und untereinander verbinden. Sie ist also nicht selbst das Ziel.
+
+**Heilig und fehlbar:** Nach Nr. 8 ist sie heilig und muss doch ständig gereinigt werden. Der Missbrauchsskandal hat gezeigt, wie ernst dieser Satz zu nehmen ist.
+
+**Amt und Laien:** Nr. 10 unterscheidet gemeinsames und besonderes Priestertum. Der Unterschied sei einer des Wesens und nicht nur des Grades, beide seien aber aufeinander bezogen. Wie viel Laien und Frauen mitentscheiden sollen, bleibt strittig. In Deutschland beriet darüber ab 2019 der *Synodale Weg*.
+
+**Vorsicht mit Israel:** Das Volk Gottes ist zuerst Israel (Ex 19,5–6). Die Kirche ersetzt es nicht.
+:::
+
+## Evangelisch und katholisch
+
+| | Evangelisch | Katholisch |
+|---|---|---|
+| **Maßstab** | Bibel | Bibel, Überlieferung und Lehramt |
+| **Amt** | Auftrag, Männer und Frauen | Weihe, nur Männer |
+| **Leitung** | Synoden, Landeskirchen | Bischöfe mit dem Papst |
+| **Sakramente** | Taufe, Abendmahl | sieben |
+| **Kirche** | Ereignis: wo Gottes Wort gehört wird | auch sichtbare Einrichtung, von Christus gewollt |
+
+**Gemeinsam** sind Bibel, Taufe, Glaubensbekenntnis und viele soziale Aufgaben.
+
+::: {.mehr titel="Genauer"}
+**Sind die evangelischen Kirchen Kirche?** Das Konzil sagt: Die Kirche Christi ist in der katholischen Kirche *verwirklicht*, und auch außerhalb gibt es Elemente der Heiligung und der Wahrheit (*Lumen gentium* 8). Rom spricht deshalb meist von kirchlichen Gemeinschaften. Die evangelische Seite sieht das anders: Kirche ist überall dort, wo das Evangelium verkündet wird.
+
+**Priestertum aller Getauften:** Nach 1 Petr 2,9 sind alle Christen ein königliches Priestertum. Für Luther folgt daraus, dass jeder unmittelbar zu Gott kommt.
+
+**Die EKD** ist ein Zusammenschluss von 20 lutherischen, reformierten und unierten Landeskirchen. Aufgebaut ist sie von unten nach oben, mit gewählten Synoden.
+
+**Ökumene** heißt nicht, alles gleich zu machen. Ein verbreitetes Ziel ist die *versöhnte Verschiedenheit*. Strittig bleiben vor allem Amt und Abendmahl.
+:::
+
+## Luthers zwei Regimente
+
+*Verbindlich in Evangelischer Religionslehre.*
+
+> Darum hat Gott zwei Regimente verordnet: das geistliche, welches Christen und fromme Leute macht durch den heiligen Geist, unter Christus, und das weltliche, das den Unchristen und Bösen wehrt.
+>
+> Martin Luther, *Von weltlicher Obrigkeit* (1523), gekürzt
+
+| | geistlich | weltlich |
+|---|---|---|
+| **Mittel** | Wort, Geist | Recht, Schwert |
+| **Ziel** | Glaube | äußerer Friede |
+| **Zwang** | nie | wenn nötig |
+
+In *beiden* regiert Gott.
+
+::: {.mehr titel="Genauer"}
+**Der Anlass:** 1522 verbot Herzog Georg von Sachsen Luthers Neues Testament und verlangte, es abzuliefern. Luther antwortete: Über Leib und Gut darf die Obrigkeit bestimmen, nicht über die Seele. Auch Ketzerei lässt sich nicht mit Gewalt bekämpfen, nur mit Gottes Wort.
+
+**Was darf ein Christ?** Für *sich selbst* soll er Unrecht leiden, wie die Bergpredigt sagt. Für *andere* darf und soll er ein Amt übernehmen, auch als Richter oder Soldat. Denn das dient dem Nächsten.
+
+**Zwei Reiche** meint die Menschen: Glaubende und andere. **Zwei Regimente** meint die beiden Weisen, wie Gott regiert.
+
+**Bauernkrieg 1525:** Die Bauern beriefen sich auf das Evangelium. Luther sah darin eine Vermischung beider Bereiche und rief die Fürsten hart zum Eingreifen auf. Das wirft man ihm bis heute vor.
+
+Weiteres steht bei [Martin Luther](../personen/christentum/luther.qmd).
+:::
+
+## Barmen 1934
+
+Nach 1933 wollten die *Deutschen Christen* die Kirche auf den Nationalsozialismus ausrichten. Dagegen trat die *Bekennende Kirche* auf. Ihre Synode in Barmen verabschiedete im Mai 1934 sechs Thesen. Wichtig sind vor allem:
+
+- **These 1:** Jesus Christus ist das *eine* Wort Gottes. Andere Mächte sind keine Offenbarung.
+- **These 2:** Christus beansprucht das *ganze* Leben.
+- **These 5:** Der Staat sorgt für Recht und Frieden. Er darf nicht alles ordnen wollen, und die Kirche darf kein Organ des Staates sein.
+
+::: {.mehr titel="Genauer"}
+**Barmen und die zwei Regimente:** Im 19. und 20. Jahrhundert machten manche Lutheraner aus Luthers Unterscheidung eine *Trennung*. Die Politik folge eigenen Gesetzen, der Glaube sei Privatsache. So ließ sich auch Unrecht hinnehmen. These 2 widerspricht: Kein Lebensbereich ist Christus entzogen. These 5 behält trotzdem die Unterscheidung der Aufgaben bei.
+
+**Das Gegenmodell** heißt *Königsherrschaft Christi* und geht vor allem auf Karl Barth zurück, der den Text wesentlich verfasst hat. Kritisch gefragt wird: Wer weiß in politischen Fragen, was Christus will?
+
+**Grenze der Erklärung:** Zur Verfolgung der Juden schweigt sie. Barth hat das später als seine Schuld bezeichnet.
+
+**Widerstand:** Schon in der Bibel steht neben Röm 13,1 (der Obrigkeit untertan sein) der Satz: „Man muß Gott mehr gehorchen denn den Menschen“ (Apg 5,29).
+:::
+
+## Plurale Gesellschaft
+
+Ende 2025 gehörten rund 36,6 Millionen Menschen einer der beiden großen Kirchen an: 19,2 Millionen der katholischen, etwa 17,4 Millionen der evangelischen. Das ist deutlich weniger als die Hälfte der Bevölkerung. Was folgt daraus?
+
+- **Rückzug:** Kirche als kleine, entschiedene Gruppe.
+- **Mitreden:** Kirche als eine Stimme unter vielen, mit Argumenten für alle.
+- **Dasein für andere:** Kirche dort, wo Menschen Hilfe brauchen.
+
+::: {.mehr titel="Genauer"}
+**Staat und Kirche:** In Deutschland gibt es keine Staatskirche. Der Staat ist weltanschaulich neutral, arbeitet aber mit Religionsgemeinschaften zusammen, etwa beim Religionsunterricht (Art. 7 Abs. 3 GG).
+
+**Katholische Sicht:** Das Konzil fordert, nach den *Zeichen der Zeit* zu forschen (*Gaudium et spes* 4). Politische Gemeinschaft und Kirche sind je auf ihrem Gebiet voneinander unabhängig (76). Benedikt XVI. ergänzt: Die Kirche soll den politischen Kampf nicht an sich reißen, im Ringen um Gerechtigkeit aber auch nicht abseits bleiben (*Deus caritas est* 28).
+
+**Evangelische Sicht:** Bonhoeffer sagt, Kirche sei nur Kirche, wenn sie für andere da ist. *Öffentliche Theologie* will christliche Gründe so übersetzen, dass auch andere sie prüfen können.
+
+**Kritische Fragen:** Wie glaubwürdig ist eine Kirche nach den Missbrauchsfällen? Sind Kirchensteuer und eigenes Arbeitsrecht noch zeitgemäß? Und wer übernähme ihre soziale Arbeit?
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Die Kirche und ihr Auftrag"}
+:::

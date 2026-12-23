@@ -102,3 +102,30 @@ details.mehr > :last-child { margin-bottom: .3rem; }
 .pe-leser iframe { flex: 1; width: 100%; border: 1px solid var(--so-linie, #ddd6c8); border-radius: var(--so-rund-klein, 10px); }
 .pe-legende { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin: .5rem 0 0; font-size: .88rem; }
 .pe-legende span::before { content: ""; display: inline-block; width: 1.3rem; height: .55rem; border-radius: 99px; margin-right: .45rem; background: var(--farbe, var(--so-philosophie, #1f4e79)); }
+
+/* Abitur: Marke, Schalter, Suche */
+.pe-abi a { color: inherit; font-weight: 600; }
+.pe-abi + .pe-abi { margin-top: .4rem; }
+.pe-marke { display: inline-block; margin-left: .35rem; padding: 0 .5rem; border-radius: 99px; background: var(--so-akzent, #1f4e79); color: var(--so-auf-akzent, #fff); font-size: .74rem; font-weight: 600; }
+.pe-schalter, .pe-sortieren .pe-schalter { border: 1px solid var(--so-linie, #cfc7b6); border-radius: 99px; background: var(--so-grund, #fff); color: inherit; padding: .2rem .85rem; font-size: .92rem; }
+.pe-schalter[aria-pressed=true] { background: var(--so-akzent, #1f4e79); border-color: transparent; color: var(--so-auf-akzent, #fff); font-weight: 600; }
+.pe-sortieren { flex-wrap: wrap; }
+.pe-karte[hidden], section[hidden] { display: none; }
+.ab-filter { display: flex; flex-direction: column; align-items: flex-start; gap: .7rem; margin: 1rem 0; }
+.ab-filter input { max-width: 26rem; }
+.ab-fach { margin-bottom: 2.5rem; }
+.ab-feld { font-size: 1.05rem; margin: 1.6rem 0 .6rem; }
+.ab-eintrag { background: var(--so-grund, #fff); border-radius: var(--so-rund, 16px); box-shadow: var(--so-schatten, none); padding: 1rem 1.3rem; margin: .7rem 0; }
+.ab-eintrag h4 { font-size: 1.12rem; margin: 0 0 .4rem; }
+.ab-eintrag p { margin-bottom: .4rem; }
+.ab-links { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .5rem; }
+.ab-person { display: inline-flex; align-items: center; gap: .5rem; font-weight: 600; margin-right: .5rem; }
+.ab-person img { border-radius: 6px; }
+
+/* Ähnliche Denker und Kritiker */
+.pe-verwandt { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; }
+.pe-gruppe { background: var(--so-grund, #fff); border-radius: var(--so-rund, 16px); box-shadow: var(--so-schatten, none); padding: 1.1rem 1.4rem .8rem; }
+.pe-gruppe h3 { font-size: 1.05rem; margin: 0 0 .7rem; }
+.pe-gruppe ul { list-style: none; padding: 0; margin: 0; }
+.pe-gruppe li { margin-bottom: .7rem; }
+.pe-gruppe li > a, .pe-gruppe li > strong { display: block; font-weight: 600; }

@@ -4,18 +4,23 @@
 --   ::: {.personenliste bereich="…"}         Karten aller Personen; Filter: bereich, epoche, richtung (alle optional)
 --   ::: {.mehr titel="…"}                    Ausklappbarer Kasten für Vertiefungen
 --   ::: {.bildquellen}                       Herkunft und Rechte der Porträts
+--   ::: {.abitursuche}                     Durchsuchbare Übersicht der Abiturvorgaben (_daten/abitur.json)
 --   ::: {.werke}                             Hauptwerke der Person dieser Seite, mit PDF-Leser und Download
 --   ::: {.textquellen}                       Herkunft und Rechtslage aller Volltexte
 --
--- Auf Seiten mit "person:" im Front-Matter steht oben automatisch ein Steckbrief.
+-- Auf Seiten mit "person:" im Front-Matter steht oben automatisch ein Steckbrief, vor "Lückentext" der Abschnitt
+-- "Ähnliche Denker und Kritiker" (aus person: verwandt:).
 
+local function json(name)
+  local pfad = pandoc.path.join({ quarto.project.directory or ".", "_daten", name })
+  local f = assert(io.open(pfad, "r"), "lebensbilder: " .. pfad .. " fehlt (scripts/build_daten.py laufen lassen)")
+  local d = quarto.json.decode(f:read("a"))
+  f:close()
+  return d
+end
 local daten
 local function lade()
-  if daten then return daten end
-  local pfad = pandoc.path.join({ quarto.project.directory or ".", "_daten", "personen.json" })
-  local f = assert(io.open(pfad, "r"), "lebensbilder: " .. pfad .. " fehlt (scripts/build_daten.py laufen lassen)")
-  daten = quarto.json.decode(f:read("a"))
-  f:close()
+  daten = daten or json("personen.json")
   return daten
 end
 
@@ -31,7 +36,7 @@ end
 
 local function abhaengigkeiten()
   quarto.doc.add_html_dependency({
-    name = "lebensbilder", version = "0.3.0",
+    name = "lebensbilder", version = "0.4.0",
     stylesheets = { "lebensbilder.css" },
     scripts = { { path = "lebensbilder.js", afterBody = true } },
   })
@@ -57,14 +62,44 @@ local function bildrecht(b)
   return s
 end
 
+local KURS = { GK = "Grundkurs", LK = "Leistungskurs" }
+local function kurse(l) return #l == 2 and "Grund- und Leistungskurs" or KURS[l[1]] end
+local function jahre(l) return #l > 1 and l[1] .. "–" .. l[#l] or tostring(l[1]) end
+
+local function abihinweis(p)
+  local s = ""
+  for _, a in ipairs(p.abitur) do
+    s = s .. '<p class="pe-abi"><i class="bi bi-mortarboard" aria-hidden="true"></i> <span><a href="' .. wurzel() .. 'abitur.html">Zentralabitur ' .. jahre(a.jahre)
+      .. "</a>, " .. esc(a.fach) .. " (" .. kurse(a.kurse) .. "): " .. a.fokus .. "</span></p>"
+  end
+  return s
+end
+
+local function verwandte(p)
+  local s = '<div class="pe-verwandt">'
+  for _, g in ipairs({ { "aehnlich", "Denkt ähnlich oder baut darauf auf" }, { "kritik", "Streit und Kritik" } }) do
+    s = s .. '<div class="pe-gruppe pe-' .. g[1] .. '"><h3>' .. g[2] .. "</h3><ul>"
+    for _, v in ipairs(p.verwandt) do
+      if v.art == g[1] then
+        local name = v.seite and '<a href="' .. wurzel() .. v.seite .. '">' .. esc(v.name) .. "</a>" or "<strong>" .. esc(v.name) .. "</strong>"
+        s = s .. "<li>" .. name .. " " .. v.text .. "</li>"
+      end
+    end
+    s = s .. "</ul></div>"
+  end
+  return s .. "</div>"
+end
+
+local function abitursuche()
+  local s = quarto.json.encode(json("abitur.json")):gsub("</", "<\\/")
+  return roh('<div class="ab-suche" data-wurzel="' .. wurzel() .. '"><script type="application/json">' .. s .. "</script></div>")
+end
+
 local function steckbrief(p)
   local s = '<div class="pe-kopf pe-' .. p.bereich .. '"><div class="pe-kopftext"><p class="pe-daten">' .. esc(p.lebensdaten)
   if p.orte then s = s .. " · " .. esc(p.orte) end
   s = s .. '</p><p class="pe-kurz">' .. p.kurz .. '</p><p class="pe-chips">' .. chips(p) .. "</p>"
-  if p.abitur and p.abitur ~= "" then
-    s = s .. '<p class="pe-abi"><i class="bi bi-mortarboard" aria-hidden="true"></i> <span>' .. p.abitur .. "</span></p>"
-  end
-  s = s .. "</div>"
+  s = s .. abihinweis(p) .. "</div>"
   if p.bild then s = s .. '<figure class="pe-portraet">' .. bild(p, "pe-bild") .. "<figcaption>" .. bildrecht(p.bild) .. "</figcaption></figure>" end
   return roh(s .. "</div>")
 end
@@ -108,9 +143,9 @@ local function liste(attr)
   for _, p in ipairs(lade().personen) do
     if (not attr.bereich or p.bereich == attr.bereich) and (not attr.epoche or p.epoche == attr.epoche)
       and (not attr.richtung or hat(p.richtungen, attr.richtung)) then
-      s = s .. '<a class="pe-karte" href="' .. wurzel() .. p.seite .. '" data-geboren="' .. p.geboren .. '" data-name="' .. esc(p.name) .. '" data-liste="' .. esc(p.listenname) .. '">'
+      s = s .. '<a class="pe-karte" href="' .. wurzel() .. p.seite .. '" data-geboren="' .. p.geboren .. '" data-name="' .. esc(p.name) .. '" data-liste="' .. esc(p.listenname) .. '"' .. (#p.abitur > 0 and " data-abitur" or "") .. '>'
         .. bild(p, "pe-mini") .. '<span class="pe-kartentext"><strong>' .. esc(p.name) .. '</strong><span class="pe-daten">'
-        .. esc(p.lebensdaten) .. "</span><span>" .. p.kurz .. "</span></span></a>"
+        .. esc(p.lebensdaten) .. (#p.abitur > 0 and ' <span class="pe-marke">Abitur</span>' or "") .. "</span><span>" .. p.kurz .. "</span></span></a>"
     end
   end
   return roh(s .. "</div>")
@@ -163,6 +198,7 @@ function Pandoc(doc)
       local c = el.classes
       if c:includes("zeitstrahl") then return ersetze(zeitstrahl()) end
       if c:includes("personenliste") then return ersetze(liste(el.attributes)) end
+      if c:includes("abitursuche") then return ersetze(abitursuche()) end
       if c:includes("bildquellen") then return ersetze(bildquellen()) end
       if c:includes("mehr") then return ersetze(mehr(el)) end
       if c:includes("textquellen") then return ersetze(textquellen()) end
@@ -172,7 +208,18 @@ function Pandoc(doc)
       end
     end,
   })
-  if person then doc.blocks:insert(1, steckbrief(person)) end
+  if person then
+    if #person.verwandt > 0 then
+      for i, b in ipairs(doc.blocks) do
+        if b.t == "Header" and b.level == 2 and (b.identifier == "lückentext" or b.identifier == "karteikarten") then
+          doc.blocks:insert(i, pandoc.Header(2, "Ähnliche Denker und Kritiker", { id = "ähnliche-denker-und-kritiker" }))
+          doc.blocks:insert(i + 1, roh(verwandte(person)))
+          break
+        end
+      end
+    end
+    doc.blocks:insert(1, steckbrief(person))
+  end
   if benutzt then abhaengigkeiten() end
   return doc
 end

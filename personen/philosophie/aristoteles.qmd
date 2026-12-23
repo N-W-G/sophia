@@ -8,7 +8,6 @@ person:
   orte: "Stageira, Athen, Makedonien"
   epoche: antike
   richtungen: [aristotelismus, tugendethik]
-  abitur: "Zentralabitur Philosophie 2029: Kernstellen aus der *Nikomachischen Ethik*, Buch I und II (Grund- und Leistungskurs)"
   kurz: "Sucht das Wesen der Dinge in den Dingen selbst und fragt, wie ein Menschenleben im Ganzen gelingt."
   abstract: "Aristoteles war zwanzig Jahre an Platons Akademie und widersprach seinem Lehrer dann in einem Kernpunkt: Die Formen existieren nicht getrennt, sondern in den Dingen. Er begründete die Logik und viele Einzelwissenschaften. In der Ethik fragt er nach dem gelingenden Leben, der Eudaimonia. Man erreicht es durch vernünftige Tätigkeit und Tugenden, die man einübt."
   werke:
@@ -23,6 +22,13 @@ person:
       jahr: "4. Jh. v. Chr."
       inhalt: "Sammlung von Schriften über das Seiende als Seiendes: Was ist eine Substanz? Wie hängen Stoff und Form, Möglichkeit und Wirklichkeit zusammen? Buch XII führt alle Bewegung auf einen *unbewegten Beweger* zurück."
       extern: {name: "Übersetzung von Kirchmann beim Internet Archive", url: "https://archive.org/details/MN40043ucmf_0"}
+  verwandt:
+    - {name: "Thomas von Aquin", art: aehnlich, text: "Macht seine Begriffe zur Grundlage der christlichen Theologie des Mittelalters."}
+    - {name: "Martha Nussbaum", art: aehnlich, text: "Knüpft an seine Frage nach dem guten Leben an und entwickelt daraus eine Liste menschlicher Fähigkeiten."}
+    - {name: "Alasdair MacIntyre", art: aehnlich, text: "Will die Tugendethik erneuern, weil die moderne Moral ihren Zusammenhang verloren habe."}
+    - {name: "Platon", art: kritik, text: "Sein Lehrer. Aristoteles widerspricht ihm bei den Ideen und beim Idealstaat."}
+    - {name: "Immanuel Kant", art: kritik, text: "Hält Glück für keine sichere Grundlage der Moral, weil jeder etwas anderes darunter versteht."}
+    - {name: "Thomas Hobbes", art: kritik, text: "Bestreitet, dass der Mensch von Natur aus für die Gemeinschaft gemacht ist. Der Staat ist künstlich."}
 karten:
   aristoteles-eudaimonia: ["Was meint Aristoteles mit *Eudaimonia*?", "Das gelingende Leben, oft mit „Glückseligkeit“ übersetzt. Kein Gefühl, sondern eine Tätigkeit über das ganze Leben. Sie ist das höchste Gut, weil wir sie nie um etwas anderen willen wollen."]
   aristoteles-mesotes: ["Was besagt die Mesotes-Lehre?", "Eine Charaktertugend ist die Mitte zwischen Übermaß und Mangel, bezogen auf uns und bestimmt durch Vernunft. Beispiel: Tapferkeit zwischen Tollkühnheit und Feigheit."]

@@ -23,6 +23,12 @@ person:
     - titel: "De libero arbitrio (Vom freien Willen)"
       jahr: "388–395"
       inhalt: "Woher kommt das Böse, wenn Gott gut ist? Augustinus antwortet: aus dem freien Willen der Geschöpfe. Buch II enthält einen Gottesbeweis, der von ewigen Wahrheiten auf Gott schließt."
+  verwandt:
+    - {name: "Platon", art: aehnlich, text: "Über die Neuplatoniker lernt Augustinus, Gott als geistige, unveränderliche Wirklichkeit zu denken."}
+    - {name: "Martin Luther", art: aehnlich, text: "War Augustinermönch und stützt seine Gnadenlehre auf ihn."}
+    - {name: "Thomas von Aquin", art: aehnlich, text: "Beruft sich ständig auf ihn, gibt der natürlichen Vernunft aber mehr Raum."}
+    - {name: "Pelagius", art: kritik, text: "Lehrt, der Mensch könne aus eigener Kraft gut sein. Augustinus hält dagegen, dass er ganz auf Gnade angewiesen ist."}
+    - {name: "Julian von Eclanum", art: kritik, text: "Greift die Lehre von der Erbsünde an: Ein gerechter Gott strafe keine Kinder für fremde Schuld."}
 karten:
   augustinus-herz: ["Wie beschreibt Augustinus zu Beginn der *Bekenntnisse* die Suche des Menschen?", "Unruhig ist unser Herz, bis es ruht in Gott (*Confessiones* I,1)."]
   augustinus-boeses: ["Was ist das Böse nach Augustinus?", "Kein eigenes Wesen, sondern ein Mangel an Gutem (*privatio boni*). Damit widerspricht er den Manichäern, die ein böses Prinzip neben Gott annehmen."]

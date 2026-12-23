@@ -14,7 +14,7 @@ import yaml
 
 WURZEL = Path(__file__).resolve().parent.parent
 DATEN = WURZEL / "_daten"
-PFLICHT = ["id", "geboren", "gestorben", "lebensdaten", "epoche", "richtungen", "kurz", "abstract", "werke"]
+PFLICHT = ["id", "geboren", "lebensdaten", "epoche", "richtungen", "kurz", "abstract", "werke"]
 fehler = []
 
 
@@ -43,6 +43,7 @@ def schreibe(name, daten):
 
 
 epochen, richtungen, texte, bilder = lade("epochen.yml"), lade("richtungen.yml"), lade("texte.yml"), lade("bilder.yml")
+abitur = lade("abitur.yml")
 for b in bilder.values():
     b["text"] = md(b["text"])
 for key, t in texte.items():
@@ -53,6 +54,25 @@ for key, t in texte.items():
         fehler.append(f"texte.yml: texte/{key}.pdf fehlt")
 
 personen, karten, ids = [], [], set()
+
+
+def pruefungen(pid):
+    """Hinweise für den Kopf der Personenseite: Fach, Kurse, Jahre und verlangter Text."""
+    liste = []
+    for f in abitur["felder"]:
+        for e in f["eintraege"]:
+            if pid in e.get("personen", []):
+                fach = next(x["name"] for x in abitur["faecher"] if x["id"] == f["fach"])
+                neu = {"fach": fach, "fachid": f["fach"], "kurse": e["kurse"], "jahre": e["jahre"], "fokus": md(e["fokus"])}
+                alt = next((x for x in liste if x["fach"] == fach and (x["fokus"] == neu["fokus"] or x["jahre"] == neu["jahre"])), None)
+                if alt:   # gleicher Text in weiteren Jahren oder gleiche Jahre in einem weiteren Kurs
+                    alt["jahre"] = sorted({*alt["jahre"], *neu["jahre"]})
+                    alt["kurse"] = sorted({*alt["kurse"], *neu["kurse"]})
+                    if len(neu["fokus"]) > len(alt["fokus"]):
+                        alt["fokus"] = neu["fokus"]
+                else:
+                    liste.append(neu)
+    return liste
 
 
 def sammle_karten(meta, stapel, gruppe, seite, quelle):
@@ -91,13 +111,31 @@ for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):
     nach = p.get("nachname")
     listenname = f"{nach}, {meta['title'].removesuffix(nach).strip()}" if nach else meta["title"]
     personen.append({**p, "name": meta["title"], "listenname": listenname, "bild": bilder.get(p["id"]), "bereich": pfad.parent.name, "seite": seite,
-                     "kurz": md(p["kurz"]), "abstract": md(p["abstract"]), "abitur": md(p.get("abitur", ""))})
+                     "kurz": md(p["kurz"]), "abstract": md(p["abstract"]), "abitur": pruefungen(p["id"]), "verwandt": p.get("verwandt", [])})
     sammle_karten(meta, meta["title"], "Personen", seite, quelle)
 
-for pfad in sorted([*(WURZEL / "denkrichtungen").glob("*.qmd"), *(WURZEL / "gottesbeweise").glob("*.qmd")]):
+for pfad in sorted([*(WURZEL / "denkrichtungen").glob("*.qmd"), *(WURZEL / "religion").glob("*.qmd"), *(WURZEL / "gottesbeweise").glob("*.qmd")]):
     quelle = pfad.relative_to(WURZEL).as_posix()
     meta = kopf(pfad)
     sammle_karten(meta, meta.get("kartenstapel", meta.get("title")), "Themen", quelle.replace(".qmd", ".html"), quelle)
+
+# Verwandte und Kritiker mit eigener Seite verlinken; Abitur-Seite zusammenstellen
+nach_name, nach_id = {p["name"]: p for p in personen}, {p["id"]: p for p in personen}
+for p in personen:
+    for v in p["verwandt"]:
+        if v.get("art") not in ("aehnlich", "kritik"):
+            fehler.append(f"{p['seite']}: verwandt „{v.get('name')}“ braucht art: aehnlich oder kritik")
+        v["text"] = md(v["text"])
+        if v["name"] in nach_name:
+            v["seite"] = nach_name[v["name"]]["seite"]
+for f in abitur["felder"]:
+    f["name"] = md(f["name"])
+    for e in f["eintraege"]:
+        for pid in e.get("personen", []):
+            if pid not in nach_id:
+                fehler.append(f"abitur.yml: Person {pid} hat keine Seite")
+        e["personen"] = [{"id": i, "name": nach_id[i]["name"], "seite": nach_id[i]["seite"], "bild": bool(nach_id[i]["bild"])} for i in e.get("personen", []) if i in nach_id]
+        e["punkt"], e["fokus"] = md(e["punkt"]), md(e.get("fokus", ""))
 
 if fehler:
     sys.exit("build_daten.py:\n  - " + "\n  - ".join(fehler))
@@ -105,4 +143,5 @@ if fehler:
 personen.sort(key=lambda p: p["geboren"])
 schreibe("personen.json", {"epochen": epochen, "richtungen": richtungen, "texte": texte, "personen": personen})
 schreibe("karten.json", karten)
+schreibe("abitur.json", abitur)
 print(f"build_daten.py: {len(personen)} Personen, {len(karten)} Karteikarten, {len(texte)} Volltexte")

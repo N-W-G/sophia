@@ -30,6 +30,13 @@ person:
     - titel: "Vom Leben des Geistes"
       jahr: "1978 (engl. The Life of the Mind), deutsch 1979, aus dem Nachlass"
       inhalt: "Geplant waren drei Teile: Denken, Wollen, Urteilen. Den dritten konnte Arendt nicht mehr schreiben. Ihre Vorlesungen über Kant geben einen Eindruck davon (engl. 1982, deutsch als *Das Urteilen* 1985)."
+  verwandt:
+    - {name: "Karl Jaspers", art: aehnlich, text: "Ihr Doktorvater und lebenslanger Freund. Beide verstehen Wahrheit als etwas, das im Gespräch entsteht."}
+    - {name: "Aristoteles", art: aehnlich, text: "Von ihm übernimmt sie die Unterscheidung von Herstellen und Handeln."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Seine Lehre vom Urteilen, das sich in andere hineinversetzt, liest sie politisch."}
+    - {name: "Martin Heidegger", art: kritik, text: "Ihr früher Lehrer. Gegen sein Denken vom Tod her betont sie die Geburt als Neuanfang."}
+    - {name: "Karl Marx", art: kritik, text: "Sie wirft ihm vor, Arbeit und politisches Handeln zu vermischen."}
+    - {name: "Gershom Scholem", art: kritik, text: "Kritisierte Ton und Urteil ihres Berichts über den Eichmann-Prozess scharf."}
 karten:
   arendt-taetigkeiten: ["Welche drei Grundtätigkeiten unterscheidet Arendt?", "Arbeiten (erhält das Leben), Herstellen (schafft eine dauerhafte Welt aus Dingen) und Handeln (geschieht zwischen Menschen, durch Worte und Taten)."]
   arendt-natalitaet: ["Was bedeutet Natalität (Gebürtlichkeit)?", "Mit jeder Geburt kommt jemand Neues in die Welt. Deshalb können Menschen selbst etwas Neues anfangen. Darin liegt ihre Freiheit."]

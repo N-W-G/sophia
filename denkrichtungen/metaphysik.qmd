@@ -124,7 +124,7 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 
 ## Kritik an der Metaphysik
 
-David Hume hält Aussagen, die weder logisch noch durch Erfahrung zu prüfen sind, für leer. [Kant](../personen/philosophie/kant.qmd) zeigt in der *Kritik der reinen Vernunft*, dass die Vernunft sich in Widersprüche verwickelt, wenn sie die Erfahrung überschreitet. [Nietzsche](../personen/philosophie/nietzsche.qmd) deutet den Glauben an eine „wahre Welt“ hinter dieser als Flucht vor dem Leben.
+[David Hume](../personen/philosophie/hume.qmd) hält Aussagen, die weder logisch noch durch Erfahrung zu prüfen sind, für leer. [Kant](../personen/philosophie/kant.qmd) zeigt in der *Kritik der reinen Vernunft*, dass die Vernunft sich in Widersprüche verwickelt, wenn sie die Erfahrung überschreitet. [Nietzsche](../personen/philosophie/nietzsche.qmd) deutet den Glauben an eine „wahre Welt“ hinter dieser als Flucht vor dem Leben.
 
 ## Karteikarten
 

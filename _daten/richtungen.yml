@@ -13,3 +13,11 @@ moralkritik:       {name: "Moralkritik",          seite: "denkrichtungen/ethik.h
 religionskritik:   {name: "Religionskritik",      seite: "denkrichtungen/theologie.html#religionskritik"}
 lebensphilosophie: {name: "Lebensphilosophie",    seite: "denkrichtungen/anthropologie.html#lebensphilosophie"}
 politische-theorie: {name: "Politische Theorie", seite: "denkrichtungen/staat.html#politische-theorie"}
+existenzphilosophie: {name: "Existenzphilosophie", seite: "denkrichtungen/anthropologie.html#existenzphilosophie"}
+gerechtigkeit-heute: {name: "Gerechtigkeitstheorie", seite: "denkrichtungen/staat.html#gerechtigkeit-heute"}
+wissenschaftstheorie: {name: "Wissenschaftstheorie", seite: "denkrichtungen/erkenntnistheorie.html#wissenschaftstheorie"}
+diskursethik:      {name: "Diskursethik",         seite: "denkrichtungen/ethik.html#verantwortungs--und-diskursethik"}
+kritische-theorie: {name: "Kritische Theorie",    seite: "denkrichtungen/staat.html#kritische-theorie"}
+empirismus:        {name: "Empirismus",           seite: "denkrichtungen/erkenntnistheorie.html#empirismus"}
+skeptizismus:      {name: "Skeptizismus",         seite: "denkrichtungen/erkenntnistheorie.html#skeptizismus"}
+vertragstheorie:   {name: "Vertragstheorie",      seite: "denkrichtungen/staat.html#vertragstheorien"}

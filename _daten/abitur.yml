@@ -1,0 +1,349 @@
+# Was das Zentralabitur NRW verlangt, Grundlage der Seite abitur.qmd und der Abitur-Hinweise auf den Personenseiten.
+# Quelle: Vorgaben 2027, 2028 und 2029 der Standardsicherung NRW, je Fach (Links unter faecher). Stand der Prüfung: 23.12.2026.
+# punkt = inhaltlicher Schwerpunkt, fokus = zusätzliche Fokussierung. Neue Jahrgänge: jahre ergänzen, Abweichungen als eigener Eintrag.
+faecher:
+  - {id: philosophie, name: "Philosophie", datei: "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/philosophie_JAHR_gg.pdf"}
+  - {id: evangelisch, name: "Evangelische Religionslehre", datei: "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/evangelische_religionslehre_JAHR_gg.pdf"}
+  - {id: katholisch, name: "Katholische Religionslehre", datei: "https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/katholische_religionslehre_JAHR_gg.pdf"}
+felder:
+  - fach: philosophie
+    nr: 3
+    name: "Das Selbstverständnis des Menschen"
+    eintraege:
+    - punkt: "Der Mensch als Natur- und Kulturwesen"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Philosophische Anthropologie", seite: "denkrichtungen/anthropologie.html#philosophische-anthropologie"}
+        - {name: "Klassische Bestimmungen", seite: "denkrichtungen/anthropologie.html#klassische-bestimmungen"}
+    - punkt: "Das Verhältnis von Leib und Seele"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Leib und Seele", seite: "denkrichtungen/anthropologie.html#leib-und-seele"}
+    - punkt: "Der Mensch als freies und selbstbestimmtes Wesen"
+      fokus: "Sartre: *Der Existentialismus ist ein Humanismus*"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      personen: [sartre]
+      links:
+        - {name: "Existenzphilosophie", seite: "denkrichtungen/anthropologie.html#existenzphilosophie"}
+        - {name: "Freiheit und Determinismus", seite: "denkrichtungen/anthropologie.html#freiheit-und-determinismus"}
+    - punkt: "Das Menschenbild der Neurowissenschaften und der Forschungen zur Künstlichen Intelligenz"
+      kurse: [LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Gehirn und Künstliche Intelligenz", seite: "denkrichtungen/anthropologie.html#gehirn-und-künstliche-intelligenz"}
+        - {name: "Freiheit und Determinismus", seite: "denkrichtungen/anthropologie.html#freiheit-und-determinismus"}
+  - fach: philosophie
+    nr: 4
+    name: "Werte und Normen des Handelns"
+    eintraege:
+    - punkt: "Grundsätze eines gelingenden Lebens"
+      fokus: "Aristoteles: *Nikomachische Ethik*, Buch I und II"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      personen: [aristoteles]
+      links:
+        - {name: "Tugendethik", seite: "denkrichtungen/ethik.html#tugendethik"}
+        - {name: "Hedonismus und Stoa", seite: "denkrichtungen/ethik.html#hedonismus-und-stoa"}
+    - punkt: "Nützlichkeit und Pflicht als ethische Prinzipien"
+      fokus: "Kant: *Grundlegung zur Metaphysik der Sitten*, 1. und 2. Abschnitt"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      personen: [kant]
+      links:
+        - {name: "Deontologische Ethik", seite: "denkrichtungen/ethik.html#deontologische-ethik"}
+        - {name: "Utilitarismus", seite: "denkrichtungen/ethik.html#utilitarismus"}
+    - punkt: "Verantwortung in ethischen Anwendungskontexten"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Angewandte Ethik", seite: "denkrichtungen/ethik.html#angewandte-ethik"}
+        - {name: "Verantwortungs- und Diskursethik", seite: "denkrichtungen/ethik.html#verantwortungs--und-diskursethik"}
+    - punkt: "Unterschiedliche Grundlagen moralischer Orientierungen"
+      fokus: "Habermas: *Vorstudien und Ergänzungen zur Theorie des kommunikativen Handelns*, daraus *Wahrheitstheorien* (1972), Kapitel V: Die ideale Sprechsituation"
+      kurse: [LK]
+      jahre: [2027, 2028, 2029]
+      personen: [habermas]
+      links:
+        - {name: "Mitleidsethik", seite: "denkrichtungen/ethik.html#mitleidsethik"}
+        - {name: "Metaethik", seite: "denkrichtungen/ethik.html#metaethik"}
+        - {name: "Moralkritik", seite: "denkrichtungen/ethik.html#moralkritik"}
+  - fach: philosophie
+    nr: 5
+    name: "Zusammenleben in Staat und Gesellschaft"
+    eintraege:
+    - punkt: "Gemeinschaft als Prinzip staatsphilosophischer Legitimation"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Gemeinschaft als Ursprung", seite: "denkrichtungen/staat.html#gemeinschaft-als-ursprung"}
+        - {name: "Platon", seite: "personen/philosophie/platon.html"}
+        - {name: "Aristoteles", seite: "personen/philosophie/aristoteles.html"}
+    - punkt: "Individualinteresse und Gesellschaftsvertrag als Prinzip staatsphilosophischer Legitimation"
+      fokus: "Rousseau: *Vom Gesellschaftsvertrag*, Buch 1; Buch 2, Kapitel 1–4; Buch 3, Kapitel 4"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      personen: [rousseau]
+      links:
+        - {name: "Vertragstheorien", seite: "denkrichtungen/staat.html#vertragstheorien"}
+    - punkt: "Konzepte von Demokratie und sozialer Gerechtigkeit"
+      fokus: "Nussbaum: *Die Grenzen der Gerechtigkeit*, Kapitel 1, Abschnitte 2 und 7; Kapitel 5, Abschnitte 8 und 9"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      personen: [nussbaum]
+      links:
+        - {name: "Gerechtigkeit heute", seite: "denkrichtungen/staat.html#gerechtigkeit-heute"}
+    - punkt: "Bedingungen einer dauerhaften Friedensordnung in einer globalisierten Welt"
+      kurse: [LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Frieden zwischen Staaten", seite: "denkrichtungen/staat.html#frieden-zwischen-staaten"}
+        - {name: "Kant", seite: "personen/philosophie/kant.html"}
+  - fach: philosophie
+    nr: 6
+    name: "Geltungsansprüche der Wissenschaften"
+    eintraege:
+    - punkt: "Erkenntnistheoretische Grundlagen der Wissenschaften"
+      fokus: "Hume: *Eine Untersuchung über den menschlichen Verstand*, zentrale Stellen der Abschnitte 2–5"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      personen: [hume]
+      links:
+        - {name: "Rationalismus", seite: "denkrichtungen/erkenntnistheorie.html#rationalismus"}
+        - {name: "Empirismus", seite: "denkrichtungen/erkenntnistheorie.html#empirismus"}
+        - {name: "Transzendentalphilosophie", seite: "denkrichtungen/erkenntnistheorie.html#transzendentalphilosophie"}
+    - punkt: "Der Anspruch der Naturwissenschaften auf Objektivität"
+      kurse: [GK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Wissenschaftstheorie", seite: "denkrichtungen/erkenntnistheorie.html#wissenschaftstheorie"}
+    - punkt: "Der Anspruch der Naturwissenschaften auf Objektivität"
+      kurse: [LK]
+      jahre: [2027]
+      links:
+        - {name: "Wissenschaftstheorie", seite: "denkrichtungen/erkenntnistheorie.html#wissenschaftstheorie"}
+    - punkt: "Der Anspruch der Naturwissenschaften auf Objektivität"
+      fokus: "Feyerabend: *Wider den Methodenzwang*, Kapitel 1, 2, 3 und 5"
+      kurse: [LK]
+      jahre: [2028, 2029]
+      personen: [feyerabend]
+      links:
+        - {name: "Wissenschaftstheorie", seite: "denkrichtungen/erkenntnistheorie.html#wissenschaftstheorie"}
+    - punkt: "Erkenntnis in den Geisteswissenschaften"
+      fokus: "Feyerabend: *Wider den Methodenzwang*, Kapitel 1, 2, 3 und 5"
+      kurse: [LK]
+      jahre: [2027]
+      personen: [feyerabend]
+      links:
+        - {name: "Hermeneutik und Diskurs", seite: "denkrichtungen/erkenntnistheorie.html#hermeneutik-und-diskurs"}
+    - punkt: "Erkenntnis in den Geisteswissenschaften"
+      kurse: [LK]
+      jahre: [2028, 2029]
+      links:
+        - {name: "Hermeneutik und Diskurs", seite: "denkrichtungen/erkenntnistheorie.html#hermeneutik-und-diskurs"}
+  - fach: evangelisch
+    nr: 1
+    name: "Der Mensch in christlicher Perspektive"
+    eintraege:
+    - punkt: "Der Mensch zwischen Freiheit und Verantwortung"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Der Mensch", seite: "religion/mensch.html"}
+        - {name: "Luther", seite: "personen/christentum/luther.html"}
+  - fach: evangelisch
+    nr: 2
+    name: "Christliche Antworten auf die Gottesfrage"
+    eintraege:
+    - punkt: "Die Frage nach der Existenz Gottes"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Die Gottesfrage", seite: "religion/gott.html"}
+        - {name: "Gottesbeweise", seite: "gottesbeweise/index.html"}
+        - {name: "Religionskritik", seite: "denkrichtungen/theologie.html#religionskritik"}
+    - punkt: "Biblisches Reden von Gott"
+      fokus: "Unterschiedliche Ansätze, angesichts der Erfahrung von Leid und Tod angemessen von Gott zu sprechen"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Die Gottesfrage", seite: "religion/gott.html"}
+        - {name: "Theodizee", seite: "denkrichtungen/theologie.html#theodizee"}
+  - fach: evangelisch
+    nr: 3
+    name: "Das Evangelium von Jesus Christus"
+    eintraege:
+    - punkt: "Reich-Gottes-Verkündigung Jesu in Tat und Wort"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Jesus Christus", seite: "religion/jesus.html"}
+    - punkt: "Jesus von Nazareth, der Christus: Kreuz und Auferweckung"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Jesus Christus", seite: "religion/jesus.html"}
+  - fach: evangelisch
+    nr: 4
+    name: "Die Kirche und ihre Aufgabe in der Welt"
+    eintraege:
+    - punkt: "Der Auftrag der Kirche in einer sich wandelnden Welt"
+      fokus: "Luthers Rede von den zwei Reichen und Regimenten im historischen Kontext"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      personen: [luther]
+      links:
+        - {name: "Kirche", seite: "religion/kirche.html"}
+  - fach: evangelisch
+    nr: 5
+    name: "Verantwortliches Handeln aus christlicher Motivation"
+    eintraege:
+    - punkt: "Gerechtigkeit und Frieden"
+      fokus: "Christliche Beiträge zu aktuellen friedensethischen Herausforderungen"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Christliche Ethik", seite: "religion/ethik.html"}
+  - fach: evangelisch
+    nr: 6
+    name: "Die christliche Hoffnung auf Vollendung"
+    eintraege:
+    - punkt: "Apokalyptische Bilder von Angst und Hoffnung"
+      kurse: [GK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Hoffnung", seite: "religion/hoffnung.html"}
+    - punkt: "Apokalyptische Bilder von Angst und Hoffnung"
+      fokus: "Apokalyptische Vorstellungen im interreligiösen Vergleich"
+      kurse: [LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Hoffnung", seite: "religion/hoffnung.html"}
+  - fach: katholisch
+    nr: 1
+    name: "Der Mensch in christlicher Perspektive"
+    eintraege:
+    - punkt: "Die Sehnsucht nach einem gelingenden Leben"
+      kurse: [GK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Der Mensch", seite: "religion/mensch.html"}
+    - punkt: "Die Sehnsucht nach einem gelingenden Leben"
+      fokus: "Christliche Perspektiven auf das Menschsein angesichts von Selbstoptimierung und Human Enhancement"
+      kurse: [LK]
+      jahre: [2027]
+      links:
+        - {name: "Der Mensch", seite: "religion/mensch.html"}
+    - punkt: "Die Sehnsucht nach einem gelingenden Leben"
+      kurse: [LK]
+      jahre: [2028, 2029]
+      links:
+        - {name: "Der Mensch", seite: "religion/mensch.html"}
+  - fach: katholisch
+    nr: 2
+    name: "Christliche Antworten auf die Gottesfrage"
+    eintraege:
+    - punkt: "Die Frage nach der Existenz Gottes"
+      fokus: "Moderner Atheismus: André Comte-Sponville, *Woran glaubt ein Atheist?*, Auszüge aus Kapitel 2. Das Theodizeeproblem: Leid als Preis der Freiheit"
+      kurse: [GK]
+      jahre: [2027, 2028, 2029]
+      personen: [comte-sponville]
+      links:
+        - {name: "Die Gottesfrage", seite: "religion/gott.html"}
+        - {name: "Gottesbeweise", seite: "gottesbeweise/index.html"}
+        - {name: "Theodizee", seite: "denkrichtungen/theologie.html#theodizee"}
+        - {name: "Religionskritik", seite: "denkrichtungen/theologie.html#religionskritik"}
+    - punkt: "Die Frage nach der Existenz Gottes"
+      fokus: "Moderner Atheismus: André Comte-Sponville, *Woran glaubt ein Atheist?*, Auszüge aus Kapitel 2. Das Theodizeeproblem: Leid als Preis der Freiheit; der im Leid solidarische Gott"
+      kurse: [LK]
+      jahre: [2027, 2028, 2029]
+      personen: [comte-sponville]
+      links:
+        - {name: "Die Gottesfrage", seite: "religion/gott.html"}
+        - {name: "Gottesbeweise", seite: "gottesbeweise/index.html"}
+        - {name: "Theodizee", seite: "denkrichtungen/theologie.html#theodizee"}
+        - {name: "Religionskritik", seite: "denkrichtungen/theologie.html#religionskritik"}
+    - punkt: "Biblisches Reden von Gott"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Die Gottesfrage", seite: "religion/gott.html"}
+  - fach: katholisch
+    nr: 3
+    name: "Das Zeugnis vom Zuspruch und Anspruch Jesu Christi"
+    eintraege:
+    - punkt: "Reich-Gottes-Verkündigung Jesu in Tat und Wort"
+      kurse: [GK, LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Jesus Christus", seite: "religion/jesus.html"}
+    - punkt: "Jesus von Nazareth, der Christus: Tod und Auferweckung"
+      fokus: "Heilsbedeutung des Todes Jesu: Konsequenz seines Lebens; stellvertretendes Leiden"
+      kurse: [GK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Jesus Christus", seite: "religion/jesus.html"}
+    - punkt: "Jesus von Nazareth, der Christus: Tod und Auferweckung"
+      fokus: "Heilsbedeutung des Todes Jesu: Sühnopfer; stellvertretendes Leiden"
+      kurse: [LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Jesus Christus", seite: "religion/jesus.html"}
+  - fach: katholisch
+    nr: 4
+    name: "Kirche in ihrem Anspruch und Auftrag"
+    eintraege:
+    - punkt: "Kirche in ihrem Selbstverständnis vor den Herausforderungen der Zeit"
+      kurse: [GK, LK]
+      jahre: [2027, 2028]
+      links:
+        - {name: "Kirche", seite: "religion/kirche.html"}
+    - punkt: "Kirche in ihrem Selbstverständnis vor den Herausforderungen der Zeit"
+      fokus: "Die Grundvollzüge der Kirche und die Frage nach ihrer Verantwortung in der pluralen Gesellschaft"
+      kurse: [GK, LK]
+      jahre: [2029]
+      links:
+        - {name: "Kirche", seite: "religion/kirche.html"}
+    - punkt: "Kirche als Volk Gottes unterwegs"
+      kurse: [LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Kirche", seite: "religion/kirche.html"}
+  - fach: katholisch
+    nr: 5
+    name: "Verantwortliches Handeln aus christlicher Motivation"
+    eintraege:
+    - punkt: "Christliches Handeln in der Nachfolge Jesu"
+      fokus: "Umweltethik: Papst Franziskus, *Laudato si’*, Kapitel 2"
+      kurse: [GK, LK]
+      jahre: [2027]
+      links:
+        - {name: "Christliche Ethik", seite: "religion/ethik.html"}
+    - punkt: "Christliches Handeln in der Nachfolge Jesu"
+      fokus: "Christliche Perspektiven auf den Menschen in ethischen Debatten: *Dignitas infinita*, Kapitel 2 und 3"
+      kurse: [GK, LK]
+      jahre: [2028, 2029]
+      links:
+        - {name: "Christliche Ethik", seite: "religion/ethik.html"}
+  - fach: katholisch
+    nr: 6
+    name: "Die christliche Hoffnung auf Vollendung"
+    eintraege:
+    - punkt: "Die christliche Botschaft von Tod und Auferstehung"
+      fokus: "Die Vorstellung vom Gericht als Hoffnungsbild"
+      kurse: [GK, LK]
+      jahre: [2027, 2028]
+      links:
+        - {name: "Hoffnung", seite: "religion/hoffnung.html"}
+    - punkt: "Die christliche Botschaft von Tod und Auferstehung"
+      kurse: [GK, LK]
+      jahre: [2029]
+      links:
+        - {name: "Hoffnung", seite: "religion/hoffnung.html"}
+    - punkt: "Weltimmanente Glücks- und Heilsentwürfe und christliche Zukunftshoffnung"
+      kurse: [LK]
+      jahre: [2027, 2028, 2029]
+      links:
+        - {name: "Hoffnung", seite: "religion/hoffnung.html"}

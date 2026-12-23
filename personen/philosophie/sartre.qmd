@@ -1,0 +1,185 @@
+---
+title: "Jean-Paul Sartre"
+person:
+  id: sartre
+  nachname: Sartre
+  geboren: 1905
+  gestorben: 1980
+  lebensdaten: "1905–1980"
+  orte: "Paris, Le Havre, Berlin"
+  epoche: moderne
+  richtungen: [existenzphilosophie]
+  kurz: "Der Mensch hat kein fertiges Wesen. Er macht sich selbst durch das, was er tut, und trägt dafür die ganze Verantwortung."
+  abstract: "Sartre denkt den Menschen von seiner Freiheit her. Kein Gott und keine menschliche Natur legen fest, was wir sind: Die Existenz geht der Essenz voraus. Deshalb gibt es keine Ausreden. Wer sich auf Umstände, Gefühle oder Anlagen beruft, belügt sich selbst. In seinem Vortrag von 1945 nennt Sartre diese Haltung einen Humanismus. Später betont er stärker, wie sehr die Gesellschaft uns prägt."
+  werke:
+    - titel: "Der Ekel"
+      jahr: "1938 (frz. La nausée)"
+      inhalt: "Roman in Tagebuchform. Antoine Roquentin merkt beim Anblick einer Kastanienwurzel, dass nichts notwendig da ist, auch er selbst nicht. Dieses Zufällige nennt Sartre *Kontingenz*. Der Roman verspottet auch einen Humanismus, der die Menschen einfach großartig findet."
+    - titel: "Das Sein und das Nichts"
+      jahr: "1943 (frz. L’être et le néant)"
+      inhalt: "Sartres philosophisches Hauptwerk. Dinge sind, was sie sind (*An-sich*). Bewusstsein hat immer Abstand zu sich und kann über das Gegebene hinausgehen (*Für-sich*). Daraus entwickelt Sartre Freiheit, Unaufrichtigkeit und den Blick des anderen. Sehr schwierig, eher in Auszügen lesen."
+    - titel: "Geschlossene Gesellschaft"
+      jahr: "1944 (frz. Huis clos)"
+      inhalt: "Theaterstück in einem Akt. Drei Tote sitzen für immer in einem Raum. Einen Folterknecht gibt es nicht: Sie quälen einander, weil jeder auf das Urteil der anderen angewiesen ist. Guter Einstieg."
+    - titel: "Der Existentialismus ist ein Humanismus"
+      jahr: "1946, Vortrag vom Oktober 1945"
+      inhalt: "Sartre verteidigt seine Lehre vor großem Publikum gegen Kommunisten und Christen. **Kern:** Der Mensch ist nichts anderes als das, wozu er sich macht. **Beispiele:** der Brieföffner, der Schüler zwischen Mutter und Widerstand, der Feigling. Leicht zu lesen, aber vereinfacht. Pflichttext im Abitur."
+    - titel: "Überlegungen zur Judenfrage"
+      jahr: "1946 (frz. Réflexions sur la question juive)"
+      inhalt: "Sartre untersucht den Antisemitismus in Frankreich. Der Antisemit flieht vor der eigenen Freiheit, indem er anderen ein festes, schlechtes Wesen andichtet. Verantwortlich sind auch die vielen, die nur zusehen."
+    - titel: "Kritik der dialektischen Vernunft"
+      jahr: "1960 (frz. Critique de la raison dialectique)"
+      inhalt: "Sartre verbindet Existentialismus und Marxismus. Menschen machen Geschichte, aber unter Bedingungen, die andere geschaffen haben. Was Menschen einmal eingerichtet haben, tritt ihnen später wie eine fremde Macht gegenüber."
+    - titel: "Die Wörter"
+      jahr: "1964 (frz. Les mots)"
+      inhalt: "Sartre erzählt von seiner Kindheit zwischen Büchern und deutet kritisch, wie er zum Schriftsteller wurde."
+  verwandt:
+    - {name: "Simone de Beauvoir", art: aehnlich, text: "Teilt Sartres Bild vom freien Menschen und baut es zu einer Ethik aus. Stärker als er zeigt sie, wie Unterdrückung Freiheit einschränkt, vor allem die von Frauen."}
+    - {name: "Søren Kierkegaard", art: aehnlich, text: "Auch bei ihm steht der Einzelne allein vor der Entscheidung. Sartre übernimmt sein Beispiel Abraham, aber ohne Gott."}
+    - {name: "René Descartes", art: aehnlich, text: "Sartre beginnt wie er beim „Ich denke“. Anders als Descartes findet er darin sofort auch die anderen Menschen."}
+    - {name: "Martin Heidegger", art: kritik, text: "Sartre greift seine Analyse des Daseins auf. Heidegger weist das 1947 im Humanismusbrief zurück: Sartre bleibe in der alten Metaphysik stecken."}
+    - {name: "Immanuel Kant", art: kritik, text: "Beide gründen Moral auf Freiheit und fragen, was wäre, wenn alle so handelten. Sartre hält Kants Regeln aber für zu abstrakt, um im Einzelfall zu entscheiden."}
+    - {name: "Albert Camus", art: kritik, text: "Erst Freunde, dann Gegner. 1952 zerbrach die Freundschaft im Streit über Camus’ Buch *Der Mensch in der Revolte* und die Haltung zum Kommunismus."}
+karten:
+  sartre-existenz-essenz: ["Was bedeutet „Die Existenz geht der Essenz voraus“?", "Der Mensch ist zuerst da und bestimmt erst danach durch sein Handeln, was er ist. Es gibt kein Wesen, das vorher feststeht."]
+  sartre-briefoeffner: ["Wozu dient das Beispiel mit dem Brieföffner?", "Beim Brieföffner steht der Zweck vor der Herstellung fest: Die Essenz geht voraus. Beim Menschen ist es umgekehrt, weil kein Gott ihn nach einem Plan gemacht hat."]
+  sartre-verurteilt: ["Warum ist der Mensch zur Freiheit „verurteilt“?", "Er hat sich nicht selbst geschaffen, ist aber trotzdem frei und für alles verantwortlich, was er tut. Nicht frei zu sein, kann er nicht wählen."]
+  sartre-angst: ["Was meint Sartre im Vortrag mit Angst?", "Das Gefühl der ganzen Verantwortung: Mit meiner Wahl entwerfe ich ein Bild des Menschen für alle. Diese Angst lähmt nicht, sie gehört zum Handeln."]
+  sartre-verlassenheit: ["Was meint Sartre mit Verlassenheit?", "Es gibt keinen Gott und keine vorgegebenen Werte, auf die wir uns berufen könnten. Wir entscheiden allein und ohne Entschuldigung."]
+  sartre-verzweiflung: ["Was meint Sartre mit Verzweiflung?", "Sich nur auf das zu verlassen, was vom eigenen Willen abhängt oder was das Handeln wahrscheinlich macht. Also handeln, ohne auf einen guten Ausgang zu bauen."]
+  sartre-schueler: ["Was zeigt das Beispiel des Schülers?", "Er schwankt zwischen seiner Mutter und dem Kampf gegen die Besatzer. Weder christliche noch kantische Moral noch sein Gefühl nehmen ihm die Wahl ab. Er muss seine Lösung erfinden."]
+karten2:
+  sartre-unaufrichtigkeit: ["Was ist Unaufrichtigkeit (*mauvaise foi*)?", "Eine Selbsttäuschung: Ich verberge vor mir, dass ich frei bin, etwa mit der Ausrede, ich sei eben so oder die Leidenschaft habe mich getrieben."]
+  sartre-fuer-sich: ["Unterschied zwischen An-sich und Für-sich?", "An-sich: das Sein der Dinge, die einfach sind, was sie sind. Für-sich: das Bewusstsein, das Abstand zu sich hat und das Gegebene überschreiten kann."]
+  sartre-subjektivitaet: ["Warum ist Sartres „Subjektivität“ kein Egoismus?", "Im „Ich denke“ entdecke ich auch die anderen. Ich brauche sie, um zu wissen, wer ich bin. Sartre spricht von Intersubjektivität."]
+  sartre-bedingung: ["Menschliche Natur oder menschliche Bedingung: Was ist der Unterschied?", "Eine Natur würde festlegen, was wir sind. Die Bedingung (*condition*) nennt nur Grenzen, die für alle gelten: in der Welt sein, arbeiten, sterben."]
+  sartre-humanismen: ["Welche zwei Arten von Humanismus unterscheidet Sartre?", "Der abgelehnte verehrt den Menschen als höchsten Wert und fertiges Ziel. Der eigene erinnert daran, dass der Mensch sein einziger Gesetzgeber ist und sich immer über sich hinaus entwirft."]
+  sartre-heidegger: ["Was wendet Heidegger im Humanismusbrief gegen Sartre ein?", "Sartre drehe nur den alten Satz um, dass die Essenz vor der Existenz komme. Auch ein umgedrehter metaphysischer Satz bleibe Metaphysik und frage nicht nach dem Sein."]
+  sartre-spaeter: ["Wie verändert sich Sartres Freiheitsbegriff später?", "1969 weist er die Ansicht zurück, man könne in jeder Lage frei wählen. Freiheit heißt nun: aus dem, was andere aus mir gemacht haben, noch etwas Eigenes machen."]
+---
+
+## Leben
+
+Sartre wurde in Paris geboren. Sein Vater starb, als er ein Kleinkind war, und er wuchs bei den Großeltern zwischen Büchern auf. An der École Normale Supérieure lernte er Simone de Beauvoir kennen, mit der er sein Leben lang verbunden blieb. Er wurde Lehrer in Le Havre und studierte 1933 in Berlin die Philosophie Husserls. 1940 geriet er in deutsche Kriegsgefangenschaft. Nach dem Krieg war er der bekannteste Philosoph Frankreichs. 1964 lehnte er den Nobelpreis für Literatur ab.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Beim ersten Versuch fiel Sartre durch die Abschlussprüfung für Philosophielehrer. Ein Jahr später wurde er Bester, Beauvoir Zweite. Eine Stelle an der Universität hatte er nie. Im Kriegsgefangenenlager in Trier freundete er sich mit einem Jesuiten an. Ein Jesuit aus der Gefangenschaft kommt auch im Vortrag vor. Nach knapp einem Jahr kam Sartre frei und gründete in Paris eine kleine Widerstandsgruppe. Später leitete er die Zeitschrift *Les Temps Modernes*. Er stritt gegen den Kolonialismus und gegen Frankreichs Politik in Algerien. Lange stand er den Kommunisten nahe, verurteilte aber die sowjetischen Einmärsche in Ungarn und in der Tschechoslowakei. Zu seinem Trauerzug 1980 kamen mindestens 50.000 Menschen.
+:::
+
+## Grundgedanken
+
+### Die Existenz geht der Essenz voraus
+
+*Essenz* heißt Wesen: das, was etwas ausmacht. *Existenz* heißt: dass es da ist. Bei einem Werkzeug kommt das Wesen zuerst. Jemand weiß, wozu es dienen soll, und stellt es danach her. Wer an einen Schöpfergott glaubt, denkt den Menschen ähnlich: Gott hat einen Begriff vom Menschen und schafft ihn danach.
+
+Sartre streicht diesen Gott. Dann gibt es niemanden, der vorher festgelegt hätte, was ein Mensch ist. Der Mensch taucht zuerst in der Welt auf und bestimmt sich danach selbst. Er ist ein *Entwurf*: Er richtet sich auf eine Zukunft aus.
+
+::: {.mehr titel="Genauer"}
+Sartre wirft den Aufklärern vor, auf halbem Weg stehen zu bleiben. Manche strichen Gott, behielten aber eine feste „menschliche Natur“. Damit steht das Wesen doch wieder am Anfang. Den Gedanken entwickelt Sartre aus Heideggers *Sein und Zeit* (1927), wo es heißt, das Wesen des Daseins liege in seiner Existenz. Ein Missverständnis liegt nahe: Sartre meint nicht, dass ich alles werden kann, was ich mir wünsche. Ich habe einen Körper, eine Herkunft, eine Lage. Aber was diese Tatsachen für mich bedeuten, legen sie nicht selbst fest.
+:::
+
+### Freiheit ohne Ausrede
+
+Ohne Gott gibt es auch keine Werte, die schon am Himmel stehen. Und ohne feste Natur kann ich mein Handeln nicht mit ihr erklären. Weder hinter mir noch vor mir liegt eine Entschuldigung. Darum ist der Mensch *zur Freiheit verurteilt*: Er hat sich nicht selbst geschaffen und ist doch verantwortlich für alles, was er tut.
+
+Auch wer nicht wählt, wählt.
+
+::: {.mehr titel="Genauer"}
+In *Das Sein und das Nichts* unterscheidet Sartre zwei Seinsweisen. Ein Stein ist einfach, was er ist: *An-sich*. Bewusstsein ist anders. Es kann sich vorstellen, was fehlt oder was sein könnte: *Für-sich*. Ein Beispiel ist der müde Wanderer. Er sagt: Ich konnte nicht mehr. Sartre antwortet: Solange du nicht ohnmächtig wirst, hast du die Müdigkeit zu einem Grund gemacht, dich hinzusetzen. Ein anderer hätte sie anders genommen. Auch Not allein bewegt niemanden zum Aufstand. Erst wer sich eine andere Lage vorstellen kann, erlebt die eigene als unerträglich. Freiheit heißt also nicht, alles zu erreichen. Sie heißt, zu jeder Lage Stellung nehmen zu müssen.
+:::
+
+### Unaufrichtigkeit
+
+Freiheit ist unbequem. Deshalb machen wir uns gern etwas vor: Ich bin eben so. Ich hatte keine Wahl. Die Gefühle waren stärker. Sartre nennt das *Unaufrichtigkeit* (*mauvaise foi*). Wer so redet, behandelt sich selbst wie ein Ding.
+
+::: {.mehr titel="Genauer"}
+Berühmt ist der Kellner, dessen Bewegungen etwas zu genau sind. Er spielt Kellner, als wäre er nichts anderes. Natürlich ist er in einem Sinn Kellner und nicht Diplomat. Aber er ist es nicht so, wie ein Tisch ein Tisch ist. Unaufrichtigkeit geht in zwei Richtungen. Ich kann leugnen, dass ich frei bin. Ich kann aber auch leugnen, was ich getan habe, und behaupten, das sei nicht wirklich ich gewesen. Mit dem Begriff wendet sich Sartre auch gegen Freud: Wenn ein Teil in mir etwas verdrängt, muss er wissen, was er verdrängt. Das Unbewusste erklärt die Selbsttäuschung deshalb nicht, es verschiebt sie nur.
+:::
+
+### Die anderen
+
+Ich kann mich nicht allein erkennen. Ob ich geistreich oder eifersüchtig bin, erfahre ich durch andere. In *Das Sein und das Nichts* ist das vor allem bedrohlich: Unter dem *Blick* des anderen werde ich zu etwas Festem, über das er urteilt. Im Vortrag klingt es freundlicher: Der andere ist für mich unentbehrlich, und wer die eigene Freiheit will, muss auch die der anderen wollen.
+
+::: {.mehr titel="Genauer"}
+Das Standardbeispiel für den Blick ist die Scham. Jemand lauscht an einer Tür und ist ganz bei der Sache. Dann hört er Schritte. Plötzlich sieht er sich so, wie ein anderer ihn sieht: als Lauscher. Dass es andere Menschen gibt, muss Sartre deshalb nicht erst beweisen. Die Scham zeigt es. Eine ausgearbeitete Ethik kündigte er am Ende von *Das Sein und das Nichts* an. Seine Aufzeichnungen dazu erschienen erst nach seinem Tod. Eine existentialistische Ethik legte stattdessen Simone de Beauvoir 1947 vor.
+:::
+
+### Der Abiturtext: Der Existentialismus ist ein Humanismus
+
+Sartre hielt den Vortrag Ende Oktober 1945 in Paris, wenige Monate nach Kriegsende. Der Saal war überfüllt. 1946 erschien der Text als Buch. Er ist eine Verteidigungsrede: Zuerst nennt Sartre die Vorwürfe, dann klärt er Begriffe, dann antwortet er. Der Text hat keine nummerierten Kapitel. Diese Gliederung hilft beim Lesen:
+
+1. **Die Vorwürfe.** Kommunisten sagen: Diese Lehre macht mutlos, führt zum Nichtstun (*Quietismus*) und sieht nur den Einzelnen. Christen sagen: Sie zeigt nur das Hässliche, und ohne Gottes Gebote darf jeder tun, was er will.
+2. **Was Existentialismus heißt.** Es gibt christliche und atheistische Vertreter. Gemeinsam ist ihnen, dass die Existenz der Essenz vorausgeht. Der *Brieföffner* zeigt das Gegenteil: Bei ihm steht der Zweck vor der Herstellung fest.
+3. **Das erste Prinzip.** Der Mensch ist nichts anderes als das, wozu er sich macht. Also ist er verantwortlich, und zwar nicht nur für sich. Wer sich für eine Lebensform entscheidet, erklärt sie für wertvoll und entwirft damit ein Bild des Menschen überhaupt. Beispiele: der Eintritt in eine christliche Gewerkschaft, die Heirat.
+4. **Angst.** Wer das begreift, spürt die ganze Last. Auch Abraham muss selbst entscheiden, ob die Stimme wirklich die eines Engels ist. Ein Offizier, der Soldaten in den Angriff schickt, kennt diese Angst und handelt trotzdem.
+5. **Verlassenheit.** Gott gibt es nicht, und das hat Folgen. Man kann ihn nicht streichen und die alten Werte einfach behalten. Hier steht das Beispiel des *Schülers*.
+6. **Verzweiflung.** Ich verlasse mich nur auf das, was ich beeinflussen kann. Auf einen sicheren Sieg der Revolution zähle ich nicht. Trotzdem engagiere ich mich.
+7. **Nur die Tat zählt.** Der Mensch ist die Summe seiner Handlungen. Prousts Genie besteht in seinen Werken, nicht in dem, was er hätte schreiben können. Niemand wird als *Feigling* geboren. Er macht sich dazu und kann damit aufhören. Darum nennt Sartre seine Lehre optimistisch, wenn auch streng.
+8. **Ich und die anderen.** Ausgangspunkt ist das „Ich denke“. Darin entdecke ich zugleich die anderen (*Intersubjektivität*). Eine gemeinsame Natur gibt es nicht, wohl aber eine gemeinsame *Bedingung*: in der Welt sein, arbeiten, sterben.
+9. **Drei Einwände.** *Dann ist es egal, was man wählt?* Nein, ich wähle in einer Lage, die ich nicht umgehen kann, und binde mich. *Dann kann man niemanden beurteilen?* Doch: Wer sich hinter Ausreden versteckt, irrt sich über sich selbst. Und wer frei sein will, muss die Freiheit aller wollen. *Dann sind die Werte nicht ernst?* Irgendwer muss sie erfinden, wenn Gott es nicht tut. Das Leben hat den Sinn, den wir ihm geben.
+10. **Zwei Humanismen.** Sartre lehnt es ab, den Menschen als höchsten Wert zu verehren. Er nennt seine Lehre Humanismus, weil sie daran erinnert, dass der Mensch sein eigener Gesetzgeber ist und sich nur verwirklicht, indem er sich Ziele außerhalb seiner selbst setzt. Selbst wenn Gott existierte, würde das daran nichts ändern.
+
+**Das Beispiel des Schülers genauer.** Der Bruder ist im Krieg gefallen, der Vater neigt zur Zusammenarbeit mit den Deutschen, die Mutter hat nur noch diesen Sohn. Soll er bei ihr bleiben oder nach England gehen und kämpfen?
+
+1. *Christliche Moral:* Liebe deinen Nächsten. Aber wer ist hier der Nächste?
+2. *Kantische Moral:* Behandle niemanden nur als Mittel. Bleibt er, benutzt er die Kämpfenden; geht er, benutzt er die Mutter.
+3. *Gefühl:* Wie stark er seine Mutter liebt, zeigt sich erst daran, dass er bleibt. Das Gefühl kann die Tat nicht vorher begründen.
+4. *Rat:* Wer sich einen Ratgeber aussucht, weiß meist schon, was dieser sagen wird.
+5. *Ergebnis:* Du bist frei. Wähle, das heißt: erfinde.
+
+::: {.mehr titel="Genauer"}
+**Moral und Kunst.** Sartre vergleicht die moralische Wahl mit dem Malen. Niemand wirft einem Maler vor, dass er keiner Vorschrift folgt. Trotzdem lässt sich das fertige Bild beurteilen. Der Vergleich soll zeigen, dass Erfinden nicht Willkür ist. Eine Moral des schönen Scheins meint Sartre damit nicht.
+
+**Zwei Romanfiguren.** Maggie Tulliver (bei George Eliot) verzichtet aus Rücksicht auf den Mann, den sie liebt. Die Sanseverina (bei Stendhal) würde für ihre Leidenschaft alles opfern. Die Entscheidungen sind entgegengesetzt, für Sartre aber gleichwertig, weil beide Frauen frei wählen.
+
+**Schwachstellen für die Stellungnahme.** Sartre behauptet, wir wählten immer das, was wir für gut halten, und nichts könne für uns gut sein, ohne es für alle zu sein. Bewiesen wird das kaum. Muss jemand, der heiratet, wirklich die Ehe für alle wollen? Unklar ist auch der Schritt von der eigenen Freiheit zur Freiheit aller. Warum widerspricht sich ein Tyrann, der nur seine eigene will? An solchen Stellen kommt Sartre Kants kategorischem Imperativ recht nahe, obwohl er allgemeine Regeln ablehnt.
+
+**Typische Prüfungsfragen**
+
+- Erkläre den Satz „Die Existenz geht der Essenz voraus“ am Brieföffner.
+- Rekonstruiere, wie Sartre von der Freiheit des Einzelnen zur Verantwortung für alle kommt.
+- Vergleiche Sartres Freiheitsbegriff mit dem von Kant oder mit einer deterministischen Position.
+- Prüfe, ob Sartre dem Vorwurf der Beliebigkeit entgeht.
+- Beurteile, ob der Mensch auch unter Zwang, in Armut oder in einer Diktatur im Sinne Sartres frei ist.
+:::
+
+### Spätere Distanz und Heideggers Antwort
+
+Der Vortrag machte Sartre berühmt, doch er bereute später öffentlich, dass er gedruckt worden war. Auch in der Sache rückte er von der frühen Freiheitslehre ab. In einem Gespräch von 1969 berichtet er, er habe einen eigenen älteren Satz wiedergelesen: Der Mensch könne unter allen Umständen frei wählen, ob er zum Verräter werde. Er sei entsetzt gewesen, dass er das einmal geglaubt habe. Das Leben habe ihn die Macht der Umstände gelehrt. Freiheit ist für ihn jetzt eine kleine Bewegung: Aus dem, was man aus mir gemacht hat, kann ich noch etwas machen.
+
+Martin Heidegger antwortete früher, im *Brief über den Humanismus* (1947). Anlass waren Fragen des Franzosen Jean Beaufret. Sein Einwand: Seit Platon stellt die Metaphysik die Essenz vor die Existenz. Sartre dreht den Satz um. Aber auch ein umgedrehter metaphysischer Satz bleibt Metaphysik. Heidegger will nicht vom Menschen ausgehen, der sich selbst entwirft, sondern vom *Sein*, das den Menschen in Anspruch nimmt.
+
+::: {.mehr titel="Genauer"}
+Warum bereute Sartre den Druck? Der Vortrag vereinfacht stark, weil er zugleich Kommunisten und Katholiken antworten will. So steht der Text zwischen der radikalen Freiheit von 1943 und dem gesellschaftlichen Denken von 1960. Ob Sartre später wirklich mit seinem Frühwerk bricht, ist umstritten. Einige meinen, schon *Das Sein und das Nichts* kenne nur eine Freiheit *in* einer Situation. Sartre selbst sagt 1969 auch, einen Gedanken habe er nie aufgegeben: Am Ende ist man immer verantwortlich für das, was aus einem gemacht wurde.
+
+Heidegger und Sartre reden teilweise aneinander vorbei. Sartre fragt, wie wir handeln sollen. Heidegger will die Analyse des Daseins nur als Weg zur Frage nach dem Sein verstanden wissen. Existentialist wollte er nie sein, obwohl Sartre ihn im Vortrag dazuzählt.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Marxisten:** Wer vom einzelnen Bewusstsein ausgeht, übersehe Klasse, Armut und Macht. Sartre nahm den Einwand ernst und versuchte 1960 selbst, beides zu verbinden.
+- **Christliche Kritik:** Ohne Gott und feste Werte sei alles erlaubt. Sartre gibt den ersten Teil zu, aber nicht die Folgerung, es sei gleichgültig, was man tut.
+- **Beliebigkeit:** Wenn allein die freie Wahl zählt, scheint auch eine schlimme Tat in Ordnung, sofern sie ehrlich gewählt ist. Sartres Antwort, man müsse die Freiheit aller wollen, halten viele für zu knapp begründet.
+- **Determinismus:** Wer annimmt, dass Gene, Gehirn und Umwelt unser Handeln festlegen, hält Sartres Freiheit für eine Täuschung. Sartre würde fragen, ob diese Annahme nicht als Ausrede dient.
+- **Frantz Fanon:** Sartre unterstützte Dichter, die sich stolz auf ihr Schwarzsein beriefen, sah darin aber nur eine Zwischenstufe. Fanon wandte 1952 ein, damit entwerte er die Erfahrung der Betroffenen. Später näherten sich beide an. Umstritten ist Sartres Vorwort zu Fanons *Die Verdammten dieser Erde* (1961), das Gegengewalt zu billigen scheint.
+- **Wirkung:** Sartres Romane und Stücke machten die [Existenzphilosophie](../../denkrichtungen/anthropologie.qmd#existenzphilosophie) weit über die Universität hinaus bekannt. Mit Simone de Beauvoir prägte er das Bild des Intellektuellen, der sich politisch einmischt.
+
+## Lückentext
+
+::: {.lueckentext extra="Natur|Hoffnung|Schere|Königsberg"}
+Beim [Brieföffner]{.luecke} steht der Zweck vor der Herstellung fest. Beim Menschen geht die [Existenz]{.luecke} der Essenz voraus. Weil er sich nicht selbst geschaffen hat und doch verantwortlich ist, ist er zur [Freiheit]{.luecke} verurteilt. Das Gefühl der ganzen Verantwortung nennt Sartre [Angst]{.luecke}. Dass kein Gott uns Werte vorgibt, nennt er [Verlassenheit]{.luecke}. Der Schüler muss zwischen dem Kampf und seiner [Mutter]{.luecke} wählen. Wer sich mit Ausreden über seine Freiheit täuscht, lebt in [Unaufrichtigkeit]{.luecke}. Im Humanismusbrief widerspricht ihm [Heidegger]{.luecke auch="Martin Heidegger"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Jean-Paul Sartre"}
+:::
+
+## Zum Weiterlesen
+
+[Jean-Paul Sartre](https://plato.stanford.edu/entries/sartre/) und [Existentialism](https://plato.stanford.edu/entries/existentialism/) in der Stanford Encyclopedia of Philosophy (englisch), [Sartre’s Existentialism](https://iep.utm.edu/sartre-ex/) in der Internet Encyclopedia of Philosophy (englisch). Der Vortrag ist urheberrechtlich geschützt. Auf Deutsch steht er im Band *Der Existentialismus ist ein Humanismus und andere philosophische Essays 1943–1948* bei Rowohlt.

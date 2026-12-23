@@ -27,6 +27,13 @@ person:
       jahr: "nach 399 v. Chr."
       inhalt: "Zwei frühe Schriften über Prozess und Haft des Sokrates: seine Verteidigungsrede und das Gespräch über die Frage, ob er fliehen darf."
       pdf: platon-apologie-kriton
+  verwandt:
+    - {name: "Sokrates", art: aehnlich, text: "Sein Lehrer. Von ihm stammt die Frage, was Gerechtigkeit oder Tapferkeit wirklich ist."}
+    - {name: "Plotin", art: aehnlich, text: "Begründer des Neuplatonismus. Er leitet alles Wirkliche aus dem Einen her."}
+    - {name: "Augustinus", art: aehnlich, text: "Verbindet die unveränderlichen Ideen mit dem christlichen Gott."}
+    - {name: "Aristoteles", art: kritik, text: "Sein Schüler. Er lehnt getrennt bestehende Ideen ab: Die Form steckt in den Dingen."}
+    - {name: "Karl Popper", art: kritik, text: "Liest den *Staat* als Entwurf einer geschlossenen, totalitären Gesellschaft."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Sieht in der Lehre von einer wahren Welt hinter der sichtbaren eine Abwertung des Lebens."}
 karten:
   platon-ideen: ["Was sind Platons Ideen?", "Ewige, unveränderliche Urbilder, die nur das Denken erfasst. Die sichtbaren Dinge sind ihre Abbilder und haben an ihnen teil (*Methexis*)."]
   platon-hoehle: ["Wofür steht im Höhlengleichnis der Aufstieg ans Licht?", "Für Bildung: den mühsamen Weg von der Meinung über Schatten zur Erkenntnis der Ideen. Die Sonne steht für die Idee des Guten."]

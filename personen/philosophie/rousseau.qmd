@@ -1,0 +1,240 @@
+---
+title: "Jean-Jacques Rousseau"
+person:
+  id: rousseau
+  nachname: Rousseau
+  geboren: 1712
+  gestorben: 1778
+  lebensdaten: "1712–1778"
+  orte: "Genf, Chambéry, Paris"
+  epoche: aufklaerung
+  richtungen: [vertragstheorie, aufklaerung]
+  kurz: "Fragt, wie Menschen in einem Staat leben und trotzdem frei bleiben können. Seine Antwort: wenn sie sich die Gesetze gemeinsam selbst geben."
+  abstract: "Rousseau hält den Menschen für von Natur aus gut; verdorben werde er durch die Gesellschaft, durch Vergleich, Eigentum und Abhängigkeit. Zurück kann er nicht. Darum sucht Rousseau eine gerechte Ordnung. Rechtmäßig ist ein Staat nur, wenn das Volk selbst der Souverän ist und der Gemeinwille die Gesetze bestimmt. So gehorcht jeder nur sich selbst."
+  werke:
+    - titel: "Vom Gesellschaftsvertrag oder Grundsätze des Staatsrechts"
+      jahr: "1762 (frz. Du contrat social)"
+      inhalt: "Abiturtext. **Buch 1:** Gewalt schafft kein Recht, nur ein Vertrag aller mit allen. **Buch 2:** Souveränität, Gemeinwille, Gesetz. **Buch 3:** Regierungsformen; die Regierung ist nur Dienerin des Volkes. **Buch 4:** Abstimmungen, Rom als Vorbild, bürgerliche Religion."
+      pdf: rousseau-gesellschaftsvertrag
+      extern: {name: "Volltext bei Projekt Gutenberg-DE (Übersetzung von H. Denhardt)", url: "https://projekt-gutenberg.org/authors/jean-jacques-rousseau/books/der-gesellschaftsvertrag/"}
+    - titel: "Abhandlung über die Wissenschaften und Künste"
+      jahr: "1750/51 (frz. Discours sur les sciences et les arts)"
+      inhalt: "Die Akademie von Dijon fragte, ob Wissenschaften und Künste die Sitten verbessert haben. Rousseau antwortet: Nein, sie haben sie verdorben. Er gewinnt den Preis und wird berühmt."
+    - titel: "Abhandlung über den Ursprung und die Grundlagen der Ungleichheit unter den Menschen"
+      jahr: "1755 (frz. Discours sur l’origine et les fondements de l’inégalité parmi les hommes)"
+      inhalt: "**Teil 1:** Im Naturzustand lebt der Mensch einzeln, friedlich und ohne Moral. **Teil 2:** Sesshaftigkeit, Vergleich, Arbeitsteilung und Eigentum machen aus kleinen Unterschieden Herrschaft. Der erste Staat nützt vor allem den Reichen."
+    - titel: "Julie oder Die neue Heloise"
+      jahr: "1761 (frz. Julie, ou La Nouvelle Héloïse)"
+      inhalt: "Briefroman über Julie, ihren Hauslehrer Saint-Preux und ihren Ehemann Wolmar. Ein großer Erfolg, wichtig auch für Rousseaus Bild einer guten Gemeinschaft."
+    - titel: "Émile oder Über die Erziehung"
+      jahr: "1762 (frz. Émile, ou De l’éducation)"
+      inhalt: "Ein Erzieher begleitet den Jungen Émile bis zur Ehe. Das Kind soll durch eigene Erfahrung lernen, nicht durch Belehrung. Das Kapitel über den Glauben (*Glaubensbekenntnis des savoyischen Vikars*) löste einen Skandal aus. Das Buch wurde in Paris und Genf verurteilt."
+    - titel: "Bekenntnisse"
+      jahr: "nach seinem Tod erschienen (frz. Les Confessions)"
+      inhalt: "Rousseau erzählt sein Leben mit allen Schwächen, auch von einem Diebstahl, den er einer Dienerin anhängte. Zugleich verteidigt er sich gegen Feinde, wirkliche und eingebildete."
+  verwandt:
+    - {name: "John Locke", art: aehnlich, text: "Auch bei ihm entsteht rechtmäßige Herrschaft nur durch Zustimmung freier Menschen. Locke will aber vor allem Rechte des Einzelnen schützen, Rousseau will gemeinsame Selbstbestimmung."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Freiheit heißt bei beiden, einem selbst gegebenen Gesetz zu folgen. Kant überträgt den Gedanken vom Staat auf die Moral aller vernünftigen Wesen."}
+    - {name: "John Rawls", art: aehnlich, text: "Lässt Menschen Grundsätze der Gerechtigkeit wählen, die für alle gelten. Er verstand seine Grundsätze als Ausarbeitung dessen, was der Gemeinwille verlangt."}
+    - {name: "Thomas Hobbes", art: kritik, text: "Rousseau wirft ihm vor, dem Naturmenschen Leidenschaften anzudichten, die erst in der Gesellschaft entstehen. Auch darf ein Volk seine Macht nicht an einen Herrscher abgeben."}
+    - {name: "Hugo Grotius", art: kritik, text: "Für Grotius kann sich ein Volk einem König schenken. Rousseau hält das für einen Schluss von Tatsachen auf Recht: Auf seine Freiheit kann niemand gültig verzichten."}
+    - {name: "Isaiah Berlin", art: kritik, text: "Hält Rousseaus Freiheitsbegriff für gefährlich. Wer zu wissen glaubt, was andere „eigentlich“ wollen, kann Zwang als Freiheit ausgeben."}
+    - {name: "Mary Wollstonecraft", art: kritik, text: "Zeigt einen Widerspruch auf: Rousseau fordert Freiheit für alle Menschen und nimmt Frauen davon aus. Sie verlangt für Frauen dieselbe Bildung zur Vernunft."}
+karten:
+  rousseau-ketten: ["Womit beginnt das erste Kapitel des *Gesellschaftsvertrags*?", "Mit dem Gegensatz: Der Mensch ist frei geboren und liegt überall in Ketten. Rousseau fragt nicht, wie es dazu kam, sondern was diese Bindung rechtmäßig machen kann."]
+  rousseau-staerke: ["Warum gibt es nach Rousseau kein Recht des Stärkeren?", "Stärke zwingt, sie verpflichtet nicht. Ein Recht, das mit der Stärke verschwindet, ist keines. Beispiel: Dem Räuber gebe ich die Börse aus Klugheit, nicht aus Pflicht."]
+  rousseau-grundproblem: ["Welches Problem soll der Gesellschaftsvertrag lösen?", "Eine Form der Gemeinschaft finden, die jeden mit der Kraft aller schützt und in der jeder trotzdem nur sich selbst gehorcht und so frei bleibt wie vorher."]
+  rousseau-gemeinwille: ["Was ist der Gemeinwille (*volonté générale*)?", "Der Wille des Volkes, der auf das gemeinsame Wohl zielt. Er muss von allen ausgehen und für alle gelten."]
+  rousseau-gesamtwille: ["Gemeinwille oder Wille aller (*volonté de tous*): Was ist der Unterschied?", "Der Gemeinwille zielt auf das gemeinsame Interesse. Der Wille aller ist nur die Summe von Einzelinteressen."]
+  rousseau-souveraen: ["Wer ist bei Rousseau der Souverän?", "Das Volk als Ganzes. Die Regierung führt nur aus, was das Volk als Gesetz beschließt."]
+  rousseau-naturzustand: ["Wie sieht Rousseau den Menschen im Naturzustand?", "Einzeln, friedlich, mit Selbsterhaltungstrieb und Mitleid. Moral im eigentlichen Sinn kennt er noch nicht."]
+karten2:
+  rousseau-freiheiten: ["Welche drei Arten von Freiheit unterscheidet Rousseau in Buch 1, Kapitel 8?", "Natürliche Freiheit (alles, wozu die Kraft reicht), bürgerliche Freiheit (durch den Gemeinwillen begrenzt und gesichert) und sittliche Freiheit (Gehorsam gegen das selbst gegebene Gesetz)."]
+  rousseau-zwang: ["Was heißt „zwingen, frei zu sein“?", "Wer dem Gemeinwillen nicht gehorcht, wird vom Ganzen dazu gezwungen. Rousseaus Begründung: Das schützt jeden davor, von einzelnen Personen abhängig zu sein. Kritiker sehen darin eine Rechtfertigung von Unterdrückung."]
+  rousseau-unveraeusserlich: ["Warum ist die Souveränität unveräußerlich und unteilbar?", "Macht kann man übertragen, einen Willen nicht. Und ein Wille ist entweder allgemein, also der des ganzen Volkes, oder nur der eines Teils."]
+  rousseau-amour: ["Unterschied zwischen *amour de soi* und *amour propre*?", "*Amour de soi*: natürliche Sorge um sich selbst. *Amour propre*: Eigenliebe, die sich mit anderen vergleicht und Anerkennung sucht. Sie entsteht erst in der Gesellschaft."]
+  rousseau-goetter: ["Warum sagt Rousseau, Demokratie passe nur für ein Volk von Göttern?", "Er meint Demokratie als *Regierungsform*: Das Volk führt die Gesetze auch selbst aus. Dass das Volk die Gesetze *gibt*, gilt für jeden rechtmäßigen Staat."]
+  rousseau-besitz: ["Unterschied zwischen Besitz und Eigentum?", "Besitz beruht auf Stärke oder darauf, als Erster da zu sein. Eigentum ist ein Recht. Es entsteht erst durch den Vertrag, weil alle es anerkennen."]
+  rousseau-sklaverei: ["Warum ist Sklaverei nach Rousseau niemals Recht?", "Wer auf seine Freiheit verzichtet, verzichtet darauf, Mensch zu sein und verantwortlich zu handeln. Ein Vertrag, der einer Seite alles und der anderen nichts gibt, ist nichtig."]
+---
+
+## Leben
+
+Rousseau wurde 1712 in Genf geboren, der Vater war Uhrmacher. Mit sechzehn lief er fort und schlug sich als Diener, Musiker und Hauslehrer durch. Ab 1744 lebte er in Paris und schrieb für die *Enzyklopädie*. 1749 las er von einer Preisfrage der Akademie in Dijon. Dabei, so erzählt er, kam ihm der Gedanke seines Lebens: Der Mensch ist von Natur gut, die Gesellschaft verdirbt ihn. 1762 erschienen *Vom Gesellschaftsvertrag* und *Émile*. Beide Bücher wurden verurteilt, Rousseau musste fliehen. Er starb 1778.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Die Mutter starb wenige Tage nach der Geburt. Der Vater las mit dem Jungen antike Geschichtsschreiber, später floh er vor einer Verhaftung aus Genf. In Savoyen nahm Madame de Warens Rousseau auf, wurde seine Förderin und zeitweise seine Geliebte. Unter ihrem Einfluss wurde er katholisch; 1754 kehrte er zum Calvinismus zurück, um wieder Bürger von Genf zu sein. In Paris lebte er mit der Wäscherin Thérèse Levasseur. Nach seinem eigenen Bericht brachte er ihre fünf Kinder ins Findelhaus, was für die meisten den Tod bedeutete. Voltaire hielt ihm das später öffentlich vor, gerade ihm, der ein Buch über Erziehung geschrieben hatte.
+
+Nach dem Haftbefehl von 1762 fand Rousseau zuerst in der Schweiz Schutz, 1766 durch [David Hume](hume.qmd) in England. Dort glaubte er bald an eine Verschwörung und brach mit Hume. 1794 ließen die Revolutionäre seine Überreste ins Pariser Panthéon bringen.
+:::
+
+## Grundgedanken
+
+### Von Natur aus gut
+
+Wie wäre der Mensch ohne Gesellschaft? Rousseau denkt sich alles weg, was erst durch das Zusammenleben entsteht. Übrig bleiben zwei Regungen: Der Mensch sorgt für sich selbst (*amour de soi*), und er leidet mit, wenn andere leiden (*pitié*). Er lebt einzeln, braucht wenig und vergleicht sich mit niemandem.
+
+„Gut“ heißt hier nicht moralisch gut. Der Naturmensch kennt weder Tugend noch Laster. Er hat nur keinen Grund, anderen zu schaden.
+
+::: {.mehr titel="Genauer"}
+Der Naturzustand ist ein Gedankenexperiment, kein Geschichtsbericht. Rousseau will trennen, was am Menschen natürlich ist und was gemacht. Vom Tier unterscheidet den Menschen zweierlei: Er kann seinem Instinkt widerstehen, und er kann dazulernen (*perfectibilité*). Beides öffnet den Weg zu Vernunft und Moral, aber auch zum Unglück.
+
+Gegen [Hobbes](../../denkrichtungen/staat.qmd) wendet Rousseau ein: Wer den Naturmenschen gierig und streitsüchtig nennt, beschreibt in Wahrheit den Menschen seiner eigenen Zeit. „Zurück zur Natur“ fordert Rousseau übrigens nicht. Er hält den Weg zurück für versperrt.
+:::
+
+### Wie Ungleichheit entsteht
+
+In der *Abhandlung über die Ungleichheit* erzählt Rousseau, wie es bergab ging:
+
+1. Menschen lassen sich nieder und leben in kleinen Gruppen.
+2. Sie fangen an, sich zu vergleichen: Wer ist schöner, stärker, geschickter? Aus Selbstliebe wird *amour propre*, das Bedürfnis, mehr zu gelten als andere.
+3. Ackerbau und Metallverarbeitung machen abhängig: Einer braucht nun den anderen.
+4. Jemand zäunt ein Stück Land ein und sagt: Das gehört mir. Und die anderen glauben es.
+5. Reiche und Arme geraten in Streit. Die Reichen schlagen einen Staat vor, der alle schützt. In Wahrheit sichert er vor allem ihren Besitz.
+
+::: {.mehr titel="Genauer"}
+Natürliche Unterschiede wie Alter oder Kraft hält Rousseau für harmlos. Ihn stört die *gesellschaftliche* Ungleichheit: Reichtum, Rang, Macht. Sie beruht auf Übereinkunft, also könnte sie auch anders sein.
+
+Unfrei sind am Ende beide Seiten. Die Armen brauchen die Reichen, um zu leben. Die Reichen brauchen die Armen, damit jemand für sie arbeitet und sie bewundert. Jeder lebt im Urteil der anderen und verstellt sich.
+
+Neuere Deutungen sehen *amour propre* nicht nur negativ: Das Bedürfnis nach Anerkennung ließe sich auch erfüllen, wenn alle einander als Gleiche achten. Genau das soll der gerechte Staat leisten. So hängen die beiden Hauptwerke zusammen: Die *Abhandlung* beschreibt den falschen Vertrag, der *Gesellschaftsvertrag* den richtigen.
+:::
+
+### Frei trotz Staat
+
+Zurück können wir nicht. Aber wie kann ein Staat *rechtmäßig* sein? Rousseau stellt die Aufgabe so:
+
+> „Wie findet man eine Gesellschaftsform, die mit der ganzen gemeinsamen Kraft die Person und das Vermögen jedes Gesellschaftsgliedes verteidigt und schützt und kraft dessen jeder einzelne, obgleich er sich mit allen vereint, gleichwohl nur sich selbst gehorcht und so frei bleibt wie vorher?“
+>
+> *Gesellschaftsvertrag*, Buch 1, Kapitel 6 (Übersetzung H. Denhardt)
+
+Seine Lösung: Jeder gibt sich mit allen Rechten an die Gemeinschaft, und zwar alle zu denselben Bedingungen. Weil sich jeder *allen* gibt, gibt er sich *niemandem* im Besonderen. Die Gemeinschaft beschließt dann die Gesetze. Wer ihnen folgt, folgt dem eigenen Beschluss.
+
+::: {.mehr titel="Genauer"}
+Rousseau unterscheidet, was man verliert und was man gewinnt (Buch 1, Kapitel 8):
+
+| | vorher | nachher |
+|---|---|---|
+| Freiheit | natürliche: alles, wozu meine Kraft reicht | bürgerliche: begrenzt durch den Gemeinwillen, dafür gesichert |
+| Dinge | Besitz: Ich halte es fest. | Eigentum: Alle erkennen es an. |
+| Handeln | Trieb | Pflicht und Vernunft |
+
+Dazu kommt die *sittliche* Freiheit. Wer nur seinen Begierden folgt, ist ihr Sklave. Frei ist, wer einem Gesetz gehorcht, das er sich selbst gegeben hat. Diesen Gedanken macht [Kant](kant.qmd) später zum Kern seiner Moral.
+:::
+
+### Gemeinwille und Wille aller
+
+Der *Gemeinwille* (*volonté générale*) ist der wichtigste und schwierigste Begriff. Er zielt auf das, was allen gemeinsam nützt. Der *Wille aller* (*volonté de tous*) zählt dagegen nur zusammen, was jeder für sich möchte.
+
+**So wendest du die Unterscheidung an** (Beispiel: Eine Stufe entscheidet über das Geld für die Abschlussfeier):
+
+1. Was will jeder für sich? Die Sportler ein Fußballfeld, die Band eine große Bühne. Alle Wünsche zusammen ergeben den Willen aller.
+2. Was wollen sie als Mitglieder der Stufe? Eine Feier, zu der alle kommen und die alle bezahlen können.
+3. Prüfe den Vorschlag: Kommt er von allen, und gilt er für alle gleich?
+4. Dann entspricht er dem Gemeinwillen. Setzt eine Clique ihren Wunsch durch, ist es nur ein Einzelwille, auch wenn sie die Mehrheit hat.
+
+::: {.mehr titel="Genauer"}
+Der Gemeinwille irrt sich nach Rousseau nicht über das Ziel. Das Volk kann sich aber täuschen, welcher Weg dorthin führt. Man will immer sein Bestes, sieht es aber nicht immer (Buch 2, Kapitel 3).
+
+Und wer überstimmt wird? In Buch 4, Kapitel 2 antwortet Rousseau: Bei der Abstimmung wird nicht gefragt, was mir gefällt, sondern was dem Gemeinwillen entspricht. Liege ich falsch, habe ich mich geirrt. Viele halten diese Antwort für nicht überzeugend.
+
+Die Forschung liest den Gemeinwillen verschieden. *Demokratisch:* Er ist, was die Bürger unter fairen Bedingungen gemeinsam beschließen. *Transzendent:* Er ist das wahre gemeinsame Interesse, auch wenn es niemand erkennt. Die zweite Lesart ist die gefährlichere: Dann könnte jemand behaupten, den Gemeinwillen besser zu kennen als das Volk.
+:::
+
+### Lernen durch Erfahrung
+
+In *Émile* überträgt Rousseau seinen Grundsatz auf die Erziehung. Wenn das Kind von Natur gut ist, muss man es vor allem vor schlechten Einflüssen bewahren. Der Erzieher belehrt nicht. Er richtet die Umgebung so ein, dass das Kind selbst entdeckt, was es wissen soll. Bücher und Belehrung kommen spät, Bewegung und eigenes Tun früh.
+
+::: {.mehr titel="Genauer"}
+Rousseau nennt das *negative Erziehung*. Jedes Alter hat eigene Fähigkeiten. Bis etwa zwölf Jahre geht es um Körper und Sinne, danach um Können und Begriffe durch praktische Arbeit. In der Jugend lernt Émile, mit anderen mitzufühlen. So wird aus *amour propre* kein Wettbewerb um Überlegenheit.
+
+Ein Einwand liegt nahe: Émile hält sich für frei, aber der Erzieher hat alles vorbereitet. Ist das Freiheit oder geschickte Lenkung? Dieselbe Frage trifft den *Gesetzgeber* im *Gesellschaftsvertrag* (Buch 2, Kapitel 7), der ein Volk zu guten Bürgern formen soll.
+:::
+
+### Der Abiturtext: Vom Gesellschaftsvertrag
+
+Verlangt sind Kernstellen aus Buch 1, aus Buch 2, Kapitel 1–4, und aus Buch 3, Kapitel 4. Der rote Faden: Was begründet Herrschaft *nicht*? Was begründet sie? Wer hat sie? Wie weit reicht sie? Und wer führt sie aus?
+
+**Achtung, Übersetzungen:** Die Begriffe schwanken stark.
+
+| französisch | heute üblich | in alten Übersetzungen |
+|---|---|---|
+| *volonté générale* | Gemeinwille | allgemeiner Wille |
+| *volonté de tous* | Gesamtwille, Wille aller | Wille aller |
+| *souverain* | Souverän (das Volk) | Staatsoberhaupt, Oberhaupt |
+| *prince* | Regierung | Fürst |
+
+**Buch 1: Woher kommt rechtmäßige Herrschaft?**
+
+- **Vorbemerkung:** Rousseau nimmt die Menschen, wie sie sind, und die Gesetze, wie sie sein können. Recht und Nutzen sollen zusammenpassen.
+- **Kapitel 1:** „Der Mensch wird frei geboren, und überall ist er in Ketten.“ Frage: Was macht das rechtmäßig? Die gesellschaftliche Ordnung stammt nicht aus der Natur, sondern beruht auf Vereinbarungen.
+- **Kapitel 2:** Die Familie ist die einzige natürliche Gesellschaft, und auch sie hält nur, solange die Kinder den Vater brauchen. Der Staat ist keine Familie. Gegen Aristoteles: Sklaven „von Natur“ gibt es nur, weil Menschen vorher mit Gewalt versklavt wurden.
+- **Kapitel 3:** Das *Recht des Stärkeren* ist ein leeres Wort. Stärke zwingt, verpflichtet aber nicht (Räuber mit Pistole).
+- **Kapitel 4:** Niemand kann sich gültig in die Sklaverei verkaufen, auch kein Volk. Wer auf seine Freiheit verzichtet, verzichtet auf sein Menschsein. Auch der Krieg gibt kein solches Recht: Er ist ein Verhältnis zwischen Staaten, nicht zwischen Menschen.
+- **Kapitel 5:** Bevor ein Volk sich einen König gibt, muss es ein Volk sein. Selbst die Mehrheitsregel setzt voraus, dass einmal alle zugestimmt haben.
+- **Kapitel 6:** Der Kern. Allein können die Menschen nicht mehr überleben. Grundproblem, Lösung durch völlige Übergabe aller an alle, Formel des Vertrags. Es entsteht ein gemeinsamer Körper, je nach Blick *Staat*, *Souverän* oder *Macht* genannt. Die Mitglieder sind *Staatsbürger*, wenn sie mitbestimmen, und *Untertanen*, wenn sie den Gesetzen gehorchen.
+- **Kapitel 7:** Der Souverän besteht aus allen und kann deshalb nicht allen schaden wollen. Der Einzelne aber kann einen Sonderwillen haben und sich drücken. Daher der umstrittene Satz: Wer nicht folgt, wird gezwungen, und das bedeute nur, „daß man ihn zwingen werde, frei zu sein“.
+- **Kapitel 8:** Gewinn und Verlust: Aus einem triebhaften Tier wird ein Mensch mit Pflicht und Vernunft. Natürliche, bürgerliche und sittliche Freiheit.
+- **Kapitel 9:** Aus Besitz wird Eigentum. Wer Land als Erster nimmt, darf nur so viel nehmen, wie er braucht und bearbeitet. Schluss: Der Vertrag macht Menschen, die verschieden stark sind, rechtlich gleich.
+
+**Buch 2, Kapitel 1–4: Was ist Souveränität?**
+
+- **Kapitel 1: unveräußerlich.** Souveränität ist die Ausübung des Gemeinwillens. Macht lässt sich übertragen, der Wille nicht. Ein Volk, das nur noch Gehorsam verspricht, hört auf, ein Volk zu sein.
+- **Kapitel 2: unteilbar.** Der Wille ist allgemein oder er ist es nicht. Wer Souveränität in Teile zerlegt, hält ihre Anwendungen, etwa Krieg erklären, für sie selbst.
+- **Kapitel 3: Kann der Gemeinwille irren?** Er zielt immer auf das Gemeinwohl, aber das Volk kann getäuscht werden. Unterschied zum Willen aller. Gruppen und Parteien verfälschen das Ergebnis, weil dann nicht mehr so viele Stimmen zählen wie Menschen. Wenn es sie schon gibt, dann besser viele und etwa gleich starke.
+- **Kapitel 4: Grenzen.** Jeder gibt nur ab, was die Gemeinschaft braucht. Allerdings entscheidet der Souverän, was das ist. Der Gemeinwille muss von allen kommen und für alle gelten; über einzelne Personen kann er nicht urteilen. Kein Bürger darf stärker belastet werden als ein anderer. Fazit: Der Vertrag ist kein Verlust, sondern ein guter Tausch.
+
+**Buch 3, Kapitel 4: Demokratie**
+
+Hier geht es um *Regierungsformen*, also darum, wer die Gesetze *ausführt*. In einer Demokratie im strengen Sinn tut das Volk auch das selbst.
+
+1. Das klingt naheliegend: Wer das Gesetz macht, weiß am besten, wie es gemeint ist.
+2. Aber es ist nicht gut. Das Volk soll auf das Allgemeine schauen. Muss es sich um Einzelfälle kümmern, mischen sich Privatinteressen ein.
+3. Eine wahre Demokratie hat es nie gegeben und wird es nie geben. Das Volk kann nicht ständig versammelt sein.
+4. Nötig wären ein sehr kleiner Staat, einfache Sitten, fast gleiche Vermögen und kaum Luxus, dazu viel Tugend.
+5. Keine Regierung ist so anfällig für innere Unruhen.
+6. Schluss: „Gäbe es ein Volk von Göttern, so würde es sich demokratisch regieren. Eine so vollkommene Regierung paßt für Menschen nicht.“
+
+::: {.mehr titel="Begriffe und typische Prüfungsfragen"}
+**Begriffe, die du sicher erklären können solltest:** Naturzustand, Vertrag, völlige Übergabe (*Entäußerung*), Gemeinwille, Wille aller, Sonderwille, Souverän, Regierung, Staatsbürger und Untertan, natürliche, bürgerliche und sittliche Freiheit, Besitz und Eigentum.
+
+**Typische Aufgaben:**
+
+- *Darstellen:* Rekonstruiere, wie Rousseau das Recht des Stärkeren widerlegt. Trenne These, Argumente und Beispiele.
+- *Erläutern:* Erkläre, wie jemand sich allen unterordnen und trotzdem frei bleiben kann. Ohne den Unterschied der drei Freiheiten geht es nicht.
+- *Vergleichen:* Vergleiche mit Hobbes oder Locke. Nimm feste Punkte: Menschenbild, Grund für den Vertrag, wer am Ende die Macht hat, Rechte des Einzelnen.
+- *Stellung nehmen:* Ist „zwingen, frei zu sein“ ein Widerspruch? Für Rousseau spricht: Auch wer für Steuern gestimmt hat, möchte sich manchmal drücken, und Gesetze schützen vor Willkür. Gegen ihn spricht: Wer legt fest, was der Gemeinwille ist?
+
+**Häufige Fehler:** Rousseau lehnt nicht die Volksherrschaft ab, sondern nur, dass das Volk auch regiert. Der Gemeinwille ist nicht einfach die Mehrheitsmeinung. Und der Vertrag wird nicht mit einem Herrscher geschlossen, sondern von allen miteinander.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Isaiah Berlin:** Rousseau setzt Freiheit mit Gehorsam gegen den Gemeinwillen gleich. Was jemand tatsächlich will, zählt dann weniger als das, was er als guter Bürger wollen *sollte*. So lässt sich Zwang als Befreiung verkaufen.
+- **Totalitarismus-Vorwurf:** Der Historiker Jacob Talmon sah in Rousseau einen Wegbereiter der „totalitären Demokratie“. Andere halten dagegen: Rousseau verlangt Gesetze, die für alle gleich gelten, und lehnt Willkür gerade ab.
+- **Pluralismus:** Ernst Fraenkel und andere betonen, dass verschiedene Interessen, Parteien und Verbände zur Demokratie gehören. Rousseau sieht in ihnen vor allem eine Gefahr.
+- **Volksvertretung:** Für Rousseau kann der Wille des Volkes nicht vertreten werden (Buch 3, Kapitel 15). Nach dem Grundgesetz geht alle Staatsgewalt vom Volk aus, das passt zu Rousseau. Die Gesetze beschließen aber gewählte Abgeordnete, und das hätte er abgelehnt.
+- **Frauen:** An der Bildung des Gemeinwillens sind sie bei Rousseau nicht beteiligt. Mary Wollstonecraft kritisierte schon 1792, dass Frauen von Freiheit und Bildung ausgeschlossen bleiben.
+- **Religion:** Der Staat soll einige Glaubenssätze festlegen, etwa Gott und ein Leben nach dem Tod. Wer sie ablehnt, darf verbannt werden (Buch 4, Kapitel 8). Das verträgt sich schlecht mit Religionsfreiheit.
+- **[Hume](hume.qmd):** Kaum ein Staat sei durch einen Vertrag entstanden. Rousseau könnte antworten: Er erzählt nicht, wie Staaten entstanden sind, sondern sagt, wann sie rechtmäßig sind.
+- **Wirkung:** Die Französische Revolution berief sich auf ihn, Kant und Rawls führten seine Gedanken weiter. Auch heutige Debatten über Volksentscheide und Bürgerbeteiligung knüpfen an ihn an.
+
+## Lückentext
+
+::: {.lueckentext extra="Hobbes|Regierung|Gewohnheit|Besitz"}
+Rousseau stammte aus [Genf]{.luecke}. Im Naturzustand lebt der Mensch friedlich, denn neben der Sorge um sich selbst kennt er [Mitleid]{.luecke auch="das Mitleid"}. Stärke schafft kein [Recht]{.luecke}. Rechtmäßig wird ein Staat erst durch einen [Vertrag]{.luecke auch="Gesellschaftsvertrag"} aller mit allen. Der auf das gemeinsame Wohl gerichtete Wille heißt [Gemeinwille]{.luecke auch="volonté générale"}. Träger der Souveränität ist das [Volk]{.luecke}. Seinen Willen kann es nicht übertragen, die Souveränität ist also [unveräußerlich]{.luecke}. Wer einem selbst gegebenen Gesetz gehorcht, besitzt [sittliche]{.luecke auch="moralische"} Freiheit. Demokratie im strengen Sinn passt nur für ein Volk von [Göttern]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Jean-Jacques Rousseau"}
+:::
+
+## Zum Weiterlesen
+
+[Jean Jacques Rousseau](https://plato.stanford.edu/entries/rousseau/) in der Stanford Encyclopedia of Philosophy und [Jean-Jacques Rousseau](https://iep.utm.edu/rousseau/) in der Internet Encyclopedia of Philosophy (beide englisch), [Zur Relevanz von Rousseau heute](https://www.bpb.de/shop/zeitschriften/apuz/148224/freiheit-verantwortung-direkte-demokratie-zur-relevanz-von-rousseau-heute/) bei der bpb

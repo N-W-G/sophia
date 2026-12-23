@@ -29,6 +29,13 @@ person:
     - titel: "De servo arbitrio (Vom unfreien Willen)"
       jahr: "1525"
       inhalt: "Antwort an Erasmus von Rotterdam. In Alltagsdingen kann der Mensch wählen, zu seinem Heil kann er nichts beitragen. Der Wille gleicht einem Reittier, das von Gott oder vom Teufel geritten wird."
+  verwandt:
+    - {name: "Augustinus", art: aehnlich, text: "Sein wichtigster Gewährsmann neben Paulus, vor allem für Gnade und unfreien Willen."}
+    - {name: "Philipp Melanchthon", art: aehnlich, text: "Enger Mitarbeiter. Er ordnet die neue Lehre und verfasst das Augsburger Bekenntnis."}
+    - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Lutherischer Theologe, der vor „billiger Gnade“ warnt: Glaube ohne Nachfolge ist keiner."}
+    - {name: "Erasmus von Rotterdam", art: kritik, text: "Verteidigt den freien Willen. Luther antwortet mit *Vom unfreien Willen*."}
+    - {name: "Thomas Müntzer", art: kritik, text: "Verlangt, dass die Reformation auch die Herrschaft verändert. Luther stellt sich gegen ihn und die aufständischen Bauern."}
+    - {name: "Ulrich Zwingli", art: kritik, text: "Versteht das Abendmahl als Gedächtnis. Luther besteht darauf, dass Christus wirklich gegenwärtig ist."}
 karten:
   luther-rechtfertigung: ["Was besagt Luthers Rechtfertigungslehre?", "Der Mensch wird vor Gott gerecht allein aus Gnade durch den Glauben, nicht durch gute Werke. Gute Werke sind Folge des Glaubens, nicht seine Bedingung."]
   luther-sola: ["Welche vier „Allein“-Formeln fassen die Reformation zusammen?", "Allein die Schrift (*sola scriptura*), allein die Gnade (*sola gratia*), allein der Glaube (*sola fide*), allein Christus (*solus Christus*)."]

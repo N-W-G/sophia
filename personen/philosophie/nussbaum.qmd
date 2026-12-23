@@ -1,0 +1,235 @@
+---
+title: "Martha Nussbaum"
+person:
+  id: nussbaum
+  nachname: Nussbaum
+  geboren: 1947
+  lebensdaten: "geb. 1947"
+  orte: "New York, Cambridge (Massachusetts), Providence, Chicago"
+  epoche: moderne
+  richtungen: [gerechtigkeit-heute, politische-theorie, aristotelismus]
+  kurz: "Gerecht ist eine Gesellschaft erst, wenn jeder Mensch wirklich in der Lage ist, ein Leben in Würde zu führen."
+  abstract: "Nussbaum misst Gerechtigkeit daran, was Menschen tatsächlich tun und sein können. Sie nennt zehn Fähigkeiten, die jeder Staat allen bis zu einer Schwelle sichern muss. Damit kritisiert sie die Vertragstheorien, vor allem John Rawls: Sie denken Gerechtigkeit als Abmachung zwischen ungefähr Gleichen zum gegenseitigen Vorteil. Menschen mit Behinderung, Menschen in armen Ländern und Tiere kommen dabei zu kurz."
+  werke:
+    - titel: "The Fragility of Goodness"
+      jahr: "1986, nur auf Englisch"
+      inhalt: "Nussbaum liest griechische Tragödien neben Platon und Aristoteles. Ihre Frage: Wie weit hängt ein gutes Leben vom Glück ab? Ihre Antwort: Wer liebt und handelt, bleibt verletzlich. Das gehört zum guten Leben dazu."
+    - titel: "Gerechtigkeit oder Das gute Leben"
+      jahr: "deutsch 1999"
+      inhalt: "Auswahl von Aufsätzen, herausgegeben von Herlinde Pauer-Studer. Hier findet man frühe Fassungen des Fähigkeitenansatzes und die Verbindung zu Aristoteles."
+    - titel: "Women and Human Development"
+      jahr: "2000, nur auf Englisch"
+      inhalt: "Nussbaum entwickelt ihren Ansatz an der Lage von Frauen, vor allem in Indien. Durchschnittswerte wie das Einkommen eines Landes verdecken, was einzelnen Frauen verwehrt bleibt."
+    - titel: "Die Grenzen der Gerechtigkeit"
+      jahr: "2006 (engl. Frontiers of Justice), deutsch 2010"
+      inhalt: "**Kapitel 1:** Vertragstheorien lassen drei Probleme ungelöst: Behinderung, Nationalität, Spezieszugehörigkeit. **Kapitel 2 und 3:** Behinderung. **Kapitel 4 und 5:** Gerechtigkeit zwischen reichen und armen Ländern. **Kapitel 6:** Tiere. **Kapitel 7:** Gefühle, die Gerechtigkeit braucht. Pflichttext im Abitur, in Auszügen."
+    - titel: "Fähigkeiten schaffen"
+      jahr: "2011 (engl. Creating Capabilities), deutsch 2015"
+      inhalt: "Kurze Einführung in den Fähigkeitenansatz, für Einsteiger geschrieben. Mit der Liste der zehn Fähigkeiten und dem Unterschied zu Amartya Sen."
+    - titel: "Politische Emotionen"
+      jahr: "2013 (engl. Political Emotions), deutsch 2014"
+      inhalt: "Auch eine gerechte Gesellschaft braucht Gefühle, die sie tragen, etwa Mitgefühl und Liebe. Nussbaum fragt, wie ein freiheitlicher Staat sie fördern darf, ohne Menschen zu bevormunden."
+    - titel: "Gerechtigkeit für Tiere"
+      jahr: "2023 (engl. Justice for Animals, deutsch im selben Jahr)"
+      inhalt: "Nussbaum baut Kapitel 6 der *Grenzen der Gerechtigkeit* aus. Tiere haben Anspruch auf ein Leben, das ihrer Art entspricht. Wer sie daran hindert, tut ihnen Unrecht."
+  verwandt:
+    - {name: "Aristoteles", art: aehnlich, text: "Von ihm übernimmt Nussbaum die Frage, was ein gelingendes Leben ausmacht, und das Bild des Menschen als geselliges, bedürftiges Lebewesen."}
+    - {name: "Amartya Sen", art: aehnlich, text: "Er begründete den Fähigkeitenansatz, beide arbeiteten zusammen. Anders als Nussbaum lehnt er eine feste Liste ab: Darüber soll öffentlich beraten werden."}
+    - {name: "Karl Marx", art: aehnlich, text: "Nussbaum greift seinen Gedanken auf, dass ein wirklich menschliches Leben viele Tätigkeiten und reiche Bedürfnisse umfasst."}
+    - {name: "Hugo Grotius", art: aehnlich, text: "Er sieht den Menschen als Wesen, das von sich aus Gemeinschaft sucht. Daran knüpft Nussbaum an, wenn sie Pflichten über Staatsgrenzen hinweg begründet."}
+    - {name: "John Rawls", art: kritik, text: "Seine Theorie hält sie für die stärkste, die es gibt, und widmet ihm ihr Buch. Sie scheitere aber an Behinderung, globaler Ungleichheit und Tieren."}
+    - {name: "Immanuel Kant", art: kritik, text: "Beide stellen die Würde in die Mitte. Kant bindet sie an die Vernunft, Nussbaum auch an Bedürftigkeit, Körper und Zusammenleben."}
+    - {name: "Susan Moller Okin", art: kritik, text: "Die feministische Philosophin bezweifelt, dass Nussbaums Liste wirklich aus Gesprächen mit armen Frauen stammt. Sie sei von Anfang an aristotelisch geprägt."}
+karten:
+  nussbaum-faehigkeit: ["Was versteht Nussbaum unter einer Fähigkeit (*capability*)?", "Eine echte Möglichkeit, etwas zu tun oder zu sein. Dazu gehören nicht nur Talente, sondern auch die Umstände, die es erlauben, sie zu nutzen."]
+  nussbaum-taetigkeit: ["Fähigkeit und Tätigkeit: Was ist der Unterschied?", "Tätigkeit ist, was jemand wirklich tut. Fähigkeit ist, was er tun könnte. Wer fastet, könnte essen; wer hungert, kann es nicht."]
+  nussbaum-schwelle: ["Was bedeutet die Schwelle bei Nussbaum?", "Ein Mindestmaß jeder Fähigkeit, das der Staat jedem sichern muss. Liegt jemand darunter, ist die Gesellschaft nicht gerecht."]
+  nussbaum-liste: ["Nenne die zehn Fähigkeiten.", "Leben; Gesundheit; körperliche Unversehrtheit; Sinne, Vorstellungskraft und Denken; Gefühle; praktische Vernunft; Zugehörigkeit; andere Arten; Spiel; Kontrolle über die eigene Umwelt (politisch und materiell)."]
+  nussbaum-drei-probleme: ["Welche drei Probleme lassen Vertragstheorien nach Nussbaum ungelöst?", "Gerechtigkeit für Menschen mit Behinderung, Gerechtigkeit über Staatsgrenzen hinweg und Gerechtigkeit für Tiere."]
+  nussbaum-wuerde: ["Worauf gründet Nussbaum die Würde?", "Nicht allein auf Vernunft. Auch Bedürftigkeit, Körper und Geselligkeit gehören dazu. Deshalb haben auch Menschen mit schwerer geistiger Behinderung volle Würde."]
+karten2:
+  nussbaum-wer-fuer-wen: ["Welche zwei Fragen vermischen Vertragstheorien nach Nussbaum?", "*Wer* legt die Grundsätze fest? *Für wen* gelten sie? Wer am Vertrag nicht mitwirken kann, wird dann auch als Empfänger von Gerechtigkeit zurückgestellt."]
+  nussbaum-ergebnis: ["Warum ist der Fähigkeitenansatz ergebnisorientiert?", "Er beginnt nicht mit einem fairen Verfahren wie Rawls, sondern mit dem, was am Ende jedem zustehen muss. Danach fragt er, wer dafür sorgen soll."]
+  nussbaum-partiell: ["Warum nennt Nussbaum ihre Theorie nur eine Teiltheorie?", "Sie sagt, welches Mindestmaß allen zusteht. Wie Güter oberhalb der Schwelle verteilt werden sollen, lässt sie offen."]
+  nussbaum-weltstaat: ["Warum lehnt Nussbaum einen Weltstaat ab?", "Er wäre den Bürgern kaum verantwortlich, bei Unrecht gäbe es keine Hilfe von außen, und Völker verlören das Recht, sich selbst Gesetze zu geben."]
+  nussbaum-globale-struktur: ["Wie soll die globale Ordnung nach Nussbaum aussehen?", "Schlank und dezentral, aber wirksam: Staaten, Unternehmen, Wirtschaftsabkommen, internationale Organisationen und NGOs teilen sich die Verantwortung."]
+  nussbaum-konsens: ["Was ist ein übergreifender Konsens?", "Menschen mit verschiedenen Religionen und Weltbildern stimmen denselben politischen Grundsätzen zu, jeder aus eigenen Gründen. Den Begriff übernimmt Nussbaum von Rawls."]
+  nussbaum-rawls-verteidigung: ["Wie verteidigen Anhänger von Rawls ihn gegen Nussbaum?", "Rawls berücksichtige besondere Bedürfnisse durchaus. Außerdem vergleiche man eine ganze Theorie der politischen Gerechtigkeit mit einem Maßstab für Lebensqualität."]
+---
+
+## Leben
+
+Martha Nussbaum wurde als Martha Craven in New York geboren. Der Vater war Anwalt in Philadelphia. Sie studierte Theater und alte Sprachen in New York, danach in Harvard, wo sie 1975 promovierte. Sie lehrte in Harvard, an der Brown University und seit 1995 in Chicago, wo sie zugleich zur Rechtsfakultät und zur Philosophie gehört. Von 1986 bis 1993 beriet sie ein Institut der Vereinten Nationen in Helsinki. In dieser Zeit arbeitete sie mit dem Ökonomen Amartya Sen zusammen.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Nussbaum brach ihr erstes Studium ab, um zum Theater zu gehen. Das Interesse an der Tragödie blieb: Ihr erstes bekanntes Buch handelt davon, wie verletzlich ein gutes Leben ist. In Harvard bekam sie keine feste Stelle und wechselte an die Brown University. Bei ihrer Heirat trat sie zum Judentum über; 2008 feierte sie ihre Bat Mizwa in Chicago. Ihre Arbeit am Fähigkeitenansatz führte sie mehrfach nach Indien. Mit ihrer Tochter Rachel Nussbaum Wichert schrieb sie über Rechte von Tieren. Rachel starb 2019. Nussbaum erhielt unter anderem den Kyoto-Preis (2016), den Berggruen-Preis (2018), den Holberg-Preis (2021) und den Balzan-Preis (2022).
+:::
+
+## Grundgedanken
+
+### Was kann ein Mensch tun und sein?
+
+Wie misst man, ob es Menschen gut geht? Das Durchschnittseinkommen sagt wenig, denn es verdeckt, wer leer ausgeht. Die Zufriedenheit täuscht auch: Wer nie etwas anderes kannte, gibt sich oft mit wenig zufrieden. Selbst gleiche Mittel reichen nicht. Wer im Rollstuhl sitzt, braucht mehr Geld als andere, um genauso mobil zu sein.
+
+Nussbaum fragt deshalb: *Was kann dieser Mensch tatsächlich tun und sein?* Solche echten Möglichkeiten nennt sie *Fähigkeiten* (*capabilities*). Der Staat soll die Möglichkeit sichern, nicht das Verhalten vorschreiben.
+
+::: {.mehr titel="Genauer"}
+Zwei Menschen haben nichts gegessen. Der eine fastet aus religiösen Gründen, der andere hat kein Geld. Nach außen sehen beide Lagen gleich aus, die *Tätigkeit* ist dieselbe. Aber der eine könnte essen, der andere nicht. Nur im zweiten Fall hat die Gesellschaft versagt. Auch Rechte auf dem Papier genügen nicht. Meinungsfreiheit nützt wenig, wenn jemand nie lesen lernen durfte. Darum hat für Nussbaum jede Fähigkeit auch eine wirtschaftliche Seite. Rechte schützen nicht nur vor dem Staat, sie verlangen auch etwas von ihm.
+:::
+
+### Die Liste der zehn Fähigkeiten
+
+Zu einem menschenwürdigen Leben gehören für Nussbaum zehn Dinge. Jeder Mensch soll in der Lage sein, …
+
+| Fähigkeit | Worum es geht |
+|---|---|
+| **1. Leben** | nicht vorzeitig zu sterben |
+| **2. Körperliche Gesundheit** | gesund, ernährt und geschützt untergebracht zu sein |
+| **3. Körperliche Unversehrtheit** | sich frei zu bewegen, sicher vor Gewalt zu sein, über Sexualität und Fortpflanzung zu bestimmen |
+| **4. Sinne, Vorstellungskraft, Denken** | sich zu bilden, etwas zu schaffen, die eigene Meinung und Religion auszudrücken |
+| **5. Gefühle** | zu lieben, zu trauern, sich ohne ständige Angst zu entwickeln |
+| **6. Praktische Vernunft** | eine eigene Vorstellung vom Guten zu bilden und das Leben zu planen |
+| **7. Zugehörigkeit** | mit anderen zu leben und als gleichwertig geachtet zu werden |
+| **8. Andere Arten** | in Beziehung zu Tieren, Pflanzen und Natur zu leben |
+| **9. Spiel** | zu lachen, zu spielen, sich zu erholen |
+| **10. Kontrolle über die eigene Umwelt** | politisch mitzubestimmen; Eigentum zu haben und menschenwürdig zu arbeiten |
+
+Jede Fähigkeit zählt für sich. Für jede gibt es eine *Schwelle*, unter die niemand fallen darf.
+
+::: {.mehr titel="Genauer"}
+Weil jede Fähigkeit eigenes Gewicht hat, darf man sie nicht gegeneinander aufrechnen. Ein Staat kann fehlende Pressefreiheit nicht mit guten Krankenhäusern ausgleichen. Was oberhalb der Schwelle gerecht ist, lässt Nussbaum offen. Ihre Theorie ist eine *Teiltheorie*: Sie nennt das Minimum.
+
+Früher begründete Nussbaum die Liste eng mit [Aristoteles](aristoteles.qmd) und seiner Frage, was den Menschen ausmacht. Heute beruft sie sich auf die Würde und hofft auf einen *übergreifenden Konsens*: Menschen verschiedener Religionen sollen der Liste aus je eigenen Gründen zustimmen können. Den Begriff hat sie von Rawls. Wo die Schwelle genau liegt, sollen die einzelnen Staaten demokratisch festlegen.
+:::
+
+### Würde heißt nicht nur Vernunft
+
+[Kant](kant.qmd) gründet die Würde auf die Vernunft. Nussbaum hält das für zu eng. Wir sind Lebewesen mit Körper, Gefühlen und Bedürfnissen. Wir beginnen als Säuglinge und werden im Alter oft wieder abhängig. Bedürftig zu sein ist kein Makel, sondern Teil der menschlichen Würde.
+
+Daraus folgt: Pflege und Fürsorge sind keine Privatsache und keine Wohltätigkeit. Wer Hilfe braucht, hat einen *Anspruch* darauf. Und wer pflegt, meist Frauen, braucht Anerkennung und Entlastung.
+
+::: {.mehr titel="Genauer"}
+Nussbaum beschreibt Sesha und Jamie, die Kinder zweier Akademikerfamilien. Sesha ist erwachsen und hat eine schwere geistige Behinderung. Sie wird nie sprechen oder lesen, aber sie liebt Musik und erwidert Umarmungen. Jamie hat das Down-Syndrom, besucht eine gewöhnliche Vorschule und hat Sinn für Witze. Beide kosten die Gesellschaft mehr, als sie wirtschaftlich zurückgeben werden. Für Nussbaum ändert das nichts an ihren Ansprüchen. Sie stellt auch keine eigene, kürzere Liste für Menschen mit Behinderung auf. Dieselbe Liste für alle soll zeigen: Sie sind Bürger wie andere. Außerdem ist die Grenze fließend. Wer lange genug lebt, ist selbst irgendwann auf andere angewiesen.
+:::
+
+### Der Streit mit Rawls
+
+John Rawls fragt: Welchen Regeln würden Menschen zustimmen, die nicht wissen, welchen Platz sie in der Gesellschaft haben? Dieser *Schleier des Nichtwissens* soll Fairness sichern. Nussbaum hält Rawls’ Theorie für die beste ihrer Art. Gerade deshalb prüft sie, wo selbst sie nicht reicht:
+
+> Eine Theorie kann aber eine große Errungenschaft sein und zugleich in bestimmten Bereichen an ihre Grenzen stoßen.
+>
+> *Die Grenzen der Gerechtigkeit*, Einleitung, S. 16
+
+| | Rawls | Nussbaum |
+|---|---|---|
+| **Ausgangspunkt** | faires Verfahren | Ergebnis: Was steht jedem zu? |
+| **Warum kooperieren wir?** | zum gegenseitigen Vorteil | auch aus Mitgefühl und Liebe zur Gerechtigkeit |
+| **Bild der Person** | ungefähr gleich stark, vernünftig, ein Leben lang kooperationsfähig | bedürftig, gesellig, zeitweise abhängig |
+| **Maßstab** | Grundgüter, vor allem Einkommen und Vermögen | zehn verschiedene Fähigkeiten |
+
+::: {.mehr titel="Genauer"}
+Rawls kennt die Schwierigkeit. Er räumt in *Politischer Liberalismus* ein, dass seine Theorie bei Menschen mit Behinderung und bei Tieren scheitern könnte. Behinderung will er erst regeln, wenn die Grundordnung steht. Für Nussbaum ist das kein Zufall. Wer einen Vertrag zum gegenseitigen Vorteil schließt, sucht sich Partner, die etwas beitragen. Daran ändert auch der Schleier nichts, denn die Beteiligten wissen, dass sie zu den „normal“ Leistungsfähigen gehören.
+
+Verteidiger von Rawls wie Samuel Freeman antworten: Rawls sehe durchaus vor, dass besondere Bedürfnisse berücksichtigt werden. Auch verglichen Kritiker Ungleiches: hier eine vollständige Theorie politischer Gerechtigkeit, dort nur einen Maßstab für Lebensqualität. Nussbaum selbst betont die Gemeinsamkeiten. Sie will Rawls ergänzen, nicht abschaffen.
+:::
+
+### Der Abiturtext: Die Grenzen der Gerechtigkeit
+
+Verlangt sind vier Abschnitte. Zusammen ergeben sie einen Gedankengang: Problem, Gegenentwurf, Umsetzung in der Welt.
+
+*Zur Zuverlässigkeit:* Das Buch ist geschützt und lag für diese Übersicht nicht vollständig vor. Sie stützt sich auf Inhaltsverzeichnis, Einleitung, Nussbaums Vorträge zum selben Thema und Fachliteratur. Gleiche sie vor der Prüfung mit dem Buch ab, vor allem Kapitel 1.
+
+| Stelle | Überschrift | Frage |
+|---|---|---|
+| Kapitel 1, Abschnitt 2 | Drei ungelöste Probleme | Wo versagen Vertragstheorien? |
+| Kapitel 1, Abschnitt 7 | Der Fähigkeitenansatz | Was setzt Nussbaum dagegen? |
+| Kapitel 5, Abschnitt 8 | Die Globalisierung des Fähigkeitenansatzes: Welche Institutionen? | Wer ist weltweit zuständig? |
+| Kapitel 5, Abschnitt 9 | Zehn Prinzipien für eine globale Struktur | Wonach sollen sie handeln? |
+
+**Kapitel 1, Abschnitt 2: Drei ungelöste Probleme** (S. 32–44)
+
+1. *Die Annahme:* In der Vertragstradition einigen sich Menschen auf Regeln, die etwa gleich stark und vernünftig sind und sich davon Vorteile versprechen.
+2. *Der Fehler:* Zwei Fragen fallen zusammen: *Wer* macht die Regeln? Und *für wen* sind sie da? Wer nicht mitverhandeln kann, um den geht es auch nicht zuerst.
+3. *Behinderung:* Menschen mit schweren Beeinträchtigungen fehlen bei der Wahl der Grundsätze. Ihre Ansprüche kommen erst nachträglich vor, wenn überhaupt.
+4. *Nationalität:* Die Theorien nehmen den einzelnen Staat als geschlossene Einheit. Ob jemand in einem reichen oder armen Land geboren wird, entscheidet aber stark über sein Leben. Staaten sind auch nicht annähernd gleich mächtig.
+5. *Spezieszugehörigkeit:* Tiere können keine Verträge schließen. Was wir ihnen antun, gilt dann höchstens als Mangel an Mitleid, nicht als Unrecht.
+6. *Folgerung:* Es genügt nicht, die alte Theorie auf neue Fälle anzuwenden. Ihre Grundstruktur muss sich ändern.
+
+**Kapitel 1, Abschnitt 7: Der Fähigkeitenansatz** (S. 103–119)
+
+1. *Grundidee:* Ausgangspunkt ist die Würde des Menschen und ein Leben, das ihr entspricht.
+2. *Maßstab:* Nicht Reichtum oder Zufriedenheit zählen, sondern was jeder einzelne tun und sein kann.
+3. *Liste und Schwelle:* Nussbaum nennt die zehn Fähigkeiten (siehe oben). Jeder hat Anspruch auf ein Mindestmaß jeder einzelnen.
+4. *Reichweite:* Der Ansatz ist eine Teiltheorie. Er gibt das Minimum an, nicht die ganze Gerechtigkeit.
+5. *Achtung vor Vielfalt:* Die Liste bleibt offen für Änderungen und ist allgemein gehalten. Jedes Land füllt sie selbst aus. Geschützt wird die Möglichkeit, nicht das Verhalten. Freiheitsrechte stehen ausdrücklich darin. Und wer die Liste für richtig hält, darf sie anderen Staaten deshalb nicht mit Gewalt aufzwingen.
+
+**Kapitel 5, Abschnitt 8: Welche Institutionen?** (S. 424–430)
+
+1. *Vorher geklärt (Abschnitt 7):* Alle Menschen haben die Pflicht, die Fähigkeiten aller zu sichern. Übernehmen sollen sie aber Institutionen. Sonst handelt jeder für sich, die Großzügigen zahlen für die anderen mit, und für ein eigenes Leben bleibt kein Raum.
+2. *Im Staat* ist klar, wer zuständig ist: Parlament, Gerichte, Verwaltung, Steuer- und Sozialsystem.
+3. *Weltweit* ist es unklar. Ein Weltstaat wäre keine Lösung. Er wäre seinen Bürgern kaum verantwortlich. Würde er ungerecht, gäbe es keine Hilfe von außen. Und Völker verlören das Recht, sich selbst Gesetze zu geben.
+4. *Also* soll die globale Ordnung schlank und dezentral bleiben. Zuständig sind viele: Staaten, internationale Unternehmen, Weltbank und Handelsabkommen, die Vereinten Nationen und Gerichte, Nichtregierungsorganisationen.
+5. *Einschränkung:* Diese Verteilung ist moralisch gemeint und vorläufig. Niemand kann sie überall erzwingen.
+
+**Kapitel 5, Abschnitt 9: Zehn Prinzipien** (S. 430–441), in eigenen Worten:
+
+1. Verantwortung ist mehrfach verteilt, aber der eigene Staat ist nie entlassen.
+2. Die Souveränität der Staaten wird geachtet, solange sie Fähigkeiten fördern. Zwang ist nur in Ausnahmen erlaubt.
+3. Reiche Länder geben einen erheblichen Teil ihrer Wirtschaftsleistung an ärmere.
+4. Internationale Unternehmen fördern Fähigkeiten dort, wo sie arbeiten, etwa durch Bildung und gute Arbeitsbedingungen.
+5. Die Weltwirtschaft muss fair gegenüber armen Ländern gestaltet sein.
+6. Es braucht eine schlanke, dezentrale, aber wirksame globale Öffentlichkeit, zum Beispiel mit Strafgerichtshof, Umwelt- und Arbeitsregeln.
+7. Alle achten besonders auf die Benachteiligten in jedem Land.
+8. Die Sorge für Kranke, Alte, Kinder und Menschen mit Behinderung ist eine Aufgabe der Weltgemeinschaft.
+9. Die Familie ist wertvoll, aber keine rechtsfreie Privatsache. Mädchen dürfen nicht vernachlässigt werden.
+10. Alle fördern Bildung, denn sie öffnet den Zugang zu den übrigen Fähigkeiten.
+
+::: {.mehr titel="Genauer"}
+**So wendest du den Text an** (Beispiel: Eine Textilfabrik in einem armen Land beschäftigt Frauen zu Hungerlöhnen, liefert an europäische Marken und hält alle örtlichen Gesetze ein):
+
+1. *Welche Fähigkeiten sind verletzt?* Etwa Gesundheit, Zugehörigkeit als Geachtete, menschenwürdige Arbeit.
+2. *Wer ist zuständig?* Zuerst der Staat vor Ort (Prinzip 1). Aber auch die Unternehmen (4), die Handelsordnung (5) und die reichen Länder (3).
+3. *Reicht es, die Gesetze einzuhalten?* Nein. Nussbaum verlangt von Unternehmen mehr als das örtliche Recht.
+4. *Vergleich mit der Vertragstheorie:* Als Geschäft zum gegenseitigen Vorteil könnte man den Zustand rechtfertigen, denn beide Seiten gewinnen etwas. Mit Ansprüchen aus der Würde geht das nicht.
+
+**Zahl zu Prinzip 3.** In einem Vortrag von 2002 nannte Nussbaum ein Prozent der Wirtschaftsleistung als Anhaltspunkt, im Buch zwei Prozent. Die genaue Höhe ist ihr weniger wichtig als die Richtung.
+
+**Zentrale Begriffe:** Gesellschaftsvertrag, gegenseitiger Vorteil, Würde, Fähigkeit und Tätigkeit, Schwelle, Anspruch, übergreifender Konsens, Institution, nationale Souveränität.
+
+**Typische Prüfungsfragen**
+
+- Stelle dar, welche drei Probleme Nussbaum an Vertragstheorien kritisiert.
+- Erkläre den Fähigkeitenansatz und den Unterschied zwischen Fähigkeit und Tätigkeit.
+- Vergleiche Nussbaum mit Rousseau oder Rawls: Worauf gründet sich eine gerechte Ordnung?
+- Erläutere, warum Nussbaum keinen Weltstaat will und trotzdem weltweite Pflichten annimmt.
+- Beurteile, ob die zehn Prinzipien ohne eine Macht, die sie durchsetzt, etwas bewirken können.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Amartya Sen:** Eine feste Liste, von Philosophen aufgestellt, passe nicht zur Demokratie. Welche Fähigkeiten zählen, müsse öffentlich beraten werden. Nussbaum entgegnet, ohne Festlegung bleibe unklar, welche Freiheiten wichtig sind und welche man begrenzen darf.
+- **Westlicher Blick:** Frances Stewart meint, die Liste spiegele eher die Werte liberaler Amerikaner als einen weltweiten Konsens. Susan Moller Okin fand auffällig, dass sich die Liste nach all den Gesprächen in anderen Kulturen kaum verändert hat. Nussbaum unterscheidet: Sie begründet einen Vorschlag, entscheiden müssen die Betroffenen.
+- **Bevormundung:** Wer aufzählt, was zu einem guten Leben gehört, schreibe es anderen vor. Nussbaum antwortet: Geschützt wird nur die Möglichkeit, niemand muss sie nutzen.
+- **Behinderung:** Anita Silvers und Michael Ashley Stein loben, dass Menschen mit Behinderung hier von Anfang an zählen. Sie warnen aber: Wenn das für die Art Übliche der Maßstab ist, könnte Druck entstehen, Menschen anzupassen. Und eine Schwelle garantiere noch keine gleichen Chancen.
+- **Umsetzung:** Die Politikwissenschaftlerin Zoya Hasan bezweifelt, dass eine schlanke, dezentrale Ordnung gegen die Macht großer Konzerne und Finanzinstitute ankommt.
+- **Wirkung:** Der Ansatz prägt Debatten über Entwicklung, Behinderung, Bildung und Tierrechte. Er rückt neben das Einkommen die Frage, was Menschen aus ihrem Leben machen können.
+
+## Lückentext
+
+::: {.lueckentext extra="Weltstaat|Einkommen|Pflanzen|Hobbes"}
+Nussbaum fragt, was Menschen tatsächlich tun und [sein]{.luecke} können. Sie stellt eine Liste von [zehn]{.luecke auch="10"} Fähigkeiten auf. Jedem steht von jeder ein Mindestmaß zu, die [Schwelle]{.luecke}. Wer fastet, hat die Fähigkeit zu essen, übt aber die [Tätigkeit]{.luecke} nicht aus. Vor allem kritisiert sie die Vertragstheorie von [Rawls]{.luecke auch="John Rawls"}. Ungelöst bleiben dort die Probleme Behinderung, Nationalität und [Spezieszugehörigkeit]{.luecke}. Grundlage aller Ansprüche ist die [Würde]{.luecke}. Weltweit soll die Ordnung schlank und [dezentral]{.luecke} sein.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Martha Nussbaum"}
+:::
+
+## Zum Weiterlesen
+
+[The Capability Approach](https://plato.stanford.edu/entries/capability-approach/) in der Stanford Encyclopedia of Philosophy (englisch), [Sen’s Capability Approach](https://iep.utm.edu/sen-cap/) mit einem Kapitel über Nussbaum in der Internet Encyclopedia of Philosophy (englisch) und Nussbaums Vorträge [Beyond the Social Contract](https://chicagounbound.uchicago.edu/book_chapters/54/) von 2002 und 2003, eine Vorstufe des Abiturtextes (englisch)

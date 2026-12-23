@@ -185,7 +185,7 @@ Plantinga räumt das ein. Sein Beweis zwinge niemanden. Er zeige aber, dass es *
 :::
 
 ::: {.zug .einwand}
-**David Hume**, *Dialoge über natürliche Religion* (1779): Wer jedes Glied einer Kette erklärt hat, hat die Kette erklärt. Außerdem: Wenn etwas ohne Ursache sein darf, warum nicht die Welt selbst?
+**[David Hume](../personen/philosophie/hume.qmd)**, *Dialoge über natürliche Religion* (1779): Wer jedes Glied einer Kette erklärt hat, hat die Kette erklärt. Außerdem: Wenn etwas ohne Ursache sein darf, warum nicht die Welt selbst?
 
 ::: {.mehr titel="Genauer: Zwanzig Teilchen"}
 Hume lässt im neunten Teil Cleanthes sprechen, der selbst an Gott glaubt. Sein Beispiel: Wer mir bei zwanzig Teilchen für jedes einzelne erklärt, warum es da ist, dem kann ich nicht vorwerfen, er habe die Zwanzig als Ganzes nicht erklärt. Das „Ganze“ ist nur eine Zusammenfassung in meinem Kopf.

@@ -49,7 +49,7 @@ karten2:
 
 **Standpunkt:** Gut handelt, wer einen guten Charakter ausgebildet hat. Ziel ist das gelingende Leben.
 
-**Vertreter:** [Platon](../personen/philosophie/platon.qmd), [Aristoteles](../personen/philosophie/aristoteles.qmd), [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd), Alasdair MacIntyre, Martha Nussbaum
+**Vertreter:** [Platon](../personen/philosophie/platon.qmd), [Aristoteles](../personen/philosophie/aristoteles.qmd), [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd), Alasdair MacIntyre, [Martha Nussbaum](../personen/philosophie/nussbaum.qmd)
 
 **In den Büchern:** Die *Nikomachische Ethik* beginnt bei dem, was alle anerkennen, und arbeitet sich zu den Prinzipien vor. MacIntyre beklagt in *Der Verlust der Tugend* (1981), dass moderne Moral nur noch aus Bruchstücken besteht.
 
@@ -133,7 +133,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 ## Verantwortungs- und Diskursethik
 
 - **Hans Jonas** (*Das Prinzip Verantwortung*, 1979): Technik wirkt weit in die Zukunft. Deshalb sind wir auch für kommende Generationen und die Natur verantwortlich.
-- **Jürgen Habermas** und **Karl-Otto Apel**: Gültig sind Normen, denen alle Betroffenen in einem fairen Gespräch zustimmen könnten.
+- **[Jürgen Habermas](../personen/philosophie/habermas.qmd)** und **Karl-Otto Apel**: Gültig sind Normen, denen alle Betroffenen in einem fairen Gespräch zustimmen könnten.
 
 ::: {.mehr titel="Beispiele und Kritik, dazu Max Weber"}
 **Jonas** verlangt eine *Heuristik der Furcht*: Solange unklar ist, wie eine Technik wirkt, soll die schlechtere Prognose mehr zählen als die bessere. Man darf vieles aufs Spiel setzen, nur nicht die Menschheit. *Kritik:* Auch Nichtstun hat Folgen. Welche Furcht soll gelten, die vor Atomkraft oder die vor dem Klimawandel?
@@ -141,6 +141,26 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 **Habermas** ersetzt Kants einsames Nachdenken durch ein Gespräch. Ich soll nicht allein prüfen, ob alle zustimmen *könnten*. Alle sollen es selbst sagen. *Kritik:* Kinder, Tiere und künftige Generationen können nicht mitreden.
 
 **Max Weber** (*Politik als Beruf*, 1919) unterscheidet zwei Haltungen: *Gesinnungsethik* tut das Richtige und überlässt die Folgen anderen. *Verantwortungsethik* steht für die absehbaren Folgen ein. Wer Politik macht, braucht nach Weber beides.
+:::
+
+## Angewandte Ethik
+
+**Frage:** Was folgt aus den großen Theorien für einen konkreten Fall? Zum Beispiel in Medizin, Umwelt, Technik oder beim Umgang mit Tieren.
+
+| Theorie | Leitfrage am konkreten Fall |
+|---|---|
+| Kant | Wird jemand bloß als Mittel benutzt? Kann ich die Maxime als Gesetz wollen? |
+| Utilitarismus | Welche Folgen hat es für alle, die davon betroffen sind? |
+| Aristoteles | Was täte ein kluger und gerechter Mensch? |
+| Jonas | Was bedeutet es für die, die nach uns kommen? |
+| Diskursethik | Könnten alle Betroffenen in einem fairen Gespräch zustimmen? |
+
+::: {.mehr titel="Ein Fall, fünf Blicke: das selbstfahrende Auto"}
+Ein Auto kann nicht mehr bremsen. Fährt es geradeaus, trifft es fünf Menschen, weicht es aus, einen. Wie soll es programmiert sein?
+
+**Utilitaristisch** zählt die kleinere Zahl an Opfern. **Mit Kant** kann man einwenden: Wer den einen gezielt opfert, benutzt ihn als Mittel, und Menschenleben lassen sich nicht verrechnen. **Aristoteles** erinnert daran, dass gutes Handeln Erfahrung braucht und sich nicht ganz in Regeln fassen lässt. **Jonas** fragt, ob wir eine Technik einführen dürfen, deren Folgen wir nicht überblicken. Die **Diskursethik** verlangt, dass nicht der Hersteller allein entscheidet, sondern alle, die am Verkehr teilnehmen.
+
+**Für die Prüfung:** Kläre zuerst die Fakten. Nenne dann die Werte, die sich widersprechen. Wende eine Theorie an, prüfe sie mit einer zweiten, und urteile erst danach.
 :::
 
 ## Fürsorgeethik

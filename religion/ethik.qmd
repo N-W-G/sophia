@@ -1,0 +1,192 @@
+---
+title: "Christliche Ethik"
+subtitle: "Handeln in der Nachfolge Jesu: Gerechtigkeit, Frieden, Menschenwürde und Schöpfung."
+karten:
+  rel-ethik-indikativ: ["Was heißt: Der Indikativ geht dem Imperativ voraus?", "Zuerst kommt die Zusage (Du bist angenommen), dann die Forderung (Handle danach). Christen handeln aus Dank, nicht um sich etwas zu verdienen."]
+  rel-ethik-gerechtigkeit: ["Was meint Gerechtigkeit in der Bibel?", "Nicht nur, jedem das Gleiche zu geben, sondern eine Gemeinschaft wieder in Ordnung zu bringen. Maßstab sind die Schwächsten."]
+  rel-ethik-friede: ["Was ist der Leitgedanke vom gerechten Frieden?", "Friede ist mehr als kein Krieg. Er wächst, wenn Gewalt abnimmt und Gerechtigkeit zunimmt."]
+  rel-ethik-ultima: ["Was heißt ultima ratio?", "Äußerstes Mittel. Gewalt kommt nur in Frage, wenn alles andere versagt hat, und auch dann nur, um Recht zu schützen."]
+  rel-ethik-wuerde: ["Welche vier Bedeutungen von Würde unterscheidet Dignitas infinita?", "Ontologisch (mit dem Menschsein gegeben, unverlierbar), sittlich (durch das Handeln), sozial (durch die Lebensumstände), existenziell (wie man sein Leben erlebt)."]
+  rel-ethik-laudato: ["Was ist der Grundgedanke von Laudato si’, Kapitel 2?", "Die Erde gehört Gott und ist allen gegeben. Der Mensch soll sie bebauen und hüten. Jedes Geschöpf hat einen eigenen Wert."]
+karten2:
+  rel-ethik-ekd2025: ["Was sagt die Friedensdenkschrift der EKD von 2025?", "Schutz vor Gewalt ist grundlegend. Gewaltfreiheit bleibt der Grundsatz, Gegengewalt ist als letztes Mittel möglich. Pazifismus wird als Gewissensentscheidung geachtet."]
+  rel-ethik-atom: ["Wie urteilt die EKD 2025 über Atomwaffen?", "Ethisch geboten ist ihre Ächtung. Zugleich könne ihr Besitz politisch notwendig sein. Aus diesem Dilemma kommt niemand ohne Schuld heraus."]
+  rel-ethik-di2: ["Womit begründet Dignitas infinita (Kapitel 2) die Würde?", "Der Mensch ist Bild Gottes, Christus hat die Würde durch seine Menschwerdung erhoben, und der Mensch ist zur Gemeinschaft mit Gott berufen."]
+  rel-ethik-di3: ["Warum bindet Dignitas infinita die Würde nicht an Vernunft oder Freiheit?", "Sonst hätten Ungeborene, Demenzkranke oder Menschen mit schwerer geistiger Behinderung weniger Würde."]
+  rel-ethik-beziehungen: ["Welche drei Beziehungen sind nach Laudato si’ 66 zerbrochen?", "Die zu Gott, zum Nächsten und zur Erde. Diesen Bruch nennt die Enzyklika Sünde."]
+---
+
+## Worum es geht
+
+Wie handeln Christen, und warum? In Evangelischer Religionslehre liegt der Schwerpunkt auf *Gerechtigkeit und Frieden*. In Katholischer Religionslehre heißt er *Christliches Handeln in der Nachfolge Jesu*, mit einem Pflichttext je nach Jahrgang:
+
+| Abitur | Katholischer Pflichttext |
+|---|---|
+| 2027 | *Laudato si’*, Kapitel 2 |
+| 2028 und 2029 | *Dignitas infinita*, Kapitel 2 und 3 |
+
+## Nachfolge Jesu
+
+Christliche Ethik beginnt mit einer Zusage: Du bist angenommen. Erst dann folgt der Auftrag. Man sagt: Der *Indikativ* geht dem *Imperativ* voraus.
+
+Die wichtigsten Maßstäbe:
+
+- **Doppelgebot der Liebe** (Mt 22,37–40)
+- **Zehn Gebote** als Schutz der Freiheit (Ex 20)
+- **Bergpredigt** mit Feindesliebe (Mt 5–7)
+- **Option für die Armen:** Entscheidend ist, wie es den Schwächsten geht (Mt 25,31–46).
+
+::: {.mehr titel="Genauer"}
+**Liebe ist kein Gefühl auf Befehl.** Gemeint ist, das Wohl des anderen zu wollen und danach zu handeln. Im Samariter-Gleichnis dreht Jesus die Frage um: nicht „Wer ist mein Nächster?“, sondern „Wem werde ich zum Nächsten?“ (Lk 10,36–37).
+
+**Zwei Akzente:** Katholische Ethik kennt das *Naturrecht*: Was gut ist, kann jeder mit der Vernunft erkennen. Deshalb wendet sie sich an alle Menschen. Evangelische Ethik betont die Verantwortung des Einzelnen vor Gott und der Bibel. In der Praxis kommen beide oft zum selben Ergebnis.
+
+**Mit philosophischer Ethik verbinden:** Fragt der Text nach der Pflicht, nach den Folgen oder nach der Haltung? Die Ansätze stehen unter [Ethik](../denkrichtungen/ethik.qmd).
+
+**Im Dilemma** gibt es keine saubere Lösung. Christlich gehört dazu, Schuld einzugestehen und auf Vergebung zu hoffen.
+:::
+
+## Gerechtigkeit
+
+> Es soll aber das Recht offenbart werden wie Wasser und die Gerechtigkeit wie ein starker Strom.
+>
+> Am 5,24 (Luther 1912)
+
+Biblische Gerechtigkeit (*Zedaka*) heißt: einer Gemeinschaft gerecht werden. Sie fragt zuerst nach denen, die keine Stimme haben.
+
+| Form | Leitfrage |
+|---|---|
+| Tausch | Ist der Preis fair? |
+| Verteilung | Wer bekommt wie viel? |
+| Teilhabe | Wer darf mitmachen? |
+| Generationen | Was bleibt für später? |
+
+::: {.mehr titel="Genauer"}
+**Die Propheten** greifen Reiche an, die Arme ausbeuten und zugleich fromme Feste feiern. Gottesdienst ohne Recht lehnt Amos ab.
+
+**Gottes Gerechtigkeit** ist mehr als Vergeltung. Im Gleichnis von den Arbeitern im Weinberg (Mt 20,1–16) bekommt jeder, was er zum Leben braucht. Das ärgert die, die nach Leistung rechnen.
+
+**Katholische Soziallehre** nennt vier Prinzipien:
+
+- *Personalität:* Der Mensch steht im Mittelpunkt.
+- *Solidarität:* Wir stehen füreinander ein.
+- *Subsidiarität:* Was die kleinere Einheit kann, soll ihr die größere nicht abnehmen.
+- *Gemeinwohl:* Politik dient allen.
+
+**Strukturen:** Die [Befreiungstheologie](../denkrichtungen/theologie.qmd) fragt nicht nur nach Almosen, sondern nach den Ursachen der Armut.
+
+**Einwand:** Aus der Bibel folgt kein Steuersatz. Sie gibt eine Richtung vor, die Umsetzung bleibt Sache der Vernunft.
+:::
+
+## Gerechter Friede
+
+*Verbindlich in Evangelischer Religionslehre: Beiträge zu aktuellen friedensethischen Herausforderungen.*
+
+Lange fragte die Kirche, wann ein *Krieg* gerecht ist. Heute lautet das Leitbild beider Kirchen **gerechter Friede**. Vorbild ist Jes 32,17: Aus Gerechtigkeit wächst Frieden.
+
+Die EKD hat das im November 2025 neu gefasst: *Welt in Unordnung – Gerechter Friede im Blick*. Danach hat Frieden vier Seiten:
+
+1. Schutz vor Gewalt,
+2. Freiheit,
+3. weniger Ungleichheit,
+4. friedlicher Umgang mit Vielfalt.
+
+::: {.mehr titel="Genauer"}
+**Kernpunkte der Denkschrift**
+
+- Gewaltfreiheit bleibt der Grundsatz. Gegengewalt ist nur als *ultima ratio* erlaubt, um Recht zu schützen, und muss verhältnismäßig sein.
+- Als allgemeine politische Theorie lasse sich Pazifismus ethisch nicht begründen. Als Gewissensentscheidung wird er geachtet.
+- Atomwaffen zu ächten ist ethisch geboten. Ihr Besitz könne trotzdem politisch notwendig sein. Beide Wege machen schuldig.
+- Es gibt keine allgemeine Pflicht, Waffen zu liefern. Man muss den Einzelfall prüfen.
+- Freiwilliger Dienst hat Vorrang vor einer Wehrpflicht.
+
+**Kritik:** Der Landesbischof Friedrich Kramer hätte sich ein klares Nein zu Atomwaffen gewünscht. Auch Margot Käßmann widersprach.
+
+**Katholische Kirche:** Die deutschen Bischöfe halten in *Friede diesem Haus* (2024) Selbstverteidigung für berechtigt und suchen das Gespräch mit dem Pazifismus. Papst Franziskus sah kaum noch Raum, von einem „gerechten Krieg“ zu sprechen (*Fratelli tutti* 258). Leo XIV. wirbt für einen „unbewaffneten und entwaffnenden“ Frieden.
+:::
+
+## Wann ist Gewalt erlaubt?
+
+| Position | Gedanke | Problem |
+|---|---|---|
+| **Pazifismus** | Nie. Jesus fordert Feindesliebe. | Was ist mit den Opfern? |
+| **Gerechter Friede** | Nur als letztes Mittel zum Schutz des Rechts. | Wer stellt fest, dass es so weit ist? |
+| **Realpolitik** | Wenn es dem Staat nützt. | Wo bleibt das Recht? |
+
+Die alten Kriterien vom gerechten Krieg dienen heute als **Prüffragen**: Gibt es einen erlaubten Grund? Wer entscheidet? Ist die Absicht Frieden? Ist es das letzte Mittel? Bleibt es verhältnismäßig?
+
+::: {.mehr titel="Genauer"}
+**Woher die Kriterien kommen:** [Augustinus](../personen/christentum/augustinus.qmd) und [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd) wollten den Krieg begrenzen, nicht rechtfertigen. Sie wurden trotzdem oft benutzt, um Kriege zu heiligen. Die EKD weist den Begriff zurück, behält aber die Prüffragen.
+
+**Bibel:** Jesaja und Micha sehen Schwerter, die zu Pflugscharen werden (Jes 2,4; Mi 4,3). Paulus rät zum Frieden, *soviel an euch ist* (Röm 12,18). Zugleich hat die Obrigkeit das Schwert, um Unrecht zu wehren (Röm 13,4).
+
+**Beispiel Ukraine:** Wer Waffen liefert, schützt vielleicht Menschen und verlängert vielleicht den Krieg. Wer keine liefert, lädt ebenfalls Verantwortung auf sich. Gute Klausuren nennen beide Seiten und begründen dann, welches Risiko schwerer wiegt.
+
+**Gewaltfrei heißt nicht tatenlos:** Dazu gehören Vermittlung, Sanktionen, Schutz von Flüchtlingen und ziviler Widerstand.
+:::
+
+## Dignitas infinita
+
+*Verbindlich in Katholischer Religionslehre 2028 und 2029, Kapitel 2 und 3.*
+
+Die Erklärung des Glaubensdikasteriums vom April 2024 sagt: Jeder Mensch hat eine **unendliche Würde**, unabhängig von Umständen und Fähigkeiten.
+
+**Kapitel 2** begründet das aus dem Glauben:
+
+1. Der Mensch ist *Bild Gottes*.
+2. *Christus* ist Mensch geworden und hat die Würde erhoben.
+3. Der Mensch ist zur *Gemeinschaft mit Gott* berufen.
+
+**Kapitel 3** folgert: Die Würde ist die Grundlage der Menschenrechte *und* der Pflichten.
+
+::: {.mehr titel="Genauer"}
+**Vier Bedeutungen (Nr. 7–8):** Unverlierbar ist nur die *ontologische* Würde. Die *sittliche* kann man durch sein Handeln verlieren. Die *soziale* leidet unter Armut, die *existenzielle* etwa unter Krankheit oder Einsamkeit.
+
+**Kapitel 3 im Einzelnen**
+
+- **Nr. 24:** Wer Würde an Vernunft oder Freiheit bindet, schließt Ungeborene, Alte oder geistig Behinderte aus. Deshalb kritisiert der Text den Ausdruck „personale Würde“.
+- **Nr. 25:** Rechte brauchen einen festen Grund und dürfen nicht beliebig vermehrt werden.
+- **Nr. 26–27:** Freiheit ohne Beziehung ist verkürzt.
+- **Nr. 28:** Auch andere Geschöpfe haben einen Wert.
+- **Nr. 29–31:** Freiheit muss befreit werden und braucht gerechte Verhältnisse.
+
+**Vergleich:** Auch [Kant](../personen/philosophie/kant.qmd) hält Würde für unbedingt, gründet sie aber auf Vernunft und Autonomie.
+
+**Diskussion:** Viele loben den Einsatz für Arme und Migranten. Umstritten sind Aussagen in Kapitel 4, etwa zu Geschlecht und Leihmutterschaft. Dieses Kapitel gehört nicht zum Abiturstoff.
+:::
+
+## Schöpfung und Umwelt
+
+*Verbindlich in Katholischer Religionslehre 2027: Laudato si’, Kapitel 2.*
+
+Papst Franziskus schreibt 2015 über die Sorge für das gemeinsame Haus. Kapitel 2, „Das Evangelium von der Schöpfung“, fragt, was der Glaube dazu beiträgt:
+
+- **Die Erde gehört Gott.** Der Mensch soll sie *bebauen* und *hüten* (Gen 2,15), nicht ausbeuten.
+- **Drei Beziehungen** tragen das Leben: zu Gott, zum Nächsten, zur Erde. Die Sünde stört alle drei.
+- **Jedes Geschöpf** hat einen eigenen Wert.
+- **Die Güter sind für alle da.** Umweltschutz ist deshalb auch eine Frage der Gerechtigkeit.
+
+::: {.mehr titel="Genauer"}
+**Gedankengang**
+
+| Nr. | Inhalt |
+|---|---|
+| 62–64 | Der Glaube trägt etwas bei, im Dialog mit der Wissenschaft. |
+| 65–75 | Bibel: Abbild Gottes, Kain, Noach, Sabbat. Der Herrschaftsauftrag ist keine Erlaubnis zur Ausbeutung (67). |
+| 76–83 | *Schöpfung* ist mehr als Natur: ein Geschenk. Göttlich ist sie nicht. |
+| 84–88 | Jedes Geschöpf hat eine Botschaft. |
+| 89–92 | Alles ist verbunden. Wer Tiere schützt, darf Menschen nicht vergessen. |
+| 93–95 | Eigentum hat soziale Pflichten. |
+| 96–100 | Jesus lebte im Einklang mit der Schöpfung. |
+
+**Zwei Abgrenzungen:** Der Text lehnt einen herrischen *Anthropozentrismus* ab (68). Er stellt aber auch nicht alle Lebewesen gleich (90).
+
+**Einordnen:** Biozentrische Ethik ginge weiter, denn für sie hat alles Leben denselben Anspruch. Kritiker wie Lynn White gaben 1967 dem Christentum eine Mitschuld an der Umweltkrise. Nr. 67 antwortet auf solche Vorwürfe.
+
+**Evangelisch** steht dafür seit den 1980er-Jahren die Formel *Gerechtigkeit, Frieden und Bewahrung der Schöpfung*.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Christliche Ethik"}
+:::

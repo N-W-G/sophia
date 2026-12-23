@@ -25,7 +25,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 | [Aristoteles](../personen/philosophie/aristoteles.qmd) | ein vernunftbegabtes Gemeinschaftswesen | *Politik*, *Nikomachische Ethik* |
 | [Augustinus](../personen/christentum/augustinus.qmd) | auf Gott hin geschaffen und durch die Sünde verletzt | *Bekenntnisse* |
 | Thomas Hobbes | von Eigennutz und Furcht bestimmt | *Leviathan* (1651) |
-| Jean-Jacques Rousseau | von Natur gut, durch Gesellschaft verdorben | *Diskurs über die Ungleichheit* (1755) |
+| [Jean-Jacques Rousseau](../personen/philosophie/rousseau.qmd) | von Natur gut, durch Gesellschaft verdorben | *Diskurs über die Ungleichheit* (1755) |
 | [Kant](../personen/philosophie/kant.qmd) | Naturwesen und zugleich freies Vernunftwesen | *Grundlegung* (1785) |
 
 ::: {.mehr titel="Hobbes und Rousseau im Vergleich"}
@@ -86,7 +86,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 **Standpunkt:** Der Mensch hat kein festes Wesen. Er muss wählen, wer er sein will.
 
-**Vertreter:** Søren Kierkegaard, Martin Heidegger, Karl Jaspers, Jean-Paul Sartre, Simone de Beauvoir, Albert Camus
+**Vertreter:** Søren Kierkegaard, Martin Heidegger, Karl Jaspers, [Jean-Paul Sartre](../personen/philosophie/sartre.qmd), Simone de Beauvoir, Albert Camus
 
 **In den Büchern:** Sartre verteidigt in *Der Existentialismus ist ein Humanismus* (1946) seine Lehre in einem leicht lesbaren Vortrag. Ein Brieföffner wird nach einem Plan gemacht, der Mensch nicht. Der Text gehört zum [NRW-Abitur 2029](../quellen.qmd). De Beauvoir überträgt den Gedanken in *Das andere Geschlecht* (1949) auf Frauen: Man kommt nicht als Frau zur Welt, man wird es.
 
@@ -116,6 +116,26 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 **Frankfurts Antwort:** Ein Süchtiger nimmt die Droge und *will* diesen Wunsch nicht haben. Er ist unfrei. Frei ist, wessen Wille so ist, wie er ihn haben will. Ob dieser Wille Ursachen hat, spielt dafür keine Rolle.
 
 **Einwand gegen den Libertarismus:** Eine Entscheidung ganz ohne Ursache wäre Zufall. Auch das ist keine Freiheit.
+:::
+
+## Gehirn und Künstliche Intelligenz
+
+Hirnforschung und KI stellen dieselbe Frage von zwei Seiten: Ist Denken nur ein Vorgang, den man messen und nachbauen kann?
+
+| Position | These |
+|---|---|
+| Naturalismus | Geist ist, was Gehirne tun. Mit genug Wissen lässt er sich ganz erklären. |
+| Funktionalismus | Es kommt auf den Ablauf an, nicht auf das Material. Auch eine Maschine könnte denken. |
+| Kritik | Bewusstsein, Verstehen und Verantwortung gehen darin nicht auf. |
+
+::: {.mehr titel="Turing, Searle und der Streit um den freien Willen"}
+**Alan Turing** (1950) ersetzt die Frage „Können Maschinen denken?“ durch einen Test: Kann man im schriftlichen Gespräch Mensch und Maschine nicht mehr unterscheiden, gibt es keinen guten Grund, ihr das Denken abzusprechen.
+
+**John Searle** (1980) widerspricht mit dem *chinesischen Zimmer*. Jemand ohne Chinesischkenntnisse beantwortet chinesische Fragen, indem er Zeichen nach einem Regelbuch ordnet. Von außen wirkt das wie Verstehen, aber er versteht nichts. *Antwort der Gegner:* Vielleicht versteht nicht die Person, wohl aber das ganze System.
+
+**Hirnforscher** wie Gerhard Roth und Wolf Singer schließen aus ihren Befunden, der freie Wille sei eine Täuschung, und stellen das Strafrecht infrage. *Einwand:* Nicht das Gehirn entscheidet, sondern der Mensch. Wer Handlungen Teilen des Körpers zuschreibt, verwechselt die Ebenen.
+
+**Für die Prüfung:** Unterscheide immer, was gemessen wurde und was daraus gefolgert wird. Das Menschenbild steckt meist in der Folgerung.
 :::
 
 ## Karteikarten

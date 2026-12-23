@@ -1,0 +1,257 @@
+---
+title: "David Hume"
+person:
+  id: hume
+  nachname: Hume
+  geboren: 1711
+  gestorben: 1776
+  lebensdaten: "1711–1776"
+  orte: "Edinburgh, La Flèche, London, Paris"
+  epoche: aufklaerung
+  richtungen: [empirismus, skeptizismus, aufklaerung, religionskritik]
+  kurz: "Alles Wissen über die Welt stammt aus Erfahrung. Dass die Zukunft der Vergangenheit gleicht, können wir aber nicht beweisen, nur erwarten."
+  abstract: "Hume will den menschlichen Geist so untersuchen, wie Naturforscher die Natur untersuchen: durch Beobachtung. Alle Vorstellungen gehen auf Eindrücke zurück. Schlüsse von Ursachen auf Wirkungen beruhen auf Erfahrung, und Erfahrungsschlüsse beruhen auf Gewohnheit, nicht auf Vernunft. Auch in Moral und Religion begrenzt er, was die Vernunft leisten kann."
+  werke:
+    - titel: "Eine Untersuchung über den menschlichen Verstand"
+      jahr: "1748 (engl. An Enquiry concerning Human Understanding)"
+      inhalt: "Abiturtext. **Abschnitt 2–3:** Vorstellungen sind Abbilder von Eindrücken und verbinden sich nach drei Regeln. **Abschnitt 4–5:** Schlüsse aus Erfahrung beruhen auf Gewohnheit. **Weiter:** notwendige Verknüpfung (7), Freiheit (8), Wunder (10), Skepsis (12). Bis 1758 hieß das Buch *Philosophical Essays concerning Human Understanding*."
+      pdf: hume-untersuchung
+      extern: {name: "Volltext bei Zeno.org (Übersetzung von J. H. von Kirchmann)", url: "http://www.zeno.org/Philosophie/M/Hume,+David/Untersuchung+in+Betreff+des+menschlichen+Verstandes"}
+    - titel: "Ein Traktat über die menschliche Natur"
+      jahr: "1739–1740 (engl. A Treatise of Human Nature)"
+      inhalt: "Humes erstes Buch, geschrieben mit Mitte zwanzig. Drei Teile: Verstand, Affekte, Moral. Hier stehen die Lehre vom Ich als Bündel von Wahrnehmungen und die Stelle über *Sein* und *Sollen*. Hume war später unzufrieden damit und verwies auf seine jüngeren Schriften."
+    - titel: "Eine Untersuchung über die Prinzipien der Moral"
+      jahr: "1751 (engl. An Enquiry concerning the Principles of Morals)"
+      inhalt: "Moral beruht auf Gefühl: Wir billigen Eigenschaften, die nützlich oder angenehm sind, für uns selbst oder für andere. Hume hielt dieses Buch für sein bestes."
+    - titel: "Die Naturgeschichte der Religion"
+      jahr: "1757 (engl. The Natural History of Religion)"
+      inhalt: "Hume fragt nicht, ob Religion wahr ist, sondern wie sie in den Menschen entsteht. Seine Antwort: vor allem aus Hoffnung und Furcht, nicht aus Nachdenken über die Natur."
+    - titel: "Dialoge über natürliche Religion"
+      jahr: "1779, nach Humes Tod (engl. Dialogues concerning Natural Religion)"
+      inhalt: "Drei Figuren streiten über Gott: Cleanthes schließt von der Ordnung der Welt auf einen Planer, Demea vertraut auf Beweise a priori und auf Frömmigkeit, Philo zweifelt. Freunde rieten Hume, das Buch nicht zu veröffentlichen."
+      extern: {name: "Volltext bei Zeno.org (Übersetzung von Friedrich Paulsen)", url: "http://www.zeno.org/Philosophie/M/Hume,+David/Dialoge+%C3%BCber+die+nat%C3%BCrliche+Religion"}
+  verwandt:
+    - {name: "John Locke", art: aehnlich, text: "Auch bei ihm kommt aller Stoff des Denkens aus der Erfahrung. Hume wendet das strenger an und prüft damit sogar den Begriff der Ursache."}
+    - {name: "Adam Smith", art: aehnlich, text: "Gründet die Moral ebenfalls auf Gefühle und Mitgefühl. Anders als Hume achtet er mehr auf das Motiv einer Handlung als auf ihre Folgen."}
+    - {name: "Karl Popper", art: aehnlich, text: "Gibt Hume recht: Induktion lässt sich nicht rechtfertigen. Er folgert daraus, dass Wissenschaft anders arbeitet, nämlich durch Vermutung und Widerlegung."}
+    - {name: "Immanuel Kant", art: kritik, text: "Stimmt zu, dass Kausalität nicht aus der Erfahrung zu gewinnen ist. Er erklärt sie aber nicht durch Gewohnheit, sondern als Begriff des Verstandes, ohne den es keine Erfahrung gäbe."}
+    - {name: "Thomas Reid", art: kritik, text: "Greift schon den Ausgangspunkt an: Wir nehmen Dinge wahr, nicht Vorstellungen von Dingen. Wer mit Vorstellungen beginnt, lande zwangsläufig beim Zweifel."}
+    - {name: "René Descartes", art: kritik, text: "Will mit dem Zweifel beginnen, bis etwas Unbezweifelbares übrig bleibt. Hume hält das für undurchführbar: Ein solcher Zweifel wäre nicht mehr zu heilen."}
+karten:
+  hume-eindruck-vorstellung: ["Unterschied zwischen Eindruck und Vorstellung bei Hume?", "Eindrücke sind lebhaft: hören, sehen, fühlen, lieben, wollen. Vorstellungen sind schwächer: Wir erinnern uns an Eindrücke oder denken an sie."]
+  hume-abbild: ["Was besagt Humes Abbildthese (Kopie-Prinzip)?", "Alle einfachen Vorstellungen sind Abbilder von Eindrücken. Die Fantasie kann sie nur neu zusammensetzen, wie beim goldenen Berg."]
+  hume-gabel: ["Welche zwei Arten von Erkenntnis unterscheidet Hume (Humes Gabel)?", "Beziehungen von Vorstellungen: durch Denken gewiss, das Gegenteil ist ein Widerspruch (Mathematik). Tatsachen: nur durch Erfahrung bekannt, das Gegenteil bleibt denkbar."]
+  hume-sonnenaufgang: ["Was zeigt das Beispiel mit dem Sonnenaufgang?", "„Die Sonne wird morgen nicht aufgehen“ ist kein Widerspruch. Also lässt sich das Gegenteil nicht durch bloßes Denken beweisen."]
+  hume-billard: ["Wozu dient Hume das Beispiel der Billardkugeln?", "An der ersten Kugel allein ist nicht zu erkennen, was beim Stoß geschieht. Ohne Erfahrung wären viele Folgen denkbar. Ursache und Wirkung lernen wir nur durch Erfahrung kennen."]
+  hume-induktion: ["Was ist Humes Problem der Induktion?", "Erfahrungsschlüsse setzen voraus, dass die Zukunft der Vergangenheit gleicht. Das lässt sich weder logisch beweisen noch durch Erfahrung, denn dann dreht man sich im Kreis."]
+  hume-gewohnheit: ["Worauf beruhen Erfahrungsschlüsse nach Hume?", "Auf Gewohnheit. Haben wir zwei Dinge oft zusammen erlebt, erwarten wir beim einen das andere. Die Vernunft kann diesen Schritt nicht begründen."]
+karten2:
+  hume-assoziation: ["Nach welchen drei Prinzipien verbinden sich Vorstellungen?", "Ähnlichkeit (Bild → Person), Berührung in Raum oder Zeit (ein Zimmer → das nächste), Ursache und Wirkung (Wunde → Schmerz)."]
+  hume-zirkel: ["Warum ist die Rechtfertigung der Induktion durch Erfahrung ein Zirkel?", "„Bisher hat es immer geklappt, also klappt es weiter“ ist selbst ein Schluss von der Vergangenheit auf die Zukunft. Er setzt voraus, was er zeigen soll."]
+  hume-glaube: ["Was meint Hume in Abschnitt 5 mit „Glaube“ (belief)?", "Nicht Religion, sondern Fürwahrhalten. Eine geglaubte Vorstellung unterscheidet sich von einer erfundenen durch ein Gefühl: Sie ist lebhafter, fester und stärker."]
+  hume-blau: ["Was ist die fehlende Schattierung von Blau?", "Humes eigenes Gegenbeispiel: Wer alle Blautöne außer einem kennt, könnte sich den fehlenden wohl vorstellen, ohne ihn gesehen zu haben. Hume hält den Fall für zu vereinzelt, um die These aufzugeben."]
+  hume-skeptische-loesung: ["Warum heißt Humes Lösung „skeptisch“?", "Sie widerlegt den Zweifel nicht. Sie erklärt nur, warum wir trotzdem so schließen: aus Gewohnheit, einer Art Instinkt. Einen Vernunftgrund liefert sie nicht."]
+  hume-ich: ["Was ist das Ich nach dem *Traktat*?", "Ein Bündel von Wahrnehmungen. Einen Eindruck von einem bleibenden Ich findet Hume nicht."]
+  hume-sein-sollen: ["Was besagt „Humes Gesetz“ nach der üblichen Deutung?", "Aus Sätzen darüber, was *ist*, folgt allein nicht, was sein *soll*. Die Stelle steht im *Traktat*, Buch 3."]
+---
+
+## Leben
+
+Hume kam 1711 in Edinburgh zur Welt. Seine Familie wünschte sich einen Juristen, er las lieber Philosophen. In La Flèche in Frankreich schrieb er mit Mitte zwanzig sein erstes großes Werk, den *Traktat*. Kaum jemand beachtete ihn. Berühmt wurde Hume erst durch seine Essays und eine Geschichte Englands. Eine Professur bekam er nie: Er galt als Zweifler und Atheist. Er starb 1776 in Edinburgh.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Der Vater starb früh, die Mutter zog drei Kinder allein groß. Als jüngerer Sohn erbte Hume wenig. Mit elf Jahren ging er an die Universität Edinburgh. 1734 versuchte er es kurz bei Kaufleuten in Bristol und gab nach wenigen Monaten auf. Über den *Traktat* schreibt er in seiner kurzen Autobiografie, er sei tot aus der Druckerpresse gefallen. Das ist übertrieben, denn es gab Reaktionen, auch heftige. Bewerbungen in Edinburgh (1745) und Glasgow scheiterten. 1752 wurde er Bibliothekar der Anwaltskammer in Edinburgh; das brachte kaum Geld, aber Zugang zu vielen Büchern. Ab 1763 arbeitete er an der britischen Botschaft in Paris und wurde in den Salons gefeiert. 1766 verhalf er [Rousseau](rousseau.qmd) zur Zuflucht in England. Rousseau glaubte bald, Hume führe eine Verschwörung gegen ihn an, und die Freundschaft zerbrach.
+:::
+
+## Grundgedanken
+
+### Eindrücke und Vorstellungen
+
+Was im Bewusstsein vorkommt, teilt Hume in zwei Arten:
+
+- **Eindrücke** sind stark und lebhaft: Ich verbrenne mich, ich sehe Rot, ich bin wütend.
+- **Vorstellungen** sind schwächer: Ich erinnere mich an die Verbrennung, ich denke an Rot.
+
+Die Fantasie scheint grenzenlos. Einen goldenen Berg hat niemand gesehen, vorstellen kann ihn sich jeder. Aber wir setzen dabei nur Bekanntes zusammen: *Gold* und *Berg*. Humes Ergebnis:
+
+> all unsere Vorstellungen oder schwächeren Auffassungen sind Abbilder unserer Eindrücke oder lebhafteren Auffassungen.
+>
+> *Untersuchung über den menschlichen Verstand*, 2. Abschnitt (Übersetzung Raoul Richter, 1907)
+
+Daraus macht Hume ein Werkzeug. Bei jedem unklaren Wort fragt er: Von welchem Eindruck stammt diese Vorstellung? Findet sich keiner, ist das Wort vermutlich leer.
+
+::: {.mehr titel="Genauer"}
+Zwei Gründe nennt Hume. Erstens lässt sich jede Vorstellung in einfache Teile zerlegen, die auf Erlebtes zurückgehen. Sogar die Vorstellung Gottes entstehe so: Wir kennen Güte und Klugheit von uns selbst und steigern sie ins Grenzenlose. Zweitens fehlt mit dem Sinn auch die Vorstellung: Wer blind geboren ist, hat keinen Begriff von Farben.
+
+Ein Gegenbeispiel liefert Hume gleich mit. Jemand kennt alle Blautöne außer einem. Legt man ihm die Reihe vor, bemerkt er die Lücke und kann sich den fehlenden Ton wohl selbst ausmalen. Dann gäbe es eine Vorstellung ohne Eindruck. Hume lässt den Fall stehen, hält ihn aber für zu selten, um den Grundsatz zu ändern. Ob er es sich damit zu leicht macht, wird bis heute diskutiert.
+
+Achtung bei den Begriffen: Humes Oberbegriff *perceptions* heißt je nach Übersetzung „Auffassungen“, „Wahrnehmungen“ oder „Perzeptionen“.
+:::
+
+### Humes Gabel: zwei Arten von Wissen
+
+| | Beziehungen von Vorstellungen | Tatsachen |
+|---|---|---|
+| Beispiel | Dreimal fünf ist die Hälfte von dreißig. | Morgen geht die Sonne auf. |
+| Woher wissen wir es? | durch Denken allein | durch Erfahrung |
+| Gegenteil | Widerspruch, nicht denkbar | denkbar, ohne Widerspruch |
+| Gewissheit | sicher | nie auf dieselbe Weise sicher |
+
+Der Satz, der dazu am häufigsten zitiert wird:
+
+> Daß die Sonne morgen nicht aufgehen wird, ist ein nicht minder verständlicher Satz und nicht widerspruchsvoller, als die Behauptung, daß sie aufgehen wird.
+>
+> *Untersuchung*, 4. Abschnitt, 1. Teil (Übersetzung Richter)
+
+Hume bezweifelt nicht, dass die Sonne aufgeht. Er sagt nur: Logik allein beweist es nicht.
+
+::: {.mehr titel="Genauer"}
+**So wendest du die Gabel an** (Beispiel: „Alle Junggesellen sind unverheiratet“ und „Alle Junggesellen essen Nudeln“):
+
+1. Verneine den Satz.
+2. Entsteht ein Widerspruch? Beim ersten Satz ja. Also geht es um Beziehungen von Vorstellungen.
+3. Kein Widerspruch? Dann geht es um Tatsachen, und du brauchst Erfahrung, um den Satz zu prüfen.
+
+Am Ende des Buches wird die Gabel zur Waffe. Bücher, die weder Mathematik noch Erfahrungswissen enthalten, soll man ins Feuer werfen, denn sie könnten nur „Blendwerk und Täuschung enthalten“ (12. Abschnitt, 3. Teil). Gemeint sind vor allem Theologie und Schulmetaphysik. Der naheliegende Einwand: Zu welcher Art gehört Humes eigener Satz?
+:::
+
+### Ursache und Wirkung
+
+Fast alles, was wir über das gerade Wahrgenommene hinaus wissen, hängt an Ursache und Wirkung. Ich finde auf einer einsamen Insel eine Uhr und schließe: Hier waren Menschen.
+
+Woher kennen wir solche Zusammenhänge? Nicht aus dem Gegenstand selbst. Wer noch nie Feuer erlebt hat, sieht ihm nicht an, dass es brennt. Beim Billard sehen wir, wie die eine Kugel rollt, sie berührt, und wie dann die andere rollt. Eine *Kraft*, die beide verbindet, sehen wir nicht. Wir haben nur oft erlebt, dass das eine auf das andere folgt.
+
+::: {.mehr titel="Genauer"}
+Im 7. Abschnitt sucht Hume den Eindruck, von dem unsere Vorstellung einer *notwendigen Verknüpfung* stammt. In den Dingen findet er ihn nicht. Er findet ihn im Betrachter: Nach vielen gleichen Fällen fühlt der Geist sich gedrängt, vom einen zum anderen überzugehen. Diesen inneren Zwang übertragen wir auf die Dinge.
+
+Ein häufiges Missverständnis: Hume behauptet nicht, dass Dinge ohne Ursache geschehen. Er fragt, was wir mit „Ursache“ meinen und woher wir es wissen. Umstritten ist in der Forschung, ob er verborgene Kräfte in der Natur für möglich hält, die wir nur nicht erkennen, oder ob Verursachung für ihn nichts weiter ist als regelmäßige Abfolge.
+:::
+
+### Gewohnheit statt Beweis
+
+Warum erwarten wir, dass Brot uns auch morgen satt macht? Weil es bisher so war. Aber folgt das? Nur wenn die Zukunft der Vergangenheit gleicht. Und genau das ist nicht beweisbar:
+
+- **Durch Logik?** Nein. Dass die Natur sich ändert, ist denkbar.
+- **Durch Erfahrung?** Auch nicht. „Es war immer so, also bleibt es so“ setzt schon voraus, was bewiesen werden soll.
+
+Das ist das *Induktionsproblem*. Humes Antwort: Nicht die Vernunft treibt uns zu diesem Schluss, sondern die Gewohnheit.
+
+> So ist die Gewohnheit die große Führerin im menschlichen Leben.
+>
+> *Untersuchung*, 5. Abschnitt, 1. Teil (Übersetzung Richter)
+
+::: {.mehr titel="Genauer"}
+Hume rät nicht dazu, der Erfahrung zu misstrauen. Das täte nur ein Narr, schreibt er. Als Handelnder habe er keine Zweifel, als Philosoph wolle er den Grund wissen. Gewohnheit ist für ihn sogar verlässlicher als Nachdenken: Kinder und Tiere lernen durch Erfahrung, ohne Beweise führen zu können. Ein Kind, das sich an der Kerze verbrannt hat, meidet die Flamme.
+
+Was genau hat Hume damit gezeigt? Die einen lesen ihn als Psychologen: Er beschreibt, dass solche Schlüsse nicht durch Vernunft zustande kommen. Die anderen lesen ihn als Skeptiker: Er zeigt, dass sie sich nicht rechtfertigen lassen. In einer Klausur lohnt es sich, beide Lesarten zu trennen.
+:::
+
+### Moral, Religion und das Ich
+
+Hume überträgt seine Methode auf andere Gebiete:
+
+- **Moral:** Vernunft sagt uns, was ist und welche Mittel zum Ziel führen. Ob wir etwas gut finden, entscheidet das Gefühl. Aus dem, was *ist*, folgt nicht ohne Weiteres, was sein *soll*.
+- **Religion:** Ein Wunder ist eine „Verletzung der Naturgesetze“ (10. Abschnitt). Gegen einen einzelnen Bericht steht dann alle bisherige Erfahrung.
+- **Ich:** Schaue ich in mich hinein, finde ich Wärme, Ärger, Gedanken, aber nie ein *Ich*, das all das hat. Im *Traktat* nennt Hume das Selbst deshalb ein Bündel von Wahrnehmungen.
+
+::: {.mehr titel="Genauer"}
+**Sein und Sollen:** Im *Traktat* (Buch 3, Teil 1, Abschnitt 1) wundert sich Hume über Autoren, die lange beschreiben, was *ist*, und dann plötzlich schreiben, was sein *soll*. Der Übergang müsse begründet werden. Meist liest man das als Verbot, vom Sein auf das Sollen zu schließen, und nennt es Humes Gesetz. Einige Forscher lesen die Stelle vorsichtiger.
+
+**Gott:** In den *Dialogen* antwortet Philo auf den [Gottesbeweis aus der Ordnung der Welt](../../gottesbeweise/index.qmd). Die Welt ähnelt einem Tier oder einer Pflanze mindestens so sehr wie einer Maschine (7. Teil). Und selbst wenn sie gebaut wäre: Ein schönes Schiff beweist noch keinen genialen Zimmermann. Vielleicht hat er nur andere nachgeahmt (5. Teil). Der 10. Teil stellt die alte Frage, woher das Übel kommt, wenn Gott gut und mächtig ist.
+
+**Freiheit:** Hume hält Freiheit und durchgehende Verursachung für vereinbar (8. Abschnitt). Frei bin ich, wenn ich tun kann, was ich will, auch wenn mein Wille Ursachen hat.
+:::
+
+### Der Abiturtext: Eine Untersuchung über den menschlichen Verstand
+
+Verlangt sind zentrale Stellen aus den Abschnitten 2 bis 5. Sie bilden *einen* Gedankengang: Woher kommen unsere Vorstellungen? Wie hängen sie zusammen? Wie kommen wir über das Wahrgenommene hinaus? Und mit welchem Recht?
+
+**Abschnitt 2: Über den Ursprung der Vorstellungen**
+
+1. Wahrnehmen und Erinnern unterscheiden sich in der Lebhaftigkeit. Selbst der lebhafteste Gedanke bleibt schwächer als die dumpfste Wahrnehmung.
+2. Hume führt die Begriffe *Eindruck* und *Vorstellung* ein.
+3. Das Denken wirkt grenzenlos, kombiniert aber nur vorhandenen Stoff (goldener Berg, tugendhaftes Pferd).
+4. These: Vorstellungen sind Abbilder von Eindrücken. Zwei Gründe: Zerlegbarkeit (auch der Gottesvorstellung) und fehlende Sinne.
+5. Gegenbeispiel: die fehlende Blauschattierung.
+6. Anwendung: Verdächtige Begriffe prüft man, indem man nach dem Eindruck fragt.
+
+**Abschnitt 3: Über die Assoziation der Vorstellungen**
+
+7. Gedanken folgen nicht zufällig aufeinander, nicht einmal im Traum.
+8. Es gibt drei Prinzipien: *Ähnlichkeit*, *Berührung* in Raum oder Zeit, *Ursache und Wirkung*. Das dritte wird im Folgenden entscheidend.
+
+**Abschnitt 4: Skeptische Zweifel an den Verstandestätigkeiten**
+
+*Teil 1:*
+
+9. Alle Gegenstände des Denkens sind Beziehungen von Vorstellungen oder Tatsachen.
+10. Schlüsse auf Tatsachen, die wir nicht wahrnehmen, beruhen auf Ursache und Wirkung (Brief eines Freundes, Uhr auf der Insel).
+11. Ursache und Wirkung kennen wir nie *a priori*, sondern nur aus Erfahrung. Selbst Adam hätte dem Wasser nicht angesehen, dass man darin ertrinkt.
+12. Bei Vertrautem merken wir das nicht: Die Gewohnheit verdeckt unser Nichtwissen (Billardkugeln).
+13. Die Forschung kann viele Einzelfälle auf wenige allgemeine Ursachen zurückführen, etwa Schwerkraft oder Stoß. Letzte Ursachen bleiben verborgen.
+
+*Teil 2:*
+
+14. Neue Frage: Was ist die Grundlage der Schlüsse aus Erfahrung? Hume gibt zunächst nur eine negative Antwort: kein Verstandesvorgang.
+15. „Dieses Brot hat mich ernährt“ und „Ähnliches Brot wird mich ernähren“ sind zwei verschiedene Sätze. Was verbindet sie?
+16. Ein logischer Beweis scheidet aus, weil das Gegenteil denkbar ist. Ein Erfahrungsbeweis dreht sich im Kreis.
+17. Bestätigung: Auch Bauern, Kinder und Tiere lernen aus Erfahrung. Ein schwieriger Beweis kann also nicht dahinterstehen.
+
+**Abschnitt 5: Skeptische Lösung dieser Zweifel**
+
+*Teil 1:*
+
+18. Die skeptische Philosophie ist harmlos: Sie dämpft Anmaßung, zerstört aber das Alltagsleben nicht. Die Natur setzt sich durch.
+19. Ein Mensch, der plötzlich in die Welt käme, sähe nur eine Folge von Ereignissen. Erst nach vielen gleichen Fällen erwartet er etwas.
+20. Das Prinzip dahinter ist *Gewohnheit* (*custom or habit*). Es erklärt, warum tausend Fälle mehr bewirken als einer, obwohl sie sich gleichen.
+21. Jeder solche Schluss braucht einen Anfang: etwas, das Sinnen oder Gedächtnis gegenwärtig ist. Sonst bleibt er bloße Hypothese.
+
+*Teil 2:*
+
+22. *Glaube* (*belief*) unterscheidet sich von Fantasie durch ein Gefühl. Einen Pferdemenschen kann ich mir ausmalen, aber nicht nach Belieben an ihn glauben.
+23. Beispiele zeigen, wie ein gegenwärtiger Eindruck Vorstellungen belebt: das Porträt eines Freundes, die Nähe der Heimat, Reliquien.
+24. Schluss: Zwischen dem Lauf der Natur und dem Lauf unserer Gedanken besteht eine Art Harmonie. Die Natur hat uns einen Instinkt gegeben, weil die Vernunft dafür zu langsam und zu unsicher wäre.
+
+::: {.mehr titel="Begriffe und typische Prüfungsfragen"}
+**Begriffe, die du sicher erklären können solltest:** Eindruck und Vorstellung, Einbildungskraft, Assoziation, Beziehungen von Vorstellungen, Tatsachen, *a priori*, Erfahrung, Gewohnheit, Glaube, skeptisch.
+
+**Typische Aufgaben:**
+
+- *Darstellen:* Rekonstruiere, wie Hume zeigt, dass wir Ursache und Wirkung nicht durch Vernunft erkennen. Tipp: Nenne These, Argument und Beispiel getrennt.
+- *Erläutern:* Erkläre am Brot-Beispiel, warum Erfahrungsschlüsse nicht beweisbar sind. Beide Wege (Logik und Erfahrung) müssen vorkommen.
+- *Einordnen und vergleichen:* Vergleiche Hume mit einem Rationalisten wie Descartes oder mit [Kant](kant.qmd). Frage jeweils: Woher kommt der Begriff der Ursache? Wie sicher ist er?
+- *Stellung nehmen:* Kann es sichere Naturgesetze geben, wenn Hume recht hat? Hier passt Poppers Antwort: Gesetze sind Vermutungen, die sich bisher bewährt haben.
+
+**Häufige Fehler:** Hume leugnet nicht, dass es Ursachen gibt. „Glaube“ meint hier nicht Religion. „Skeptische Lösung“ heißt nicht, dass der Zweifel widerlegt ist.
+
+**Zur Sprache:** Ältere Übersetzungen enthalten abwertende Bezeichnungen, etwa im 2. Abschnitt beim Beispiel vom Wein. Zitiere solche Wörter nicht unkommentiert.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Kant:** Hume habe ihn aus dem „dogmatischen Schlummer“ geweckt. Kant gibt zu, dass Erfahrung keine Notwendigkeit zeigt. Er folgert: Dann muss der Begriff der Ursache aus dem Verstand selbst kommen.
+- **Thomas Reid:** Der Fehler stecke im Anfang. Wer annimmt, wir hätten es immer nur mit Vorstellungen zu tun, verliert die Welt. Reid setzt auf den gesunden Menschenverstand.
+- **Karl Popper:** Wissenschaft brauche gar keine Induktion. Sie stellt kühne Vermutungen auf und versucht, sie zu widerlegen. Kritiker fragen zurück, warum wir uns dann auf bewährte Theorien verlassen dürfen.
+- **Selbstanwendung:** Hume braucht für seine Theorie des Geistes selbst Schlüsse aus Erfahrung. Wie Zweifel und Wissenschaft vom Menschen bei ihm zusammenpassen, ist eine Hauptfrage der Hume-Forschung.
+- **Rassismus:** In einer Fußnote zum Essay *Of National Characters* äußert Hume den Verdacht, Schwarze seien Weißen von Natur aus unterlegen. Belege, die dagegen sprachen, tat er ab. Damit verstößt er gegen seine eigene Regel, sich an die Erfahrung zu halten. Die Universität Edinburgh benannte 2020 den David Hume Tower um.
+- **Wirkung:** Das Induktionsproblem prägt die Wissenschaftstheorie bis heute. In der Staatsphilosophie wandte Hume gegen den Gesellschaftsvertrag ein, fast alle Regierungen seien durch Gewalt oder Eroberung entstanden.
+
+## Lückentext
+
+::: {.lueckentext extra="Vernunft|Locke|Instinkte|Traum"}
+Lebhafte Bewusstseinsinhalte nennt Hume [Eindrücke]{.luecke}, die schwächeren Abbilder davon [Vorstellungen]{.luecke}. Mathematische Sätze betreffen Beziehungen von Vorstellungen, der Sonnenaufgang dagegen ist eine [Tatsache]{.luecke}. Dass eine Billardkugel die andere anstößt, wissen wir nur aus [Erfahrung]{.luecke}. Der Schluss von vergangenen auf künftige Fälle heißt [Induktion]{.luecke}. Will man ihn durch Erfahrung rechtfertigen, gerät man in einen [Zirkel]{.luecke auch="Kreis"}. Nach Hume beruht er auf [Gewohnheit]{.luecke}. Vorstellungen verbinden sich durch Ähnlichkeit, Berührung sowie Ursache und [Wirkung]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="David Hume"}
+:::
+
+## Zum Weiterlesen
+
+[David Hume](https://plato.stanford.edu/entries/hume/) und [The Problem of Induction](https://plato.stanford.edu/entries/induction-problem/) in der Stanford Encyclopedia of Philosophy (englisch), [Humes Texte im Original](https://davidhume.org/) bei Hume Texts Online

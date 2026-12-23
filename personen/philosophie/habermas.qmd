@@ -1,0 +1,291 @@
+---
+title: "Jürgen Habermas"
+person:
+  id: habermas
+  nachname: Habermas
+  geboren: 1929
+  gestorben: 2026
+  lebensdaten: "1929–2026"
+  orte: "Gummersbach, Frankfurt, Starnberg"
+  epoche: moderne
+  richtungen: [diskursethik, kritische-theorie, politische-theorie]
+  kurz: "Sucht Vernunft im Gespräch: Gültig ist, was alle Betroffenen aus guten Gründen annehmen könnten."
+  abstract: "Jürgen Habermas fragt, wie Menschen sich ohne Zwang einigen können. Seine Antwort liegt in der Sprache: Wer etwas behauptet, muss es auf Nachfrage begründen. Daraus entwickelt er eine Theorie der Gesellschaft und eine Ethik des gemeinsamen Gesprächs. Moralische Regeln gelten nur, wenn alle Betroffenen ihnen zustimmen könnten. Demokratie braucht für ihn eine Öffentlichkeit, in der Argumente zählen. Er war einer der wichtigsten deutschen Philosophen nach 1945 und mischte sich oft in politische Debatten ein."
+  werke:
+    - titel: "Strukturwandel der Öffentlichkeit"
+      jahr: "1962"
+      inhalt: "Wie im 17. und 18. Jahrhundert eine Öffentlichkeit entstand, die über Politik diskutiert, und wie sie sich durch Massenmedien verändert hat."
+    - titel: "Erkenntnis und Interesse"
+      jahr: "1968"
+      inhalt: "Hinter jeder Art von Wissenschaft steht ein Interesse: Natur zu beherrschen, andere zu verstehen oder sich von Zwang zu befreien."
+    - titel: "Theorie des kommunikativen Handelns"
+      jahr: "1981 (zwei Bände)"
+      inhalt: "Sein Hauptwerk. Unterscheidet Verständigung und Erfolg als Ziele des Handelns, dazu *System* und *Lebenswelt*."
+    - titel: "Moralbewusstsein und kommunikatives Handeln"
+      jahr: "1983"
+      inhalt: "Enthält die Begründung der *Diskursethik*."
+    - titel: "Vorstudien und Ergänzungen zur Theorie des kommunikativen Handelns"
+      jahr: "1984"
+      inhalt: "Sammlung älterer und neuer Aufsätze. Darin steht der Abiturtext *Wahrheitstheorien* mit dem Kapitel über die ideale Sprechsituation."
+    - titel: "Faktizität und Geltung"
+      jahr: "1992"
+      inhalt: "Überträgt die Diskurstheorie auf Recht und Demokratie."
+    - titel: "Dialektik der Säkularisierung"
+      jahr: "2005 (mit Joseph Ratzinger)"
+      inhalt: "Die beiden Vorträge vom Münchner Gespräch 2004 über Vernunft und Religion."
+      extern: {name: "Auszug aus dem Vortrag von Habermas (PDF), German History Intersections", url: "https://germanhistory-intersections.org/de/wissen-und-bildung/ghis:document-30.pdf"}
+    - titel: "Auch eine Geschichte der Philosophie"
+      jahr: "2019 (zwei Bände)"
+      inhalt: "Erzählt die Geschichte des westlichen Denkens als langes Gespräch über Glauben und Wissen."
+  verwandt:
+    - {name: "Immanuel Kant", art: aehnlich, text: "Auch bei Kant gelten nur Regeln, die für alle gelten können. Habermas lässt das nicht mehr eine Person allein prüfen, sondern alle Betroffenen im Gespräch."}
+    - {name: "Karl-Otto Apel", art: aehnlich, text: "Beide entwickeln die Diskursethik. Apel hält aber eine letzte, unumstößliche Begründung der Moral für möglich, Habermas nicht."}
+    - {name: "Theodor W. Adorno", art: aehnlich, text: "Habermas war sein Assistent und übernahm die Kritik an Herrschaft. Die Vernunft beurteilt er aber viel hoffnungsvoller als Adorno."}
+    - {name: "John Rawls", art: aehnlich, text: "Beide suchen gerechte Regeln, denen freie und gleiche Menschen zustimmen könnten. Rawls nutzt dafür ein Gedankenexperiment, Habermas das wirkliche Gespräch."}
+    - {name: "Niklas Luhmann", art: kritik, text: "Luhmann erklärt Gesellschaft durch Systeme, die sich selbst erhalten. Für ihn hält nicht die vernünftige Einigung die Gesellschaft zusammen."}
+    - {name: "Ernst Tugendhat", art: kritik, text: "Er hält die Begründung der Diskursethik für einen Zirkel: Wer allen gleiche Rechte im Gespräch gibt, setzt die Moral schon voraus."}
+    - {name: "Nancy Fraser", art: kritik, text: "Sie wirft Habermas vor, die bürgerliche Öffentlichkeit zu günstig zu sehen. Frauen und Arbeiter waren ausgeschlossen und bildeten eigene Öffentlichkeiten."}
+karten:
+  habermas-kommunikativ: ["Was ist kommunikatives Handeln?", "Handeln, bei dem sich die Beteiligten verständigen wollen. Die Einigung beruht auf Gründen."]
+  habermas-strategisch: ["Was ist strategisches Handeln?", "Handeln, das auf Erfolg zielt. Man beeinflusst andere, zum Beispiel durch Belohnung, Drohung oder Täuschung."]
+  habermas-geltungsansprueche: ["Welche drei Geltungsansprüche erhebt man mit einer Äußerung?", "Wahrheit (es ist so), Richtigkeit (es ist in Ordnung) und Wahrhaftigkeit (ich meine es ehrlich). Voraussetzung ist, dass man verständlich spricht."]
+  habermas-diskurs: ["Was ist ein Diskurs?", "Ein Gespräch, in dem man einen strittigen Anspruch mit Gründen prüft. Nur das bessere Argument soll zählen."]
+  habermas-diskursethik: ["Wann gilt eine Norm nach der Diskursethik?", "Wenn alle Betroffenen ihr als Teilnehmer eines Diskurses zustimmen könnten."]
+  habermas-ideale: ["Was ist eine ideale Sprechsituation?", "Ein Gespräch ohne äußeren und inneren Zwang, in dem alle die gleichen Chancen haben."]
+  habermas-lebenswelt: ["Was sind System und Lebenswelt?", "Lebenswelt: der vertraute Hintergrund unseres Alltags. System: Wirtschaft und Verwaltung, gesteuert durch Geld und Macht."]
+karten2:
+  habermas-vier-bedingungen: ["Welche vier Bedingungen hat die ideale Sprechsituation?", "Gleiche Chancen, (1) ein Gespräch zu beginnen und fortzusetzen, (2) zu behaupten und zu kritisieren, (3) Gefühle und Wünsche auszudrücken, (4) zu befehlen und sich zu widersetzen."]
+  habermas-status: ["Gibt es die ideale Sprechsituation wirklich?", "Nein, nicht als beobachtbare Tatsache. Sie ist aber auch nicht bloß ausgedacht: Wer ernsthaft argumentiert, muss sie unterstellen."]
+  habermas-grundsaetze: ["Was unterscheidet die Grundsätze D und U?", "D: Gültig sind nur Normen, denen alle Betroffenen im Diskurs zustimmen könnten. U: Alle müssen die Folgen und Nebenwirkungen zwanglos annehmen können."]
+  habermas-kolonialisierung: ["Was heißt „Kolonialisierung der Lebenswelt“?", "Geld und Verwaltung dringen in Bereiche ein, die von Verständigung leben, etwa Familie, Schule und Kultur."]
+  habermas-kant: ["Was ändert die Diskursethik an Kants kategorischem Imperativ?", "Nicht einer prüft allein, was alle wollen können. Alle Betroffenen prüfen es gemeinsam."]
+  habermas-selbstkritik: ["Was hat Habermas später an „Wahrheitstheorien“ geändert?", "Er gab die Konsenstheorie der Wahrheit auf. Auch der beste Konsens kann falsch sein. Für moralische Richtigkeit hielt er am Diskurs fest."]
+  habermas-ratzinger: ["Worin waren sich Habermas und Ratzinger 2004 nahe?", "Vernunft und Religion sollen voneinander lernen und ihre jeweiligen Grenzen anerkennen."]
+---
+
+## Leben
+
+Jürgen Habermas wird 1929 in Düsseldorf geboren und wächst in Gummersbach auf. Bei Kriegsende ist er 15 Jahre alt. Die Nürnberger Prozesse und die Berichte über die Verbrechen der Nationalsozialisten erschüttern ihn. Die Frage, wie Vernunft und Demokratie nach 1945 möglich sind, lässt ihn nicht mehr los.
+
+Er studiert in Göttingen, Zürich und Bonn. Ab 1956 ist er Assistent von Theodor W. Adorno am Institut für Sozialforschung in Frankfurt. 1964 wird er dort Professor. Von 1971 bis 1981 leitet er ein Max-Planck-Institut in Starnberg, danach lehrt er bis 1994 wieder in Frankfurt. Immer wieder greift er in öffentliche Debatten ein. Er stirbt am 14. März 2026 in Starnberg mit 96 Jahren.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+**Kindheit:** Habermas kommt mit einer Gaumenspalte zur Welt und wird mehrmals operiert. Weil andere ihn oft schlecht verstehen, erlebt er früh, wie sehr Menschen auf gelingende Verständigung angewiesen sind.
+
+**NS-Zeit:** Er ist im Jungvolk und lässt sich dort zum Sanitäter ausbilden. Im Herbst 1944 wird er als Helfer an den Westwall geschickt. Der Einberufung zur Wehrmacht im Februar 1945 entgeht er.
+
+**Gegen Heidegger:** 1953 kritisiert er in der *Frankfurter Allgemeinen Zeitung* den berühmten Philosophen Martin Heidegger. Dieser hatte eine Vorlesung von 1935 neu veröffentlicht, ohne sich von einem Satz über die „Größe“ der NS-Bewegung zu distanzieren.
+
+**Streit mit Horkheimer:** Der Institutsleiter Max Horkheimer hält den jungen Assistenten für zu links. Habermas geht deshalb nach Marburg und schließt dort 1961 bei Wolfgang Abendroth seine Habilitation ab. Später übernimmt er in Frankfurt ausgerechnet Horkheimers Lehrstuhl.
+
+**1968:** Habermas unterstützt viele Ziele der Studierenden. Als er bei einigen die Bereitschaft zur Gewalt sieht, warnt er vor „linkem Faschismus“. Den Ausdruck nennt er später überzogen.
+
+**Historikerstreit 1986:** Der Historiker Ernst Nolte deutet die NS-Verbrechen als Reaktion auf die Verbrechen in der Sowjetunion. Habermas widerspricht scharf. Er sieht darin den Versuch, deutsche Schuld kleiner zu machen.
+
+2001 erhält er den Friedenspreis des Deutschen Buchhandels, 2004 den Kyoto-Preis.
+:::
+
+## Grundgedanken
+
+### Strukturwandel der Öffentlichkeit
+
+Im 17. und 18. Jahrhundert treffen sich Bürger in Kaffeehäusern, Salons und Lesegesellschaften. Sie lesen Zeitungen und sprechen über Kunst, dann auch über Politik. So entsteht eine *bürgerliche Öffentlichkeit*. Private Leute prüfen gemeinsam, was der Staat tut. Zählen soll das Argument, nicht der Rang.
+
+Später wandelt sich diese Öffentlichkeit. Große Medien, Verbände und Werbung bestimmen, worüber geredet wird. Aus Menschen, die mitdiskutieren, werden Zuschauer.
+
+::: {.mehr titel="Genauer"}
+Habermas unterscheidet verschiedene Formen:
+
+| Form | Wer tritt auf? | Was geschieht? |
+|:---|:---|:---|
+| repräsentative Öffentlichkeit | Fürst und Hof | Macht wird *vor* dem Volk gezeigt |
+| bürgerliche Öffentlichkeit | gebildete Privatleute | Macht wird mit Argumenten geprüft |
+| Öffentlichkeit der Massenmedien | Verbände, Parteien, Medien | um Zustimmung wird geworben |
+
+Weil in der dritten Form Macht wieder eher vorgeführt als geprüft wird, spricht er von einer *Refeudalisierung*.
+
+Das Ideal war von Anfang an größer als die Wirklichkeit. Alle sollten Zugang haben. Tatsächlich zählten vor allem Männer mit Besitz und Bildung. Habermas verteidigt trotzdem den Anspruch: Man kann die schlechte Wirklichkeit am eigenen Ideal messen. Später gab er zu, dass es neben der bürgerlichen noch andere Öffentlichkeiten gab.
+
+2022 kommt er in *Ein neuer Strukturwandel der Öffentlichkeit und die deliberative Politik* auf das Thema zurück. Jetzt geht es um digitale Plattformen. Jeder kann dort veröffentlichen, aber niemand muss mehr prüfen. Das Publikum kann in kleine Gruppen zerfallen, die sich nur selbst bestätigen.
+:::
+
+### Kommunikatives und strategisches Handeln
+
+Man kann jemanden auf zwei Arten dazu bringen, etwas zu tun. Man kann ihn überzeugen, oder man kann ihn beeinflussen, etwa durch Geld, Drohung oder Täuschung. Im ersten Fall spricht Habermas von *kommunikativem*, im zweiten von *strategischem Handeln*.
+
+Wer sich verständigen will, erhebt mit seinen Worten *Geltungsansprüche*. Er behauptet, dass seine Aussage wahr, sein Verhalten richtig und seine Absicht ehrlich ist. Jeder dieser Ansprüche darf bestritten werden. Dann braucht es Gründe.
+
+::: {.mehr titel="Genauer"}
+Ein Beispiel: Eine Lehrerin bittet einen Schüler, ihr ein Glas Wasser zu holen. Der Schüler kann an drei Stellen widersprechen.
+
+| Anspruch | Bezug | Möglicher Einwand |
+|:---|:---|:---|
+| Wahrheit | Welt der Tatsachen | „Hier gibt es keinen Wasserhahn.“ |
+| Richtigkeit | gemeinsame Regeln | „Sie dürfen mich nicht als Diener behandeln.“ |
+| Wahrhaftigkeit | eigenes Innere | „Sie wollen mich nur loswerden.“ |
+
+Außerdem muss die Bitte *verständlich* sein, sonst kommt es gar nicht zum Gespräch.
+
+Wird ein Anspruch ernsthaft bestritten, wechselt man in den *Diskurs*. Man hört auf zu handeln und prüft nur noch die Gründe. Es soll dann allein das bessere Argument zählen.
+
+Vom strategischen Handeln unterscheidet Habermas noch das *instrumentelle*. Es richtet sich auf Dinge, nicht auf Menschen, zum Beispiel beim Reparieren eines Fahrrads.
+
+Strategisches Handeln ist nicht immer schlecht. Bei Schach, Wettbewerb und Verhandlungen gehört es dazu. Problematisch wird es, wenn man Verständigung nur vorspielt. Eine Lüge funktioniert ja nur, solange der andere sie für ehrlich hält. Daran sieht Habermas: Verständigung ist die Grundform der Sprache, Täuschung lebt von ihr.
+:::
+
+### System und Lebenswelt
+
+Eine moderne Gesellschaft hat für Habermas zwei Seiten. Die *Lebenswelt* ist der vertraute Hintergrund unseres Alltags: gemeinsame Sprache, Gewohnheiten, Werte, Familie und Freundschaft. Hier einigt man sich durch Reden. Das *System* sind Wirtschaft und Verwaltung. Sie werden durch Geld und Macht gesteuert.
+
+Das System entlastet uns. Niemand will an der Kasse über den Brotpreis diskutieren. Gefährlich wird es, wenn Geld und Macht auch dort regieren, wo Verständigung nötig ist. Das nennt Habermas die *Kolonialisierung der Lebenswelt*.
+
+::: {.mehr titel="Genauer"}
+So lassen sich beide Seiten unterscheiden:
+
+| | Lebenswelt | System |
+|:---|:---|:---|
+| Bereiche | Familie, Kultur, Öffentlichkeit | Wirtschaft, staatliche Verwaltung |
+| Steuerung | Sprache und Einverständnis | Geld und Macht |
+| Handeln | kommunikativ | vor allem strategisch |
+
+Beispiele für eine Kolonialisierung: Schule wird nur noch danach beurteilt, was sie der Wirtschaft nützt. Pflege wird in Minuten abgerechnet. Politik wird verkauft wie Waschmittel. In allen Fällen gehen Sinn, Zusammenhalt und Mitsprache verloren, denn sie lassen sich nicht kaufen oder anordnen.
+
+Der Gedanke setzt die Kritik von Marx und der älteren Frankfurter Schule fort, verändert sie aber. Habermas will Markt und Verwaltung nicht abschaffen. Er will sie begrenzen. Auch hält er die Vernunft nicht für ein bloßes Werkzeug der Herrschaft. Neben der Vernunft, die nur nach Mitteln fragt, gibt es die *kommunikative Vernunft*, die nach Gründen fragt.
+:::
+
+### Diskursethik
+
+Woher weiß man, ob eine moralische Regel gilt? Kant antwortet: Prüfe, ob du wollen kannst, dass sie für alle gilt. Habermas antwortet: Prüft es *gemeinsam*. Gültig ist eine Norm nur, wenn alle Betroffenen ihr in einem Diskurs zustimmen könnten.
+
+Die Diskursethik sagt also nicht, *welche* Regeln gelten. Sie sagt, *wie* man das herausfindet.
+
+::: {.mehr titel="Genauer"}
+Habermas nennt zwei Grundsätze:
+
+- **Diskursgrundsatz (D):** Gültig sind nur Normen, denen alle Betroffenen als Teilnehmer eines praktischen Diskurses zustimmen könnten.
+- **Universalisierungsgrundsatz (U):** Alle Betroffenen müssen die Folgen und Nebenwirkungen zwanglos annehmen können, die entstehen, wenn jeder die Norm befolgt.
+
+**Vergleich mit Kant:** [Kant](kant.qmd) lässt jede Person für sich prüfen. Habermas hält das für unsicher, weil man leicht die eigene Sicht für die Sicht aller hält. Außerdem zählen bei ihm die Folgen für die Betroffenen mit.
+
+**Begründung:** Wer argumentiert, hat schon Regeln anerkannt: Jeder darf teilnehmen, jeder darf Behauptungen aufstellen und bezweifeln, niemand darf durch Zwang daran gehindert werden. Wer das mit Argumenten bestreitet, benutzt, was er bestreitet. Das nennt man einen *performativen Widerspruch*. Karl-Otto Apel sieht darin eine Letztbegründung der Moral. Habermas ist vorsichtiger: Die Regeln sind für uns ohne Alternative, aber nicht unfehlbar bewiesen.
+
+**Moral und Ethik:** Später trennt Habermas beides. Moralische Fragen betreffen das, was gerecht für alle ist. Ethische Fragen betreffen das gute Leben eines Menschen oder einer Gruppe. Über das gute Leben muss es keine Einigung aller geben.
+
+**So wendest du die Diskursethik an:**
+
+1. Formuliere die strittige Norm.
+2. Nenne alle Betroffenen, auch die, die nicht mitreden können.
+3. Sammle ihre Gründe und die Folgen für sie.
+4. Frage: Könnten alle ohne Zwang zustimmen?
+5. Prüfe, ob das Gespräch fair war. Fehlte jemand, hatte jemand mehr Macht?
+:::
+
+### Glauben und Wissen: das Gespräch mit Ratzinger
+
+Am 19. Januar 2004 trifft Habermas in der Katholischen Akademie in München auf Kardinal Joseph Ratzinger, den späteren Papst Benedikt XVI. Das Thema: Braucht der freie Staat moralische Grundlagen, die er selbst nicht schaffen kann?
+
+Habermas meint, dass der demokratische Staat sich ohne Religion begründen lässt. Er lebt aber davon, dass Bürger solidarisch sind, und diese Bereitschaft kann versiegen. Darum sollen gläubige und nicht gläubige Menschen voneinander lernen.
+
+::: {.mehr titel="Genauer"}
+Ausgangspunkt ist eine Frage des Juristen Ernst-Wolfgang Böckenförde: Zehrt der freiheitliche, säkularisierte Staat von Voraussetzungen, die er selbst nicht garantieren kann?
+
+**Habermas:** Er teilt die Frage. Kann man politische Herrschaft ohne Religion *rechtfertigen*? Ja, durch ein demokratisches Verfahren. Reicht das auch, damit Menschen sich füreinander einsetzen? Das ist nicht sicher. Wenn Märkte und Verwaltung immer mehr Bereiche bestimmen, schwindet die Solidarität. Der Staat sollte deshalb mit allen Quellen schonend umgehen, aus denen sie kommt, auch mit den Religionen.
+
+Säkularisierung versteht er als *doppelten Lernprozess*:
+
+- Gläubige erkennen an, dass Wissenschaft, Staat und Recht nicht von ihrer Religion abhängen.
+- Nicht gläubige Menschen rechnen damit, dass auch in religiösen Aussagen Einsichten stecken. Sie helfen mit, diese in eine Sprache zu übersetzen, die alle verstehen.
+
+Sein Beispiel: Aus dem Gedanken, dass der Mensch Gottes Ebenbild ist, wurde die gleiche Würde aller Menschen. Eine Gesellschaft, in der Religion trotz Säkularisierung weiterlebt und ernst genommen wird, nennt er *postsäkular*.
+
+**Ratzinger:** Er stimmt der Lernbereitschaft auf beiden Seiten zu. Religion könne krank werden, etwa im Terror. Aber auch die Vernunft könne krank werden, wenn sie sich überschätzt. Darum sollten sich beide gegenseitig begrenzen und reinigen.
+
+**Unterschied:** Für Habermas trägt am Ende das demokratische Verfahren. Ratzinger sucht einen Maßstab, der dem Verfahren vorausliegt.
+:::
+
+### Der Abiturtext: „Wahrheitstheorien“, Kapitel V
+
+*Zur Zuverlässigkeit:* Das Buch ist geschützt und lag für diese Übersicht nicht vor. Sie stützt sich auf Fachliteratur, die den Text ausführlich zitiert. Gleiche sie vor der Prüfung mit dem Buch ab.
+
+Der Aufsatz *Wahrheitstheorien* ist auf 1972 datiert und erschien zuerst 1973. Verlangt ist Kapitel V, „Die ideale Sprechsituation“. Die Frage lautet: Wenn wahr oder richtig ist, worauf man sich begründet einigen kann, wie unterscheidet man dann eine *echte* Einigung von einer *falschen*?
+
+Die Antwort in Kurzform: Entscheidend ist, unter welchen Bedingungen die Einigung entstanden ist. Alle müssen die gleichen Chancen haben, mitzureden. Jede ernsthafte Rede setzt solche Bedingungen schon voraus, auch wenn sie nie ganz erfüllt sind.
+
+::: {.mehr titel="Genauer"}
+**1. Das Problem.** Nach Habermas ist eine Aussage dann berechtigt, wenn alle ihr in einem Diskurs zustimmen könnten. Aber Menschen einigen sich auch aus Angst, aus Bequemlichkeit oder weil sie getäuscht werden. Zählen darf nur eine *begründete* Einigung. Was macht sie aus?
+
+**2. Die Definition.** Man braucht ein Gespräch, in dem nichts als das bessere Argument wirkt:
+
+> Ideal nenne ich eine Sprechsituation, in der Kommunikationen nicht nur durch äußere kontingente Einwirkungen, sondern auch nicht durch Zwänge behindert werden, die sich aus der Struktur der Kommunikation selbst ergeben
+>
+> „Wahrheitstheorien“, in: *Vorstudien und Ergänzungen*, S. 177
+
+*Äußere* Einwirkungen sind zum Beispiel Drohungen oder Zeitdruck. *Innere* Zwänge liegen im Gespräch selbst, etwa wenn einer immer das letzte Wort hat. Frei von beidem ist ein Gespräch nur, wenn die Chancen gleich verteilt sind.
+
+**3. Die vier Bedingungen.** Alle haben die gleichen Chancen, bestimmte Arten von *Sprechakten* zu benutzen, also etwas mit Worten zu tun:
+
+| | Gleiche Chance … | Das sichert … |
+|:---|:---|:---|
+| 1 | ein Gespräch zu eröffnen und weiterzuführen, zu fragen und zu antworten | dass jeder mitreden kann |
+| 2 | zu behaupten, zu deuten, zu erklären und zu kritisieren | dass keine Meinung vor Kritik geschützt ist |
+| 3 | Einstellungen, Gefühle und Wünsche auszudrücken | dass alle ehrlich miteinander sind |
+| 4 | zu befehlen und sich zu widersetzen, zu erlauben und zu verbieten | dass niemand einseitig Vorrechte hat |
+
+Die ersten beiden Bedingungen betreffen das Argumentieren selbst. Die letzten beiden betreffen das Verhältnis der Menschen, die argumentieren. Ein Gespräch zwischen Chefin und Angestelltem kann also schon deshalb unfrei sein, weil nur einer von beiden Befehle geben darf.
+
+**4. Der Zweck.** Mit diesen Bedingungen hat man einen Maßstab. Nur mit Bezug auf die ideale Sprechsituation lässt sich eine vernünftige von einer trügerischen Einigung unterscheiden.
+
+**5. Gibt es das wirklich?** Diesen Einwand macht Habermas sich selbst. Echte Gespräche sind begrenzt, durch Raum, Zeit und die seelische Belastbarkeit der Menschen. Man kann sich dem Ideal durch gute Regeln und Einrichtungen annähern. Ob es erfüllt war, erkennt man oft erst hinterher. Seine Antwort:
+
+> Die ideale Sprechsituation ist weder ein empirisches Phänomen noch ein bloßes Konstrukt, sondern eine im Diskurs unvermeidliche, reziprok vorgenommene Unterstellung.
+>
+> „Wahrheitstheorien“, in: *Vorstudien und Ergänzungen*, S. 180
+
+Das heißt: Man kann sie nicht einfach beobachten (*kein empirisches Phänomen*). Sie ist aber auch nicht beliebig ausgedacht (*kein bloßes Konstrukt*). Wer jemanden mit Gründen überzeugen will, tut so, als ginge es fair zu. Und er erwartet dasselbe vom anderen (*reziprok*). Diese Unterstellung wirkt, auch wenn sie nicht stimmt. Denn nur wegen ihr kann man sich beschweren: „Du lässt mich nicht ausreden!“
+
+**6. Der Ausblick.** Im Gespräch greift man damit auf etwas vor, das noch nicht da ist: auf ein Zusammenleben ohne Zwang.
+
+**Zentrale Begriffe:** Diskurs, Konsens (begründet oder trügerisch), Geltungsanspruch, Sprechakt, Chancengleichheit, kontrafaktische Unterstellung (man setzt etwas voraus, das so nicht erfüllt ist), Vorgriff.
+
+**Was Habermas später änderte:** Vom Ausdruck *ideale Sprechsituation* rückte er ab, weil er nach einem Zustand klingt, den man herstellen könnte. Er sprach lieber von Voraussetzungen, die man beim Argumentieren unvermeidlich macht. Die Konsenstheorie der *Wahrheit* gab er auf: Ob es regnet, hängt nicht davon ab, worauf wir uns einigen. Bei moralischer *Richtigkeit* hielt er am Gedanken der Zustimmung fest.
+
+**Typische Prüfungsfragen:**
+
+1. Stelle die vier Bedingungen der idealen Sprechsituation dar und erkläre sie an einem Beispiel.
+2. Erläutere, warum Habermas sie weder für eine Tatsache noch für eine bloße Erfindung hält.
+3. Vergleiche Habermas mit Kant: Wie prüft man, ob eine Regel für alle gilt?
+4. Prüfe an einer Klassenkonferenz, einem Chat oder einer Talkshow, wie nah das Gespräch dem Ideal kommt.
+5. Beurteile: Ist ein Ideal nutzlos, das nie ganz erreicht wird?
+
+**Tipp zu Frage 5:** Ein Kompass zeigt nach Norden, auch wenn man nie am Nordpol ankommt. Der Einwand „Das gibt es doch nie“ trifft Habermas also nicht direkt. Stärker ist die Frage, ob die Gleichheit im Ideal schon vorausgesetzt statt begründet wird.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Bloße Fiktion:** Albrecht Wellmer und Ernst Tugendhat halten die ideale Sprechsituation für eine Konstruktion, die im wirklichen Gespräch wenig hilft. Habermas selbst hat den Begriff später zurückgenommen.
+- **Ein Zirkel:** Tugendhat wendet ein, dass gleiche Rechte im Gespräch schon eine moralische Forderung sind. Dann würde die Diskursethik voraussetzen, was sie begründen will.
+- **Zu wenig Begründung:** Karl-Otto Apel kritisiert von der anderen Seite. Ihm geht Habermas nicht weit genug, weil er auf eine Letztbegründung verzichtet.
+- **Wer fehlt am Tisch?** Nancy Fraser und andere zeigen, dass die bürgerliche Öffentlichkeit Frauen und Arbeiter ausschloss. Seyla Benhabib fordert, neben den allgemeinen Regeln auch den einzelnen Menschen mit seiner Geschichte zu sehen. Schwierig bleibt, wie man die beteiligt, die nicht mitreden können, etwa kleine Kinder oder künftige Generationen.
+- **Kommunikation oder System:** 1971 streitet Habermas mit Niklas Luhmann in einem gemeinsamen Buch. Luhmann bezweifelt, dass eine moderne Gesellschaft sich durch vernünftige Gespräche steuern lässt.
+- **Religion:** Hans Albert wirft ihm vor, mit seiner Offenheit für Religion die Aufklärung zu verraten. Andere sehen darin gerade eine faire Haltung in einer Gesellschaft mit vielen Überzeugungen.
+- **Wirkung:** Die Idee einer *deliberativen Demokratie*, die von öffentlicher Beratung lebt, geht wesentlich auf Habermas zurück. Seine Werke wurden in etwa 40 Sprachen übersetzt.
+
+## Lückentext
+
+::: {.lueckentext extra="Rang|Gewohnheit|Instinkt|Kompromiss"}
+Wer sich verständigen will, handelt [kommunikativ]{.luecke}. Wer andere nur für den eigenen Erfolg beeinflusst, handelt [strategisch]{.luecke}. Mit jeder Äußerung erheben wir Ansprüche auf Wahrheit, Richtigkeit und [Wahrhaftigkeit]{.luecke}. Den vertrauten Hintergrund unseres Alltags nennt Habermas [Lebenswelt]{.luecke}. Wirtschaft und Verwaltung bilden das [System]{.luecke}. Strittige Ansprüche prüft man im [Diskurs]{.luecke}, in dem nur das bessere [Argument]{.luecke} zählen soll. Die ideale Sprechsituation ist eine unvermeidliche [Unterstellung]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Jürgen Habermas"}
+:::
+
+## Zum Weiterlesen
+
+[Jürgen Habermas](https://plato.stanford.edu/entries/habermas/) in der Stanford Encyclopedia of Philosophy (englisch), [Lebenslauf](https://www.dhm.de/lemo/biografie/juergen-habermas) bei LeMO, [Nachruf der Goethe-Universität Frankfurt](https://www.uni-frankfurt.de/en/newsroom/meldungen/pressemitteilungen/2026/die-goethe-universitaet-trauert-um-juergen-habermas) und ein [Auszug aus dem Münchner Vortrag von 2004](https://germanhistory-intersections.org/de/wissen-und-bildung/ghis:document-30.pdf) (PDF). Auf dieser Seite: [Kant](kant.qmd) und [Hannah Arendt](arendt.qmd)

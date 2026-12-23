@@ -1,0 +1,12 @@
+---
+title: "Abitur in NRW"
+subtitle: "Was das Zentralabitur 2027 bis 2029 verlangt, und wo es hier erklärt wird."
+toc: false
+---
+
+Wähle Fach, Jahr und Kurs, oder suche nach einem Stichwort. Jeder Schwerpunkt führt zu den passenden Personen und Themen.
+
+::: {.abitursuche}
+:::
+
+Grundlage sind die amtlichen Vorgaben, zuletzt geprüft am 23. Dezember 2026. Sie nennen nur Schwerpunkte. Verbindlich bleibt der ganze Kernlehrplan, und die Vorgaben können sich ändern.

@@ -8,6 +8,8 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 |---|---|
 | `personen/<bereich>/<id>.qmd` | eine Seite pro Person; Bereiche bisher `philosophie`, `christentum`. Weitere Religionen = neuer Ordner |
 | `denkrichtungen/`, `gottesbeweise/`, `quiz/` | Themenseiten |
+| `religion/` | sechs Themenseiten zum Religionsabitur, geordnet nach den Inhaltsfeldern |
+| `abitur.qmd`, `_daten/abitur.yml` | Suche nach Abiturvorgaben NRW. Aus der YAML-Datei kommen auch die Hinweise auf den Personenseiten und der Schalter „Nur Abitur“ |
 | `_daten/epochen.yml`, `richtungen.yml`, `texte.yml` | Epochen, Denkrichtungen (mit Zielanker), Volltexte mit Herkunft und Rechten |
 | `_daten/personen.json`, `karten.json` | **erzeugt** von `scripts/build_daten.py` (pre-render), nicht im Git |
 | `texte/*.pdf` | Volltexte; neu gesetzte und geschnittene PDFs baut `tools/texte_bauen.py` aus heruntergeladenen Vorlagen |
@@ -21,7 +23,8 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 1. `personen/<bereich>/<id>.qmd` nach dem Muster von `kant.qmd` anlegen (Front Matter `person:`, `karten:` = Stufe 1 Grundlagen, `karten2:` = Stufe 2 Vertiefung). `nachname:` nur angeben, wenn danach sortiert werden soll (bei „Thomas von Aquin“ nicht). Der Dateiname bestimmt die Reihenfolge in der Seitenleiste. Optional Porträt `bilder/<id>.webp` mit Eintrag in `_daten/bilder.yml`. Zeitstrahl, Listen, Pop-up und Karteikarten entstehen daraus von selbst.
 2. Neue Denkrichtung: Eintrag in `richtungen.yml` **und** Überschrift mit passendem Anker in `denkrichtungen/`.
 3. Neuer Volltext: Eintrag in `texte.yml`, PDF nach `texte/`.
-4. Name in den Tabellen unter `denkrichtungen/` und `gottesbeweise/` verlinken.
+4. `verwandt:` unter `person:` mit `art: aehnlich` oder `kritik` ergibt den Abschnitt „Ähnliche Denker und Kritiker“. Hat die genannte Person eine Seite, wird sie verlinkt (gleicher Name wie im Titel). Bei lebenden Personen `gestorben:` weglassen.
+5. Name in den Tabellen unter `denkrichtungen/` und `gottesbeweise/` verlinken.
 
 Karten-IDs nie umbenennen: An ihnen hängt der Lernstand (`localStorage`, Schlüssel `karteikarten:sophia:v1`). Dasselbe gilt für Dateinamen von Seiten mit Karten, denn daraus entsteht der Themenschlüssel. Karten dürfen die Stufe wechseln.
 
@@ -31,7 +34,9 @@ Abgefragt wird nur, was jemand aufnimmt (Wunsch des Nutzers, damit es nicht zu v
 
 `theme/sophia.scss` gilt für beide Ansichten, Farben stehen nur in `hell.scss` und `dunkel.scss` (`--so-*`). In Extensions immer diese Variablen benutzen, für Text auf Akzentfarbe `--so-auf-akzent`. Vorgaben des Nutzers: Pergament-Hintergrund mit abwechselnden Bahnen (`theme/pergament.css`, Kacheln aus `tools/pergament.py`, das auch die Kontraste prüft), weiche Kanten, **kein** dicker Kopfbalken, Startseite als reine Auswahl wie bei `../mathe`, Einstellungen im ☰-Menü, Schalter mit erkennbaren Symbolen. Schrift Figtree liegt im Repo. Nach CSS-/JS-Änderungen an einer Extension deren Version in `.lua` und `_extension.yml` erhöhen, sonst liefert der Browser-Cache die alte Datei.
 
-Nächste sinnvolle Personen (Zentralabitur Philosophie NRW 2029): Hume, Rousseau, Sartre, Nussbaum, Feyerabend, Habermas. Außerdem Descartes, Anselm, Mill, Feuerbach, Bonhoeffer, Barth.
+**Pflicht (Vorgabe des Nutzers):** Alles, was in den Abiturvorgaben NRW steht, muss hier vorkommen, in Philosophie und beiden Religionslehren. Jedes Jahr die neuen Vorgaben prüfen und `abitur.yml` ergänzen; der Build bricht ab, wenn dort eine Person ohne Seite steht.
+
+Nächste sinnvolle Personen: Descartes, Anselm, Mill, Feuerbach, Bonhoeffer, Barth.
 
 ## Recht
 

@@ -28,6 +28,8 @@ SCANS = {
     "augustinus-bekenntnisse": ("diebekenntnisse00hertgoog", None, "Die Bekenntnisse, Buch I–X", "Augustinus"),
     "luther-freiheit": ("sendbriefpapstle03luthuoft", [(3, 3), (29, 53)], "Von der Freiheit eines Christenmenschen", "Martin Luther"),
     "kant-grundlegung": ("immanuelkantsgru00kant", [(5, 105)], "Grundlegung zur Metaphysik der Sitten", "Immanuel Kant"),
+    "hume-untersuchung": ("eineuntersuchung00hume_0", [(5, 5), (13, 205)], "Eine Untersuchung über den menschlichen Verstand", "David Hume"),
+    "rousseau-gesellschaftsvertrag": ("bub_gb_msI_AAAAYAAJ", [(5, 157)], "Über den Gesellschaftsvertrag", "Jean-Jacques Rousseau"),
     "nietzsche-genealogie": ("zurgenealogieder00niet", None, "Zur Genealogie der Moral", "Friedrich Nietzsche"),
 }
 

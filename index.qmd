@@ -33,6 +33,18 @@ Welche Standpunkte gibt es, und wer vertritt sie in welchem Buch?
 ### [Gottesbeweise](gottesbeweise/index.qmd)
 Die bekannten Argumente, die Kritik und die Antworten darauf.
 :::
+::: {}
+<i class="bi bi-book" aria-hidden="true"></i>
+
+### [Christliche Religion](religion/index.qmd)
+Mensch, Gott, Jesus, Kirche, Ethik und Hoffnung, evangelisch und katholisch.
+:::
+::: {}
+<i class="bi bi-mortarboard" aria-hidden="true"></i>
+
+### [Abitur in NRW](abitur.qmd)
+Was ist Pflicht? Suche nach Fach, Jahr und Kurs.
+:::
 ::::
 
 ## Üben

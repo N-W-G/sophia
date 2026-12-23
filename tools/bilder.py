@@ -21,9 +21,18 @@ SCHNITT = {
     "kant": ("kant2.jpg", 190, 100, 640),
     "nietzsche": ("nietz2.jpg", 270, 20, 880),
     "arendt": ("arendt3.jpg", 60, 40, 1160),
+    "hume": ("hume.jpg", 1000, 450, 3300),
+    "rousseau": ("rousseau.jpg", 40, 40, 900),
+    "sartre": ("sartre.jpg", 180, 30, 1230),
+    "nussbaum": ("nussbaum.jpg", 60, 20, 680),
+    "feyerabend": ("feyerabend.jpg", 170, 30, 330),
+    "habermas": ("habermas.jpg", 240, 220, 2000),
+    "comte-sponville": ("comte.jpg", 60, 0, 2050),
 }
 ZIEL.mkdir(exist_ok=True)
 for name, (datei, x, y, b) in SCHNITT.items():
+    if not (Path(sys.argv[1]) / datei).exists():
+        continue   # Vorlage nicht in diesem Ordner: vorhandenes Bild behalten
     with Image.open(Path(sys.argv[1]) / datei) as i:
         i.convert("RGB").crop((x, y, x + b, y + b * 5 // 4)).resize((480, 600), Image.LANCZOS).save(ZIEL / f"{name}.webp", quality=82, method=6)
     print(name, (ZIEL / f"{name}.webp").stat().st_size // 1024, "KB")

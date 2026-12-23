@@ -22,7 +22,7 @@ Erkenntnistheorie untersucht Quellen, Reichweite und Grenzen des Wissens. Der Ha
 
 **Standpunkt:** Sicheres Wissen ist nicht erreichbar oder zumindest nicht nachweisbar.
 
-**Vertreter:** Pyrrhon, Sextus Empiricus, teilweise David Hume
+**Vertreter:** Pyrrhon, Sextus Empiricus, teilweise [David Hume](../personen/philosophie/hume.qmd)
 
 **In den Büchern:** Sextus Empiricus sammelt im *Grundriss der pyrrhonischen Skepsis* Argumente, die jede Behauptung durch eine gleich starke Gegenbehauptung ausgleichen. Ziel ist Seelenruhe.
 
@@ -134,7 +134,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 |---|---|---|
 | Karl Popper | Theorien lassen sich nur widerlegen, nie beweisen. | *Logik der Forschung* (1934) |
 | Thomas S. Kuhn | Wissenschaft verläuft in Paradigmen und Revolutionen. | *Die Struktur wissenschaftlicher Revolutionen* (1962) |
-| Paul Feyerabend | Keine Methode gilt immer. | *Wider den Methodenzwang* (1975) |
+| [Paul Feyerabend](../personen/philosophie/feyerabend.qmd) | Keine Methode gilt immer. | *Wider den Methodenzwang* (1975) |
 
 Feyerabend zeigt am Beispiel Galileis, dass die Wissenschaft vorankam, *weil* jemand gegen die Regeln verstieß. Die Kapitel 1, 2, 3 und 5 gehören im Leistungskurs zum NRW-Abitur 2029.
 
@@ -152,7 +152,7 @@ Feyerabend zeigt am Beispiel Galileis, dass die Wissenschaft vorankam, *weil* je
 
 **Standpunkt:** Geistes- und Sozialwissenschaften erklären nicht nur, sie *verstehen*. Verstehen geschieht immer von einem eigenen Standort aus.
 
-**Vertreter:** Wilhelm Dilthey, Hans-Georg Gadamer (*Wahrheit und Methode*, 1960), Jürgen Habermas
+**Vertreter:** Wilhelm Dilthey, Hans-Georg Gadamer (*Wahrheit und Methode*, 1960), [Jürgen Habermas](../personen/philosophie/habermas.qmd)
 
 Habermas bindet Wahrheit an Verständigung: Als wahr darf gelten, worauf sich alle in einem herrschaftsfreien Gespräch einigen könnten (*ideale Sprechsituation*).
 

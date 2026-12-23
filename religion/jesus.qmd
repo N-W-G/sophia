@@ -1,0 +1,167 @@
+---
+title: "Jesus Christus"
+subtitle: "Was Jesus vom Reich Gottes sagte und tat, warum er starb und was Auferweckung heißt."
+karten:
+  rel-jesus-reich: ["Was meint Jesus mit dem Reich Gottes?", "Kein Gebiet, sondern Gottes Herrschaft: eine Welt, in der es nach seinem Willen gerecht zugeht. Mit Jesus beginnt sie schon (Mk 1,15)."]
+  rel-jesus-schon: ["Was bedeutet „schon jetzt und noch nicht“?", "Das Reich Gottes hat mit Jesus angefangen, ist aber noch nicht vollendet."]
+  rel-jesus-gleichnis: ["Wie arbeitet ein Gleichnis?", "Es erzählt aus dem Alltag und bricht dann mit den Erwartungen. So sollen die Hörer selbst Stellung nehmen."]
+  rel-jesus-konsequenz: ["Was heißt: Jesu Tod ist die Konsequenz seines Lebens?", "Er blieb seiner Botschaft treu, obwohl sie ihn in Konflikt mit den Mächtigen brachte, und wich der Gefahr nicht aus."]
+  rel-jesus-suehne: ["Wie ist Sühne biblisch zu verstehen?", "Nicht der Mensch besänftigt einen zornigen Gott. Gott selbst schafft Versöhnung (2 Kor 5,19)."]
+  rel-jesus-stellvertretung: ["Was meint stellvertretendes Leiden?", "Jesus trägt für andere, was sie nicht tragen können. Vorbild ist der Gottesknecht in Jes 53."]
+karten2:
+  rel-jesus-wunder: ["Was sollen die Wundererzählungen zeigen?", "Dass das Reich Gottes anbricht (Lk 11,20). Kranke und Ausgeschlossene gehören wieder dazu. Sie sind Glaubenszeugnisse, keine Protokolle."]
+  rel-jesus-antithesen: ["Was sind die Antithesen der Bergpredigt?", "Sätze nach dem Muster: Ihr habt gehört … Ich aber sage euch (Mt 5,21–48). Jesus verschärft die Tora, er hebt sie nicht auf (Mt 5,17)."]
+  rel-jesus-schuld: ["Wer ist historisch für die Kreuzigung verantwortlich?", "Der römische Statthalter Pontius Pilatus. Ein Teil der Jerusalemer Führung wirkte mit. „Die Juden“ trifft keine Schuld."]
+  rel-jesus-auferweckung: ["Was ist das älteste Zeugnis der Auferweckung?", "Die Formel in 1 Kor 15,3–5, die Paulus schon übernommen hat: gestorben, begraben, auferweckt, erschienen."]
+  rel-jesus-islam: ["Wie sieht der Islam Jesus (Isa)?", "Als bedeutenden Propheten und Messias, aber nicht als Gottes Sohn. Nach Sure 4,157–158 wurde er nicht gekreuzigt, sondern zu Gott erhoben."]
+---
+
+## Worum es geht
+
+Jesus von Nazareth war Jude und lebte in Galiläa. Um das Jahr 30 ließen ihn die Römer kreuzigen. Christen bekennen ihn als *Christus*, also als Messias. Diese Seite fragt, was er verkündete, wie sein Tod gedeutet wird und was Auferweckung heißt.
+
+## Das Reich Gottes
+
+> Die Zeit ist erfüllet, und das Reich Gottes ist herbeigekommen. Tut Buße und glaubt an das Evangelium!
+>
+> Mk 1,15 (Luther 1912)
+
+Gemeint ist kein Ort, sondern *Gottes Herrschaft*: Wo sie gilt, werden Kranke heil und Ausgegrenzte aufgenommen. Zwei Seiten gehören zusammen:
+
+- **Zuspruch:** Gott kommt euch entgegen, ohne Vorleistung.
+- **Anspruch:** Kehrt um und lebt danach.
+
+Das Reich ist *schon* da, wo Jesus handelt, aber *noch nicht* vollendet.
+
+::: {.mehr titel="Genauer"}
+**Schon:** Als Jesus nach dem Reich gefragt wird, sagt er, es sei bereits mitten unter den Menschen (Lk 17,21). **Noch nicht:** Im Vaterunser bittet er, dass es kommt. Diese Spannung heißt *eschatologischer Vorbehalt*: Kein Staat und keine Kirche darf behaupten, das Reich Gottes schon zu sein.
+
+**Jüdischer Hintergrund:** Dass Gott König ist und Recht schaffen wird, ist jüdische Hoffnung. Jesus übernimmt sie. Neu ist, wie eng er sie mit seinem eigenen Handeln verbindet.
+
+**Politisch oder innerlich?** Jesus rief nicht zum Aufstand auf. Harmlos war seine Botschaft trotzdem nicht: Wer sagt, dass Gott herrscht, begrenzt die Macht des Kaisers.
+:::
+
+## Gleichnisse
+
+Jesus erklärt das Reich Gottes nicht mit Begriffen, er erzählt.
+
+| Gleichnis | Worum es geht |
+|---|---|
+| **Senfkorn** (Mk 4,30–32) | Aus Kleinem wird Großes. |
+| **Selbstwachsende Saat** (Mk 4,26–29) | Das Reich wächst, ohne dass der Mensch es macht. |
+| **Verlorener Sohn** (Lk 15,11–32) | Der Vater nimmt den Heimkehrer auf, bevor der sich beweisen kann. |
+| **Arbeiter im Weinberg** (Mt 20,1–16) | Gottes Güte rechnet anders als wir. |
+| **Barmherziger Samariter** (Lk 10,25–37) | Nächster ist, wer hilft. |
+
+::: {.mehr titel="Genauer"}
+Gleichnisse beginnen vertraut und kippen dann. Der Samariter gehört zu einer Gruppe, die viele damals verachteten, und gerade er hilft. Wer zuhört, soll sich fragen: Auf welcher Seite stehe ich?
+
+**Auslegen in vier Schritten**
+
+1. Was wäre im Alltag normal?
+2. Wo bricht die Erzählung damit?
+3. Wen spricht sie an, und in welcher Lage?
+4. Was sagt sie über Gott, und was fordert sie?
+
+**Form:** Ein *Gleichnis* im engeren Sinn schildert einen typischen Vorgang, etwa das Wachsen der Saat. Eine *Parabel* erzählt einen besonderen Fall, etwa den vom verlorenen Sohn. In einer *Allegorie* steht jedes Element für etwas anderes. Die meisten Ausleger warnen davor, Jesu Gleichnisse Zug um Zug so zu entschlüsseln.
+:::
+
+## Wunder und Bergpredigt
+
+**Wunder** sind Zeichen: „So ich aber durch Gottes Finger die Teufel austreibe, so kommt ja das Reich Gottes zu euch“ (Lk 11,20). Wer geheilt ist, gehört wieder dazu.
+
+Die **Bergpredigt** (Mt 5–7) zeigt, wie Menschen unter Gottes Herrschaft leben:
+
+- *Seligpreisungen* als Zuspruch an Arme und Friedensstifter,
+- *Antithesen*, die Gebote verschärfen,
+- *Feindesliebe* (Mt 5,44),
+- die *Goldene Regel* (Mt 7,12).
+
+::: {.mehr titel="Genauer"}
+**Sind die Wunder geschehen?** Dass Jesus als Heiler bekannt war, halten die meisten Forscher für sicher. Die Texte wollen aber nicht berichten wie ein Protokoll, sondern Glauben wecken. Man fragt deshalb zuerst: Was *bedeutet* die Erzählung?
+
+**Kann man nach der Bergpredigt leben?**
+
+| Deutung | Gedanke |
+|---|---|
+| Zwei Stufen (Mittelalter) | Die strengen Räte gelten für besondere Christen, etwa im Kloster. |
+| [Luther](../personen/christentum/luther.qmd) | Sie gilt jedem für sich selbst, im Amt muss er andere schützen. |
+| Gesinnung | Es kommt auf die Haltung an. |
+| Wörtlich | Sie gilt auch politisch, etwa in den Friedenskirchen. |
+
+**Die andere Backe** (Mt 5,39) lässt sich auch als gewaltloser Widerstand lesen: nicht zurückschlagen, sich aber auch nicht ducken.
+
+**Nicht gegen das Judentum:** Jesus will die Tora erfüllen, nicht auflösen (Mt 5,17).
+:::
+
+## Warum Jesus starb
+
+*„Konsequenz seines Lebens“ ist in den katholischen Vorgaben für den Grundkurs genannt.*
+
+Jesus lebte so, wie er predigte, und geriet dadurch in Konflikte:
+
+- Er vergab Sünden und heilte am Sabbat.
+- Er aß mit Zöllnern und anderen, die gemieden wurden.
+- Er griff den Betrieb im Tempel an (Mk 11,15–18).
+- Man hielt ihn für einen möglichen König.
+
+Er hätte fliehen können und blieb. So gesehen ist sein Tod die **Konsequenz seines Lebens**: Treue zu Gott und den Menschen bis zuletzt.
+
+::: {.mehr titel="Genauer"}
+**Wer war verantwortlich?** Die Kreuzigung war eine römische Strafe, vor allem für Aufrührer und Sklaven. Das Urteil sprach Pontius Pilatus. Ein Teil der Jerusalemer Tempelführung wirkte wohl mit. Aus dem Satz, „die Juden“ hätten Jesus getötet, wurde später mörderischer Judenhass. Beide Kirchen weisen ihn zurück. Der katholische Katechismus sagt ausdrücklich, dass man den Juden diese Schuld nicht geben darf.
+
+**Stärke der Deutung:** Sie braucht keinen Gott, der ein Opfer verlangt. Kreuz und Leben Jesu gehören zusammen.
+
+**Schwäche:** Allein erklärt sie nicht, warum dieser Tod *für uns* wichtig ist. Auch andere starben für ihre Überzeugung. Dafür braucht es die Deutungen im nächsten Abschnitt.
+:::
+
+## Für uns gestorben
+
+*Sühnopfer: katholischer Leistungskurs. Stellvertretendes Leiden: Grund- und Leistungskurs.*
+
+| Deutung | Bild | Kern |
+|---|---|---|
+| **Sühnopfer** | Tempel (Lev 16; Röm 3,25) | Gott schafft die Trennung aus der Welt. |
+| **Stellvertretendes Leiden** | Gottesknecht (Jes 53) | Einer trägt, was andere tragen müssten. |
+| **Loskauf** | Freikauf von Sklaven (Mk 10,45) | Befreiung aus einer Macht. |
+| **Versöhnung** | Friedensschluss (2 Kor 5,19) | Gott macht den ersten Schritt. |
+
+Alle Bilder sagen: Dieser Tod geschah *für uns*.
+
+::: {.mehr titel="Genauer"}
+**Sühne** heißt nicht, dass Blut einen zornigen Gott beruhigt. Handelnder ist Gott: „Gott war in Christo und versöhnte die Welt mit ihm selber“ (2 Kor 5,19). Der Hebräerbrief betont, dass dieses Opfer *ein für alle Mal* geschah (Hebr 10,10–12). Weitere Opfer braucht es nicht.
+
+**Der Gottesknecht** leidet für andere, „durch seine Wunden sind wir geheilt“ (Jes 53,5). Im Judentum wird er oft auf das Volk Israel gedeutet.
+
+**Anselm von Canterbury** denkt rechtlich: Die Sünde verletzt Gottes Ehre, und nur ein Gottmensch kann das wiedergutmachen.
+
+**Kritik:** Braucht ein liebender Gott ein Opfer? Kann ein anderer meine Schuld tragen? Ein Text der EKD (*Für uns gestorben*, 2015) hält an der Sühne fest, versteht sie aber als Vergebung und Neuschöpfung und nicht als Strafe. Der katholische Katechismus betont Jesu freie Hingabe aus Liebe.
+:::
+
+## Auferweckung
+
+Der älteste Text ist eine Formel, die Paulus schon übernommen hat (1 Kor 15,3–5): Christus ist gestorben, begraben, auferweckt und erschienen.
+
+- *Auferweckung* betont: **Gott** handelt am toten Jesus.
+- *Auferstehung* betont: **Jesus** überwindet den Tod.
+
+Gemeint ist keine Rückkehr ins alte Leben, sondern ein neues Leben bei Gott. Damit stellt sich Gott auf die Seite des Gekreuzigten.
+
+::: {.mehr titel="Genauer"}
+**Was lässt sich historisch sagen?** Den Vorgang selbst schildert kein Evangelium. Gut belegt ist: Kurz nach der Kreuzigung sind Anhänger Jesu überzeugt, dass er lebt, und nehmen dafür Verfolgung in Kauf. Das älteste Zeugnis entstand nur wenige Jahre später.
+
+**Deutungen**
+
+- Rudolf Bultmann: Jesus ist in die Verkündigung hinein auferstanden. Entscheidend ist der Glaube, nicht ein Ereignis, das man prüfen könnte.
+- Wolfhart Pannenberg: Die Auferweckung ist ein Ereignis der Geschichte und lässt sich mit guten Gründen vertreten.
+- Kritiker wie Gerd Lüdemann erklären die Erscheinungen psychologisch.
+
+**Bedeutung:** Für Paulus hängt alles daran. Ohne Auferweckung wäre der Glaube vergeblich (1 Kor 15,14).
+
+**Andere Sicht:** Im Koran wird Jesus nicht gekreuzigt, sondern von Gott erhoben (Sure 4,157–158).
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Jesus Christus"}
+:::

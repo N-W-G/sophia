@@ -1,0 +1,160 @@
+---
+title: "Der Mensch in christlicher Sicht"
+subtitle: "Ebenbild Gottes, frei und verantwortlich, fehlbar und auf der Suche nach einem guten Leben."
+karten:
+  rel-mensch-ebenbild: ["Was heißt Imago Dei (Ebenbild Gottes)?", "Gott schafft den Menschen als sein Bild (Gen 1,26–27). Das gilt für alle. Es meint keine äußere Ähnlichkeit, sondern Würde, Beziehung zu Gott und Auftrag für die Welt."]
+  rel-mensch-freiheit: ["Was unterscheidet Freiheit von etwas und Freiheit zu etwas?", "Freiheit von: Kein Zwang hindert mich. Freiheit zu: Ich kann mich für etwas einsetzen. Christliche Freiheit ist geschenkt und führt zur Liebe (Gal 5,13)."]
+  rel-mensch-suende: ["Was bedeutet Sünde im Unterschied zu einzelnen Vergehen?", "Sünde meint zuerst eine gestörte Beziehung: zu Gott, zu anderen, zu sich selbst. Einzelne böse Taten folgen daraus."]
+  rel-mensch-rechtfertigung: ["Was heißt Rechtfertigung?", "Gott nimmt den Menschen an, ohne dass er es sich verdient hat: aus Gnade, durch den Glauben (Röm 3,28)."]
+  rel-mensch-gewissen: ["Wie beschreibt das Zweite Vatikanische Konzil das Gewissen?", "Als verborgenste Mitte des Menschen, wo er allein ist mit Gott (Gaudium et spes 16)."]
+  rel-mensch-enhancement: ["Was ist Human Enhancement?", "Die technische oder medizinische Steigerung gesunder Menschen. Therapie will dagegen eine Krankheit heilen oder lindern."]
+karten2:
+  rel-mensch-wille: ["Worüber streiten Erasmus und Luther?", "Erasmus: Der Mensch kann sich mit freiem Willen der Gnade zuwenden. Luther: Gegenüber Gott ist der Wille unfrei, das Heil ist allein Gottes Werk."]
+  rel-mensch-simul: ["Was heißt simul iustus et peccator?", "Zugleich gerecht und Sünder. Der Mensch ist von Gott ganz angenommen und bleibt doch einer, der Fehler macht."]
+  rel-mensch-konfessionen: ["Worin unterscheiden sich die Konfessionen beim Sündenverständnis?", "Evangelisch: Die Beziehung zu Gott ist im Kern zerstört. Katholisch: Die Natur des Menschen ist verwundet, aber nicht völlig verdorben, und kann mit der Gnade mitwirken."]
+  rel-mensch-aristoteles: ["Aristoteles und Jesus: Wo liegt der Unterschied beim guten Leben?", "Aristoteles: Glück entsteht durch eigene Tüchtigkeit und auch durch günstige Umstände. Jesus preist gerade Arme und Trauernde selig und verspricht ihnen Gottes Reich."]
+  rel-mensch-dignitas: ["Was wendet die Instruktion Dignitas personae (2008) gegen genetische Verbesserung ein?", "Sie fördert eugenisches Denken, stempelt weniger Begabte ab, verletzt die Gleichheit und gibt einigen Macht über andere (Nr. 27)."]
+---
+
+## Worum es geht
+
+Was ist der Mensch, und wie soll er leben? Die evangelischen Vorgaben fragen nach dem Menschen *zwischen Freiheit und Verantwortung*, die katholischen nach der *Sehnsucht nach einem gelingenden Leben*. Beide gehen vom selben Bild aus: Der Mensch ist von Gott gewollt, frei und fehlbar.
+
+## Ebenbild Gottes
+
+> Und Gott schuf den Menschen ihm zum Bilde, zum Bilde Gottes schuf er ihn; und schuf sie einen Mann und ein Weib.
+>
+> Gen 1,27 (Luther 1912)
+
+Das nennt man *Imago Dei*. Im Alten Orient galt oft der König als Bild eines Gottes. Hier ist es *jeder* Mensch. Drei Deutungen:
+
+- **Würde:** Der Wert hängt nicht von Leistung, Gesundheit oder Herkunft ab.
+- **Beziehung:** Gott spricht den Menschen an, und er kann antworten.
+- **Auftrag:** Er vertritt Gott auf der Erde und soll für sie sorgen.
+
+::: {.mehr titel="Genauer"}
+**Herrschen oder hüten?** Der Auftrag, sich die Erde untertan zu machen (Gen 1,28), wurde oft als Freibrief gelesen. Der zweite Schöpfungstext setzt einen anderen Ton: Der Mensch soll den Garten bebauen und bewahren (Gen 2,15). Mehr dazu unter [Schöpfung und Umwelt](ethik.qmd#schöpfung-und-umwelt).
+
+**Groß und klein zugleich:** Psalm 8 staunt, dass Gott den kleinen Menschen beachtet und ihm trotzdem Ehre gibt. Gen 2,7 erinnert an den Staub, aus dem er gemacht ist.
+
+**Geht das Bild durch die Sünde verloren?** Katholische Theologie sagt: Es wird verdunkelt, aber nie ausgelöscht. Die Reformatoren betonten stärker, wie sehr es zerstört ist. Dass die Würde jedem Menschen bleibt, vertreten heute beide Kirchen.
+
+**Mann und Frau:** Beide sind Bild Gottes. Eine Rangordnung lässt sich mit diesem Vers nicht begründen.
+:::
+
+## Freiheit und Verantwortung
+
+Paulus schreibt, Christen seien zur Freiheit berufen, und fügt an: „durch die Liebe diene einer dem andern“ (Gal 5,13). Freiheit ist hier ein *Geschenk*, kein eigener Erfolg. Wer angenommen ist, muss sich nicht ständig beweisen und wird frei für andere.
+
+| | Freiheit **von** | Freiheit **zu** |
+|---|---|---|
+| Frage | Was hindert mich? | Wofür setze ich mich ein? |
+| christlich | von Schuld, Angst und Selbstbeweis | zur Liebe und zum Dienst |
+
+In *Verantwortung* steckt Antwort: Jemand fragt mich. Kain weicht aus: „soll ich meines Bruders Hüter sein?“ (Gen 4,9)
+
+::: {.mehr titel="Genauer"}
+**Ist der Wille überhaupt frei?** 1524 verteidigt Erasmus von Rotterdam ihn: Sonst wären Gebote sinnlos. [Luther](../personen/christentum/luther.qmd) widerspricht 1525: In Alltagsdingen kann der Mensch wählen, aber sein Heil bewirkt allein Gott. Das Konzil von Trient hält fest, dass der freie Wille geschwächt, aber nicht erloschen ist.
+
+**Heute** kommt ein Einwand aus der Hirnforschung: Entscheidet mein Gehirn, bevor ich es merke? Die Deutung solcher Versuche ist umstritten. Ein Fingerdruck im Labor ist noch keine überlegte Entscheidung.
+
+**Freiheit ohne Gott:** Für [Jean-Paul Sartre](../personen/philosophie/sartre.qmd) ist der Mensch zur Freiheit *verurteilt*. Kein Schöpfer hat festgelegt, was er sein soll. Christlich ist Freiheit dagegen eine Antwort: Jemand hat mich zuerst angesprochen. Einig sind sich beide darin, dass man sich vor der Verantwortung nicht drücken kann.
+:::
+
+## Sünde und Rechtfertigung
+
+Sünde ist mehr als ein Regelverstoß. In Gen 3 will der Mensch sein wie Gott. Danach versteckt er sich und schiebt die Schuld weiter.
+
+- **Schuld:** Ich habe etwas Bestimmtes getan und stehe dafür ein.
+- **Sünde:** die gestörte Beziehung zu Gott, zu anderen und zu sich selbst.
+- **Vergebung:** Der Mensch wird nicht auf seine Tat festgelegt. Die Tat wird dabei nicht gutgeheißen.
+- **Rechtfertigung:** Gott nimmt den Sünder an, aus Gnade und ohne Vorleistung (Röm 3,28). Gute Taten sind die Folge, nicht die Bedingung.
+
+**Für heute übersetzt:** Mein Wert hängt nicht an Noten, Likes oder Leistung.
+
+::: {.mehr titel="Genauer"}
+**Paulus** beschreibt die Zerrissenheit: Er tut nicht das Gute, das er will, sondern das Böse, das er nicht will (Röm 7,19).
+
+**Erbsünde** meint keine Schuld, die biologisch vererbt wird. Der Gedanke dahinter: Jeder wird in eine Welt hineingeboren, in der schon Unrecht herrscht, und macht mit. Dazu passt der Begriff der *strukturellen Sünde*, etwa bei Ausbeutung in Lieferketten.
+
+**Luther** nennt den Christen *simul iustus et peccator*, zugleich gerecht und Sünder. Das Konzil von Trient betonte dagegen, dass die Gnade den Menschen auch innerlich verändert und er mit ihr mitwirkt.
+
+**1999** erklärten der Lutherische Weltbund und die katholische Kirche gemeinsam: Der Mensch wird allein aus Gnade angenommen, nicht wegen eigener Verdienste. Unterschiede bleiben, trennen die Kirchen in dieser Frage aber nicht mehr. Ein gemeinsames Abendmahl folgt daraus noch nicht.
+
+**Beichte:** katholisch ein Sakrament, evangelisch möglich, aber keine Pflicht.
+:::
+
+## Gewissen
+
+Im Gewissen beurteile ich, ob ich zu meinem Handeln stehen kann. Das Zweite Vatikanische Konzil nennt es die verborgenste Mitte des Menschen, in der er allein ist mit Gott (*Gaudium et spes* 16).
+
+Eine Gewissensentscheidung ist **kein Bauchgefühl**. Man braucht
+
+1. Kenntnis der Lage,
+2. Maßstäbe, etwa das Gebot der Nächstenliebe,
+3. den Blick auf die Folgen für andere,
+4. die Bereitschaft, für die Entscheidung einzustehen.
+
+::: {.mehr titel="Genauer"}
+**Kann das Gewissen irren?** Ja. [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd) sagt trotzdem: Wer gegen sein Gewissen handelt, handelt schlecht, denn er tut, was er selbst für falsch hält. Daraus folgt die Pflicht, das Gewissen zu *bilden*. Das Konzil fügt hinzu: Auch ein irrendes Gewissen verliert seine Würde nicht. Anders ist es, wenn sich jemand um die Wahrheit gar nicht kümmert.
+
+**Konfessionen:** Katholisch gehört zur Bildung des Gewissens auch die Lehre der Kirche. Evangelisch ist es vor allem an die Bibel gebunden. Luther berief sich 1521 in Worms darauf.
+
+**Andere Deutungen:** Freud sieht im Gewissen das *Über-Ich*, also verinnerlichte Gebote der Eltern. Für [Kant](../personen/philosophie/kant.qmd) ist es ein innerer Gerichtshof.
+
+**Beispiel:** Dietrich Bonhoeffer beteiligte sich am Widerstand gegen Hitler und war bereit, dafür Schuld auf sich zu nehmen.
+:::
+
+## Gelingendes Leben
+
+Alle Menschen wollen glücklich sein. Aber worin besteht das?
+
+| Weg | Glück ist … | offene Frage |
+|---|---|---|
+| **Konsum und Erfolg** | haben und besser sein | Wann ist es genug? |
+| **[Aristoteles](../personen/philosophie/aristoteles.qmd)** | tätig sein nach Vernunft und Tugend | Was ist mit denen, die Pech haben? |
+| **Christlich** | in Beziehung zu Gott und in Liebe leben | Vertröstet das auf später? |
+
+Die Seligpreisungen (Mt 5,3–12) drehen übliche Maßstäbe um: Glücklich genannt werden Arme, Trauernde und Friedensstifter. [Augustinus](../personen/christentum/augustinus.qmd) sagt, das Herz sei unruhig, bis es in Gott ruht.
+
+::: {.mehr titel="Genauer"}
+**Gelingen ist nicht dasselbe wie Glück haben.** Ein Leben kann gelingen, auch wenn Krankheit oder Scheitern dazugehören. Christlich darf es sogar Bruchstück bleiben, weil nicht der Mensch es vollenden muss.
+
+**Das Doppelgebot** (Mt 22,37–40) nennt drei Beziehungen: Gott lieben, den Nächsten lieben, *wie dich selbst*. Selbstliebe ist also mitgemeint, Selbstaufgabe nicht.
+
+**Partnerschaft** ist ein Beispiel. Die katholische Kirche versteht die Ehe als Sakrament, also als Zeichen für Gottes Treue. Für die evangelische Kirche ist sie kein Sakrament, steht aber unter Gottes Segen.
+
+**Vergleich in der Klausur:** Nenne erst das *Ziel*, dann den *Weg* und dann, *was beim Scheitern geschieht*. Am dritten Punkt wird der Unterschied am deutlichsten.
+:::
+
+## Selbstoptimierung
+
+*Im Leistungskurs Katholische Religionslehre 2027 verbindlich, zusammen mit Human Enhancement.*
+
+*Selbstoptimierung* heißt, ständig an sich zu arbeiten: Körper, Schlaf, Noten, Auftritt. *Human Enhancement* geht weiter. Technik oder Medizin soll gesunde Menschen steigern.
+
+| | Therapie | Enhancement |
+|---|---|---|
+| Ziel | heilen, lindern | steigern |
+| Beispiel | Mittel gegen ADHS | dasselbe Mittel vor der Klausur |
+
+Christlich spricht nichts dagegen, sich zu entwickeln. Die Frage ist, *warum*: Will ich Gaben entfalten, oder muss ich mir meinen Wert erst verdienen?
+
+::: {.mehr titel="Genauer"}
+**Kritische Punkte**
+
+- **Annahme:** Wer gerechtfertigt ist, ist schon vor jeder Verbesserung bejaht.
+- **Grenzen:** Sterblich und verletzlich zu sein gehört zum Geschöpf. Es ist kein Fehler im Bauplan.
+- **Gerechtigkeit:** Wer kann es sich leisten? Und wie frei ist, wer mithalten muss?
+
+Die Glaubenskongregation lehnt genetische Verbesserung ab (*Dignitas personae*, 2008, Nr. 27). Sie fördere eugenisches Denken, werte weniger Begabte ab und gebe einigen Macht über andere.
+
+**Was dafür spricht:** Der Mensch gestaltet sich seit jeher selbst, durch Bildung, Brillen, Impfungen. Auch dafür hat er Vernunft bekommen. Die Grenze zur Therapie ist fließend. Manche Theologen halten einzelne Eingriffe deshalb für vertretbar, wenn sie der ganzen Person dienen.
+
+**Transhumanismus** will den Menschen technisch überwinden. Dazu mehr unter [Heil ohne Gott](hoffnung.qmd#heil-ohne-gott).
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Der Mensch in christlicher Sicht"}
+:::

@@ -1,0 +1,146 @@
+---
+title: "Von Gott reden"
+subtitle: "Biblische Gottesbilder, ihre Grenzen und die Frage, wo Gott im Leid ist."
+karten:
+  rel-gott-jhwh: ["Was sagt der Gottesname in Ex 3,14?", "Luther 1912 übersetzt: ICH WERDE SEIN, DER ICH SEIN WERDE. Gott verspricht, da zu sein, lässt sich aber nicht festlegen."]
+  rel-gott-bilderverbot: ["Was will das Bilderverbot (Ex 20,4)?", "Es schützt Gottes Freiheit. Niemand soll ihn auf eine Figur oder eine Vorstellung festlegen."]
+  rel-gott-anthropomorph: ["Was heißt anthropomorphes Reden von Gott?", "Von Gott in menschlichen Bildern sprechen: Hirte, Vater, Mutter, Richter. Solche Bilder zeigen etwas, sind aber keine Beschreibung."]
+  rel-gott-analog: ["Was bedeutet analoge Rede von Gott?", "Wörter wie „gut“ gelten für Gott ähnlich wie für Menschen, und zugleich ist die Unähnlichkeit immer größer."]
+  rel-gott-preis: ["Was besagt „Leid als Preis der Freiheit“?", "Gott will freie Wesen, die lieben können. Wer lieben kann, kann auch verletzen. Diese Möglichkeit nimmt Gott in Kauf."]
+  rel-gott-solidarisch: ["Was besagt die Rede vom solidarischen Gott?", "Gott erklärt das Leid nicht, er teilt es. In Jesus am Kreuz ist er bei den Leidenden."]
+karten2:
+  rel-gott-hiob: ["Was ist die Pointe am Ende des Buches Hiob?", "Gott tadelt die Freunde, die das Leid erklärt haben, und gibt Hiob recht, der geklagt hat (Hiob 42,7)."]
+  rel-gott-greshake: ["Welchen Gedanken vertritt Gisbert Greshake?", "Leid ist der Preis der Freiheit und damit der Preis der Liebe. Eine Welt ohne diese Möglichkeit wäre eine Welt ohne Liebe."]
+  rel-gott-bonhoeffer: ["Wie redet Bonhoeffer 1944 vom Gott im Leid?", "Gott lässt sich aus der Welt ans Kreuz drängen. Er ist ohnmächtig und schwach in der Welt, und nur so ist er bei uns und hilft uns."]
+  rel-gott-trinitaet: ["Was meint der Glaube an den dreieinen Gott, und was nicht?", "Ein Gott in drei Personen: Vater, Sohn, Geist. Nicht gemeint sind drei Götter. Judentum und Islam lehnen die Lehre ab, weil sie Gottes Einheit gefährdet sehen."]
+  rel-gott-einwand: ["Welche zwei Einwände treffen beide Antworten auf das Leid?", "Freiheit erklärt weder Krankheiten noch Erdbeben. Und ein Gott, der nur mitleidet, hat dem Opfer noch nicht geholfen."]
+---
+
+## Worum es geht
+
+Die Bibel definiert Gott nicht, sie erzählt von ihm. Diese Seite zeigt, wie sie das tut, was solche Bilder leisten und wie man angesichts von Leid noch von Gott reden kann. Ob es ihn gibt, ist eine eigene Frage. Dazu gehören die [Gottesbeweise](../gottesbeweise/index.qmd), die [Religionskritik](../denkrichtungen/theologie.qmd#religionskritik) und für Katholische Religionslehre [André Comte-Sponville](../personen/philosophie/comte-sponville.qmd).
+
+## Biblische Gottesbilder
+
+| Bild | Stelle | Was es sagt |
+|---|---|---|
+| **Schöpfer** | Gen 1 | Die Welt ist gewollt. |
+| **Befreier** | Ex 20,2 | Gott führt aus der Sklaverei. |
+| **Bundespartner** | Ex 19,5–6 | Er bindet sich an Israel. |
+| **Mutter** | Jes 66,13 | Er tröstet. |
+| **der ganz Andere** | Hos 11,9 | Er ist kein Mensch. |
+| **Vater** | Lk 15,11–32 | Er läuft dem Verlorenen entgegen. |
+| **Liebe** | 1 Joh 4,16 | Sein Wesen ist Beziehung. |
+
+Kein Bild genügt allein. Erst zusammen ergeben sie einen Eindruck.
+
+::: {.mehr titel="Genauer"}
+**Der Gottesname:** Am Dornbusch fragt Mose nach Gottes Namen. Die Antwort lautet in der Übersetzung von 1912: „ICH WERDE SEIN, DER ICH SEIN WERDE“ (Ex 3,14). Darin steckt eine Zusage und eine Grenze. Gott ist da, aber er lässt sich nicht verfügbar machen.
+
+**Vor den Geboten die Befreiung:** Die Zehn Gebote beginnen nicht mit einer Forderung. Zuerst erinnert Gott daran, dass er Israel aus Ägypten geführt hat. Die Gebote sollen diese Freiheit schützen.
+
+**Kein Gegensatz der Testamente:** Der strenge Gott im Alten, der liebende im Neuen Testament: Das ist falsch und hat dem Judentum sehr geschadet. Von Erbarmen redet schon die Hebräische Bibel, und vom Gericht redet auch Jesus. Sein Gott ist der Gott Israels.
+:::
+
+## Reden in Bildern
+
+„Du sollst dir kein Bildnis machen“, so beginnt das *Bilderverbot* (Ex 20,4). Trotzdem steckt die Bibel voller Sprachbilder. Das passt zusammen: Ein Bild ist erlaubt, solange man es nicht mit Gott verwechselt.
+
+- **Anthropomorph** heißt: Man redet von Gott wie von einem Menschen.
+- **Analog** heißt: Man benutzt ein Wort ähnlich, nicht gleich. „Gott ist gut“ meint mehr als „Der Lehrer ist gut“.
+- **Negativ** heißt: Man sagt nur, was Gott *nicht* ist, zum Beispiel nicht begrenzt.
+
+::: {.mehr titel="Genauer"}
+Das Vierte Laterankonzil (1215) hat die Regel für die *Analogie* formuliert: Zwischen Schöpfer und Geschöpf lässt sich keine Ähnlichkeit nennen, ohne dass die Unähnlichkeit noch größer wäre. [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd) hat die Lehre ausgebaut.
+
+Karl Barth war misstrauisch. Von sich aus könne der Mensch nicht angemessen von Gott sprechen. Gott müsse sich selbst zeigen, und das habe er in Christus getan. Mehr dazu unter [Theologie seit der Aufklärung](../denkrichtungen/theologie.qmd#theologie-seit-der-aufklärung).
+
+**Vater, Mutter, Herr:** Feministische Theologie zeigt, dass rein männliche Bilder das Denken prägen: Wer Gott nur als Mann denkt, hält leicht Männer für gottähnlicher. Die Bibel kennt auch weibliche Bilder, etwa die tröstende Mutter (Jes 66,13).
+
+**Gegen Projektion:** Feuerbach meint, der Mensch male in Gott nur sich selbst. Das Bilderverbot nimmt diese Gefahr ernst.
+:::
+
+## Der dreieine Gott
+
+Christen glauben an *einen* Gott in drei Personen: **Vater**, **Sohn** und **Heiliger Geist**. Das heißt *Trinität*. In der Schöpfung, in Jesus und in den Glaubenden wirkt immer derselbe Gott. Das Bekenntnis will sagen: Gott ist schon in sich selbst Beziehung, also Liebe.
+
+**Judentum und Islam** bekennen ebenfalls einen Gott. Beide lehnen es ab, einen Menschen Gott zu nennen.
+
+::: {.mehr titel="Genauer"}
+Eine fertige Lehre steht nicht in der Bibel, wohl aber Formeln wie der Taufbefehl (Mt 28,19). Die Konzilien von Nizäa (325) und Konstantinopel (381) haben sie ausgearbeitet: *ein* Wesen, *drei* Personen. „Person“ heißt dabei nicht drei Einzelwesen mit je eigenem Bewusstsein.
+
+**Judentum:** „Höre, Israel“ (Dtn 6,4) bekennt den *einen* Gott. Jesus ist Jude, aber nicht Gottes Sohn im christlichen Sinn.
+
+**Islam:** Der *Tauhid*, die Einheit Gottes, ist die Mitte des Glaubens. Jesus (Isa) ist ein hoch geachteter Prophet und der Messias, aber ein Mensch.
+
+**Fair vergleichen:** Alle drei Religionen berufen sich auf Abraham und verehren den einen Schöpfer. Die Unterschiede sollte man weder verstecken noch als Rückstand der anderen darstellen.
+:::
+
+## Leid als Preis der Freiheit
+
+*In den katholischen Vorgaben für Grund- und Leistungskurs genannt.*
+
+Gott will Wesen, die lieben können. Liebe geht nur freiwillig. Wer frei ist, kann aber auch hassen und verletzen.
+
+1. Liebe setzt Freiheit voraus.
+2. Freiheit schließt die Möglichkeit zum Bösen ein.
+3. Wer Liebe will, muss diese Möglichkeit zulassen.
+4. Gott will das Leid nicht, er nimmt das Risiko in Kauf.
+
+Die Grundform (Augustinus, Plantinga) steht unter [Theodizee](../denkrichtungen/theologie.qmd#theodizee).
+
+::: {.mehr titel="Genauer"}
+Der katholische Theologe **Gisbert Greshake** machte den Gedanken 1978 mit dem Buch *Der Preis der Liebe* bekannt. Er dehnt ihn auf die Natur aus: Auch sie entwickelt sich in einem offenen Spiel. Freiheit konnte nur in einer solchen Welt entstehen, und dazu gehören Fehlschläge wie Krankheiten. **Armin Kreiner** verteidigt das Argument in *Gott im Leid* (1997).
+
+**Einwände**
+
+- **Zu teuer:** Ist die Freiheit der Täter so viel wert wie das Leben der Opfer? Iwan Karamasow bei Dostojewski will für diesen Preis keine Eintrittskarte in den Himmel.
+- **Zu grob:** Ein Erdbeben hat mit Freiheit nichts zu tun.
+- **Zu kalt:** Am Krankenbett tröstet das Argument nicht. Es will auch nicht trösten, sondern zeigen, dass Glaube und Leid sich nicht logisch ausschließen.
+:::
+
+## Der solidarische Gott
+
+*In den katholischen Vorgaben für den Leistungskurs, passend auch zum evangelischen Schwerpunkt „Leid und Tod“.*
+
+Hier wird das Leid nicht erklärt. Gefragt wird: *Wo ist Gott, wenn Menschen leiden?* Die Antwort: bei ihnen. Jesus stirbt mit dem Ruf „Mein Gott, mein Gott, warum hast du mich verlassen?“ (Mt 27,46). Wenn in ihm Gott da ist, dann kennt Gott das Leiden von innen.
+
+::: {.mehr titel="Genauer"}
+**Dietrich Bonhoeffer** schreibt am 16. Juli 1944 aus der Haft: „Gott ist ohnmächtig und schwach in der Welt und gerade und nur so ist er bei uns und hilft uns.“ Damit wendet er sich gegen einen Gott als Lückenbüßer, der einspringt, wenn wir nicht weiterwissen.
+
+**Jürgen Moltmann** führt das in *Der gekreuzigte Gott* weiter, siehe [Theodizee](../denkrichtungen/theologie.qmd#theodizee).
+
+**Was der Ansatz leistet:** Er nimmt die Opfer ernst und ruft dazu auf, selbst solidarisch zu sein.
+
+**Einwände**
+
+- Ein Arzt, der nur mitleidet, heilt nicht. Hoffnung gibt der Gedanke erst zusammen mit der Auferweckung.
+- Ist ein leidender Gott noch allmächtig?
+- Warum es das Leid überhaupt gibt, bleibt offen.
+:::
+
+## Klagen und Schweigen
+
+Die Bibel kennt noch einen Weg: Gott das Leid vorhalten. Viele Psalmen klagen laut. [Hiob](../denkrichtungen/theologie.qmd#theodizee) verlangt eine Antwort. Am Ende tadelt Gott nicht ihn, sondern die Freunde, die alles erklären konnten (Hiob 42,7).
+
+**Angemessen reden** heißt danach:
+
+- das Leid nicht schönreden und nicht als Strafe deuten,
+- *zu* Gott reden, nicht nur *über* ihn,
+- aushalten, dass eine Antwort fehlt,
+- helfen, wo es geht.
+
+::: {.mehr titel="Genauer"}
+**Psalm 22** beginnt mit Verlassenheit und endet mit Vertrauen. Klage ist also kein Zeichen für fehlenden Glauben. Nur wer noch mit Gott rechnet, kann ihn anklagen.
+
+**Der Tun-Ergehen-Zusammenhang** ist die Vorstellung, dass es Guten gut und Bösen schlecht geht. Hiobs Freunde schließen daraus rückwärts: Du leidest, also hast du gesündigt. Das Buch weist diesen Schluss zurück, und auch Jesus lehnt ihn ab (Joh 9,3).
+
+**Nach Auschwitz** ist die Frage schärfer geworden. Hans Jonas verzichtet auf Gottes Allmacht. Johann Baptist Metz will die Frage offen halten und an die Opfer erinnern.
+
+**Für die Klausur:** Unterscheide *erklären* (Preis der Freiheit), *mittragen* (solidarischer Gott) und *anklagen* (Hiob). Frage bei jedem Ansatz, wem er hilft: dem Denkenden oder dem Leidenden?
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Von Gott reden"}
+:::

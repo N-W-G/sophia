@@ -1,0 +1,157 @@
+---
+title: "Christliche Hoffnung"
+subtitle: "Weltende, Gericht, Tod und Auferstehung. Und die Frage, ob der Mensch sich selbst erlösen kann."
+karten:
+  rel-hoffnung-apokalyptik: ["Was heißt Apokalypse wörtlich, und was will Apokalyptik?", "Enthüllung. Sie deutet eine Krise: Die Weltmächte vergehen, am Ende setzt sich Gott durch. Sie will Bedrängte trösten."]
+  rel-hoffnung-eschatologie: ["Was unterscheidet Eschatologie und Apokalyptik?", "Eschatologie ist die Lehre von den letzten Dingen überhaupt. Apokalyptik ist eine besondere Form davon, mit Visionen, Bildern und zwei Weltzeiten."]
+  rel-hoffnung-daniel: ["In welcher Lage entstand das Danielbuch in seiner Endgestalt?", "Im 2. Jahrhundert v. Chr., als Antiochus IV. den jüdischen Glauben unterdrückte."]
+  rel-hoffnung-offenbarung: ["Womit endet die Offenbarung des Johannes?", "Mit dem neuen Himmel und der neuen Erde. Gott wohnt bei den Menschen, Tod und Leid gibt es nicht mehr (Offb 21,1–5)."]
+  rel-hoffnung-gericht: ["Warum kann das Gericht ein Hoffnungsbild sein?", "Weil Unrecht nicht das letzte Wort behält. Die Opfer bekommen Recht, und der Richter ist Christus, der selbst Opfer war."]
+  rel-hoffnung-auferstehung: ["Was unterscheidet Auferstehung und Unsterblichkeit der Seele?", "Unsterblich wäre die Seele von sich aus. Auferstehung ist ein Geschenk Gottes und meint den ganzen Menschen."]
+karten2:
+  rel-hoffnung-ganztod: ["Was besagt die Ganztodthese?", "Im Tod stirbt der ganze Mensch, auch die Seele. Neues Leben gibt allein Gott. Sie wurde vor allem in der evangelischen Theologie des 20. Jahrhunderts vertreten."]
+  rel-hoffnung-fegefeuer: ["Was meint die katholische Lehre vom Purgatorium?", "Eine Läuterung nach dem Tod für die, die zu Gott gehören, aber noch nicht ganz für ihn bereit sind. Die Reformatoren lehnten sie ab."]
+  rel-hoffnung-judentum: ["Welche Endzeithoffnungen kennt das Judentum?", "Die Tage des Messias, die Auferstehung der Toten und die kommende Welt (Olam ha-ba). Darüber gibt es viele Meinungen."]
+  rel-hoffnung-islam: ["Was lehrt der Koran über das Ende der Welt?", "Den Zeitpunkt kennt nur Gott. Dann folgen Auferstehung und Gericht, bei dem jede Tat gewogen wird (Sure 99,7–8)."]
+  rel-hoffnung-immanent: ["Was ist ein weltimmanenter Heilsentwurf?", "Eine Lehre, nach der das Heil in dieser Welt und durch den Menschen kommt, etwa bei Marx oder im Transhumanismus."]
+---
+
+## Worum es geht
+
+Worauf dürfen wir hoffen, für uns selbst und für die Welt? In Evangelischer Religionslehre stehen *apokalyptische Bilder von Angst und Hoffnung* im Mittelpunkt. In Katholischer Religionslehre geht es um *Tod und Auferstehung*, das *Gericht als Hoffnungsbild* (2027 und 2028) und im Leistungskurs um *weltimmanente Heilsentwürfe*.
+
+## Apokalyptik
+
+*Apokalypse* heißt nicht Untergang, sondern **Enthüllung**. Solche Texte entstehen in Krisen. Sie sagen Bedrängten: Die Mächtigen siegen nicht für immer.
+
+Typisch sind
+
+- Visionen, die ein Engel deutet,
+- Tiere, Zahlen und Farben als Zeichen,
+- zwei Weltzeiten: die alte vergeht, die neue kommt,
+- Kampf, Gericht und Neuschöpfung.
+
+*Eschatologie* ist der weitere Begriff. Er meint die Lehre von den letzten Dingen überhaupt.
+
+::: {.mehr titel="Genauer"}
+**Trost oder Drohung?** Beides steckt in den Bildern. Wer unterdrückt wird, hört Hoffnung. Wer sich sicher fühlt, hört eine Warnung. Gefährlich wird es, wenn Gruppen sich selbst zu den Geretteten zählen und andere zu Feinden Gottes erklären.
+
+**Kein Fahrplan:** Immer wieder haben Menschen das Datum des Endes berechnet. Jesus sagt dagegen, Tag und Stunde wisse niemand (Mk 13,32).
+
+**In der Gegenwart** kehren die Bilder wieder, in Filmen, Spielen und in der Klimadebatte. Meist fehlt dann der zweite Teil: Nach der Katastrophe kommt nichts Neues. Man spricht von einer *kupierten*, also abgeschnittenen Apokalypse.
+
+**Leitfragen für Bilder und Filme:** Wovor haben Menschen Angst? Wer rettet? Was bleibt danach? Und fordert das Bild zum Handeln auf, oder lähmt es?
+:::
+
+## Daniel und Offenbarung
+
+| | Daniel | Offenbarung |
+|---|---|---|
+| **Zeit** | 2. Jh. v. Chr. | Ende des 1. Jh. n. Chr. |
+| **Druck** | Antiochus IV. verfolgt fromme Juden | Kaiserkult in Kleinasien |
+| **Bilder** | vier Tiere, Menschensohn (Dan 7) | Lamm, Tier, sieben Siegel |
+| **Hoffnung** | Auferstehung der Toten (Dan 12,2) | neuer Himmel, neue Erde (Offb 21) |
+
+> … und der Tod wird nicht mehr sein, noch Leid noch Geschrei noch Schmerz wird mehr sein.
+>
+> Offb 21,4 (Luther 1912)
+
+::: {.mehr titel="Genauer"}
+**Daniel** spielt am Hof von Babylon, bekam seine letzte Form aber erst unter Antiochus IV. (175–164 v. Chr.). Die vier Tiere stehen für Weltreiche. Nach ihnen erhält einer, der wie ein Menschensohn aussieht, die Herrschaft (Dan 7,13–14). Christen deuten das auf Jesus, im Judentum denkt man oft an das Volk Israel.
+
+**Die Offenbarung** richtet sich an sieben Gemeinden in der heutigen Westtürkei. Ihr Verfasser Johannes schreibt von der Insel Patmos, wohl unter Kaiser Domitian. Ob es damals eine geplante Verfolgung gab, ist umstritten. Sicher war der Druck, den Kaiser zu verehren. Das *Tier* steht für Rom. Angekündigt wird ein Löwe, zu sehen ist aber ein geschlachtetes *Lamm* (Offb 5,5–6): Gott siegt nicht durch Gewalt.
+
+**Auslegung:** Zuerst fragt man, was die Bilder *damals* sagten. Wer sie als Geheimcode für heutige Politik liest, verfehlt den Text.
+:::
+
+## Judentum und Islam
+
+*In Evangelischer Religionslehre nur für den Leistungskurs: Apokalyptische Vorstellungen im interreligiösen Vergleich.*
+
+| | Judentum | Christentum | Islam |
+|---|---|---|---|
+| **Hoffnung** | Messias und kommende Welt | Wiederkunft Christi | Tag der Auferstehung |
+| **Messias** | wird erwartet | ist in Jesus gekommen | Jesus trägt den Titel, ist aber nur Mensch |
+| **Gericht** | ja, verschieden gedeutet | durch Christus | durch Gott, jede Tat wird gewogen |
+| **Zeitpunkt** | nicht berechnen | weiß nur Gott | weiß nur Gott |
+
+::: {.mehr titel="Genauer"}
+**Judentum:** Drei Themen kehren wieder: die Tage des Messias, die Auferstehung der Toten und die kommende Welt (*Olam ha-ba*). Eine verbindliche Lehre gibt es nicht. Maimonides zählt den Glauben an den Messias zu den Grundsätzen, warnt aber davor, sich Einzelheiten auszumalen. Das Reformjudentum hofft eher auf ein *messianisches Zeitalter*, an dem Menschen mitarbeiten.
+
+**Islam:** Der Koran schildert „die Stunde“ in starken Bildern. Die Sonne wird eingehüllt, Berge bewegen sich, die Bücher der Taten werden geöffnet (Sure 81). Nur Gott kennt den Zeitpunkt (Sure 33,63). Sein Gericht ist genau: Niemandem geschieht Unrecht (Sure 21,47). Der *Mahdi* und der Betrüger *Daddschal* stammen aus der Überlieferung, nicht aus dem Koran. Schiiten und Sunniten stellen sich den Mahdi verschieden vor.
+
+**Fair vergleichen:** Vergleiche Lehre mit Lehre, nicht das Ideal der einen mit Extremisten der anderen Religion.
+:::
+
+## Gericht als Hoffnungsbild
+
+*Verbindlich in Katholischer Religionslehre 2027 und 2028.*
+
+Das Jüngste Gericht hat vielen Angst gemacht. Benedikt XVI. nennt es in *Spe salvi* (2007, Nr. 44) zuerst ein **Bild der Hoffnung**. Drei Gründe:
+
+- **Gerechtigkeit:** Die Opfer der Geschichte sind nicht vergessen. Mörder behalten nicht recht.
+- **Ernst:** Es ist nicht gleichgültig, wie ich lebe.
+- **Gnade:** Richter ist Christus, der für die Menschen gestorben ist.
+
+::: {.mehr titel="Genauer"}
+**Gericht heißt aufrichten.** In der Bibel schafft ein Richter vor allem den Schwachen Recht. Nach Mt 25,31–46 zählt, was jemand für Hungrige, Fremde und Gefangene getan hat.
+
+**Gerechtigkeit und Gnade gehören zusammen** (Nr. 44 und 47). Nur Gnade würde das Unrecht wegwischen. Nur Gerechtigkeit würde allen Angst machen. Die Begegnung mit Christus beschreibt Benedikt wie ein Feuer, das die Unwahrheit verbrennt und den Menschen heilt. Er greift dafür 1 Kor 3,12–15 auf.
+
+**Argument für das ewige Leben:** Für Benedikt ist die Frage nach Gerechtigkeit das stärkste (Nr. 43). Er greift Adorno auf: Volle Gerechtigkeit müsste auch vergangenes Leid gutmachen.
+
+**Einwände:** Das Bild wurde benutzt, um Menschen gefügig zu machen. Und wer auf das Gericht wartet, könnte heute untätig bleiben. Dagegen steht Mt 25: Gerade das Gericht fragt nach dem Handeln.
+
+**Evangelisch** liegt der Akzent auf der Zusage: Wer glaubt, muss das Gericht nicht fürchten.
+:::
+
+## Tod und Auferstehung
+
+Christen hoffen, dass Gott den Menschen im Tod nicht fallen lässt. Paulus vergleicht das mit einem Samen: Gesät wird Vergängliches, auferweckt wird Unvergängliches (1 Kor 15,42–44).
+
+| Vorstellung | Kern |
+|---|---|
+| **Unsterbliche Seele** ([Platon](../personen/philosophie/platon.qmd)) | Die Seele löst sich vom Körper. |
+| **Auferstehung** | Gott schafft den *ganzen* Menschen neu. |
+| **Reinkarnation** (etwa Hinduismus) | Neue Leben, bis zur Erlösung. |
+| **Kein Danach** (Epikur) | Mit dem Tod endet alles. |
+
+::: {.mehr titel="Genauer"}
+**Katholische Lehre:** Im Tod trennt sich die Seele vom Leib. Sie lebt weiter und wartet auf die Auferstehung. Gleich nach dem Tod gibt es ein *besonderes* Gericht, am Ende das allgemeine. Das *Purgatorium* ist kein Ort der Qual, sondern Läuterung. *Hölle* heißt, sich selbst endgültig von Gott zu trennen.
+
+**Auferstehung im Tod:** Gisbert Greshake und Gerhard Lohfink sagen, sie geschehe schon im Tod, denn bei Gott gebe es unsere Zeit nicht. Joseph Ratzinger widersprach.
+
+**Evangelisch** vertraten Karl Barth und andere die *Ganztodthese*: Der ganze Mensch stirbt. Die Hoffnung liegt allein in Gottes Treue. Ein Fegefeuer lehnt die evangelische Kirche ab, weil dafür die biblische Grundlage fehle.
+
+**Leiblich** heißt nicht, dass Knochen wieder zusammengesetzt werden. Gemeint ist: Ich bleibe ich, mit meiner Geschichte und meinen Beziehungen.
+:::
+
+## Heil ohne Gott
+
+*In den katholischen Vorgaben für den Leistungskurs: weltimmanente Glücks- und Heilsentwürfe.*
+
+*Weltimmanent* heißt: Das Heil kommt in dieser Welt und durch den Menschen.
+
+| Entwurf | Verspricht | Rückfrage |
+|---|---|---|
+| **Marxismus** | klassenlose Gesellschaft | Und wer vorher litt? |
+| **Fortschritt, Technik** | immer besseres Leben | Wächst auch die Moral? |
+| **Transhumanismus** | Sieg über Alter und Tod | Für wen, und wozu? |
+| **Konsum, Wellness** | Glück jetzt | Hält es dem Leid stand? |
+
+Die christliche Hoffnung sagt: Vollenden kann nur Gott. Das entlastet den Menschen, entlässt ihn aber nicht.
+
+::: {.mehr titel="Genauer"}
+***Spe salvi*** würdigt, wie genau Marx die Not seiner Zeit beschrieb. Sein Irrtum sei gewesen zu glauben, mit der Wirtschaft werde auch der Mensch gut (Nr. 20–21). Technischer Fortschritt lässt sich ansammeln, moralischer nicht. Jeder Mensch muss sich neu entscheiden (Nr. 24).
+
+**Der Gegenvorwurf** stammt von Marx selbst: Religion vertröste auf das Jenseits. Darauf antwortet das Konzil: Die Erwartung der neuen Erde darf die Sorge für diese nicht schwächen, sondern soll sie anspornen. Irdischer Fortschritt und Reich Gottes sind aber zu unterscheiden (*Gaudium et spes* 39).
+
+**Eschatologischer Vorbehalt:** Alles Erreichte bleibt vorläufig. Das schützt vor Ideologien, die für eine perfekte Zukunft heute Menschen opfern.
+
+**Utopien** sind trotzdem nicht wertlos. Ernst Bloch sah in der Hoffnung eine Kraft, die Welt zu verändern. Jürgen Moltmann nahm das in seiner *Theologie der Hoffnung* (1964) auf.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Christliche Hoffnung"}
+:::

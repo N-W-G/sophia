@@ -19,6 +19,13 @@ person:
     - titel: "Summa contra gentiles"
       jahr: "um 1259–1265"
       inhalt: "Verteidigung des christlichen Glaubens gegenüber Menschen, die ihn nicht teilen. Die ersten drei Bücher argumentieren nur mit der Vernunft, das vierte behandelt, was allein die Offenbarung lehrt."
+  verwandt:
+    - {name: "Aristoteles", art: aehnlich, text: "Für Thomas einfach „der Philosoph“. Von ihm stammen Begriffe wie Form, Stoff und Ziel."}
+    - {name: "Albertus Magnus", art: aehnlich, text: "Sein Lehrer in Köln, der die Schriften des Aristoteles für die Theologie erschloss."}
+    - {name: "Averroes", art: aehnlich, text: "Der islamische Gelehrte Ibn Ruschd. Thomas nutzt seine Aristoteles-Kommentare, widerspricht ihm aber bei der Lehre vom Geist."}
+    - {name: "Anselm von Canterbury", art: kritik, text: "Will Gott allein aus dem Begriff beweisen. Thomas lässt das nicht gelten und geht von der Erfahrung aus."}
+    - {name: "Martin Luther", art: kritik, text: "Wirft der Scholastik vor, Aristoteles über die Bibel zu stellen."}
+    - {name: "Immanuel Kant", art: kritik, text: "Bestreitet, dass man von der Welt auf einen notwendigen Urheber schließen darf."}
 karten:
   thomas-fuenf-wege: ["Von welchen fünf Beobachtungen gehen die fünf Wege aus?", "1. Bewegung, 2. Wirkursachen, 3. Möglichkeit und Notwendigkeit, 4. Stufen der Vollkommenheit, 5. Zielgerichtetheit der Natur."]
   thomas-glaube-vernunft: ["Wie verhalten sich Glaube und Vernunft bei Thomas?", "Beide stammen von Gott und können sich nicht widersprechen. Manches erkennt die Vernunft allein (dass Gott ist), anderes nur der Glaube (die Dreifaltigkeit)."]

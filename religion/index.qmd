@@ -1,0 +1,16 @@
+---
+title: "Christliche Religion"
+subtitle: "Sechs Themen, geordnet wie die Inhaltsfelder im Religionsunterricht der Oberstufe."
+toc: false
+---
+
+| Thema | Worum es geht |
+|---|---|
+| [Der Mensch](mensch.qmd) | Freiheit, Verantwortung und die Suche nach einem gelingenden Leben |
+| [Die Gottesfrage](gott.qmd) | Von Gott reden, auch angesichts von Leid |
+| [Jesus Christus](jesus.qmd) | Reich Gottes, Kreuz und Auferweckung |
+| [Kirche](kirche.qmd) | Auftrag, Selbstverständnis und Verhältnis zum Staat |
+| [Christliche Ethik](ethik.qmd) | Frieden, Gerechtigkeit, Schöpfung und Menschenwürde |
+| [Hoffnung](hoffnung.qmd) | Apokalyptik, Gericht, Tod und Auferstehung |
+
+Evangelische und katholische Sicht stehen nebeneinander, wo sie sich unterscheiden. Welcher Punkt in welchem Jahr verlangt wird, zeigt die Seite [Abitur in NRW](../abitur.qmd).

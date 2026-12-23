@@ -109,7 +109,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 **Standpunkt:** Philosophie soll die Gesellschaft nicht nur beschreiben, sondern zeigen, wo sie Menschen unfrei macht.
 
-**Vertreter:** Max Horkheimer, Theodor W. Adorno, Herbert Marcuse, Jürgen Habermas, Axel Honneth
+**Vertreter:** Max Horkheimer, Theodor W. Adorno, Herbert Marcuse, [Jürgen Habermas](../personen/philosophie/habermas.qmd), Axel Honneth
 
 **In den Büchern:** Adornos *Minima Moralia* (1951) besteht aus kurzen Stücken über den Alltag. Habermas entwickelt in der *Theorie des kommunikativen Handelns* (1981) einen Maßstab für die Kritik: das Gespräch, in dem nur das bessere Argument zählt.
 
@@ -139,7 +139,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 - **John Rawls** (*Eine Theorie der Gerechtigkeit*, 1971): Hinter dem *Schleier des Nichtwissens* würden wir gleiche Grundfreiheiten wählen. Ungleichheiten sind nur erlaubt, wenn sie den Schwächsten nützen.
 - **Robert Nozick** (*Anarchie, Staat, Utopia*, 1974): Wer sein Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen.
-- **Martha Nussbaum** (*Die Grenzen der Gerechtigkeit*, 2006): Gerecht ist eine Gesellschaft, die allen ein Mindestmaß an Fähigkeiten sichert. Auszüge gehören zum NRW-Abitur 2029.
+- **[Martha Nussbaum](../personen/philosophie/nussbaum.qmd)** (*Die Grenzen der Gerechtigkeit*, 2006): Gerecht ist eine Gesellschaft, die allen ein Mindestmaß an Fähigkeiten sichert. Auszüge gehören zum NRW-Abitur 2029.
 
 ::: {.mehr titel="Torte, Basketball und Fähigkeiten"}
 **Das Gedankenexperiment:** Ihr teilt eine Torte, und wer schneidet, bekommt das letzte Stück. Er wird gerecht schneiden. So wirkt der *Schleier des Nichtwissens*: Weil ich auch der Ärmste sein könnte, sorge ich vor.

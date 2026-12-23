@@ -6,3 +6,5 @@ _daten/karten.json
 **/*.quarto_ipynb
 __pycache__/
 .DS_Store
+_daten/abitur.json
+/_entwurf/
