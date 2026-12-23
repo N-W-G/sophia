@@ -1,0 +1,143 @@
+-- lebensbilder.lua – Bausteine rund um Personenseiten. Daten: _daten/personen.json (aus scripts/build_daten.py).
+--
+--   ::: {.zeitstrahl}                        Zeitstrahl mit Filtern und Pop-up
+--   ::: {.personenliste bereich="…"}         Karten aller Personen; Filter: bereich, epoche, richtung (alle optional)
+--   ::: {.werke}                             Hauptwerke der Person dieser Seite, mit PDF-Leser und Download
+--   ::: {.textquellen}                       Herkunft und Rechtslage aller Volltexte
+--
+-- Auf Seiten mit "person:" im Front-Matter steht oben automatisch ein Steckbrief.
+
+local daten
+local function lade()
+  if daten then return daten end
+  local pfad = pandoc.path.join({ quarto.project.directory or ".", "_daten", "personen.json" })
+  local f = assert(io.open(pfad, "r"), "lebensbilder: " .. pfad .. " fehlt (scripts/build_daten.py laufen lassen)")
+  daten = quarto.json.decode(f:read("a"))
+  f:close()
+  return daten
+end
+
+local function wurzel() return (quarto.project.offset or ".") .. "/" end
+local function esc(s)
+  return (tostring(s or ""):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub('"', "&quot;"))
+end
+local function roh(s) return pandoc.RawBlock("html", s) end
+local function hat(liste, wert)
+  for _, x in ipairs(liste) do if x == wert then return true end end
+  return false
+end
+
+local function abhaengigkeiten()
+  quarto.doc.add_html_dependency({
+    name = "lebensbilder", version = "0.1.0",
+    stylesheets = { "lebensbilder.css" },
+    scripts = { { path = "lebensbilder.js", afterBody = true } },
+  })
+end
+
+local function chips(p)
+  local d, t = lade(), {}
+  for _, r in ipairs(p.richtungen) do
+    local x = d.richtungen[r]
+    t[#t + 1] = '<a class="pe-chip" href="' .. wurzel() .. esc(x.seite) .. '">' .. esc(x.name) .. "</a>"
+  end
+  return table.concat(t, " ")
+end
+
+local function steckbrief(p)
+  local s = '<div class="pe-steckbrief"><p class="pe-kurz">' .. p.kurz .. "</p><dl>"
+  s = s .. "<div><dt>Lebensdaten</dt><dd>" .. esc(p.lebensdaten) .. "</dd></div>"
+  if p.orte then s = s .. "<div><dt>Wirkungsorte</dt><dd>" .. esc(p.orte) .. "</dd></div>" end
+  s = s .. "<div><dt>Denkrichtungen</dt><dd>" .. chips(p) .. "</dd></div>"
+  if p.abitur and p.abitur ~= "" then
+    s = s .. '<div class="pe-abi"><dt>Schule in NRW</dt><dd>' .. p.abitur .. "</dd></div>"
+  end
+  return roh(s .. "</dl></div>")
+end
+
+local function textlinks(key)
+  local t = lade().texte[key]
+  local url = wurzel() .. "texte/" .. key .. ".pdf"
+  local mb = string.format("%.1f", t.mb):gsub("%.", ",")
+  local art = t.art == "scan" and "Scan der Ausgabe" or "neu gesetzt"
+  if t.schrift then art = art .. ", " .. t.schrift end
+  return '<div class="pe-text"><a class="pe-pdf" href="' .. url .. '" target="_blank" rel="noopener" data-pdf="' .. esc(t.titel) .. '">'
+    .. '<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Lesen</a>'
+    .. '<a class="pe-laden" href="' .. url .. '" download><i class="bi bi-download" aria-hidden="true"></i> PDF, ' .. mb .. " MB</a>"
+    .. '<span class="pe-ausgabe">' .. esc(t.ausgabe) .. " (" .. esc(art) .. ")</span></div>"
+end
+
+local function werke(p)
+  local s = '<div class="pe-werke">'
+  for _, w in ipairs(p.werke) do
+    s = s .. '<section class="pe-werk"><h3 class="pe-werktitel anchored">' .. w.titel_html .. ' <span class="pe-jahr">' .. esc(w.jahr) .. "</span></h3>"
+      .. "<p>" .. w.inhalt .. "</p>"
+    if w.pdf then s = s .. textlinks(w.pdf) end
+    if w.extern then
+      s = s .. '<div class="pe-text"><a class="pe-extern" href="' .. esc(w.extern.url) .. '" target="_blank" rel="noopener">'
+        .. '<i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> ' .. esc(w.extern.name) .. "</a></div>"
+    end
+    s = s .. "</section>"
+  end
+  return roh(s .. "</div>")
+end
+
+local function liste(attr)
+  local s = '<div class="pe-liste">'
+  for _, p in ipairs(lade().personen) do
+    if (not attr.bereich or p.bereich == attr.bereich) and (not attr.epoche or p.epoche == attr.epoche)
+      and (not attr.richtung or hat(p.richtungen, attr.richtung)) then
+      s = s .. '<a class="pe-karte" href="' .. wurzel() .. p.seite .. '"><strong>' .. esc(p.name) .. '</strong><span class="pe-daten">'
+        .. esc(p.lebensdaten) .. "</span><span>" .. p.kurz .. "</span></a>"
+    end
+  end
+  return roh(s .. "</div>")
+end
+
+local function zeitstrahl()
+  local json = quarto.json.encode(lade()):gsub("</", "<\\/")
+  return roh('<div class="pe-zeitstrahl" data-wurzel="' .. wurzel() .. '"><script type="application/json">' .. json .. "</script></div>")
+end
+
+local function textquellen()
+  local d, keys = lade(), {}
+  for k in pairs(d.texte) do keys[#keys + 1] = k end
+  table.sort(keys)
+  local s = '<table class="table pe-quellen"><thead><tr><th>Text</th><th>Ausgabe</th><th>Gemeinfrei, weil</th></tr></thead><tbody>'
+  for _, k in ipairs(keys) do
+    local t = d.texte[k]
+    s = s .. '<tr><td><a href="' .. wurzel() .. "texte/" .. k .. '.pdf">' .. esc(t.titel) .. "</a></td><td>" .. esc(t.ausgabe)
+      .. ' (<a href="' .. esc(t.url) .. '" target="_blank" rel="noopener">Vorlage</a>)</td><td>' .. esc(t.rechte) .. "</td></tr>"
+  end
+  return roh(s .. "</tbody></table>")
+end
+
+function Pandoc(doc)
+  if not quarto.doc.is_format("html:js") then return doc end
+  local person
+  if doc.meta.person then
+    local id = pandoc.utils.stringify(doc.meta.person.id)
+    for _, p in ipairs(lade().personen) do if p.id == id then person = p end end
+    assert(person, "lebensbilder: " .. id .. " fehlt in personen.json")
+  end
+  local benutzt = person ~= nil
+  local function ersetze(block)
+    benutzt = true
+    return block
+  end
+  doc = doc:walk({
+    Div = function(el)
+      local c = el.classes
+      if c:includes("zeitstrahl") then return ersetze(zeitstrahl()) end
+      if c:includes("personenliste") then return ersetze(liste(el.attributes)) end
+      if c:includes("textquellen") then return ersetze(textquellen()) end
+      if c:includes("werke") then
+        assert(person, "lebensbilder: .werke braucht person: im Front-Matter")
+        return ersetze(werke(person))
+      end
+    end,
+  })
+  if person then doc.blocks:insert(1, steckbrief(person)) end
+  if benutzt then abhaengigkeiten() end
+  return doc
+end

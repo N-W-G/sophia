@@ -1,0 +1,218 @@
+---
+title: "Gottesbeweise"
+subtitle: "Argumente für die Existenz Gottes, ihre Kritik und die Antworten darauf"
+kartenstapel: "Gottesbeweise"
+karten:
+  gb-a-priori: ["Welcher Gottesbeweis kommt ohne Erfahrung aus (*a priori*)?", "Der ontologische. Er geht nur vom Begriff Gottes aus. Kosmologischer und teleologischer Beweis setzen bei der Erfahrung an (*a posteriori*)."]
+  gb-anselm: ["Wie argumentiert Anselm von Canterbury?", "Gott ist das, worüber hinaus nichts Größeres gedacht werden kann. Existierte er nur im Verstand, könnte man etwas Größeres denken: dasselbe, aber wirklich. Also existiert Gott wirklich."]
+  gb-gaunilo: ["Was wendet Gaunilo gegen Anselm ein?", "So ließe sich auch eine vollkommene Insel herbeibeweisen. Anselm antwortet: Der Gedanke gilt nur für das, worüber hinaus nichts Größeres gedacht werden kann, nicht für Inseln."]
+  gb-kant-onto: ["Wie kritisiert Kant den ontologischen Beweis?", "Sein ist kein reales Prädikat: Existenz fügt dem Begriff einer Sache nichts hinzu. Hundert wirkliche Taler enthalten nicht mehr als hundert mögliche."]
+  gb-kosmologisch: ["Wovon geht der kosmologische Beweis aus?", "Von der Existenz der Welt: Alles Bedingte, Bewegte oder Zufällige braucht einen Grund. Die Reihe muss in etwas enden, das nicht mehr begründet werden muss."]
+  gb-kosmo-kritik: ["Nenne zwei Einwände gegen den kosmologischen Beweis.", "1. Kausalität gilt nur innerhalb der Erfahrung (Kant). 2. Die Welt als Ganzes könnte ohne Ursache sein (Hume, Russell)."]
+  gb-teleologisch: ["Wovon geht der teleologische Beweis aus?", "Von Ordnung und Zweckmäßigkeit in der Natur. Sie verweist auf einen planenden Geist. Bekannt ist Paleys Vergleich mit einer Uhr."]
+  gb-darwin: ["Warum trifft Darwin den teleologischen Beweis?", "Variation und natürliche Auslese erklären Anpassung ohne Planer."]
+  gb-feinabstimmung: ["Was ist das Argument der Feinabstimmung?", "Schon kleine Änderungen der Naturkonstanten hätten Leben unmöglich gemacht. Das spreche für Absicht. Gegner verweisen etwa auf viele Universen."]
+  gb-moralisch: ["Wie argumentiert Kants moralischer „Beweis“?", "Das höchste Gut verlangt, dass Tugend und Glück zusammenfallen. Nur Gott könnte das sichern. Deshalb postuliert die praktische Vernunft Gott. Das ist kein Wissen, sondern ein Vernunftglaube."]
+  gb-pascal: ["Ist Pascals Wette ein Gottesbeweis?", "Nein. Sie zeigt nicht, dass Gott existiert, sondern dass es klug sei, auf ihn zu setzen: Gewinnt man, gewinnt man alles, verliert man, fast nichts."]
+  gb-euthyphron: ["Welche Frage stellt das Euthyphron-Dilemma?", "Ist etwas gut, weil Gott es will, oder will Gott es, weil es gut ist? Im ersten Fall wirkt Moral willkürlich, im zweiten ist sie unabhängig von Gott."]
+---
+
+## Überblick
+
+| Beweis | Ausgangspunkt | Art | Fürsprecher | Kritik |
+|---|---|---|---|---|
+| ontologisch | der Begriff Gottes | *a priori* | Anselm, Descartes, Gödel | Gaunilo, Thomas, Kant |
+| kosmologisch | die Existenz der Welt | *a posteriori* | Aristoteles, Thomas, Leibniz | Hume, Kant, Russell |
+| teleologisch | die Ordnung der Natur | *a posteriori* | Thomas, Paley, Swinburne | Hume, Kant, Darwin |
+| moralisch | das moralische Bewusstsein | praktisch | Kant, Newman, Lewis | Nietzsche, Mackie |
+
+Die Namen *ontologisch*, *kosmologisch* und *physikotheologisch* (für teleologisch) verwendet [Kant](../personen/philosophie/kant.qmd) in der *Kritik der reinen Vernunft*. Er hält alle drei für gescheitert.
+
+*A priori* heißt: unabhängig von Erfahrung. *A posteriori* heißt: auf Erfahrung gestützt.
+
+::: {.callout-note title="Gibt es einen deontologischen Gottesbeweis?"}
+So heißt keiner der klassischen Beweise. *Deontologisch* nennt man eine [Ethik der Pflicht](../denkrichtungen/ethik.qmd#deontologische-ethik), vor allem die von Kant. Wer an Pflicht und Gott zugleich denkt, meint meist den *moralischen* Beweis. Der Name klingt außerdem fast wie *ontologisch* und *teleologisch*.
+:::
+
+## Der ontologische Beweis
+
+::: {.zug .argument}
+**Anselm von Canterbury**, *Proslogion*, Kapitel 2–4 (1077/78)
+
+1. Gott ist das, worüber hinaus nichts Größeres gedacht werden kann. Das versteht auch, wer Gott leugnet.
+2. Also existiert es zumindest im Verstand.
+3. Wirklich zu existieren ist größer, als nur gedacht zu werden.
+4. Existierte es nur im Verstand, könnte man etwas Größeres denken. Das widerspricht Satz 1.
+5. Also existiert Gott auch in Wirklichkeit.
+
+**René Descartes** (*Meditationen* V) formuliert es kürzer: Gott ist das vollkommene Wesen. Existenz gehört zur Vollkommenheit wie die Winkelsumme zum Dreieck.
+:::
+
+::: {.zug .einwand}
+**Gaunilo von Marmoutiers**, ein Mönch und Zeitgenosse: Dann gäbe es auch die vollkommenste aller Inseln, nur weil ich sie mir denken kann.
+:::
+
+::: {.zug .antwort}
+**Anselm:** Das Argument gilt nur für dieses Eine. Eine Insel kann man sich auch als nicht existierend denken. Bei dem, worüber hinaus nichts Größeres gedacht werden kann, geht das nicht.
+:::
+
+::: {.zug .einwand}
+**[Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd):** Aus dem Begriff im Verstand folgt nur ein Dasein im Verstand. Uns ist Gottes Wesen nicht so bekannt, dass seine Existenz für uns selbstverständlich wäre.
+:::
+
+::: {.zug .einwand}
+**[Immanuel Kant](../personen/philosophie/kant.qmd)**, *Kritik der reinen Vernunft* (B 626): *Sein* ist kein reales Prädikat. Hundert wirkliche Taler enthalten nicht mehr als hundert mögliche. Ob sie da sind, sagt mir der Begriff nicht, sondern nur die Erfahrung.
+:::
+
+::: {.zug .antwort}
+**Hegel:** Der Vergleich mit Talern passt nicht. Bei endlichen Dingen sind Begriff und Sein verschieden, bei Gott gerade nicht.
+
+**Norman Malcolm** und **Alvin Plantinga** (*The Nature of Necessity*, 1974) weichen auf *notwendige* Existenz aus: Wenn ein notwendiges Wesen überhaupt möglich ist, dann existiert es. **Kurt Gödel** hat diese Form logisch streng ausgearbeitet.
+:::
+
+::: {.zug .einwand}
+**Heutige Kritik:** Der Schluss mag gültig sein. Aber warum sollte man annehmen, dass ein solches Wesen *möglich* ist? Mit demselben Recht könnte man annehmen, dass sein Nichtsein möglich ist. Dann folgt das Gegenteil.
+:::
+
+## Der kosmologische Beweis
+
+::: {.zug .argument}
+**[Aristoteles](../personen/philosophie/aristoteles.qmd)** schließt von der Bewegung auf einen unbewegten Beweger. **[Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd)** macht daraus die ersten drei seiner fünf Wege (*Summa theologiae* I, 2, 3; Text auf seiner Seite):
+
+1. In der Welt wird etwas bewegt, verursacht oder ist nur zufällig da.
+2. Nichts davon erklärt sich aus sich selbst.
+3. Die Reihe der Ursachen kann nicht ohne Anfang sein, sonst käme sie nicht in Gang.
+4. Also gibt es etwas Erstes, Unverursachtes, Notwendiges. Das nennen alle Gott.
+
+**Leibniz** fragt grundsätzlicher: Warum gibt es überhaupt etwas und nicht vielmehr nichts? Alles braucht einen zureichenden Grund, auch die Welt im Ganzen.
+:::
+
+::: {.zug .einwand}
+**David Hume**, *Dialoge über natürliche Religion* (1779): Wer jedes Glied einer Kette erklärt hat, hat die Kette erklärt. Außerdem: Wenn etwas ohne Ursache sein darf, warum nicht die Welt selbst?
+:::
+
+::: {.zug .antwort}
+**Verteidigung:** Thomas meint keine Kette in der Zeit, sondern Abhängigkeit in jedem Augenblick. Ein Zug aus lauter Wagen fährt nicht, auch wenn er unendlich lang ist. Er braucht eine Lokomotive.
+:::
+
+::: {.zug .einwand}
+**Kant:** *Ursache* ist ein Begriff unseres Verstandes und gilt nur innerhalb möglicher Erfahrung. Über die Welt hinaus trägt er nicht. Und dass das notwendige Wesen auch das vollkommenste ist, setzt den ontologischen Beweis schon voraus.
+:::
+
+::: {.zug .einwand}
+**Bertrand Russell** im Radiogespräch mit dem Jesuiten Frederick Copleston (1948): Die Welt ist einfach da, und das ist alles. Jeder Mensch hat eine Mutter, aber daraus folgt nicht, dass die Menschheit eine hat.
+:::
+
+::: {.zug .antwort}
+**Copleston:** Wer die Frage nach dem Grund der Welt gar nicht erst zulässt, hat sie nicht beantwortet.
+
+**William Lane Craig** greift das *Kalam-Argument* aus der islamischen Theologie auf: Was zu existieren beginnt, hat eine Ursache. Das Universum begann zu existieren, wofür er auch den Urknall anführt. Also hat es eine Ursache.
+:::
+
+::: {.zug .einwand}
+**Heutige Kritik:** Der Urknall beschreibt die Entwicklung des Universums aus einem frühen Zustand. Ob das ein Anfang aus dem Nichts war, ist offen. Und eine erste Ursache muss noch nicht der persönliche Gott des Christentums sein.
+:::
+
+## Der teleologische Beweis
+
+::: {.zug .argument}
+**Thomas von Aquin**, fünfter Weg: Auch Dinge ohne Verstand wirken regelmäßig auf ein Ziel hin. Wie der Pfeil einen Schützen braucht, brauchen sie jemanden, der sie lenkt.
+
+**William Paley**, *Natural Theology* (1802): Wer in der Heide eine Uhr findet, schließt aus ihrem Aufbau auf einen Uhrmacher. Ein Auge ist noch kunstvoller gebaut.
+:::
+
+::: {.zug .einwand}
+**Hume** (schon vor Paley): Der Vergleich hinkt. Die Welt ähnelt eher einem Lebewesen als einer Maschine. Und selbst wenn: Die Mängel der Welt sprächen für einen unfähigen Baumeister oder gleich für mehrere.
+:::
+
+::: {.zug .einwand}
+**Kant** nennt diesen Beweis den ältesten und klarsten und spricht mit Achtung von ihm. Er zeige aber höchstens einen *Weltbaumeister*, der vorhandenen Stoff ordnet, keinen Schöpfer.
+:::
+
+::: {.zug .einwand}
+**Charles Darwin**, *Über die Entstehung der Arten* (1859): Variation und natürliche Auslese erklären, wie Organe entstehen, die aussehen wie geplant.
+:::
+
+::: {.zug .antwort}
+**Richard Swinburne**, *Die Existenz Gottes* (1979): Evolution setzt Naturgesetze schon voraus. Zu erklären ist, warum es Gesetze gibt und warum die Naturkonstanten so genau passen, dass Leben möglich wurde (*Feinabstimmung*). Gott sei dafür die einfachste Erklärung.
+:::
+
+::: {.zug .einwand}
+**Heutige Kritik:** Wir können nur ein Universum beobachten, in dem es uns gibt (*anthropisches Prinzip*). Gäbe es sehr viele Universen, wäre ein passendes nicht erstaunlich. **Richard Dawkins** fragt außerdem, wer den Planer geplant hat.
+:::
+
+::: {.zug .antwort}
+**Verteidigung:** Viele Universen sind selbst nicht beobachtbar. Und eine Erklärung kann gut sein, auch wenn sie selbst noch nicht erklärt ist.
+:::
+
+*Intelligent Design* knüpft an Paley an, wird in der Biologie aber nicht als Wissenschaft anerkannt.
+
+## Der moralische Beweis
+
+::: {.zug .argument}
+**Kant**, *Kritik der praktischen Vernunft* (1788):
+
+1. Das moralische Gesetz fordert, das *höchste Gut* anzustreben: Tugend und das Glück, das ihr entspricht.
+2. Was gefordert ist, muss möglich sein.
+3. In der Natur fallen Tugend und Glück nicht zusammen.
+4. Also müssen wir einen Gott annehmen, der beides verbindet.
+
+Kant nennt das *Postulat*, nicht Beweis: Es ist moralisch notwendig, Gott anzunehmen, wissen können wir es nicht.
+
+**John Henry Newman** und **C. S. Lewis** gehen anders vor. Sie schließen aus der Stimme des Gewissens oder aus objektiven Werten auf einen Gesetzgeber.
+:::
+
+::: {.zug .einwand}
+**Wunschdenken:** Dass Tugend belohnt werden *soll*, zeigt nicht, dass sie belohnt *wird*. Vielleicht ist das höchste Gut einfach unerreichbar.
+:::
+
+::: {.zug .antwort}
+**Im Sinne Kants:** Es geht nicht um einen Wunsch, sondern um eine Forderung der Vernunft. Wer ernsthaft moralisch handelt, setzt voraus, dass es nicht vergeblich ist.
+:::
+
+::: {.zug .einwand}
+**[Nietzsche](../personen/philosophie/nietzsche.qmd)** und **Freud** erklären das Gewissen aus verinnerlichten Zwängen. **John Leslie Mackie** bestreitet, dass es objektive Werte gibt. Die Evolutionstheorie erklärt Moral aus den Vorteilen der Zusammenarbeit.
+:::
+
+::: {.zug .einwand}
+**Euthyphron-Dilemma** (nach [Platon](../personen/philosophie/platon.qmd)): Ist etwas gut, weil Gott es will? Dann wirkt Moral willkürlich. Oder will Gott es, weil es gut ist? Dann braucht Moral ihn nicht.
+:::
+
+::: {.zug .antwort}
+**Robert M. Adams:** Das Gute ist weder willkürlich noch von Gott unabhängig. Es gründet in Gottes Wesen, und das ist selbst gut.
+:::
+
+## Weitere Argumente
+
+| Argument | Gedanke | Einwand |
+|---|---|---|
+| **Ewige Wahrheiten** (Augustinus, *De libero arbitrio* II) | Wahrheiten wie die der Mathematik sind unveränderlich und stehen über uns. Ihr Grund ist Gott. | Mathematische Sätze gelten vielleicht aus sich heraus. |
+| **Stufen** (Thomas, 4. Weg) | Mehr oder weniger Gutes setzt ein höchstes Gutes voraus. | Zum Vergleichen genügt ein Maßstab, es muss kein höchstes Wesen geben. |
+| **Übereinstimmung der Völker** (Cicero) | Fast alle Kulturen verehren Götter. | Auch verbreitete Überzeugungen können falsch sein. |
+| **Religiöse Erfahrung** (William James, Swinburne) | Viele Menschen berichten von Begegnungen mit Gott. Erfahrungen darf man trauen, solange nichts dagegen spricht. | Berichte widersprechen sich und lassen sich psychologisch erklären. |
+
+### Pascals Wette
+
+Blaise Pascal (*Pensées*, postum 1670) will nicht beweisen, dass Gott existiert. Er fragt, worauf man setzen soll:
+
+| | Gott existiert | Gott existiert nicht |
+|---|---|---|
+| **Ich glaube** | unendlicher Gewinn | geringer Verlust |
+| **Ich glaube nicht** | unendlicher Verlust | geringer Gewinn |
+
+**Einwände:** Welcher Gott? Die Rechnung geht für jede Religion auf. Und lässt sich Glaube beschließen, noch dazu aus Berechnung? **Pascals Antwort:** Wer handelt, als glaube er, kann in den Glauben hineinwachsen.
+
+## Was leisten Gottesbeweise?
+
+Zwingend überzeugt hat keiner von ihnen. Trotzdem sind sie nicht wertlos:
+
+- **Theistische Sicht:** Sie zeigen, dass Glaube vernünftig sein kann. Anselm schrieb für Glaubende, die verstehen wollten, was sie glauben (*fides quaerens intellectum*).
+- **Kritik aus der Theologie:** Pascal unterscheidet den Gott der Philosophen vom Gott Abrahams, Isaaks und Jakobs. Karl Barth lehnt natürliche Theologie ganz ab. Bonhoeffer schreibt: „Einen Gott, den ‚es gibt‘, gibt es nicht.“
+- **Umgekehrt:** Dass die Beweise scheitern, beweist nicht, dass es keinen Gott gibt. Das bekannteste Argument *gegen* Gott ist die [Theodizee](../denkrichtungen/theologie.qmd#theodizee).
+
+## Üben
+
+Zum Thema gibt es einen [Lückentext](../quiz/gottesbeweise.qmd) und Karteikarten:
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Gottesbeweise"}
+:::

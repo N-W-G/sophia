@@ -1,0 +1,92 @@
+---
+title: "Aristoteles"
+person:
+  id: aristoteles
+  geboren: -384
+  gestorben: -322
+  lebensdaten: "384–322 v. Chr."
+  orte: "Stageira, Athen, Makedonien"
+  epoche: antike
+  richtungen: [aristotelismus, tugendethik]
+  abitur: "Zentralabitur Philosophie 2029: Kernstellen aus der *Nikomachischen Ethik*, Buch I und II (Grund- und Leistungskurs)"
+  kurz: "Sucht das Wesen der Dinge in den Dingen selbst und fragt, wie ein Menschenleben im Ganzen gelingt."
+  abstract: "Aristoteles war zwanzig Jahre an Platons Akademie und widersprach seinem Lehrer dann in einem Kernpunkt: Die Formen existieren nicht getrennt, sondern in den Dingen. Er begründete die Logik und viele Einzelwissenschaften. In der Ethik fragt er nach dem gelingenden Leben, der Eudaimonia. Man erreicht es durch vernünftige Tätigkeit und Tugenden, die man einübt."
+  werke:
+    - titel: "Nikomachische Ethik"
+      jahr: "4. Jh. v. Chr."
+      inhalt: "**Buch I:** Alles Handeln strebt nach einem Gut. Das höchste ist die *Eudaimonia*, das gelingende Leben; es besteht in vernunftgemäßer Tätigkeit der Seele. **Buch II:** Charaktertugenden entstehen durch Gewöhnung und treffen die Mitte zwischen Übermaß und Mangel. Weitere Bücher behandeln Gerechtigkeit (V), Willensschwäche (VII), Freundschaft (VIII–IX) und die betrachtende Lebensform (X)."
+      pdf: aristoteles-nikomachische-ethik
+    - titel: "Politik"
+      jahr: "4. Jh. v. Chr."
+      inhalt: "Der Mensch ist von Natur ein Gemeinschaftswesen (*zoon politikon*). Der Staat entsteht um des Überlebens willen und besteht um des guten Lebens willen. Aristoteles vergleicht Verfassungen danach, ob sie dem Gemeinwohl oder dem Eigennutz der Herrschenden dienen."
+    - titel: "Metaphysik"
+      jahr: "4. Jh. v. Chr."
+      inhalt: "Sammlung von Schriften über das Seiende als Seiendes: Was ist eine Substanz? Wie hängen Stoff und Form, Möglichkeit und Wirklichkeit zusammen? Buch XII führt alle Bewegung auf einen *unbewegten Beweger* zurück."
+      extern: {name: "Übersetzung von Kirchmann beim Internet Archive", url: "https://archive.org/details/MN40043ucmf_0"}
+karten:
+  aristoteles-eudaimonia: ["Was meint Aristoteles mit *Eudaimonia*?", "Das gelingende Leben, oft mit „Glückseligkeit“ übersetzt. Kein Gefühl, sondern eine Tätigkeit über das ganze Leben. Sie ist das höchste Gut, weil wir sie nie um etwas anderen willen wollen."]
+  aristoteles-ergon: ["Wie begründet das Ergon-Argument, worin das gute Leben besteht?", "Gut ist etwas, wenn es seine eigentümliche Aufgabe (*ergon*) gut erfüllt. Die des Menschen ist die vernunftgemäße Tätigkeit der Seele. Also besteht das gute Leben darin, sie gut auszuüben."]
+  aristoteles-mesotes: ["Was besagt die Mesotes-Lehre?", "Eine Charaktertugend ist die Mitte zwischen Übermaß und Mangel, bezogen auf uns und bestimmt durch Vernunft. Beispiel: Tapferkeit zwischen Tollkühnheit und Feigheit."]
+  aristoteles-gewoehnung: ["Wie erwirbt man nach Aristoteles Charaktertugenden?", "Durch Gewöhnung: Gerecht wird man, indem man gerecht handelt."]
+  aristoteles-tugendarten: ["Welche zwei Arten von Tugend unterscheidet Aristoteles?", "Verstandestugenden (durch Belehrung, z. B. Klugheit) und Charaktertugenden (durch Gewöhnung, z. B. Tapferkeit)."]
+  aristoteles-ursachen: ["Welche vier Ursachen unterscheidet Aristoteles?", "Stoffursache, Formursache, Wirkursache und Zweckursache."]
+  aristoteles-politikon: ["Was bedeutet *zoon politikon*?", "Der Mensch ist von Natur ein Wesen, das in der Gemeinschaft der Polis lebt und sich nur dort entfaltet."]
+  aristoteles-beweger: ["Was ist der unbewegte Beweger?", "Die erste Ursache aller Bewegung, die selbst nicht bewegt wird (*Metaphysik* XII). Thomas von Aquin knüpft in seinem ersten Weg daran an."]
+  aristoteles-hylemorphismus: ["Was besagt der Hylemorphismus?", "Jedes natürliche Ding besteht aus Stoff (*hyle*) und Form (*morphe*). Die Seele ist die Form des Körpers und kein getrenntes Ding."]
+---
+
+## Leben
+
+Aristoteles kam mit siebzehn Jahren an die Akademie [Platons](platon.qmd) und blieb zwanzig Jahre. Danach unterrichtete er den späteren Alexander den Großen. 335 v. Chr. gründete er in Athen seine eigene Schule, das Lykeion. Als sich nach Alexanders Tod die Stimmung gegen Makedonien wandte, verließ er die Stadt.
+
+## Grundgedanken
+
+### Das Wesen liegt in den Dingen
+
+Aristoteles geht von dem aus, was man beobachten kann. Jedes Ding ist geformter Stoff: Die Statue ist Bronze in einer bestimmten Gestalt. Die Form existiert nicht in einem eigenen Reich. Veränderung heißt, dass etwas *Mögliches* zu etwas *Wirklichem* wird: aus der Eichel die Eiche.
+
+Um etwas zu erklären, fragt man nach vier Ursachen: Woraus ist es? Was ist es? Wer hat es hervorgebracht? Wozu ist es da? Die letzte Frage zeigt sein *teleologisches* Denken, denn alles in der Natur ist auf ein Ziel hin angelegt.
+
+### Das gelingende Leben
+
+Jedes Handeln zielt auf ein Gut. Damit das Streben nicht leer bleibt, muss es ein Ziel geben, das wir nur um seiner selbst willen wollen: die *Eudaimonia*. Worin besteht sie? Aristoteles fragt nach der besonderen Leistung des Menschen (*ergon*). Leben teilt er mit Pflanzen, Wahrnehmung mit Tieren. Eigentümlich ist ihm die Vernunft. Das gute Leben ist deshalb die *Tätigkeit der Seele gemäß der Tugend*, und zwar ein ganzes Leben lang. Freunde, Gesundheit und ein gewisser Wohlstand gehören dazu.
+
+### Tugend als Mitte
+
+Tugenden sind nicht angeboren. Wie ein Handwerk lernt man sie durch Übung.
+
+| Mangel | Mitte | Übermaß |
+|---|---|---|
+| Feigheit | Tapferkeit | Tollkühnheit |
+| Geiz | Freigebigkeit | Verschwendung |
+| Stumpfheit | Besonnenheit | Zügellosigkeit |
+
+Die Mitte ist kein Durchschnitt. Sie hängt von Person und Lage ab; sie zu treffen, verlangt Klugheit (*phronesis*). Manches hat keine Mitte: Mord und Neid sind immer schlecht.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **[Kant](kant.qmd):** Glück taugt nicht als Grundlage der Moral. Jeder versteht etwas anderes darunter, und wer um des Glücks willen handelt, handelt nicht aus Pflicht.
+- **Teleologie:** Die neuzeitliche Naturwissenschaft erklärt die Natur ohne Zwecke. Damit wird auch das Ergon-Argument fraglich.
+- **Sklaverei und Frauen:** Aristoteles hält manche Menschen für Sklaven von Natur und stellt Männer über Frauen. Beides steht in der *Politik* und lässt sich nicht wegdeuten.
+- **[Thomas von Aquin](../christentum/thomas-von-aquin.qmd)** verbindet Aristoteles mit dem Christentum und nennt ihn schlicht „den Philosophen“.
+- **Heute:** Alasdair MacIntyre und Martha Nussbaum erneuern die Tugendethik. Nussbaums Liste menschlicher Fähigkeiten knüpft an Aristoteles an.
+
+## Lückentext
+
+::: {.lueckentext extra="Vergnügen|Akademie|Belehrung|Idee"}
+Das höchste Gut nennt Aristoteles [Eudaimonia]{.luecke auch="Glückseligkeit|Glück"}. Die eigentümliche Aufgabe des Menschen ist die Tätigkeit der Seele gemäß der [Vernunft]{.luecke}. Charaktertugenden entstehen durch [Gewöhnung]{.luecke auch="Übung"} und treffen die [Mitte]{.luecke auch="Mesotes"} zwischen Übermaß und Mangel. Tapferkeit liegt zwischen Tollkühnheit und [Feigheit]{.luecke}. In der *Politik* nennt er den Menschen ein [zoon politikon]{.luecke auch="Gemeinschaftswesen"}. Seine Schule in Athen hieß [Lykeion]{.luecke auch="Lyzeum"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Aristoteles"}
+:::
+
+## Zum Weiterlesen
+
+[Aristotle’s Ethics](https://plato.stanford.edu/entries/aristotle-ethics/) in der Stanford Encyclopedia of Philosophy

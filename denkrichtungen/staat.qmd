@@ -1,0 +1,65 @@
+---
+title: "Staat und Gesellschaft"
+subtitle: "Was rechtfertigt Herrschaft, und was ist gerecht?"
+karten:
+  staat-kontraktualismus: ["Was ist Kontraktualismus?", "Herrschaft gilt als legitim, wenn freie und gleiche Menschen ihr in einem gedachten Vertrag zustimmen würden."]
+  staat-hobbes: ["Wie beschreibt Hobbes den Naturzustand, und was folgt daraus?", "Als Krieg aller gegen alle. Deshalb übertragen alle ihre Macht einem Souverän, der Sicherheit garantiert (*Leviathan*)."]
+  staat-locke: ["Welche Aufgabe hat der Staat bei Locke?", "Er schützt Leben, Freiheit und Eigentum. Verletzt er sie, dürfen die Bürger Widerstand leisten."]
+  staat-rousseau: ["Was ist der Gemeinwille (*volonté générale*) bei Rousseau?", "Der auf das Gemeinwohl gerichtete Wille des Volkes. Er ist nicht die Summe der Einzelinteressen (*volonté de tous*)."]
+  staat-rawls: ["Was ist der Schleier des Nichtwissens?", "Ein Gedankenexperiment von Rawls: Man wählt Regeln der Gesellschaft, ohne zu wissen, welche Stellung man darin hat."]
+  staat-nussbaum: ["Was kritisiert Nussbaum an Vertragstheorien?", "Sie gehen von etwa gleich starken Partnern aus und übergehen Menschen mit Behinderung, Menschen in armen Ländern und Tiere. Maßstab sollen Grundfähigkeiten sein, die allen zustehen."]
+---
+
+## Worum es geht
+
+Politische Philosophie fragt, warum Menschen überhaupt gehorchen sollen und wie Macht, Freiheit und Güter verteilt sein müssen.
+
+## Gemeinschaft als Ursprung
+
+**Standpunkt:** Der Staat ist etwas Natürliches. Nur in ihm kann der Mensch gut leben.
+
+**Vertreter:** [Platon](../personen/philosophie/platon.qmd) (*Politeia*), [Aristoteles](../personen/philosophie/aristoteles.qmd) (*Politik*); in der Gegenwart der Kommunitarismus (Michael Sandel, Charles Taylor)
+
+## Vertragstheorien
+
+**Standpunkt:** Der Staat ist ein Werk von Menschen und braucht ihre Zustimmung. Der *Naturzustand* ist ein Gedankenexperiment: Wie wäre es ohne Staat?
+
+| | Hobbes | Locke | Rousseau |
+|---|---|---|---|
+| Werk | *Leviathan* (1651) | *Zwei Abhandlungen über die Regierung* (1689) | *Vom Gesellschaftsvertrag* (1762) |
+| Naturzustand | Krieg aller gegen alle | Freiheit und Gleichheit, aber unsicher | friedlich, bis Eigentum entsteht |
+| Motiv | Todesfurcht | Schutz des Eigentums | Freiheit trotz Gemeinschaft |
+| Ergebnis | starker Souverän | begrenzte Regierung, Widerstandsrecht | Volkssouveränität, Gemeinwille |
+
+Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:** Hume wendet ein, dass kaum ein Staat durch einen Vertrag entstand und niemand gefragt wurde.
+
+## Aufklärung
+
+**Standpunkt:** Jeder soll selbst denken. Autoritäten müssen sich vor der Vernunft rechtfertigen.
+
+**Vertreter:** Voltaire, Montesquieu (Gewaltenteilung, *Vom Geist der Gesetze*, 1748), Lessing, Moses Mendelssohn, [Immanuel Kant](../personen/philosophie/kant.qmd)
+
+**In den Büchern:** Lessing verpackt die Forderung nach Toleranz in ein Drama, *Nathan der Weise* (1779). Kant schreibt für eine Zeitschrift einen kurzen Aufsatz mit klarer Definition.
+
+## Marxismus
+
+**Standpunkt:** Geschichte ist eine Geschichte von Klassenkämpfen. Der Kapitalismus entfremdet Menschen von ihrer Arbeit.
+
+**Vertreter:** Karl Marx, Friedrich Engels
+
+**In den Büchern:** Das *Manifest der Kommunistischen Partei* (1848) ist ein zugespitzter Aufruf, *Das Kapital* (Band 1, 1867) eine umfangreiche Analyse der Wirtschaft.
+
+## Gerechtigkeit heute
+
+- **John Rawls** (*Eine Theorie der Gerechtigkeit*, 1971): Hinter dem *Schleier des Nichtwissens* würden wir gleiche Grundfreiheiten wählen. Ungleichheiten sind nur erlaubt, wenn sie den Schwächsten nützen.
+- **Robert Nozick** (*Anarchie, Staat, Utopia*, 1974): Wer sein Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen.
+- **Martha Nussbaum** (*Die Grenzen der Gerechtigkeit*, 2006): Gerecht ist eine Gesellschaft, die allen ein Mindestmaß an Fähigkeiten sichert. Auszüge gehören zum NRW-Abitur 2029.
+
+## Frieden zwischen Staaten
+
+Hobbes sieht Staaten untereinander im Naturzustand. [Kant](../personen/philosophie/kant.qmd) entwirft in *Zum ewigen Frieden* (1795) dagegen einen Bund freier Staaten.
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Staat und Gesellschaft"}
+:::

@@ -1,0 +1,101 @@
+---
+title: "Platon"
+person:
+  id: platon
+  geboren: -428
+  gestorben: -348
+  lebensdaten: "428/427–348/347 v. Chr."
+  orte: "Athen, Syrakus"
+  epoche: antike
+  richtungen: [platonismus, tugendethik]
+  kurz: "Unterscheidet die sichtbare Welt von den unveränderlichen Ideen und entwirft den Staat, in dem Philosophen regieren."
+  abstract: "Platon war Schüler des Sokrates und gründete in Athen die Akademie. Für ihn sind die Dinge, die wir sehen, nur Abbilder ewiger Ideen. Wahre Erkenntnis richtet sich auf diese Ideen, an deren Spitze die Idee des Guten steht. Gerecht sind Seele und Staat, wenn jeder Teil seine Aufgabe erfüllt und die Vernunft führt."
+  werke:
+    - titel: "Politeia (Der Staat)"
+      jahr: "um 375 v. Chr."
+      inhalt: "Ausgangsfrage: Was ist Gerechtigkeit, und lohnt sie sich? Sokrates entwirft dazu einen idealen Staat mit drei Ständen (Lehrstand, Wehrstand, Nährstand), der dem Aufbau der Seele entspricht. In den Büchern VI und VII stehen das Sonnen-, das Linien- und das Höhlengleichnis."
+      extern: {name: "Schleiermachers Übersetzung von 1828 beim Internet Archive", url: "https://archive.org/details/bub_gb_DXU3AAAAMAAJ"}
+    - titel: "Symposion (Das Gastmahl)"
+      jahr: "um 380 v. Chr."
+      inhalt: "Bei einem Trinkgelage hält jeder Gast eine Rede auf den Eros. Sokrates berichtet, was ihn die Priesterin Diotima lehrte: Liebe steigt von einem schönen Körper über schöne Seelen und Erkenntnisse auf bis zum Schönen selbst."
+      pdf: platon-gastmahl
+    - titel: "Phaidon"
+      jahr: "um 385–380 v. Chr."
+      inhalt: "Vier Argumente für die Unsterblichkeit der Seele, vorgetragen am Todestag des Sokrates. Dazu gehört die Wiedererinnerung (*Anamnesis*): Lernen heißt, sich an früher geschaute Ideen zu erinnern."
+      pdf: platon-phaidon
+    - titel: "Apologie und Kriton"
+      jahr: "nach 399 v. Chr."
+      inhalt: "Zwei frühe Schriften über Prozess und Haft des Sokrates: seine Verteidigungsrede und das Gespräch über die Frage, ob er fliehen darf."
+      pdf: platon-apologie-kriton
+karten:
+  platon-ideen: ["Was sind Platons Ideen?", "Ewige, unveränderliche Urbilder, die nur das Denken erfasst. Die sichtbaren Dinge sind ihre Abbilder und haben an ihnen teil (*Methexis*)."]
+  platon-hoehle: ["Wofür steht im Höhlengleichnis der Aufstieg ans Licht?", "Für Bildung: den mühsamen Weg von der Meinung über Schatten zur Erkenntnis der Ideen. Die Sonne steht für die Idee des Guten."]
+  platon-hoehle-rueckkehr: ["Warum kehrt der Befreite in die Höhle zurück, und was erwartet ihn?", "Er soll den anderen helfen. Sie verspotten ihn und würden ihn am liebsten töten. Das spielt auf das Schicksal des Sokrates an."]
+  platon-seele: ["Welche drei Seelenteile unterscheidet Platon?", "Vernunft, Mut (das Muthafte) und Begierde."]
+  platon-tugenden: ["Welche vier Tugenden nennt die *Politeia*?", "Weisheit, Tapferkeit, Besonnenheit und Gerechtigkeit. Später heißen sie Kardinaltugenden."]
+  platon-gerechtigkeit: ["Was ist Gerechtigkeit nach der *Politeia*?", "Jeder Teil tut das Seine, in der Seele wie im Staat, und die Vernunft führt."]
+  platon-philosophenherrschaft: ["Wer soll nach Platon regieren und warum?", "Philosophen, weil sie die Idee des Guten erkennen und nicht nach Macht streben."]
+  platon-anamnesis: ["Was bedeutet *Anamnesis*?", "Wiedererinnerung: Die Seele hat die Ideen vor der Geburt geschaut. Lernen ist Erinnern."]
+  platon-dualismus: ["Welche Position vertritt Platon zum Verhältnis von Leib und Seele?", "Dualismus: Die Seele ist vom Körper verschieden und überlebt ihn."]
+---
+
+## Leben
+
+Platon stammte aus einer vornehmen Athener Familie. Der Tod seines Lehrers [Sokrates](sokrates.qmd) erschütterte sein Vertrauen in die Politik. Um 387 v. Chr. gründete er die Akademie, die mit Unterbrechungen bis in die Spätantike bestand. In Syrakus versuchte er, Herrscher für seine politischen Gedanken zu gewinnen, und scheiterte.
+
+## Grundgedanken
+
+### Die Ideenlehre
+
+Viele Dinge sind schön, aber keines ist es vollkommen und für immer. Was macht sie alle schön? Platon antwortet: die Teilhabe an der *Idee* des Schönen. Ideen entstehen nicht, vergehen nicht und lassen sich nur denken. Die Sinne liefern bloß Meinung (*doxa*), das Denken Wissen (*episteme*).
+
+### Das Höhlengleichnis
+
+Gefangene sitzen gefesselt in einer Höhle und halten Schatten an der Wand für die Wirklichkeit. Einer wird befreit, geblendet und nach oben gezwungen. Dort sieht er erst Spiegelbilder, dann die Dinge, zuletzt die Sonne.
+
+| Bild | Bedeutung |
+|---|---|
+| Höhle | die sichtbare Welt |
+| Schatten | ungeprüfte Meinungen |
+| Aufstieg | Bildung, Umwendung der Seele |
+| Dinge im Freien | die Ideen |
+| Sonne | die Idee des Guten |
+
+### Seele und Staat
+
+Die Seele hat drei Teile, der Staat drei Stände. Beide sind gerecht, wenn jeder Teil das Seine tut.
+
+| Seelenteil | Stand | Tugend |
+|---|---|---|
+| Vernunft | Regierende | Weisheit |
+| Mut | Wächter | Tapferkeit |
+| Begierde | Bauern und Handwerker | Besonnenheit, die alle Stände brauchen |
+
+Die Gerechtigkeit ist die vierte Tugend: die richtige Ordnung des Ganzen.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **[Aristoteles](aristoteles.qmd):** Ideen, die getrennt von den Dingen existieren, erklären nichts. Die Form steckt in den Dingen selbst.
+- **Karl Popper** wirft Platon in *Die offene Gesellschaft und ihre Feinde* (1945) vor, einen totalitären Staat zu entwerfen: ohne Freiheit, mit Zensur und gelenkter Fortpflanzung. Andere lesen die *Politeia* eher als Modell der Seele oder als Gedankenexperiment.
+- **Christentum:** Über den Neuplatonismus prägt Platon [Augustinus](../christentum/augustinus.qmd) und die christliche Vorstellung von Seele und Jenseits.
+- **[Nietzsche](nietzsche.qmd)** nennt das Christentum „Platonismus für's ‚Volk‘“.
+
+## Lückentext
+
+::: {.lueckentext extra="Lykeion|Stoff|Wille|Mond"}
+Platon war Schüler des [Sokrates]{.luecke} und gründete in Athen die [Akademie]{.luecke}. Er hält die sichtbaren Dinge für Abbilder ewiger [Ideen]{.luecke}. Im Höhlengleichnis steht die [Sonne]{.luecke} für die Idee des Guten. Die Seele besteht aus Vernunft, Mut und [Begierde]{.luecke auch="Begierden|Begehren"}. Gerecht ist ein Staat, in dem jeder Stand das Seine tut und die [Philosophen]{.luecke auch="Philosophenkönige"} regieren. Dies steht in seinem Hauptwerk [Politeia]{.luecke auch="Der Staat|Staat"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Platon"}
+:::
+
+## Zum Weiterlesen
+
+[Plato](https://plato.stanford.edu/entries/plato/) in der Stanford Encyclopedia of Philosophy

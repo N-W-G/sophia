@@ -1,0 +1,29 @@
+---
+title: "Quellen"
+toc: false
+---
+
+## Volltexte
+
+Alle Texte zum Lesen und Herunterladen sind in Deutschland gemeinfrei. Das Urheberrecht erlischt 70 Jahre nach dem Tod (§ 64 UrhG). Bei übersetzten Werken zählt auch das Todesjahr der Person, die übersetzt hat. Wo eine gemeinfreie Fassung fehlt, führt ein Link zu einem fremden Angebot.
+
+*Scan* heißt: Die Seiten stammen aus einem digitalisierten Buch und wurden auf das Werk zugeschnitten. *Neu gesetzt* heißt: Der Text wurde für diese Seite neu formatiert; Rechtschreibung und Wortlaut folgen der Vorlage.
+
+::: {.textquellen}
+:::
+
+Ältere Übersetzungen weichen im Wortlaut von heutigen Schulausgaben ab. Zitiere in einer Klausur oder Hausarbeit nach der Ausgabe, die dein Kurs benutzt.
+
+## Vorgaben für Nordrhein-Westfalen
+
+- [Vorgaben für das Zentralabitur 2029, Philosophie](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/philosophie_2029_gg.pdf) (Gymnasium und Gesamtschule)
+- [Lehrpläne im Lehrplannavigator NRW](https://lehrplannavigator.nrw.de/)
+
+## Zum Nachlesen
+
+- [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) (englisch, von Fachleuten geschrieben)
+- [Bibliothek der Kirchenväter](https://bkv.unifr.ch/) der Universität Freiburg/Schweiz
+- [Nietzsche Source](http://www.nietzschesource.org/) (digitale kritische Ausgabe)
+- [Kants Schriften im Bonner Kant-Korpus](https://korpora.org/kant/)
+
+Die Zusammenfassungen sind für diese Seite geschrieben. Lebensdaten wurden mit Wikipedia und Wikidata abgeglichen. Einen Fehler gefunden? Melde ihn über [GitHub](https://github.com/N-W-G/sophia/issues).

@@ -1,0 +1,15 @@
+---
+title: "Personen"
+subtitle: "Jede Person hat eine eigene Seite mit Leben, Grundgedanken, Hauptwerken, Lückentext und Karteikarten."
+toc: false
+---
+
+## Philosophie
+
+::: {.personenliste bereich="philosophie"}
+:::
+
+## Christliche Theologie
+
+::: {.personenliste bereich="christentum"}
+:::

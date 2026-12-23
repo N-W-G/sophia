@@ -1,0 +1,88 @@
+---
+title: "Friedrich Nietzsche"
+person:
+  id: nietzsche
+  geboren: 1844
+  gestorben: 1900
+  lebensdaten: "1844–1900"
+  orte: "Röcken, Basel, Sils Maria, Turin, Weimar"
+  epoche: 19-jahrhundert
+  richtungen: [moralkritik, religionskritik, lebensphilosophie]
+  kurz: "Erklärt den christlichen Gott für unglaubwürdig geworden und fragt, woher unsere Moral stammt und was an ihre Stelle treten kann."
+  abstract: "Nietzsche beschreibt, was es bedeutet, wenn der Glaube an Gott seine Kraft verliert: Mit ihm fällt auch die Moral, die auf ihm ruhte. Er untersucht die Herkunft moralischer Werte und deutet die christliche Moral als Erfindung der Schwachen. Gegen den drohenden Nihilismus setzt er den Übermenschen, der eigene Werte schafft und das Leben bejaht."
+  werke:
+    - titel: "Also sprach Zarathustra"
+      jahr: "1883–1885"
+      inhalt: "Philosophische Dichtung in vier Teilen. Der Weise Zarathustra steigt vom Berg und verkündet den Übermenschen. In der Rede *Von den drei Verwandlungen* wird der Geist zum Kamel, zum Löwen und zum Kind. Der dritte Teil bringt den Gedanken der ewigen Wiederkunft."
+      pdf: nietzsche-zarathustra
+    - titel: "Zur Genealogie der Moral"
+      jahr: "1887"
+      inhalt: "Drei Abhandlungen über die Herkunft der Moral. **1:** Aus dem *Ressentiment* der Unterlegenen entsteht eine Sklavenmoral, die „gut“ und „schlecht“ zu „böse“ und „gut“ umwertet. **2:** Das schlechte Gewissen ist nach innen gewendete Grausamkeit. **3:** Das asketische Ideal gibt dem Leiden einen Sinn, um den Preis des Lebens."
+      pdf: nietzsche-genealogie
+    - titel: "Die fröhliche Wissenschaft"
+      jahr: "1882, erweitert 1887"
+      inhalt: "Aphorismen und Gedichte. In § 125 ruft der *tolle Mensch* auf dem Marktplatz: „Gott ist todt!“ Die Zuhörer glauben längst nicht mehr und haben trotzdem nicht begriffen, was das bedeutet. § 341 führt die ewige Wiederkunft als Prüfung ein."
+      extern: {name: "Kritische Ausgabe bei Nietzsche Source", url: "http://www.nietzschesource.org/#eKGWB/FW"}
+    - titel: "Jenseits von Gut und Böse"
+      jahr: "1886"
+      inhalt: "Kritik an den „Vorurtheilen der Philosophen“: Hinter angeblich reinem Wahrheitsstreben stecken Triebe und Werturteile. Nietzsche unterscheidet Herren- und Sklavenmoral und beschreibt das Leben als Willen zur Macht."
+      extern: {name: "Erstausgabe von 1886 beim Internet Archive", url: "https://archive.org/details/bub_gb_YIURAAAAYAAJ"}
+karten:
+  nietzsche-gott-ist-tot: ["Was meint Nietzsche mit „Gott ist tot“?", "Keine Behauptung über Gottes Existenz, sondern eine Diagnose: Der christliche Glaube ist unglaubwürdig geworden. Damit verliert auch die Moral, die auf ihm ruht, ihren Halt (*Fröhliche Wissenschaft* § 125)."]
+  nietzsche-nihilismus: ["Was ist Nihilismus bei Nietzsche?", "Die obersten Werte entwerten sich, es fehlt die Antwort auf das Warum. Er ist die Folge des Todes Gottes und soll überwunden werden."]
+  nietzsche-uebermensch: ["Was ist der Übermensch?", "Ein Ziel, kein biologischer Typ: der Mensch, der sich selbst überwindet, eigene Werte schafft und das Leben bejaht."]
+  nietzsche-verwandlungen: ["Welche drei Verwandlungen des Geistes nennt Zarathustra?", "Kamel (trägt fremde Pflichten: „Du sollst“), Löwe (erkämpft Freiheit: „Ich will“), Kind (schafft neue Werte)."]
+  nietzsche-ressentiment: ["Was ist Ressentiment?", "Der aufgestaute Groll der Unterlegenen, die sich nicht durch Taten wehren können. In der *Genealogie* wird er schöpferisch und erzeugt eine neue Moral."]
+  nietzsche-herren-sklaven: ["Unterschied zwischen Herren- und Sklavenmoral?", "Herrenmoral geht von sich aus: gut = vornehm, stark; schlecht = gewöhnlich. Sklavenmoral geht vom Feind aus: böse = die Starken; gut = demütig, mitleidig."]
+  nietzsche-wiederkunft: ["Welche Frage stellt der Gedanke der ewigen Wiederkunft?", "Könntest du wollen, dass dein Leben sich genau so unendlich oft wiederholt? Er prüft, ob man das Leben bejaht (*amor fati*)."]
+  nietzsche-wille-zur-macht-buch: ["Warum ist *Der Wille zur Macht* kein Werk Nietzsches?", "Das Buch wurde nach seinem Zusammenbruch aus Notizen zusammengestellt, unter Mitwirkung seiner Schwester Elisabeth Förster-Nietzsche."]
+---
+
+## Leben
+
+Nietzsche war Sohn eines lutherischen Pfarrers. Mit 24 Jahren wurde er Professor für klassische Philologie in Basel. Zehn Jahre später gab er die Stelle wegen seiner Krankheit auf und lebte als freier Schriftsteller in der Schweiz, Italien und Frankreich. Anfang 1889 brach er in Turin zusammen und blieb bis zu seinem Tod geistig umnachtet. Seine Schwester verwaltete den Nachlass und fälschte Teile davon.
+
+## Grundgedanken
+
+### Der Tod Gottes
+
+> Gott ist todt! Gott bleibt todt! Und wir haben ihn getödtet!
+>
+> *Die fröhliche Wissenschaft*, § 125
+
+Der „tolle Mensch“ jubelt nicht. Er ist entsetzt, weil niemand die Folgen begreift: Ohne Gott gibt es keinen vorgegebenen Sinn und keine selbstverständliche Moral mehr. Die Gefahr heißt *Nihilismus*.
+
+### Woher kommt die Moral?
+
+Nietzsche fragt nicht, ob Moral gilt, sondern wie sie entstanden ist. In der *Herrenmoral* nannten sich die Vornehmen gut und die anderen schlecht. Die Schwachen konnten sich nicht wehren und rächten sich mit Werten: Nun galten Stärke und Stolz als böse, Demut und Mitleid als gut. Diese Umwertung habe im Christentum gesiegt.
+
+### Übermensch und ewige Wiederkunft
+
+Wer den Nihilismus überwindet, trägt keine alten Pflichten mehr und kämpft auch nicht nur dagegen an. Er spielt wie ein Kind und schafft neue Werte. Ob ihm das gelingt, zeigt eine Frage: Würdest du dein Leben noch einmal wollen, und noch unzählige Male, ohne Änderung?
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Nationalsozialismus:** Die Nationalsozialisten beriefen sich auf den Übermenschen. Nietzsche verachtete Nationalismus und Antisemitismus. Er schrieb aber auch abfällig über Schwache und Kranke und lehnte Gleichheit ab.
+- **Genetischer Fehlschluss:** Woher eine Überzeugung stammt, sagt noch nicht, ob sie wahr ist. Selbst wenn Moral aus Ressentiment entstand, kann sie richtig sein.
+- **Theologie:** Seine Kritik trifft ein Christentum, das auf das Jenseits vertröstet. Dietrich Bonhoeffer und andere fordern dagegen einen Glauben, der dem Diesseits zugewandt ist.
+- **Wirkung:** Existenzphilosophie, Psychoanalyse und Michel Foucault knüpfen an ihn an.
+
+## Lückentext
+
+::: {.lueckentext extra="Herrenmoral|Esel|Atheismus|Mitleid"}
+In der *Fröhlichen Wissenschaft* verkündet der [tolle]{.luecke} Mensch den Tod Gottes. Die Folge ist der [Nihilismus]{.luecke}: Die obersten Werte verlieren ihre Geltung. In der *Genealogie der Moral* leitet Nietzsche die Sklavenmoral aus dem [Ressentiment]{.luecke} ab. Bei den drei Verwandlungen wird der Geist zum Kamel, zum [Löwen]{.luecke auch="Löwe"} und zum [Kind]{.luecke}. Neue Werte schafft der [Übermensch]{.luecke}. Die ewige [Wiederkunft]{.luecke auch="Wiederkehr"} prüft, ob man das Leben bejaht.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Friedrich Nietzsche"}
+:::
+
+## Zum Weiterlesen
+
+[Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/) in der Stanford Encyclopedia of Philosophy

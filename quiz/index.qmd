@@ -1,0 +1,21 @@
+---
+title: "Quiz"
+subtitle: "Lücken ausfüllen, prüfen, verbessern. Kleine Tippfehler werden verziehen."
+toc: false
+---
+
+Wenn dir nichts einfällt, blende den Wortkasten ein. Er enthält auch falsche Wörter.
+
+## Gemischt
+
+- [Wer war das?](wer-war-das.qmd): Personen an ihren Gedanken erkennen
+- [Wer schrieb was?](werke.qmd): Werke zuordnen
+- [Denkrichtungen](denkrichtungen.qmd): Strömungen unterscheiden
+- [Gottesbeweise](gottesbeweise.qmd): Argumente und Kritik
+
+## Zu einzelnen Personen
+
+Jede Personenseite hat einen eigenen Lückentext.
+
+::: {.personenliste}
+:::

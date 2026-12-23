@@ -1,0 +1,68 @@
+---
+title: "Anthropologie"
+subtitle: "Was ist der Mensch?"
+karten:
+  anthro-dualismus: ["Was ist das Leib-Seele-Problem?", "Die Frage, wie Bewusstsein und Körper zusammenhängen. Der Dualismus nimmt zwei Substanzen an und muss erklären, wie sie aufeinander wirken."]
+  anthro-gehlen: ["Was meint Gehlen mit „Mängelwesen“?", "Dem Menschen fehlen Instinkte und Spezialorgane. Er gleicht das durch Handeln, Kultur und Institutionen aus."]
+  anthro-plessner: ["Was ist exzentrische Positionalität bei Plessner?", "Der Mensch lebt nicht nur aus seiner Mitte heraus wie das Tier, sondern kann sich von außen betrachten."]
+  anthro-sartre: ["Was bedeutet „Die Existenz geht der Essenz voraus“?", "Der Mensch ist zuerst da und macht sich dann durch seine Entscheidungen zu dem, was er ist. Es gibt keine vorgegebene Natur (Sartre)."]
+  anthro-freiheit: ["Warum ist der Mensch nach Sartre „zur Freiheit verurteilt“?", "Er hat sich nicht selbst geschaffen, ist aber für alles verantwortlich, was er tut. Auch nicht zu wählen, ist eine Wahl."]
+  anthro-kompatibilismus: ["Was behauptet der Kompatibilismus?", "Freiheit und Determinismus sind vereinbar: Frei ist, wer tut, was er selbst will, auch wenn dieser Wille Ursachen hat."]
+---
+
+## Worum es geht
+
+Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes oder das, was er aus sich macht?
+
+## Klassische Bestimmungen
+
+| Person | Der Mensch ist … | Werk |
+|---|---|---|
+| [Aristoteles](../personen/philosophie/aristoteles.qmd) | ein vernunftbegabtes Gemeinschaftswesen | *Politik*, *Nikomachische Ethik* |
+| [Augustinus](../personen/christentum/augustinus.qmd) | auf Gott hin geschaffen und durch die Sünde verletzt | *Bekenntnisse* |
+| Thomas Hobbes | von Eigennutz und Furcht bestimmt | *Leviathan* (1651) |
+| Jean-Jacques Rousseau | von Natur gut, durch Gesellschaft verdorben | *Diskurs über die Ungleichheit* (1755) |
+| [Kant](../personen/philosophie/kant.qmd) | Naturwesen und zugleich freies Vernunftwesen | *Grundlegung* (1785) |
+
+## Leib und Seele
+
+- **Dualismus:** Körper und Geist sind verschieden. [Platon](../personen/philosophie/platon.qmd) (*Phaidon*) und Descartes (*Meditationen*). Schwierigkeit: Wie wirken sie aufeinander?
+- **Materialismus:** Geistiges ist nichts anderes als Vorgänge im Gehirn. Schwierigkeit: Wie entsteht daraus Erleben? Thomas Nagel fragt 1974, *wie es ist, eine Fledermaus zu sein*.
+- **Funktionalismus:** Geist ist, was ein System *tut*, egal woraus es besteht. Dann könnten auch Maschinen denken. John Searle widerspricht 1980 mit dem *chinesischen Zimmer*: Wer Zeichen nach Regeln verschiebt, versteht sie noch nicht.
+
+## Philosophische Anthropologie
+
+**Standpunkt:** Was den Menschen ausmacht, zeigt der Vergleich mit dem Tier.
+
+- **Max Scheler** (*Die Stellung des Menschen im Kosmos*, 1928): Der Mensch hat Geist und ist deshalb weltoffen.
+- **Helmuth Plessner** (*Die Stufen des Organischen und der Mensch*, 1928): Der Mensch kann neben sich treten.
+- **Arnold Gehlen** (*Der Mensch*, 1940): Das Mängelwesen braucht Kultur und feste Institutionen. Gehlen war Mitglied der NSDAP; sein Lob der Institutionen wird auch deshalb kritisch gelesen.
+
+## Lebensphilosophie
+
+**Standpunkt:** Das Leben geht dem Denken voraus und lässt sich nicht vollständig in Begriffe fassen.
+
+**Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), Wilhelm Dilthey, Henri Bergson
+
+**In den Büchern:** Nietzsche wählt im *Zarathustra* die Form einer Dichtung, weil ein Lehrbuch dem Gedanken widersprechen würde.
+
+## Existenzphilosophie
+
+**Standpunkt:** Der Mensch hat kein festes Wesen. Er muss wählen, wer er sein will.
+
+**Vertreter:** Søren Kierkegaard, Martin Heidegger, Karl Jaspers, Jean-Paul Sartre, Simone de Beauvoir, Albert Camus
+
+**In den Büchern:** Sartre verteidigt in *Der Existentialismus ist ein Humanismus* (1946) seine Lehre in einem leicht lesbaren Vortrag. Ein Brieföffner wird nach einem Plan gemacht, der Mensch nicht. Der Text gehört zum [NRW-Abitur 2029](../quellen.qmd). De Beauvoir überträgt den Gedanken in *Das andere Geschlecht* (1949) auf Frauen: Man kommt nicht als Frau zur Welt, man wird es.
+
+## Freiheit und Determinismus
+
+| Position | These | Vertreter |
+|---|---|---|
+| Harter Determinismus | Alles hat Ursachen, also gibt es keine Freiheit. | d’Holbach |
+| Libertarismus | Es gibt Freiheit, also ist nicht alles festgelegt. | Sartre, Roderick Chisholm |
+| Kompatibilismus | Beides passt zusammen. | Hume, Harry Frankfurt |
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Anthropologie"}
+:::

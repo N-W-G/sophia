@@ -1,0 +1,71 @@
+---
+title: "Erkenntnistheorie"
+subtitle: "Was können wir wissen, und woher?"
+karten:
+  erk-rationalismus: ["Was behauptet der Rationalismus?", "Sicheres Wissen stammt aus der Vernunft, nicht aus den Sinnen. Vertreter: Descartes, Spinoza, Leibniz."]
+  erk-empirismus: ["Was behauptet der Empirismus?", "Alle Erkenntnis beginnt mit der Erfahrung; der Geist ist anfangs leer. Vertreter: Locke, Berkeley, Hume."]
+  erk-cogito: ["Wie kommt Descartes zu einer ersten Gewissheit?", "Durch methodischen Zweifel: Er bezweifelt alles. Sicher bleibt, dass er denkt und deshalb existiert (*cogito, ergo sum*)."]
+  erk-induktion: ["Was ist das Induktionsproblem?", "Aus noch so vielen Einzelfällen folgt nicht logisch ein allgemeines Gesetz (Hume). Wir erwarten Regelmäßigkeit aus Gewohnheit."]
+  erk-falsifikation: ["Was fordert Poppers Falsifikationismus?", "Wissenschaftliche Sätze müssen an der Erfahrung scheitern können. Man kann sie nie beweisen, nur widerlegen oder vorläufig bewähren."]
+  erk-paradigma: ["Was ist ein Paradigma bei Thomas Kuhn?", "Das gemeinsame Muster aus Theorien, Methoden und Beispielen, in dem Forschung stattfindet. In Revolutionen löst eines das andere ab."]
+  erk-feyerabend: ["Was meint Feyerabend mit „Anything goes“?", "Es gibt keine Methode, die für alle Fälle gilt. Fortschritt entstand oft durch Regelbruch (*Wider den Methodenzwang*)."]
+---
+
+## Worum es geht
+
+Erkenntnistheorie untersucht Quellen, Reichweite und Grenzen des Wissens. Der Hauptstreit der Neuzeit: Kommt Wissen aus der Vernunft oder aus der Erfahrung?
+
+## Skeptizismus
+
+**Standpunkt:** Sicheres Wissen ist nicht erreichbar oder zumindest nicht nachweisbar.
+
+**Vertreter:** Pyrrhon, Sextus Empiricus, teilweise David Hume
+
+**In den Büchern:** Sextus Empiricus sammelt im *Grundriss der pyrrhonischen Skepsis* Argumente, die jede Behauptung durch eine gleich starke Gegenbehauptung ausgleichen. Ziel ist Seelenruhe.
+
+## Rationalismus
+
+**Standpunkt:** Verlässliches Wissen stammt aus der Vernunft. Manche Einsichten sind angeboren.
+
+**Vertreter:** René Descartes, Baruch de Spinoza, Gottfried Wilhelm Leibniz
+
+**In den Büchern:** Descartes erzählt in den *Meditationen* (1641) in der Ich-Form von einem Experiment: Er zweifelt an allem, sogar an Mathematik, weil ein böser Geist ihn täuschen könnte. Übrig bleibt das denkende Ich. Von dort aus baut er das Wissen neu auf.
+
+## Empirismus
+
+**Standpunkt:** Der Geist ist bei der Geburt ein unbeschriebenes Blatt. Alles Wissen beginnt mit Erfahrung.
+
+**Vertreter:** John Locke, George Berkeley, David Hume
+
+**In den Büchern:** Hume führt in der *Untersuchung über den menschlichen Verstand* (1748) alle Vorstellungen auf Eindrücke zurück. Dann fragt er nach dem Eindruck von *Ursache*: Wir sehen nur, dass eine Billardkugel nach der anderen rollt, nie die Notwendigkeit. Die ergänzen wir aus Gewohnheit. Die Abschnitte 2 bis 5 gehören zum [NRW-Abitur 2029](../quellen.qmd).
+
+## Transzendentalphilosophie
+
+**Standpunkt:** Erfahrung liefert den Stoff, der Verstand die Form. Wir erkennen die Dinge, wie sie uns erscheinen.
+
+**Vertreter:** [Immanuel Kant](../personen/philosophie/kant.qmd)
+
+**In den Büchern:** Die *Kritik der reinen Vernunft* fragt nach den *Bedingungen der Möglichkeit* von Erfahrung. Kürzer und als Einstieg gedacht sind die *Prolegomena* (1783).
+
+## Wissenschaftstheorie
+
+| Person | Standpunkt | Werk |
+|---|---|---|
+| Karl Popper | Theorien lassen sich nur widerlegen, nie beweisen. | *Logik der Forschung* (1934) |
+| Thomas S. Kuhn | Wissenschaft verläuft in Paradigmen und Revolutionen. | *Die Struktur wissenschaftlicher Revolutionen* (1962) |
+| Paul Feyerabend | Keine Methode gilt immer. | *Wider den Methodenzwang* (1975) |
+
+Feyerabend zeigt am Beispiel Galileis, dass die Wissenschaft vorankam, *weil* jemand gegen die Regeln verstieß. Die Kapitel 1, 2, 3 und 5 gehören im Leistungskurs zum NRW-Abitur 2029.
+
+## Hermeneutik und Diskurs
+
+**Standpunkt:** Geistes- und Sozialwissenschaften erklären nicht nur, sie *verstehen*. Verstehen geschieht immer von einem eigenen Standort aus.
+
+**Vertreter:** Wilhelm Dilthey, Hans-Georg Gadamer (*Wahrheit und Methode*, 1960), Jürgen Habermas
+
+Habermas bindet Wahrheit an Verständigung: Als wahr darf gelten, worauf sich alle in einem herrschaftsfreien Gespräch einigen könnten (*ideale Sprechsituation*).
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Erkenntnistheorie"}
+:::

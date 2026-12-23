@@ -1,0 +1,7 @@
+# Abschnitte des Zeitstrahls. px = Bildpunkte pro Jahr: dicht besetzte Zeiten bekommen mehr Platz.
+- {id: antike,        name: "Antike",                     von: -600, bis: 500,  px: 0.75}
+- {id: mittelalter,   name: "Mittelalter",                von: 500,  bis: 1450, px: 0.5}
+- {id: fruehe-neuzeit, name: "Reformation und Frühe Neuzeit", von: 1450, bis: 1700, px: 1.8}
+- {id: aufklaerung,   name: "Aufklärung",                 von: 1700, bis: 1800, px: 4}
+- {id: 19-jahrhundert, name: "19. Jahrhundert",           von: 1800, bis: 1900, px: 4}
+- {id: moderne,       name: "20. und 21. Jahrhundert",    von: 1900, bis: 2030, px: 2.5}

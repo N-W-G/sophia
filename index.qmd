@@ -1,0 +1,30 @@
+---
+title: "Sophia"
+subtitle: "Philosophie und Theologie im Überblick: Wer dachte was, wann und in welchem Buch?"
+toc: false
+page-layout: full
+---
+
+Sophia sammelt die Personen, Werke und Denkrichtungen, die im Philosophie- und Religionsunterricht zählen. Ausgangspunkt sind der deutsche Sprachraum und die Vorgaben für Nordrhein-Westfalen.
+
+::: {.zeitstrahl}
+:::
+
+:::: {.wege}
+::: {}
+## [Denkrichtungen](denkrichtungen/index.qmd)
+Wie teilt man die Philosophie ein? Welche Standpunkte gibt es, und wer vertritt sie in welchem Buch?
+:::
+::: {}
+## [Gottesbeweise](gottesbeweise/index.qmd)
+Die bekannten Argumente, ihre Kritik und die Antworten auf die Kritik.
+:::
+::: {}
+## [Quiz](quiz/index.qmd)
+Lückentexte zu Personen, Denkrichtungen und Gottesbeweisen.
+:::
+::: {}
+## [Karteikarten](karteikarten.qmd)
+Wiederholen in wachsenden Abständen, bis jede Karte sitzt.
+:::
+::::

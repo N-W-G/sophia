@@ -1,0 +1,92 @@
+---
+title: "Theologie und Religionskritik"
+subtitle: "Wie Christinnen und Christen über Gott nachdenken, und was dagegen eingewandt wird."
+karten:
+  theo-patristik: ["Was ist die Patristik?", "Die Theologie der Kirchenväter in den ersten Jahrhunderten (bis etwa 8. Jh.). Sie formuliert Grundlehren wie die Dreifaltigkeit. Wichtigster Vertreter im Westen: Augustinus."]
+  theo-scholastik: ["Was kennzeichnet die Scholastik?", "Glaubensfragen werden an Schulen und Universitäten mit Mitteln der Logik geklärt: Frage, Einwände, Antwort. Vertreter: Anselm von Canterbury, Thomas von Aquin."]
+  theo-dialektisch: ["Was betont die dialektische Theologie?", "Gott ist der ganz Andere. Der Mensch erkennt ihn nur, weil Gott sich offenbart, nicht durch Vernunft oder Kultur. Hauptvertreter: Karl Barth."]
+  theo-feuerbach: ["Was besagt Feuerbachs Projektionsthese?", "Der Mensch überträgt sein eigenes Wesen und seine Wünsche auf ein Wesen außerhalb. Nicht Gott schuf den Menschen, sondern der Mensch Gott."]
+  theo-marx: ["Wie deutet Marx die Religion?", "Als „Opium des Volks“: Sie tröstet über elende Verhältnisse hinweg und ist zugleich ein Protest gegen sie."]
+  theo-freud: ["Wie erklärt Freud Religion?", "Als Illusion, die einem Wunsch entspringt: der kindlichen Sehnsucht nach einem schützenden Vater (*Die Zukunft einer Illusion*, 1927)."]
+  theo-theodizee: ["Was fragt die Theodizee?", "Wie kann ein allmächtiger, allwissender und guter Gott das Leid in der Welt zulassen? Der Begriff stammt von Leibniz (1710)."]
+  theo-bonhoeffer: ["Was meint Bonhoeffer mit billiger und teurer Gnade?", "Billige Gnade vergibt ohne Folgen für das Leben. Teure Gnade ruft in die Nachfolge (*Nachfolge*, 1937)."]
+---
+
+## Worum es geht
+
+Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von außen, ob er vernünftig ist. Diese Seite behandelt das Christentum. Andere Religionen sollen später eigene Bereiche bekommen.
+
+## Patristik
+
+**Standpunkt:** Der Glaube lässt sich mit Hilfe der griechischen Philosophie klären und verteidigen.
+
+**Vertreter:** Origenes, Athanasius, [Augustinus](../personen/christentum/augustinus.qmd)
+
+**In den Büchern:** Augustinus wechselt die Formen: Die *Bekenntnisse* sind ein Gebet, der *Gottesstaat* eine Deutung der Weltgeschichte.
+
+## Scholastik
+
+**Standpunkt:** Glaube und Vernunft passen zusammen. Der Glaube sucht das Verstehen.
+
+**Vertreter:** Anselm von Canterbury, Petrus Abaelardus, Albertus Magnus, [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd), Wilhelm von Ockham
+
+**In den Büchern:** Anselm entwickelt im *Proslogion* (1077/78) seinen Gottesbeweis mitten in einem Gebet. Thomas ordnet in der *Summa theologiae* den gesamten Stoff in Frage und Antwort.
+
+## Mystik
+
+**Standpunkt:** Gott ist unmittelbar in der Seele zu erfahren.
+
+**Vertreter:** Hildegard von Bingen, Mechthild von Magdeburg, Meister Eckhart
+
+**In den Büchern:** Meister Eckhart predigt auf Deutsch über die *Abgeschiedenheit*, das Loslassen von allem, was nicht Gott ist.
+
+## Reformatorische Theologie
+
+**Standpunkt:** Allein die Schrift, allein die Gnade, allein der Glaube, allein Christus.
+
+**Vertreter:** [Martin Luther](../personen/christentum/luther.qmd), Philipp Melanchthon, Huldrych Zwingli, Johannes Calvin
+
+**In den Büchern:** Luther schreibt kurze deutsche Schriften für ein breites Publikum. Calvin fasst die Lehre in der *Institutio* systematisch zusammen.
+
+## Theologie seit der Aufklärung
+
+| Person | Standpunkt | Werk |
+|---|---|---|
+| Friedrich Schleiermacher | Religion ist Gefühl, nicht Wissen oder Moral: das Gefühl schlechthinniger Abhängigkeit. | *Über die Religion* (1799), *Der christliche Glaube* (1821/22) |
+| Søren Kierkegaard | Glaube ist ein Sprung, kein Beweis. | *Furcht und Zittern* (1843) |
+| Karl Barth | Gott ist der ganz Andere und wird nur durch Offenbarung erkannt. | *Der Römerbrief* (1919, neu 1922) |
+| Rudolf Bultmann | Das Neue Testament muss entmythologisiert werden. | *Neues Testament und Mythologie* (1941) |
+| Paul Tillich | Gott ist das, was uns unbedingt angeht. | *Systematische Theologie* (1951–1963) |
+| Dietrich Bonhoeffer | Christsein heißt Nachfolge in der Welt. | *Nachfolge* (1937), *Widerstand und Ergebung* (postum 1951) |
+| Karl Rahner | Jeder Mensch ist auf Gott hin offen. | *Grundkurs des Glaubens* (1976) |
+| Dorothee Sölle | Gott leidet mit und braucht unser Handeln. | *Leiden* (1973) |
+| Hans Küng | Ohne Frieden zwischen Religionen kein Weltfrieden. | *Projekt Weltethos* (1990) |
+
+## Religionskritik
+
+**Standpunkt:** Religion lässt sich aus menschlichen Bedürfnissen erklären.
+
+| Person | These | Werk |
+|---|---|---|
+| Ludwig Feuerbach | Gott ist eine Projektion des Menschen. | *Das Wesen des Christentums* (1841) |
+| Karl Marx | Religion ist „Opium des Volks“. | *Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung* (1844) |
+| [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd) | Der Glaube an Gott ist unglaubwürdig und lebensfeindlich geworden. | *Die fröhliche Wissenschaft* (1882) |
+| Sigmund Freud | Religion ist eine Illusion aus kindlichen Wünschen. | *Die Zukunft einer Illusion* (1927) |
+| Richard Dawkins | Religion ist unvernünftig und schädlich. | *Der Gotteswahn* (2006) |
+
+**Einwände:** Dass sich jemand etwas wünscht, beweist nicht, dass es das nicht gibt. Hans Küng erkennt die Kritik an falschen Gottesbildern an, bestreitet aber den Schluss auf den Atheismus.
+
+## Theodizee
+
+Epikur wird die Zuspitzung zugeschrieben: Will Gott das Übel nicht verhindern, ist er nicht gut. Kann er es nicht, ist er nicht allmächtig. Einige Antworten:
+
+- **Freier Wille:** Das Böse kommt von den Geschöpfen (Augustinus, Alvin Plantinga). Offen bleibt das Leid durch Krankheit und Naturgewalt.
+- **Beste mögliche Welt:** Gott konnte keine bessere schaffen (Leibniz). Voltaire verspottet das in *Candide* (1759).
+- **Reifung:** Leid lässt Menschen wachsen (John Hick). Das rechtfertigt sinnloses Leid nicht.
+- **Verzicht auf Allmacht:** Nach Auschwitz kann Gott nicht als allmächtig gedacht werden (Hans Jonas, *Der Gottesbegriff nach Auschwitz*, 1984).
+- **Mitleidender Gott:** Gott leidet am Kreuz mit (Jürgen Moltmann, *Der gekreuzigte Gott*, 1972).
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Theologie und Religionskritik"}
+:::

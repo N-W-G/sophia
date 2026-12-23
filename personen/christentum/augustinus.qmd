@@ -1,0 +1,86 @@
+---
+title: "Augustinus"
+person:
+  id: augustinus
+  geboren: 354
+  gestorben: 430
+  lebensdaten: "354–430"
+  orte: "Thagaste, Karthago, Mailand, Hippo Regius"
+  epoche: antike
+  richtungen: [patristik, platonismus]
+  kurz: "Verbindet Platon mit der Bibel und prägt, was das westliche Christentum über Sünde, Gnade und Zeit denkt."
+  abstract: "Augustinus suchte lange nach der Wahrheit: bei den Manichäern, bei den Skeptikern, bei den Neuplatonikern. 386 bekehrte er sich zum Christentum und wurde später Bischof in Nordafrika. Für ihn ist der Mensch durch die Erbsünde so beschädigt, dass nur Gottes Gnade ihn retten kann. Das Böse ist kein eigenes Wesen, sondern ein Mangel an Gutem."
+  werke:
+    - titel: "Confessiones (Bekenntnisse)"
+      jahr: "um 397–401"
+      inhalt: "Lebensbericht in Form eines Gebets. Augustinus erzählt von Jugend, Ehrgeiz, Zweifel und Bekehrung und deutet alles als Weg zu Gott. Buch X untersucht das Gedächtnis, Buch XI die Zeit, die Bücher XII und XIII die Schöpfung. Das PDF enthält die Bücher I bis X."
+      pdf: augustinus-bekenntnisse
+      extern: {name: "Alle 13 Bücher in der Bibliothek der Kirchenväter", url: "https://bkv.unifr.ch/works/cpl-251/versions/aug-conf-bkv"}
+    - titel: "De civitate Dei (Der Gottesstaat)"
+      jahr: "413–426"
+      inhalt: "Antwort auf den Vorwurf, das Christentum sei schuld an der Plünderung Roms im Jahr 410. Zwei Gemeinschaften durchziehen die Geschichte: der Gottesstaat, gegründet auf Gottesliebe, und der irdische Staat, gegründet auf Selbstliebe. Erst am Ende der Zeit werden sie getrennt."
+      extern: {name: "Volltext in der Bibliothek der Kirchenväter", url: "https://bkv.unifr.ch/works/cpl-313/versions/zweiundzwanzig-bucher-uber-den-gottesstaat-bkv"}
+    - titel: "De libero arbitrio (Vom freien Willen)"
+      jahr: "388–395"
+      inhalt: "Woher kommt das Böse, wenn Gott gut ist? Augustinus antwortet: aus dem freien Willen der Geschöpfe. Buch II enthält einen Gottesbeweis, der von ewigen Wahrheiten auf Gott schließt."
+karten:
+  augustinus-herz: ["Wie beschreibt Augustinus zu Beginn der *Bekenntnisse* die Suche des Menschen?", "Unruhig ist unser Herz, bis es ruht in Gott (*Confessiones* I,1)."]
+  augustinus-boeses: ["Was ist das Böse nach Augustinus?", "Kein eigenes Wesen, sondern ein Mangel an Gutem (*privatio boni*). Damit widerspricht er den Manichäern, die ein böses Prinzip neben Gott annehmen."]
+  augustinus-erbsuende: ["Was bedeutet Erbsünde bei Augustinus?", "Seit Adams Fall sind alle Menschen in Schuld verstrickt und können sich nicht aus eigener Kraft zum Guten wenden."]
+  augustinus-pelagius: ["Worum ging der Streit mit Pelagius?", "Pelagius: Der Mensch kann aus eigener Kraft das Gute tun. Augustinus: Ohne Gottes Gnade kann er es nicht."]
+  augustinus-staaten: ["Was unterscheidet *civitas Dei* und *civitas terrena*?", "Die Gottesliebe bis zur Selbstverachtung begründet die eine, die Selbstliebe bis zur Gottesverachtung die andere. Beide sind in der Geschichte vermischt; der Gottesstaat ist nicht einfach die Kirche."]
+  augustinus-zeit: ["Was ist Zeit nach Buch XI der *Bekenntnisse*?", "Eine Ausdehnung des Geistes: Vergangenes ist als Erinnerung gegenwärtig, Gegenwärtiges als Anschauen, Zukünftiges als Erwartung."]
+  augustinus-kirchenvater: ["Zu welcher Epoche der Theologie gehört Augustinus?", "Zur Patristik, der Zeit der Kirchenväter. Er gilt als einer der vier großen lateinischen Kirchenväter."]
+---
+
+## Leben
+
+Augustinus wuchs im heutigen Algerien auf. Seine Mutter Monnica war Christin, sein Vater ließ sich erst kurz vor dem Tod taufen. Als Lehrer der Redekunst machte er Karriere in Karthago, Rom und Mailand. Etwa neun Jahre lang gehörte er zu den Manichäern, die die Welt als Kampf zwischen Licht und Finsternis deuten.
+
+In Mailand hörte er den Bischof Ambrosius predigen. 386 vernahm er in einem Garten eine Kinderstimme: *Tolle, lege*, „Nimm und lies“. Er schlug die Bibel auf und fand im Römerbrief die Antwort auf seine Zweifel. 387 ließ er sich taufen, um 395 wurde er Bischof von Hippo Regius. Er starb, während die Vandalen die Stadt belagerten.
+
+## Grundgedanken
+
+### Das unruhige Herz
+
+Der Mensch ist auf Gott hin geschaffen. Alles andere kann ihn nur vorläufig zufriedenstellen. Diesen Weg führt Augustinus an sich selbst vor. Damit entdeckt er das Innere des Menschen als Thema.
+
+### Woher kommt das Böse?
+
+Gott hat alles gut geschaffen. Das Böse kann also kein Ding sein. Augustinus versteht es als Mangel, so wie Blindheit das Fehlen des Sehens ist. Moralisches Übel entsteht, wenn der freie Wille sich vom höheren Gut zum niederen wendet. Das ist eine klassische Antwort auf die *Theodizeefrage*, warum ein guter und allmächtiger Gott das Übel zulässt.
+
+### Sünde und Gnade
+
+Durch Adams Fall ist der Wille beschädigt. Der Mensch kann das Gute nicht mehr von sich aus wollen, Gott muss ihm zuvorkommen. Wen er rettet, ist sein freies Geschenk. Daraus folgt der Gedanke der Vorherbestimmung (*Prädestination*).
+
+### Zwei Gemeinschaften
+
+Die Menschheit teilt sich nach dem, was sie liebt. Kein irdischer Staat ist der Gottesstaat. Ohne Gerechtigkeit seien Reiche nichts anderes als große Räuberbanden.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Erbsünde:** Kritisiert wird, dass Schuld vererbt sein soll. Schuld setzt eigenes Handeln voraus.
+- **Theodizee:** Wer Schmerz und Krankheit als „Mangel“ beschreibt, erklärt das Leiden noch nicht. Offen bleibt auch, warum gut geschaffene Wesen sich gegen das Gute entscheiden.
+- **Leibfeindlichkeit:** Er verbindet Erbsünde und Sexualität. Das belastet die christliche Sexualmoral lange.
+- **[Luther](luther.qmd)** war Augustinermönch und knüpft an Augustins Gnadenlehre an.
+- Sein Argument, selbst im Irrtum sei ich, nimmt Descartes’ *Ich denke, also bin ich* vorweg.
+
+## Lückentext
+
+::: {.lueckentext extra="Luther|Scholastik|Freiheit|Aristoteles"}
+Augustinus wurde in Nordafrika geboren und später Bischof von [Hippo]{.luecke auch="Hippo Regius"}. Sein Lebensbericht heißt [Bekenntnisse]{.luecke auch="Confessiones"}. Das Böse versteht er als [Mangel]{.luecke auch="Privatio boni"} an Gutem. Gegen [Pelagius]{.luecke} betont er, dass der Mensch auf Gottes [Gnade]{.luecke} angewiesen ist. Nach der Plünderung Roms schrieb er den [Gottesstaat]{.luecke auch="De civitate Dei|Der Gottesstaat"}. Philosophisch steht er dem [Neuplatonismus]{.luecke auch="Platonismus"} nahe.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Augustinus"}
+:::
+
+## Zum Weiterlesen
+
+[Augustine of Hippo](https://plato.stanford.edu/entries/augustine/) in der Stanford Encyclopedia of Philosophy

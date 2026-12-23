@@ -1,0 +1,73 @@
+/* Farben kommen aus dem Theme (--so-*), mit Ersatzwerten für andere Projekte */
+.pe-steckbrief { background: var(--so-flaeche, #f4f1ea); border-radius: 6px; padding: 1.1rem 1.3rem .4rem; margin: 0 0 1.8rem; }
+.pe-kurz { font-size: 1.12rem; line-height: 1.5; margin-bottom: .9rem; }
+.pe-steckbrief dl { margin: 0; }
+.pe-steckbrief dl > div { display: grid; grid-template-columns: 9rem 1fr; gap: .2rem 1rem; padding: .45rem 0; border-top: 1px solid var(--so-linie, #ddd6c8); }
+.pe-steckbrief dt { font-weight: 600; font-size: .9rem; }
+.pe-steckbrief dd { margin: 0; font-size: .95rem; }
+.pe-chip { display: inline-block; padding: .08rem .6rem; border: 1px solid var(--so-linie, #cfc7b6); border-radius: 99px; font-size: .84rem; text-decoration: none; background: var(--so-grund, #fff); margin: .1rem 0; }
+.pe-chip:hover { border-color: currentColor; }
+.pe-daten { color: var(--so-leise, #655f55); font-size: .88rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) { .pe-steckbrief dl > div { grid-template-columns: 1fr; } }
+
+.pe-werk { padding: 1rem 0 1.1rem; border-top: 1px solid var(--so-linie, #ddd6c8); }
+.pe-werk:first-child { border-top: 0; padding-top: 0; }
+.pe-werktitel { font-size: 1.15rem; margin: 0 0 .35rem; border: 0; }
+.pe-jahr { font-weight: 400; font-size: .92rem; color: var(--so-leise, #655f55); margin-left: .35rem; }
+.pe-werk p { margin-bottom: .6rem; }
+.pe-text { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; font-size: .9rem; }
+.pe-text + .pe-text { margin-top: .4rem; }
+.pe-pdf { display: inline-flex; gap: .4rem; align-items: center; padding: .22rem .75rem; border-radius: 4px; background: var(--so-akzent, #8c2f1b); color: #fff !important; text-decoration: none; }
+.pe-pdf:hover { filter: brightness(1.12); }
+.pe-ausgabe { color: var(--so-leise, #655f55); flex: 1 1 16rem; font-size: .84rem; line-height: 1.4; }
+
+.pe-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: .8rem; margin: 1rem 0 2rem; }
+.pe-karte { display: flex; flex-direction: column; gap: .15rem; padding: .9rem 1.05rem; background: var(--so-flaeche, #f4f1ea); border-radius: 6px; text-decoration: none; color: inherit; line-height: 1.45; font-size: .94rem; }
+.pe-karte strong { font-family: var(--so-titel, inherit); font-size: 1.12rem; color: var(--so-akzent, #8c2f1b); }
+.pe-karte:hover { background: var(--so-flaeche2, #eae5d9); }
+
+/* Zeitstrahl */
+.pe-zeitstrahl { margin: 1rem 0 2rem; }
+.pe-filter { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .8rem; }
+.pe-filter input { width: 12rem; } .pe-filter select { width: auto; }
+.pe-anzahl { color: var(--so-leise, #655f55); font-size: .9rem; margin-left: .3rem; }
+.pe-listenansicht .pe-zoom { display: none; }
+.pe-buehne { overflow-x: auto; border: 1px solid var(--so-linie, #ddd6c8); border-radius: 6px; background: var(--so-grund, #fff); }
+.pe-listenansicht .pe-buehne { border: 0; background: none; }
+.pe-flaeche { position: relative; min-width: 100%; }
+.pe-epoche { position: absolute; top: 0; bottom: 0; overflow: hidden; }
+.pe-epoche:nth-of-type(odd) { background: var(--so-flaeche, #f4f1ea); }
+.pe-epoche { border-left: 1px solid var(--so-linie, #ddd6c8); }
+.pe-epoche span { position: sticky; left: .6rem; display: inline-block; padding: .45rem .6rem; font-weight: 600; font-size: .86rem; line-height: 1.2; }
+.pe-tick { position: absolute; bottom: 0; top: 60px; border-left: 1px dotted var(--so-linie, #cfc7b6); pointer-events: none; }
+.pe-tick span { position: absolute; bottom: .25rem; left: .3rem; font-size: .74rem; white-space: nowrap; color: var(--so-leise, #655f55); }
+.pe-person { position: absolute; height: 46px; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; --farbe: var(--so-philosophie, #1f4e79); }
+.pe-christentum { --farbe: var(--so-christentum, #8c2f1b); }
+.pe-name { position: relative; z-index: 1; display: inline-block; padding: .1rem .3rem; margin-left: -.1rem; font-weight: 600; font-size: .93rem; white-space: nowrap; color: var(--farbe); border-radius: 3px; }
+.pe-leben { display: block; height: 11px; width: var(--leben); border-radius: 3px; background: var(--farbe); margin-top: .1rem; }
+.pe-person:hover .pe-name { text-decoration: underline; text-underline-offset: 3px; }
+.pe-person:focus-visible, .pe-zeile:focus-visible, .pe-karte:focus-visible { outline: 3px solid var(--so-fokus, #d9a441); outline-offset: 2px; }
+.pe-alsliste h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; }
+.pe-zeile { display: grid; grid-template-columns: 11rem 11rem 1fr; gap: .1rem 1rem; width: 100%; padding: .65rem .8rem; border: 0; border-top: 1px solid var(--so-linie, #ddd6c8); background: none; text-align: left; color: inherit; --farbe: var(--so-philosophie, #1f4e79); }
+.pe-zeile.pe-christentum { --farbe: var(--so-christentum, #8c2f1b); }
+.pe-zeile strong { color: var(--farbe); }
+.pe-zeile:hover { background: var(--so-flaeche, #f4f1ea); }
+@media (max-width: 800px) { .pe-zeile { grid-template-columns: 1fr; } }
+.pe-leer { padding: 2rem; margin: 0; text-align: center; }
+
+/* Dialoge */
+.pe-dialog { border: 0; border-radius: 8px; padding: 0; max-width: min(620px, calc(100vw - 2rem)); background: var(--so-grund, #fff); color: inherit; box-shadow: 0 18px 60px rgba(30, 25, 15, .35); }
+.pe-dialog::backdrop { background: rgba(35, 30, 22, .5); }
+.pe-innen { position: relative; padding: 1.5rem 1.7rem 1.6rem; }
+.pe-popup h2 { margin: 0 2rem .7rem 0; border: 0; padding: 0; font-size: 1.7rem; }
+.pe-popup p { margin-bottom: .75rem; } .pe-popup .pe-daten { margin-bottom: .1rem; padding-right: 2rem; }
+.pe-klein { font-size: .93rem; }
+.pe-zu { position: absolute; top: .6rem; right: .7rem; width: 2.2rem; height: 2.2rem; border: 0; border-radius: 4px; background: none; font-size: 1.6rem; line-height: 1; color: inherit; cursor: pointer; }
+.pe-zu:hover { background: var(--so-flaeche, #f4f1ea); }
+.pe-weiter { display: block; margin-top: 1rem; padding: .65rem 1rem; font-weight: 600; }
+.pe-leser { width: min(1100px, 94vw); max-width: none; height: 92vh; max-height: none; }
+.pe-leser .pe-innen { display: flex; flex-direction: column; height: 100%; padding: .7rem 1rem 1rem; }
+.pe-leiste { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; align-items: baseline; padding: .15rem 3rem .7rem .2rem; }
+.pe-leser iframe { flex: 1; width: 100%; border: 1px solid var(--so-linie, #ddd6c8); }
+.pe-legende { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin: .5rem 0 0; font-size: .88rem; }
+.pe-legende span::before { content: ""; display: inline-block; width: 1.3rem; height: .55rem; border-radius: 3px; margin-right: .45rem; background: var(--farbe, var(--so-philosophie, #1f4e79)); }

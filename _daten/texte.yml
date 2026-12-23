@@ -1,0 +1,89 @@
+# Volltexte in texte/<schlüssel>.pdf. In Deutschland gemeinfrei ist ein Text erst, wenn Autor UND Übersetzer
+# seit mehr als 70 Jahren tot sind (§ 64, § 69 UrhG) – vor jedem neuen Eintrag prüfen!
+platon-apologie-kriton:
+  titel: "Des Sokrates Verteidigung (Apologie) und Kriton"
+  art: scan
+  ausgabe: "Platons Werke, übersetzt von F. Schleiermacher, Teil 1, Band 2, 2. Aufl., Berlin 1818"
+  rechte: "Übersetzer Friedrich Schleiermacher († 1834)"
+  url: https://archive.org/details/platonswerke12plat
+platon-gastmahl:
+  titel: "Das Gastmahl (Symposion)"
+  art: scan
+  ausgabe: "Platons Werke, übersetzt von F. Schleiermacher, Teil 2, Band 2, 2. Aufl., Berlin"
+  rechte: "Übersetzer Friedrich Schleiermacher († 1834)"
+  url: https://archive.org/details/platonswerke22plat
+platon-phaidon:
+  titel: "Phaidon"
+  art: scan
+  ausgabe: "Platons Werke, übersetzt von F. Schleiermacher, Teil 2, Band 3, 2. Aufl., Berlin"
+  rechte: "Übersetzer Friedrich Schleiermacher († 1834)"
+  url: https://archive.org/details/platonswerke23plat
+aristoteles-nikomachische-ethik:
+  titel: "Nikomachische Ethik"
+  art: scan
+  ausgabe: "Übersetzt von Eugen Rolfes, 2. Aufl. der Neuübersetzung, Leipzig 1911 (Philosophische Bibliothek 5)"
+  rechte: "Übersetzer Eugen Rolfes († 1931)"
+  url: https://archive.org/details/nikomachischeeth00arisuoft
+augustinus-bekenntnisse:
+  titel: "Die Bekenntnisse, Buch I–X"
+  art: scan
+  schrift: Fraktur
+  ausgabe: "Übersetzt von Georg von Hertling, Freiburg 1910"
+  rechte: "Übersetzer Georg von Hertling († 1919)"
+  url: https://archive.org/details/diebekenntnisse00hertgoog
+thomas-dasein-gottes:
+  titel: "Das Dasein Gottes (Summa theologiae I, Frage 2)"
+  art: satz
+  ausgabe: "Übersetzt von Ceslaus Maria Schneider, Regensburg 1886; Textgrundlage: Bibliothek der Kirchenväter, Universität Freiburg/Schweiz"
+  rechte: "Übersetzer Ceslaus Maria Schneider († 1908)"
+  url: https://bkv.unifr.ch/works/sth-1/versions/summe-der-theologie-prima-pars/divisions/16
+luther-95-thesen:
+  titel: "95 Thesen"
+  art: satz
+  schrift: "Frühneuhochdeutsch"
+  ausgabe: "Übersetzung von Justus Jonas, Druck Wittenberg 1557; Transkription: Mitwirkende von Wikisource (CC BY-SA 4.0)"
+  rechte: "Übersetzer Justus Jonas († 1555)"
+  url: https://de.wikisource.org/wiki/95_Thesen
+luther-freiheit:
+  titel: "Von der Freiheit eines Christenmenschen"
+  art: scan
+  schrift: "Fraktur, Frühneuhochdeutsch"
+  ausgabe: "Neudruck der Fassung von 1520, hg. von J. K. F. Knaake, Halle 1879"
+  rechte: "Autor Martin Luther († 1546)"
+  url: https://archive.org/details/sendbriefpapstle03luthuoft
+kant-grundlegung:
+  titel: "Grundlegung zur Metaphysik der Sitten"
+  art: scan
+  ausgabe: "Hg. von J. H. von Kirchmann, Berlin 1870"
+  rechte: "Autor Immanuel Kant († 1804), Herausgeber J. H. von Kirchmann († 1884)"
+  url: https://archive.org/details/immanuelkantsgru00kant
+kant-praktische-vernunft:
+  titel: "Kritik der praktischen Vernunft"
+  art: satz
+  ausgabe: "Akademie-Ausgabe, Band V, Berlin 1913; Textgrundlage: gutenberg.org, Nr. 49543"
+  rechte: "Autor Immanuel Kant († 1804)"
+  url: https://www.gutenberg.org/ebooks/49543
+kant-aufklaerung:
+  titel: "Beantwortung der Frage: Was ist Aufklärung?"
+  art: satz
+  ausgabe: "Immanuel Kants Werke, Band IV, Berlin 1913; Textgrundlage: gutenberg.org, Nr. 30821"
+  rechte: "Autor Immanuel Kant († 1804)"
+  url: https://www.gutenberg.org/ebooks/30821
+kant-ewiger-frieden:
+  titel: "Zum ewigen Frieden"
+  art: satz
+  ausgabe: "Königsberg 1795; Textgrundlage: gutenberg.org, Nr. 46873"
+  rechte: "Autor Immanuel Kant († 1804)"
+  url: https://www.gutenberg.org/ebooks/46873
+nietzsche-zarathustra:
+  titel: "Also sprach Zarathustra"
+  art: satz
+  ausgabe: "Textgrundlage: gutenberg.org, Nr. 7205"
+  rechte: "Autor Friedrich Nietzsche († 1900)"
+  url: https://www.gutenberg.org/ebooks/7205
+nietzsche-genealogie:
+  titel: "Zur Genealogie der Moral"
+  art: scan
+  ausgabe: "2. Aufl., Leipzig 1892"
+  rechte: "Autor Friedrich Nietzsche († 1900)"
+  url: https://archive.org/details/zurgenealogieder00niet

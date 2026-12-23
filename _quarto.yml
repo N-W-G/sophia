@@ -1,0 +1,75 @@
+project:
+  type: website
+  output-dir: _site
+  # Erzeugt _daten/personen.json und _daten/karten.json aus den Personenseiten
+  pre-render: scripts/build_daten.py
+  # Entfernt ein Quarto-Skript, das ungefragt im Browser speichert
+  post-render: scripts/ohne_speicher.py
+  resources:
+    - texte/*.pdf
+  render:
+    - "*.qmd"
+    - "personen/**/*.qmd"
+    - "denkrichtungen/*.qmd"
+    - "gottesbeweise/*.qmd"
+    - "quiz/*.qmd"
+
+lang: de
+
+website:
+  title: "Sophia"
+  description: "Philosophie und Theologie im Überblick: Personen, Denkrichtungen, Gottesbeweise, Quiz und Karteikarten."
+  site-url: "https://n-w-g.github.io/sophia/"
+  favicon: favicon.svg
+  repo-url: "https://github.com/N-W-G/sophia"
+  bread-crumbs: false
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - {text: "Zeitstrahl", href: zeitstrahl.qmd}
+      - {text: "Personen", href: personen/index.qmd}
+      - {text: "Denkrichtungen", href: denkrichtungen/index.qmd}
+      - {text: "Gottesbeweise", href: gottesbeweise/index.qmd}
+      - {text: "Quiz", href: quiz/index.qmd}
+      - {text: "Karteikarten", href: karteikarten.qmd}
+  sidebar:
+    - id: denkrichtungen
+      style: docked
+      contents:
+        - denkrichtungen/index.qmd
+        - section: "Philosophie"
+          contents:
+            - denkrichtungen/metaphysik.qmd
+            - denkrichtungen/erkenntnistheorie.qmd
+            - denkrichtungen/ethik.qmd
+            - denkrichtungen/anthropologie.qmd
+            - denkrichtungen/staat.qmd
+        - section: "Theologie"
+          contents:
+            - denkrichtungen/theologie.qmd
+            - gottesbeweise/index.qmd
+  page-footer:
+    left: "Texte dieser Seite: eigene Zusammenfassungen. Alle Volltexte sind gemeinfrei."
+    right:
+      - {text: "Quellen", href: quellen.qmd}
+      - {text: "Datenschutz", href: datenschutz.qmd}
+      - {text: "Impressum", href: impressum.qmd}
+
+format:
+  html:
+    # Kein Bootswatch-Theme: viele davon laden Schriften von Google-Servern
+    theme: [default, theme/sophia.scss]
+    toc: true
+    toc-title: "Auf dieser Seite"
+    toc-depth: 2
+    link-external-newwindow: true
+    smooth-scroll: true
+
+filters: [lebensbilder, karteikarten, lueckentext]
+
+karteikarten:
+  projekt: sophia
+  seite: karteikarten.html
+  titel: Sophia

@@ -1,0 +1,117 @@
+---
+title: "Immanuel Kant"
+person:
+  id: kant
+  geboren: 1724
+  gestorben: 1804
+  lebensdaten: "1724–1804"
+  orte: "Königsberg"
+  epoche: aufklaerung
+  richtungen: [transzendentalphilosophie, deontologie, aufklaerung]
+  abitur: "Zentralabitur Philosophie 2029: Kernstellen aus der *Grundlegung zur Metaphysik der Sitten*, 1. und 2. Abschnitt (Grund- und Leistungskurs)"
+  kurz: "Fragt, was wir wissen können, bevor er behauptet, etwas zu wissen, und gründet die Moral allein auf die Vernunft."
+  abstract: "Kant untersucht die Grenzen der Vernunft. Erkenntnis entsteht nur, wenn Sinne und Verstand zusammenwirken; die Dinge an sich bleiben uns verborgen. Gott, Freiheit und Unsterblichkeit lassen sich deshalb nicht beweisen, aber die Moral braucht sie. Moralisch gut ist eine Handlung aus Pflicht. Ihr Maßstab ist der kategorische Imperativ."
+  werke:
+    - titel: "Grundlegung zur Metaphysik der Sitten"
+      jahr: "1785"
+      inhalt: "Kant sucht das oberste Prinzip der Moral. **1. Abschnitt:** Uneingeschränkt gut ist nur der gute Wille; er handelt aus Pflicht, nicht nur ihr gemäß. **2. Abschnitt:** Daraus folgt der kategorische Imperativ in mehreren Formeln, geprüft an Beispielen wie dem falschen Versprechen. **3. Abschnitt:** Moral setzt voraus, dass wir uns als frei verstehen."
+      pdf: kant-grundlegung
+    - titel: "Kritik der reinen Vernunft"
+      jahr: "1781, 2. Auflage 1787"
+      inhalt: "Was kann ich wissen? Raum und Zeit sind Formen unserer Anschauung, Begriffe wie Ursache und Wirkung sind Formen unseres Verstandes. Nur innerhalb möglicher Erfahrung gibt es Erkenntnis. Der zweite Hauptteil (*Transzendentale Dialektik*) zeigt, wie die Vernunft sich verstrickt, wenn sie darüber hinausgeht. Dort steht auch die Kritik der Gottesbeweise."
+      extern: {name: "Volltext der 2. Auflage bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/6343"}
+    - titel: "Beantwortung der Frage: Was ist Aufklärung?"
+      jahr: "1784"
+      inhalt: "Kurzer Aufsatz, gut als Einstieg. Unmündig ist, wer sich nicht ohne fremde Leitung seines Verstandes bedient; selbstverschuldet ist das, wenn nur der Mut fehlt. Voraussetzung der Aufklärung ist die Freiheit, seine Vernunft öffentlich zu gebrauchen."
+      pdf: kant-aufklaerung
+    - titel: "Kritik der praktischen Vernunft"
+      jahr: "1788"
+      inhalt: "Das moralische Gesetz ist ein *Faktum der Vernunft*. Weil Tugend und Glück in der Welt nicht zusammenfallen, muss die Vernunft Freiheit, Unsterblichkeit und Gott *postulieren*. Das ist kein Beweis, sondern eine Voraussetzung moralischen Handelns."
+      pdf: kant-praktische-vernunft
+    - titel: "Zum ewigen Frieden"
+      jahr: "1795"
+      inhalt: "In Form eines Friedensvertrags entwirft Kant die Bedingungen dauerhaften Friedens: republikanische Verfassungen, ein Bund freier Staaten und ein Weltbürgerrecht auf Gastfreundschaft."
+      pdf: kant-ewiger-frieden
+    - titel: "Kritik der Urteilskraft"
+      jahr: "1790"
+      inhalt: "Verbindet Natur und Freiheit. Das Schöne gefällt ohne Interesse und ohne Begriff. In Lebewesen sehen wir Zweckmäßigkeit, ohne beweisen zu können, dass jemand sie beabsichtigt hat."
+karten:
+  kant-vier-fragen: ["In welche vier Fragen fasst Kant die Philosophie?", "Was kann ich wissen? Was soll ich tun? Was darf ich hoffen? Was ist der Mensch?"]
+  kant-guter-wille: ["Was ist nach Kant ohne Einschränkung gut?", "Allein ein guter Wille. Begabung, Glück und Erfolg können auch böse gebraucht werden."]
+  kant-pflicht: ["Unterschied zwischen „pflichtgemäß“ und „aus Pflicht“?", "Pflichtgemäß: Die Handlung stimmt mit der Pflicht überein, das Motiv kann Eigennutz sein. Aus Pflicht: Man handelt aus Achtung vor dem moralischen Gesetz. Nur das hat moralischen Wert. Beispiel: der ehrliche Kaufmann."]
+  kant-kategorisch: ["Wie lautet die Grundformel des kategorischen Imperativs?", "Handle nur nach derjenigen Maxime, durch die du zugleich wollen kannst, dass sie ein allgemeines Gesetz werde."]
+  kant-selbstzweck: ["Wie lautet die Selbstzweckformel sinngemäß?", "Behandle die Menschheit in dir und in jedem anderen jederzeit zugleich als Zweck, niemals bloß als Mittel."]
+  kant-hypothetisch: ["Hypothetischer oder kategorischer Imperativ: Was ist der Unterschied?", "Hypothetisch gilt nur, wenn man ein Ziel hat („Wenn du gesund bleiben willst, dann …“). Kategorisch gilt unbedingt."]
+  kant-maxime: ["Was ist eine Maxime?", "Ein persönlicher Grundsatz, nach dem jemand handelt."]
+  kant-autonomie: ["Was bedeutet Autonomie bei Kant?", "Selbstgesetzgebung: Der Wille gibt sich durch Vernunft selbst das Gesetz. Darauf beruht die Würde des Menschen."]
+  kant-wende: ["Was ist die kopernikanische Wende in der Erkenntnistheorie?", "Nicht unsere Erkenntnis richtet sich nach den Gegenständen, sondern die Gegenstände (als Erscheinungen) richten sich nach unserem Erkenntnisvermögen."]
+  kant-ding-an-sich: ["Unterschied zwischen Erscheinung und Ding an sich?", "Erscheinung: das Ding, wie es uns unter den Bedingungen von Raum, Zeit und Kategorien gegeben ist. Ding an sich: das Ding unabhängig davon. Es ist nicht erkennbar."]
+  kant-synthetisch: ["Was ist ein synthetisches Urteil a priori?", "Ein Urteil, das unser Wissen erweitert und trotzdem unabhängig von Erfahrung gilt. Kants Beispiel: „Alles, was geschieht, hat eine Ursache.“"]
+  kant-postulate: ["Welche drei Postulate der praktischen Vernunft nennt Kant?", "Freiheit, Unsterblichkeit der Seele und Dasein Gottes."]
+  kant-aufklaerung: ["Wie bestimmt Kant Aufklärung?", "Als Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit."]
+---
+
+## Leben
+
+Kant wurde in Königsberg geboren, studierte und lehrte dort und verließ die Gegend nie. Seine Eltern waren Pietisten. Erst mit 45 Jahren wurde er Professor, erst mit 57 erschien sein Hauptwerk. David Hume, schreibt er, habe seinen „dogmatischen Schlummer“ unterbrochen. Wegen seiner Religionsschrift untersagte ihm der preußische König 1794, sich weiter öffentlich über Religion zu äußern.
+
+## Grundgedanken
+
+### Was kann ich wissen?
+
+Der Rationalismus vertraut der Vernunft, der Empirismus den Sinnen. Kant verbindet beide:
+
+> Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind.
+>
+> *Kritik der reinen Vernunft*, B 75
+
+Unser Erkenntnisvermögen formt mit, was wir erfahren. Raum und Zeit bringen wir als Formen der Anschauung mit, dazu Kategorien wie Ursache und Wirkung. Deshalb gelten Mathematik und Naturgesetze sicher, aber nur für *Erscheinungen*. Über die *Dinge an sich* wissen wir nichts.
+
+### Was soll ich tun?
+
+Ob eine Handlung gut ist, hängt nicht von ihren Folgen ab, sondern vom Willen dahinter. Der gute Wille handelt *aus Pflicht*. Weil jedes Ziel von Neigungen abhängt, bleibt als Maßstab nur die Form des Gesetzes, die Allgemeinheit:
+
+> Handle nur nach derjenigen Maxime, durch die du zugleich wollen kannst, daß sie ein allgemeines Gesetz werde.
+>
+> *Grundlegung*, 2. Abschnitt
+
+**So prüfst du eine Maxime** (Beispiel: falsches Versprechen):
+
+1. Maxime formulieren: „Wenn ich Geld brauche, leihe ich mir welches und verspreche die Rückzahlung, obwohl ich weiß, dass sie nie erfolgt.“
+2. Als allgemeines Gesetz denken: Alle handeln so.
+3. Widerspruch suchen: Niemand glaubt mehr an Versprechen. Die Maxime hebt sich selbst auf.
+4. Ergebnis: Die Handlung ist verboten.
+
+Die *Selbstzweckformel* zeigt dasselbe von einer anderen Seite: Wer falsch verspricht, benutzt den anderen *bloß als Mittel*.
+
+### Was darf ich hoffen?
+
+Kant hält alle theoretischen [Gottesbeweise](../../gottesbeweise/index.qmd) für gescheitert. Die Moral führt aber zu der Hoffnung, dass Tugend und Glück am Ende zusammenfinden. Dafür müssen wir Gott und Unsterblichkeit annehmen. In der Vorrede zur 2. Auflage der *Kritik der reinen Vernunft* heißt das: Er musste das Wissen aufheben, um zum Glauben Platz zu bekommen.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Hegel:** Der kategorische Imperativ sei leer. Er prüfe nur auf Widerspruchsfreiheit und sage nicht, was inhaltlich gut ist.
+- **Rigorismus:** 1797 verteidigt Kant das Lügenverbot sogar gegenüber einem Mörder, der nach dem Versteck eines Freundes fragt. Kritiker halten eine Ethik ohne Blick auf die Folgen deshalb für unmenschlich.
+- **Utilitarismus:** Für Bentham und Mill zählen gerade die Folgen für das Wohl aller.
+- **Rassismus:** In Vorlesungen und kleineren Schriften stuft Kant Menschen nach „Racen“ ab. Wie das zu seiner Moralphilosophie steht, wird heute diskutiert.
+- **Wirkung:** Der Begriff der Menschenwürde im Grundgesetz wird oft mit der Selbstzweckformel erläutert. Rawls und Habermas führen Kants Ansatz weiter.
+
+## Lückentext
+
+::: {.lueckentext extra="Neigung|hypothetische|Folgen|Berlin"}
+Kant lebte in [Königsberg]{.luecke}. Moralischen Wert hat eine Handlung nur, wenn sie aus [Pflicht]{.luecke} geschieht. Der persönliche Grundsatz, nach dem ich handle, heißt [Maxime]{.luecke}. Der [kategorische]{.luecke} Imperativ gilt unbedingt. Nach der Selbstzweckformel darf ich niemanden bloß als [Mittel]{.luecke} gebrauchen. Erkennen können wir nur [Erscheinungen]{.luecke auch="die Erscheinungen"}, nicht das Ding an sich. Aufklärung ist der Ausgang aus der selbstverschuldeten [Unmündigkeit]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Immanuel Kant"}
+:::
+
+## Zum Weiterlesen
+
+[Immanuel Kant](https://plato.stanford.edu/entries/kant/) und [Kant’s Moral Philosophy](https://plato.stanford.edu/entries/kant-moral/) in der Stanford Encyclopedia of Philosophy

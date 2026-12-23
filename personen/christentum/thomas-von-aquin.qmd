@@ -1,0 +1,88 @@
+---
+title: "Thomas von Aquin"
+person:
+  id: thomas-von-aquin
+  geboren: 1225
+  gestorben: 1274
+  lebensdaten: "um 1225–1274"
+  orte: "Roccasecca, Neapel, Köln, Paris"
+  epoche: mittelalter
+  richtungen: [scholastik, aristotelismus, tugendethik]
+  kurz: "Verbindet Aristoteles mit dem christlichen Glauben: Vernunft und Offenbarung widersprechen sich nicht, sie ergänzen sich."
+  abstract: "Thomas ist der bekannteste Denker der Scholastik. Er übernahm die Philosophie des Aristoteles und zeigte, dass sie dem Glauben nicht widerspricht. Dass Gott existiert, kann schon die Vernunft auf fünf Wegen erschließen. Dass er dreifaltig ist, wissen wir nur aus der Offenbarung. Seine Lehre vom Naturrecht prägt die katholische Ethik bis heute."
+  werke:
+    - titel: "Summa theologiae"
+      jahr: "um 1265–1273, unvollendet"
+      inhalt: "Lehrbuch der gesamten Theologie. **Teil I** handelt von Gott und Schöpfung, **Teil II** vom Handeln des Menschen (Glück, Tugenden, Gesetz), **Teil III** von Christus und den Sakramenten. Jeder Artikel folgt demselben Muster: Frage, Einwände, Gegenargument, eigene Antwort, Erwiderung auf die Einwände. Das PDF enthält die Frage nach dem Dasein Gottes mit den *fünf Wegen*."
+      pdf: thomas-dasein-gottes
+      extern: {name: "Weitere Teile in der Bibliothek der Kirchenväter", url: "https://bkv.unifr.ch/works/sth-1/versions/summe-der-theologie-prima-pars/divisions"}
+    - titel: "Summa contra gentiles"
+      jahr: "um 1259–1265"
+      inhalt: "Verteidigung des christlichen Glaubens gegenüber Menschen, die ihn nicht teilen. Die ersten drei Bücher argumentieren nur mit der Vernunft, das vierte behandelt, was allein die Offenbarung lehrt."
+karten:
+  thomas-fuenf-wege: ["Von welchen fünf Beobachtungen gehen die fünf Wege aus?", "1. Bewegung, 2. Wirkursachen, 3. Möglichkeit und Notwendigkeit, 4. Stufen der Vollkommenheit, 5. Zielgerichtetheit der Natur."]
+  thomas-glaube-vernunft: ["Wie verhalten sich Glaube und Vernunft bei Thomas?", "Beide stammen von Gott und können sich nicht widersprechen. Manches erkennt die Vernunft allein (dass Gott ist), anderes nur der Glaube (die Dreifaltigkeit)."]
+  thomas-gnade-natur: ["Wie fasst Thomas das Verhältnis von Gnade und Natur zusammen?", "Die Gnade hebt die Natur nicht auf, sondern vollendet sie (*Summa theologiae* I, 1, 8)."]
+  thomas-naturrecht: ["Was ist das Naturrecht nach Thomas?", "Der Anteil des vernünftigen Menschen am ewigen Gesetz Gottes. Oberster Grundsatz: Das Gute ist zu tun, das Böse zu meiden."]
+  thomas-tugenden: ["Welche Tugenden fügt Thomas den vier Kardinaltugenden hinzu?", "Die drei theologischen Tugenden Glaube, Hoffnung und Liebe. Sie werden von Gott geschenkt."]
+  thomas-analogie: ["Wie können wir nach Thomas über Gott sprechen?", "Analog: „Gut“ bedeutet bei Gott weder genau dasselbe wie bei Menschen noch etwas völlig anderes, sondern etwas Ähnliches bei größerer Verschiedenheit."]
+  thomas-anselm: ["Warum lehnt Thomas Anselms Gottesbeweis ab?", "Aus dem Begriff Gottes im Verstand folgt nicht, dass Gott wirklich ist. Wir kennen Gottes Wesen nicht und müssen deshalb bei den Wirkungen ansetzen."]
+---
+
+## Leben
+
+Thomas stammte aus einer Adelsfamilie südlich von Rom. Gegen ihren Willen trat er in den Bettelorden der Dominikaner ein; die Familie hielt ihn deshalb über ein Jahr lang fest. In Paris und Köln war er Schüler von Albertus Magnus. Er lehrte in Paris und in Italien.
+
+Ende 1273 hörte er nach einem Erlebnis in der Messe auf zu schreiben. Alles Bisherige komme ihm vor wie Stroh, soll er gesagt haben. Wenige Monate später starb er. 1323 wurde er heiliggesprochen, 1567 zum Kirchenlehrer erklärt.
+
+## Grundgedanken
+
+### Glaube und Vernunft
+
+Im 13. Jahrhundert wurden die Schriften des [Aristoteles](../philosophie/aristoteles.qmd) in Westeuropa neu bekannt, auch durch arabische und jüdische Gelehrte. Manche hielten sie für gefährlich. Thomas nahm sie auf: Wahrheit kann der Wahrheit nicht widersprechen. Die Vernunft trägt weit, und der Glaube führt weiter.
+
+### Die fünf Wege
+
+Thomas geht nicht vom Begriff Gottes aus, sondern von der Erfahrung.
+
+1. **Bewegung:** Was bewegt wird, wird von etwas anderem bewegt. Die Reihe braucht einen ersten Beweger.
+2. **Wirkursache:** Nichts verursacht sich selbst. Es gibt eine erste Ursache.
+3. **Möglichkeit und Notwendigkeit:** Was auch nicht sein könnte, erklärt sich nicht selbst. Etwas muss notwendig sein.
+4. **Stufen:** Mehr oder weniger gut ist etwas im Vergleich zu einem Höchsten.
+5. **Ziele:** Auch Dinge ohne Verstand wirken auf ein Ziel hin, wie der Pfeil des Schützen. Jemand muss sie lenken.
+
+Die ersten drei Wege gehören zu den kosmologischen Beweisen, der fünfte zu den teleologischen. Einwände dagegen stehen auf der Seite [Gottesbeweise](../../gottesbeweise/index.qmd).
+
+### Naturrecht und Tugend
+
+Der Mensch hat von Natur aus bestimmte Neigungen: am Leben zu bleiben, Kinder großzuziehen, die Wahrheit über Gott zu suchen, in Gemeinschaft zu leben. Die Vernunft erkennt daran, was gut für ihn ist. Ein menschliches Gesetz, das dem Naturrecht widerspricht, ist kein wirkliches Gesetz mehr.
+
+Die Tugendlehre des Aristoteles übernimmt Thomas und ergänzt sie um Glaube, Hoffnung und Liebe. Vollkommenes Glück gibt es erst in der Anschauung Gottes.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **[Kant](../philosophie/kant.qmd):** Kausalität gilt nur innerhalb der Erfahrung. Man kann mit ihr nicht auf etwas jenseits der Welt schließen.
+- **Naturalistischer Fehlschluss:** Aus dem, was der Mensch von Natur aus tut, folgt nicht ohne Weiteres, was er tun *soll*.
+- **[Luther](luther.qmd)** wirft der Scholastik vor, Aristoteles über die Bibel zu stellen.
+- **Dunkle Seite:** Thomas rechtfertigt die Todesstrafe für hartnäckige Ketzer.
+- **Wirkung:** 1879 machte Papst Leo XIII. ihn zum maßgeblichen Denker der katholischen Philosophie.
+
+## Lückentext
+
+::: {.lueckentext extra="Platon|Franziskaner|sieben|Begriff"}
+Thomas gehörte zum Orden der [Dominikaner]{.luecke} und ist der wichtigste Vertreter der [Scholastik]{.luecke}. Er verbindet den christlichen Glauben mit der Philosophie des [Aristoteles]{.luecke}. In der *Summa theologiae* zeigt er auf [fünf]{.luecke auch="5"} Wegen, dass Gott existiert. Der erste Weg geht von der [Bewegung]{.luecke} aus. Der Anteil des Menschen am ewigen Gesetz heißt [Naturrecht]{.luecke auch="natürliches Gesetz"}. Zu den theologischen Tugenden zählen Glaube, Hoffnung und [Liebe]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Thomas von Aquin"}
+:::
+
+## Zum Weiterlesen
+
+[Thomas Aquinas](https://plato.stanford.edu/entries/aquinas/) in der Stanford Encyclopedia of Philosophy

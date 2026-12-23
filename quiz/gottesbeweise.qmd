@@ -1,0 +1,17 @@
+---
+title: "Quiz: Gottesbeweise"
+subtitle: "Vorher lesen: [Gottesbeweise](../gottesbeweise/index.qmd)"
+toc: false
+---
+
+## Die vier Formen
+
+::: {.lueckentext extra="deontologische|logische|anthropologische"}
+Der [ontologische]{.luecke auch="ontologisch"} Beweis geht vom Begriff Gottes aus. Der [kosmologische]{.luecke auch="kosmologisch"} schließt von der Existenz der Welt auf eine erste Ursache. Der [teleologische]{.luecke auch="teleologisch|physikotheologische"} beruft sich auf die Ordnung der Natur. Der [moralische]{.luecke auch="moralisch"} setzt beim moralischen Bewusstsein an.
+:::
+
+## Fürsprecher und Kritik
+
+::: {.lueckentext extra="Leibniz|Berge|Augustinus|Prädikat"}
+Der ontologische Beweis stammt von [Anselm]{.luecke auch="Anselm von Canterbury"}. Gaunilo hält ihm die vollkommene [Insel]{.luecke} entgegen. Kant wendet ein, [Sein]{.luecke auch="Existenz"} sei kein reales Prädikat. Paley vergleicht die Natur mit einer [Uhr]{.luecke}. Gegen ihn spricht die Evolutionstheorie von [Darwin]{.luecke auch="Charles Darwin"}. Für Kant ist Gott ein [Postulat]{.luecke} der praktischen Vernunft. Keine Beweisführung, sondern eine Wette schlägt [Pascal]{.luecke auch="Blaise Pascal"} vor.
+:::

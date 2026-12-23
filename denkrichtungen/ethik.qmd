@@ -1,0 +1,97 @@
+---
+title: "Ethik"
+subtitle: "Was soll ich tun, und warum?"
+karten:
+  ethik-moral: ["Unterschied zwischen Moral und Ethik?", "Moral: die Regeln und Werte, nach denen Menschen leben. Ethik: das Nachdenken darüber, ob und warum sie gelten."]
+  ethik-deontologie: ["Was ist deontologische Ethik?", "Pflichtethik (griechisch *deon* = das Gesollte): Ob eine Handlung richtig ist, hängt von ihr selbst und vom Willen ab, nicht von den Folgen. Hauptvertreter: Kant."]
+  ethik-teleologie: ["Was ist teleologische Ethik?", "Zielethik (griechisch *telos* = Ziel): Richtig ist, was zu einem guten Ziel führt. Beispiele: Utilitarismus, Aristoteles."]
+  ethik-utilitarismus: ["Wie lautet das Prinzip des Utilitarismus?", "Richtig ist die Handlung, die das größte Glück der größten Zahl fördert. Vertreter: Bentham, Mill."]
+  ethik-bentham-mill: ["Worin unterscheiden sich Bentham und Mill?", "Bentham misst Freude nur nach Menge (Dauer, Stärke …). Mill unterscheidet auch nach Qualität: Geistige Freuden zählen mehr."]
+  ethik-hedonismus: ["Was lehrt Epikur über Lust?", "Lust ist das höchste Gut, gemeint ist aber vor allem Freiheit von Schmerz und innere Ruhe (*Ataraxie*), nicht Genuss ohne Grenzen."]
+  ethik-stoa: ["Worin besteht für die Stoa das gute Leben?", "Im Leben gemäß der Vernunft und der Natur. Was nicht in unserer Macht steht, soll uns gleichgültig sein."]
+  ethik-verantwortung: ["Was fordert Hans Jonas’ Prinzip Verantwortung?", "So zu handeln, dass die Folgen mit dauerhaftem menschlichem Leben auf der Erde vereinbar sind."]
+  ethik-hume: ["Was besagt Humes Gesetz?", "Aus dem, was ist, folgt nicht logisch, was sein soll."]
+---
+
+## Worum es geht
+
+*Moral* sind die Regeln, nach denen Menschen leben. *Ethik* fragt, ob und warum sie gelten. Die großen Ansätze unterscheiden sich darin, worauf sie schauen.
+
+| Blick auf | Ansatz | Leitfrage |
+|---|---|---|
+| die handelnde Person | Tugendethik | Was für ein Mensch will ich sein? |
+| die Handlung selbst | deontologische Ethik | Was ist meine Pflicht? |
+| die Folgen | Utilitarismus | Was nützt allen am meisten? |
+
+::: {.callout-tip title="Deontologisch oder teleologisch?"}
+**Deontologisch** kommt von *deon*, das Gesollte: Die Handlung ist in sich richtig oder falsch. **Teleologisch** kommt von *telos*, das Ziel: Richtig ist, was zu einem guten Ziel führt. „Teleologisch“ heißt auch ein [Gottesbeweis](../gottesbeweise/index.qmd#der-teleologische-beweis), der von der Zweckmäßigkeit der Natur ausgeht. „Deontologisch“ gibt es dagegen nur in der Ethik.
+:::
+
+## Sokratik
+
+**Standpunkt:** Tugend ist Wissen. Niemand tut wissentlich Unrecht.
+
+**Vertreter:** [Sokrates](../personen/philosophie/sokrates.qmd)
+
+**In den Büchern:** In Platons Frühdialogen prüft Sokrates seine Gesprächspartner, bis ihre Definitionen zerfallen. Ein Ergebnis bleibt oft aus.
+
+## Tugendethik
+
+**Standpunkt:** Gut handelt, wer einen guten Charakter ausgebildet hat. Ziel ist das gelingende Leben.
+
+**Vertreter:** [Platon](../personen/philosophie/platon.qmd), [Aristoteles](../personen/philosophie/aristoteles.qmd), [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd), Alasdair MacIntyre, Martha Nussbaum
+
+**In den Büchern:** Die *Nikomachische Ethik* beginnt bei dem, was alle anerkennen, und arbeitet sich zu den Prinzipien vor. MacIntyre beklagt in *Der Verlust der Tugend* (1981), dass moderne Moral nur noch aus Bruchstücken besteht.
+
+**Kritik:** Welche Tugenden gelten, hängt von der Kultur ab. In Konflikten sagt die Tugendethik nicht klar, was zu tun ist.
+
+## Hedonismus und Stoa
+
+Zwei Antworten der Antike auf die Frage nach dem Glück:
+
+- **Epikur** (*Brief an Menoikeus*) setzt auf Lust, versteht darunter aber Schmerzfreiheit und Seelenruhe. Der Tod gehe uns nichts an: Solange wir sind, ist er nicht da.
+- Die **Stoa** (Seneca, Epiktet, Marc Aurel) rät, nur das wichtig zu nehmen, was in unserer Macht steht.
+
+## Deontologische Ethik
+
+**Standpunkt:** Eine Handlung ist richtig, wenn sie einer Pflicht entspricht, die für alle vernünftigen Wesen gilt. Die Folgen entscheiden nicht.
+
+**Vertreter:** [Immanuel Kant](../personen/philosophie/kant.qmd), W. D. Ross; in veränderter Form Rawls und Habermas
+
+**In den Büchern:** Kant geht in der *Grundlegung* vom alltäglichen Urteil aus (Was halten wir für gut?) und steigt zum obersten Prinzip auf. Beispiele wie das falsche Versprechen zeigen, wie der kategorische Imperativ angewendet wird.
+
+**Kritik:** Was gilt, wenn zwei Pflichten sich widersprechen? Darf man lügen, um ein Leben zu retten?
+
+## Utilitarismus
+
+**Standpunkt:** Richtig ist, was das Glück aller Betroffenen insgesamt am meisten fördert.
+
+**Vertreter:** Jeremy Bentham, John Stuart Mill, Henry Sidgwick, Peter Singer
+
+**In den Büchern:** Bentham entwirft in der *Einführung in die Prinzipien der Moral und Gesetzgebung* (1789) eine Rechnung für Freud und Leid. Mill verteidigt in *Utilitarismus* (1861) den Ansatz gegen den Vorwurf, eine Lehre für Schweine zu sein: Geistige Freuden sind wertvoller. Singer bezieht in der *Praktischen Ethik* (1979) leidensfähige Tiere ein.
+
+**Kritik:** Einzelne könnten für das Glück der Mehrheit geopfert werden. Folgen lassen sich schwer vorhersagen und Glück kaum messen.
+
+## Mitleidsethik
+
+**Standpunkt:** Grundlage der Moral ist nicht Vernunft, sondern Mitleid.
+
+**Vertreter:** Arthur Schopenhauer (*Über die Grundlage der Moral*, 1840)
+
+## Verantwortungs- und Diskursethik
+
+- **Hans Jonas** (*Das Prinzip Verantwortung*, 1979): Technik wirkt weit in die Zukunft. Deshalb sind wir auch für kommende Generationen und die Natur verantwortlich.
+- **Jürgen Habermas** und **Karl-Otto Apel**: Gültig sind Normen, denen alle Betroffenen in einem fairen Gespräch zustimmen könnten.
+
+## Moralkritik
+
+**Standpunkt:** Moral ist nicht einfach gegeben, sondern hat eine Geschichte und dient bestimmten Interessen.
+
+**Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), Karl Marx, Michel Foucault
+
+**In den Büchern:** Die *Genealogie der Moral* nennt sich im Untertitel „eine Streitschrift“. Nietzsche argumentiert mit Wortgeschichte, Psychologie und bewusster Provokation.
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Ethik"}
+:::

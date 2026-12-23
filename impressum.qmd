@@ -1,0 +1,18 @@
+---
+title: "Impressum"
+toc: false
+---
+
+Sophia ist ein privates, nicht kommerzielles Lernprojekt.
+
+<!-- VOM BETREIBER AUSZUFÜLLEN: Name und Anschrift, siehe CLAUDE.md, Abschnitt „Recht“ -->
+
+**Kontakt:** über [GitHub](https://github.com/N-W-G/sophia/issues)
+
+## Inhalte
+
+Die Zusammenfassungen, Quizfragen und Karteikarten sind für diese Seite geschrieben. Die Volltexte sind gemeinfrei; Herkunft und Rechtslage stehen unter [Quellen](quellen.qmd).
+
+## Links
+
+Für den Inhalt verlinkter Seiten sind deren Betreiber verantwortlich.

@@ -1,0 +1,91 @@
+---
+title: "Martin Luther"
+person:
+  id: luther
+  geboren: 1483
+  gestorben: 1546
+  lebensdaten: "1483–1546"
+  orte: "Eisleben, Erfurt, Wittenberg, Wartburg"
+  epoche: fruehe-neuzeit
+  richtungen: [reformation]
+  kurz: "Löst mit seiner Kritik am Ablass die Reformation aus: Der Mensch wird allein durch den Glauben gerecht, nicht durch Leistungen."
+  abstract: "Luther fragte als Mönch, wie er einen gnädigen Gott finde. Seine Antwort fand er bei Paulus: Gott schenkt Gerechtigkeit, man kann sie sich nicht verdienen. Aus dem Streit um den Ablass wurde ein Bruch mit der Papstkirche. Seine Bibelübersetzung prägte die deutsche Sprache. Seine Hetze gegen Bauern und Juden belastet sein Erbe."
+  werke:
+    - titel: "95 Thesen"
+      jahr: "1517"
+      inhalt: "Thesen für eine Gelehrtendebatte über den Ablass, den Nachlass von Sündenstrafen gegen Geld. Schon die erste These fordert, dass das ganze Leben der Gläubigen Buße sein soll. Ob Luther sie wirklich an die Tür der Schlosskirche schlug, ist umstritten."
+      pdf: luther-95-thesen
+    - titel: "Von der Freiheit eines Christenmenschen"
+      jahr: "1520"
+      inhalt: "Kurze Hauptschrift in 30 Abschnitten. Doppelthese: Ein Christ ist ein freier Herr über alle Dinge und niemandem untertan. Ein Christ ist ein dienstbarer Knecht aller Dinge und jedermann untertan. Frei ist er innerlich durch den Glauben, dienstbar äußerlich aus Liebe."
+      pdf: luther-freiheit
+    - titel: "An den christlichen Adel deutscher Nation"
+      jahr: "1520"
+      inhalt: "Aufruf an die weltlichen Herrscher, die Kirche zu reformieren. Alle Getauften gehören zum geistlichen Stand (*Priestertum aller Getauften*). Dem Papst steht kein alleiniges Recht zu, die Bibel auszulegen."
+    - titel: "Von weltlicher Obrigkeit"
+      jahr: "1523"
+      inhalt: "Wie weit muss man der Regierung gehorchen? Gott regiert auf zwei Weisen: geistlich durch das Wort, weltlich durch Recht und Schwert. Über den Glauben hat keine Regierung zu bestimmen."
+    - titel: "De servo arbitrio (Vom unfreien Willen)"
+      jahr: "1525"
+      inhalt: "Antwort an Erasmus von Rotterdam. In Alltagsdingen kann der Mensch wählen, zu seinem Heil kann er nichts beitragen. Der Wille gleicht einem Reittier, das von Gott oder vom Teufel geritten wird."
+karten:
+  luther-rechtfertigung: ["Was besagt Luthers Rechtfertigungslehre?", "Der Mensch wird vor Gott gerecht allein aus Gnade durch den Glauben, nicht durch gute Werke. Gute Werke sind Folge des Glaubens, nicht seine Bedingung."]
+  luther-sola: ["Welche vier „Allein“-Formeln fassen die Reformation zusammen?", "Allein die Schrift (*sola scriptura*), allein die Gnade (*sola gratia*), allein der Glaube (*sola fide*), allein Christus (*solus Christus*)."]
+  luther-doppelthese: ["Wie lautet die Doppelthese der Freiheitsschrift sinngemäß?", "Ein Christ ist ein freier Herr über alles und niemandem untertan. Ein Christ ist ein dienstbarer Knecht aller und jedem untertan."]
+  luther-simul: ["Was bedeutet *simul iustus et peccator*?", "Zugleich gerecht und Sünder: Der Glaubende ist vor Gott gerecht gesprochen und bleibt doch, auf sich selbst gesehen, Sünder."]
+  luther-zwei-reiche: ["Was besagt die Zwei-Reiche-Lehre?", "Gott regiert geistlich durch das Evangelium und weltlich durch Recht und Obrigkeit. Beides darf nicht vermischt werden."]
+  luther-priestertum: ["Was ist das Priestertum aller Getauften?", "Alle Getauften haben unmittelbaren Zugang zu Gott. Ein Pfarrer unterscheidet sich durch sein Amt, nicht durch einen höheren Stand."]
+  luther-erasmus: ["Worüber stritt Luther mit Erasmus?", "Über den freien Willen: Erasmus hält daran fest, dass der Mensch an seinem Heil mitwirken kann. Luther bestreitet das."]
+  luther-ablass: ["Was kritisiert Luther am Ablasshandel?", "Man kann sich von Sündenstrafen nicht freikaufen. Der Ablass wiegt Menschen in falscher Sicherheit und ersetzt echte Reue."]
+---
+
+## Leben
+
+Luther sollte Jurist werden. 1505 geriet er in ein Gewitter, gelobte in Todesangst, Mönch zu werden, und trat in Erfurt ins Kloster der Augustiner-Eremiten ein. Als Professor in Wittenberg legte er die Bibel aus.
+
+1517 veröffentlichte er seine Thesen gegen den Ablass. 1521 schloss ihn der Papst aus der Kirche aus. Vor dem Reichstag in Worms weigerte er sich, zu widerrufen. Kurfürst Friedrich der Weise ließ ihn auf der Wartburg verstecken, wo er das Neue Testament ins Deutsche übersetzte. 1525 heiratete er die frühere Nonne Katharina von Bora. 1534 erschien die vollständige deutsche Bibel.
+
+## Grundgedanken
+
+### Gerecht allein durch Glauben
+
+Luther quälte die Frage, wie er vor einem gerechten Gott bestehen könne. Beim Lesen des Römerbriefs (Röm 1,17) verstand er: Gottes Gerechtigkeit ist nicht die, mit der er straft, sondern die, die er schenkt. Wer glaubt, vertraut darauf. Gute Werke folgen daraus wie Früchte aus einem guten Baum.
+
+### Freiheit und Dienst
+
+Die Freiheitsschrift verbindet zwei Sätze, die sich zu widersprechen scheinen. Durch den Glauben ist der Christ innerlich frei: Keine Vorschrift entscheidet über sein Heil. Gerade deshalb kann er anderen dienen, ohne dabei an seinen eigenen Vorteil zu denken.
+
+### Schrift und Kirche
+
+Maßstab ist allein die Bibel. Papst und Konzilien können irren. Alle Getauften stehen Gott gleich nah. Von sieben Sakramenten bleiben Taufe und Abendmahl.
+
+### Zwei Weisen, in denen Gott regiert
+
+Mit dem Evangelium lässt sich kein Staat regieren, und mit Gewalt kein Glaube erzwingen. Die weltliche Ordnung schützt den Frieden, die geistliche führt zum Heil.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Judenfeindschaft:** 1543 fordert Luther in *Von den Juden und ihren Lügen*, Synagogen anzuzünden und Juden zu vertreiben. Die Nationalsozialisten beriefen sich darauf. Die evangelische Kirche hat sich von diesen Schriften distanziert.
+- **Bauernkrieg:** 1525 rief er die Fürsten auf, die aufständischen Bauern niederzuschlagen, obwohl sich diese auf seine Freiheitslehre beriefen.
+- **Obrigkeit:** Der Zwei-Reiche-Lehre wird vorgeworfen, politischen Gehorsam gefördert zu haben. Barmen (1934) und Dietrich Bonhoeffer setzen dagegen, dass Christus über alle Lebensbereiche Herr ist.
+- **Annäherung:** 1999 unterzeichneten Lutherischer Weltbund und katholische Kirche eine *Gemeinsame Erklärung zur Rechtfertigungslehre*.
+
+## Lückentext
+
+::: {.lueckentext extra="Werke|Worms|Calvin|Tradition"}
+1517 veröffentlichte Luther 95 Thesen gegen den [Ablass]{.luecke auch="Ablasshandel"}. Der Mensch wird allein durch den [Glauben]{.luecke auch="Glaube"} gerecht. *Sola scriptura* bedeutet: allein die [Schrift]{.luecke auch="Bibel"}. Auf der [Wartburg]{.luecke} übersetzte er das Neue Testament. Nach der Schrift *Von der Freiheit eines Christenmenschen* ist ein Christ ein freier Herr und zugleich ein dienstbarer [Knecht]{.luecke}. Mit [Erasmus]{.luecke auch="Erasmus von Rotterdam"} stritt er über den freien Willen.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Martin Luther"}
+:::
+
+## Zum Weiterlesen
+
+[Martin Luther](https://plato.stanford.edu/entries/luther/) in der Stanford Encyclopedia of Philosophy

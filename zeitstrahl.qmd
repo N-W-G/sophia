@@ -1,0 +1,11 @@
+---
+title: "Zeitstrahl"
+subtitle: "Klick auf einen Namen für eine Kurzfassung. Von dort kommst du zur ausführlichen Seite."
+toc: false
+page-layout: full
+---
+
+::: {.zeitstrahl}
+:::
+
+Der Balken zeigt die Lebenszeit. Der Maßstab wechselt zwischen den Epochen: Dicht besetzte Jahrhunderte bekommen mehr Platz als die Antike und das Mittelalter.

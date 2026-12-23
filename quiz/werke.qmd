@@ -1,0 +1,27 @@
+---
+title: "Wer schrieb was?"
+subtitle: "Trag ein, wer das Werk geschrieben hat."
+toc: false
+---
+
+::: {.lueckentext extra="Sokrates|Hegel|Descartes"}
+*Politeia*: [Platon]{.luecke}
+
+*Nikomachische Ethik*: [Aristoteles]{.luecke}
+
+*Bekenntnisse*: [Augustinus]{.luecke auch="Augustin"}
+
+*Summa theologiae*: [Thomas von Aquin]{.luecke auch="Thomas|Aquin|Thomas Aquinas"}
+
+*Von der Freiheit eines Christenmenschen*: [Luther]{.luecke auch="Martin Luther"}
+
+*Grundlegung zur Metaphysik der Sitten*: [Kant]{.luecke auch="Immanuel Kant"}
+
+*Zur Genealogie der Moral*: [Nietzsche]{.luecke auch="Friedrich Nietzsche|Nitzsche|Nietsche"}
+:::
+
+## Und worum geht es?
+
+::: {.lueckentext extra="Unmündigkeit|Mitleid|Erkenntnis|Buße"}
+Die *Politeia* fragt, was [Gerechtigkeit]{.luecke} ist. Die *Nikomachische Ethik* sucht das [gelingende]{.luecke auch="gute|glückliche|gelungene"} Leben. Die *95 Thesen* wenden sich gegen den [Ablass]{.luecke auch="Ablasshandel"}. In der *Grundlegung* entwickelt Kant den kategorischen [Imperativ]{.luecke}. In der *Genealogie* leitet Nietzsche die Sklavenmoral aus dem [Ressentiment]{.luecke} ab.
+:::

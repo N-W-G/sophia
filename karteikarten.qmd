@@ -1,0 +1,16 @@
+---
+title: "Karteikarten"
+subtitle: "Erst selbst antworten, dann umdrehen und ehrlich bewerten."
+toc: false
+---
+
+::: {.karteikarten quelle="_daten/karten.json"}
+:::
+
+## So funktioniert die Wiederholung
+
+Jede Karte wandert durch Fächer. Wenn du sie weißt, rückt sie ein Fach weiter und kommt erst nach einer Pause wieder: nach 1, 3, 7 und 14 Tagen. Wenn du sie nicht weißt, beginnt sie von vorn. Nach fünf richtigen Antworten in Folge gilt sie als gelernt und wird nicht mehr abgefragt.
+
+Mit *Alle abfragen* übst du jederzeit außer der Reihe, auch gelernte Karten. Eine richtige Antwort ändert den Plan dann nicht. Eine falsche holt die Karte zurück.
+
+Dein Lernstand wird nur in diesem Browser gespeichert, siehe [Datenschutz](datenschutz.qmd).

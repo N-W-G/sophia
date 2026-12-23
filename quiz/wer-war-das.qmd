@@ -1,0 +1,23 @@
+---
+title: "Wer war das?"
+subtitle: "Trag den Namen ein. Der Nachname genügt."
+toc: false
+---
+
+::: {.lueckentext extra="Hume|Descartes|Anselm"}
+Er stellte Fragen, schrieb nichts auf und trank den Schierlingsbecher: [Sokrates]{.luecke}.
+
+Seine Gefangenen halten Schatten für die Wirklichkeit: [Platon]{.luecke}.
+
+Er suchte die Tugend in der Mitte zwischen zwei Extremen: [Aristoteles]{.luecke}.
+
+Er hörte im Garten die Worte „Nimm und lies“ und wurde Bischof von Hippo: [Augustinus]{.luecke auch="Augustin"}.
+
+Er fand fünf Wege zur Existenz Gottes und verband Aristoteles mit dem Christentum: [Thomas von Aquin]{.luecke auch="Thomas|Aquin|Thomas Aquinas"}.
+
+Er übersetzte auf der Wartburg das Neue Testament: [Luther]{.luecke auch="Martin Luther"}.
+
+Er verließ die Umgebung von Königsberg nie und fragte: Was kann ich wissen? [Kant]{.luecke auch="Immanuel Kant"}.
+
+Er ließ einen „tollen Menschen“ den Tod Gottes ausrufen: [Nietzsche]{.luecke auch="Friedrich Nietzsche|Nitzsche|Nietsche"}.
+:::

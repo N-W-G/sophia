@@ -1,0 +1,60 @@
+/*-- scss:defaults --*/
+// Nur Systemschriften: es wird nichts von fremden Servern geladen
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+$headings-font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+$headings-font-weight: 600;
+$primary: #155e63;
+$link-color: #155e63;
+$body-color: #1f2a33;
+$body-bg: #ffffff;
+$navbar-bg: #17333a;
+$navbar-fg: #e8eff0;
+$navbar-hl: #ffffff;
+$footer-bg: #eef2f3;
+$footer-fg: #4d5b63;
+$sidebar-bg: #f6f8f9;
+$border-radius: 5px;
+
+/*-- scss:rules --*/
+:root {
+  --so-grund: #ffffff;
+  --so-flaeche: #eef2f3;
+  --so-flaeche2: #e2e9eb;
+  --so-linie: #ced8db;
+  --so-leise: #55646c;
+  --so-akzent: #155e63;
+  --so-philosophie: #155e63;
+  --so-christentum: #7c2f5b;
+  --so-fokus: #e0a030;
+  --so-gut: #2f7a4b;
+  --so-schlecht: #b03a2a;
+  --so-titel: #{$headings-font-family};
+}
+main.content { line-height: 1.65; }
+h1.title { font-size: 2.3rem; letter-spacing: -.01em; }
+main h2 { margin-top: 2.4rem; border: 0; padding: 0; }
+.quarto-title .subtitle.lead, .subtitle.lead { font-size: 1.12rem; font-weight: 400; color: var(--so-leise); opacity: 1; }
+.navbar-title { font-family: var(--so-titel); font-size: 1.35rem; }
+blockquote, .blockquote { border-left: 3px solid var(--so-akzent); color: $body-color; font-family: var(--so-titel); font-size: 1.08rem; }
+blockquote p:last-child { margin-bottom: 0; }
+main table { font-size: .95rem; }
+main table td, main table th { vertical-align: top; }
+
+// Kette aus Argument, Erwiderung und Gegenerwiderung
+.zug { border-left: 4px solid var(--zug); background: var(--so-flaeche); border-radius: 0 6px 6px 0; padding: .8rem 1.1rem .8rem; margin: .7rem 0; }
+.zug > p:last-child { margin-bottom: 0; }
+.argument { --zug: #155e63; }
+.einwand { --zug: #b03a2a; margin-left: clamp(0rem, 3vw, 2rem); }
+.antwort { --zug: #8a5a06; margin-left: clamp(0rem, 6vw, 4rem); }
+.zug::before { display: block; font-size: .84rem; font-weight: 600; color: var(--zug); margin-bottom: .15rem; }
+.argument::before { content: "Argument"; }
+.einwand::before { content: "Erwiderung"; }
+.antwort::before { content: "Antwort auf die Erwiderung"; }
+
+// Startseite
+.wege { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1.4rem 2rem; margin: 2rem 0; }
+.wege h2 { font-size: 1.25rem; margin: 0 0 .3rem; }
+.wege > * { border-top: 3px solid var(--so-akzent); padding-top: .8rem; }
+
+@media (max-width: 700px) { main table { display: block; overflow-x: auto; } h1.title { font-size: 1.9rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } }

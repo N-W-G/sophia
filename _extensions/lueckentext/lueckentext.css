@@ -1,0 +1,7 @@
+.lueckentext { background: var(--so-flaeche, #f4f1ea); border-radius: 6px; padding: 1.2rem 1.4rem 1rem; margin: 1rem 0 2rem; line-height: 2.2; }
+.lt-feld { max-width: 100%; border: 0; border-bottom: 2px solid var(--so-leise, #655f55); border-radius: 3px 3px 0 0; background: var(--so-grund, #fff); padding: .05rem .4rem; line-height: 1.5; color: inherit; }
+.lt-feld:focus { outline: 3px solid var(--so-fokus, #d9a441); outline-offset: 1px; }
+.lt-ja { border-color: var(--so-gut, #3c7a4e); background: #e6f1e8; } .lt-nein { border-color: var(--so-schlecht, #a8361f); background: #f9e6e1; text-decoration: underline wavy var(--so-schlecht, #a8361f); }
+.lt-leiste, .lt-kasten { display: flex; flex-wrap: wrap; gap: .5rem; line-height: 1.5; margin-top: .8rem; } .lt-kasten[hidden] { display: none; }
+.lt-kasten { padding: .7rem; border: 1px dashed var(--so-leise, #8a8375); border-radius: 6px; }
+.lt-meldung { margin: .5rem 0 0; font-weight: 600; line-height: 1.5; min-height: 1.5rem; }

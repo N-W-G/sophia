@@ -1,0 +1,44 @@
+---
+title: "Denkrichtungen"
+subtitle: "Philosophie lässt sich nach Fragen, nach Antworten und nach Zeiten ordnen."
+---
+
+## Drei Arten zu ordnen
+
+Wer Philosophie sortieren will, kann drei Dinge fragen. Sie werden oft verwechselt.
+
+| Ordnung | Frage | Beispiele |
+|---|---|---|
+| **Disziplin** | Worüber wird nachgedacht? | Ethik, Erkenntnistheorie, Metaphysik |
+| **Strömung** | Welche Antwort wird gegeben? | Rationalismus, Utilitarismus, Materialismus |
+| **Epoche** | Wann wurde gedacht? | Antike, Scholastik, Aufklärung |
+
+Eine Person gehört deshalb meist zu mehreren Gruppen. [Kant](../personen/philosophie/kant.qmd) arbeitet in der Erkenntnistheorie *und* in der Ethik. Dort vertritt er die Transzendentalphilosophie *und* die Deontologie. Zeitlich gehört er zur Aufklärung.
+
+## Kants vier Fragen
+
+Kant fasst die Philosophie in vier Fragen zusammen. Sie passen gut zu den Disziplinen und zu den Inhaltsfeldern in der Schule.
+
+| Frage | Disziplin | Seite |
+|---|---|---|
+| Was kann ich wissen? | Erkenntnistheorie, Metaphysik | [Erkenntnistheorie](erkenntnistheorie.qmd), [Metaphysik](metaphysik.qmd) |
+| Was soll ich tun? | Ethik, politische Philosophie | [Ethik](ethik.qmd), [Staat und Gesellschaft](staat.qmd) |
+| Was darf ich hoffen? | Religionsphilosophie | [Theologie und Religionskritik](theologie.qmd), [Gottesbeweise](../gottesbeweise/index.qmd) |
+| Was ist der Mensch? | Anthropologie | [Anthropologie](anthropologie.qmd) |
+
+## Theoretisch und praktisch
+
+Seit [Aristoteles](../personen/philosophie/aristoteles.qmd) unterscheidet man zwei große Bereiche. **Theoretische Philosophie** fragt, was ist und was wir wissen können. Dazu gehören Metaphysik, Erkenntnistheorie, Logik, Sprach- und Wissenschaftsphilosophie. **Praktische Philosophie** fragt, was wir tun sollen. Dazu gehören Ethik, politische Philosophie und Rechtsphilosophie.
+
+## Die wichtigsten Gegensätze
+
+| Streitfrage | Position | Gegenposition |
+|---|---|---|
+| Woher stammt Wissen? | Rationalismus: aus der Vernunft | Empirismus: aus der Erfahrung |
+| Woraus besteht die Welt? | Materialismus: aus Materie | Idealismus: Geist oder Ideen sind grundlegend |
+| Wie hängen Leib und Seele zusammen? | Dualismus: zwei verschiedene Dinge | Monismus: ein und dasselbe |
+| Sind wir frei? | Determinismus: Alles ist festgelegt | Libertarismus: Wir könnten auch anders |
+| Was macht eine Handlung gut? | Deontologie: die Pflicht | Konsequentialismus: die Folgen |
+| Was legitimiert den Staat? | Natürliche Gemeinschaft | Vertrag zwischen Einzelnen |
+
+Namen ohne Link haben noch keine eigene Seite.

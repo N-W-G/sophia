@@ -1,0 +1,14 @@
+# Schlüssel -> Anzeigename und Seite, auf der die Richtung erklärt wird (Anker = Überschrift dort)
+sokratik:          {name: "Sokratik",             seite: "denkrichtungen/ethik.html#sokratik"}
+platonismus:       {name: "Platonismus",          seite: "denkrichtungen/metaphysik.html#platonismus"}
+aristotelismus:    {name: "Aristotelismus",       seite: "denkrichtungen/metaphysik.html#aristotelismus"}
+tugendethik:       {name: "Tugendethik",          seite: "denkrichtungen/ethik.html#tugendethik"}
+patristik:         {name: "Patristik",            seite: "denkrichtungen/theologie.html#patristik"}
+scholastik:        {name: "Scholastik",           seite: "denkrichtungen/theologie.html#scholastik"}
+reformation:       {name: "Reformatorische Theologie", seite: "denkrichtungen/theologie.html#reformatorische-theologie"}
+transzendentalphilosophie: {name: "Transzendentalphilosophie", seite: "denkrichtungen/erkenntnistheorie.html#transzendentalphilosophie"}
+deontologie:       {name: "Deontologische Ethik", seite: "denkrichtungen/ethik.html#deontologische-ethik"}
+aufklaerung:       {name: "Aufklärung",           seite: "denkrichtungen/staat.html#aufklärung"}
+moralkritik:       {name: "Moralkritik",          seite: "denkrichtungen/ethik.html#moralkritik"}
+religionskritik:   {name: "Religionskritik",      seite: "denkrichtungen/theologie.html#religionskritik"}
+lebensphilosophie: {name: "Lebensphilosophie",    seite: "denkrichtungen/anthropologie.html#lebensphilosophie"}

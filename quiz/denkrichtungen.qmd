@@ -1,0 +1,28 @@
+---
+title: "Quiz: Denkrichtungen"
+toc: false
+---
+
+## Erkenntnis
+
+::: {.lueckentext extra="Idealismus|Induktion|Existentialismus"}
+Nach dem [Rationalismus]{.luecke} stammt sicheres Wissen aus der Vernunft. Der [Empirismus]{.luecke} beginnt dagegen bei der Erfahrung. Descartes findet durch methodischen [Zweifel]{.luecke} eine erste Gewissheit. Kant verbindet beide Richtungen in der [Transzendentalphilosophie]{.luecke}. Für Popper müssen wissenschaftliche Sätze [falsifizierbar]{.luecke auch="widerlegbar"} sein.
+:::
+
+## Ethik
+
+::: {.lueckentext extra="Gefühl|Hedonismus|Vertrag"}
+Die [deontologische]{.luecke auch="deontologisch"} Ethik beurteilt eine Handlung nach der Pflicht. Der [Utilitarismus]{.luecke} schaut auf die [Folgen]{.luecke} für alle Betroffenen. Die [Tugendethik]{.luecke} fragt, was für ein Mensch ich sein will. Aus dem, was ist, folgt nicht, was sein [soll]{.luecke}.
+:::
+
+## Staat
+
+::: {.lueckentext extra="Marx|Kant|Vielheit"}
+Bei [Hobbes]{.luecke auch="Thomas Hobbes"} herrscht im Naturzustand Krieg aller gegen alle. [Locke]{.luecke auch="John Locke"} gibt den Bürgern ein Widerstandsrecht. [Rousseau]{.luecke auch="Jean-Jacques Rousseau"} spricht vom Gemeinwillen. Bei [Rawls]{.luecke auch="John Rawls"} wählt man Regeln hinter einem Schleier des Nichtwissens.
+:::
+
+## Religionskritik
+
+::: {.lueckentext extra="Barth|Wahrheit|Sokrates"}
+Für [Feuerbach]{.luecke auch="Ludwig Feuerbach"} ist Gott eine Projektion des Menschen. [Marx]{.luecke auch="Karl Marx"} nennt die Religion „Opium des Volks“. [Freud]{.luecke auch="Sigmund Freud"} hält sie für eine Illusion. Die Frage nach Gott und dem Leid heißt [Theodizee]{.luecke}.
+:::

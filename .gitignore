@@ -1,0 +1,8 @@
+/.quarto/
+/_site/
+_daten/personen.json
+_daten/karten.json
+*_files/
+**/*.quarto_ipynb
+__pycache__/
+.DS_Store
