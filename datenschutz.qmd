@@ -17,7 +17,7 @@ Diese Einträge bleiben, bis du sie löschst. Sie werden nicht übertragen, auch
 
 Du kannst den Lernstand jederzeit löschen: auf der Seite [Karteikarten](karteikarten.qmd) unter *Einstellungen, Erinnerung und Sicherung* oder über die Einstellungen deines Browsers.
 
-Quiz, Zeitstrahl und PDF-Leser speichern nichts.
+Quiz, Gedankenexperimente, Zeitstrahl und PDF-Leser speichern nichts.
 
 ## Was beim Aufruf übertragen wird
 

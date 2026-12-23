@@ -61,5 +61,7 @@ main table.table tbody tr:last-child td { border-bottom: 0; }
 .wege h3 a { text-decoration: none; color: inherit; font-weight: 700; }
 .wege h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--so-rund); }
 
+// Lange Titel („Gedankenexperimente“) passen sonst nicht in die Spalte
+@media (max-width: 440px) { h1.title { font-size: 7.2vw; } }
 @media (max-width: 700px) { main table.table { display: block; overflow-x: auto; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } .wege > * { transition: none; } }

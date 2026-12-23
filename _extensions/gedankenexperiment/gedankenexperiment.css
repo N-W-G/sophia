@@ -1,0 +1,11 @@
+.entscheidung { background: var(--so-grund, #fff); box-shadow: var(--so-schatten, none); border-radius: var(--so-rund, 16px); padding: 1.2rem 1.4rem; margin: 1.2rem 0; }
+.ge-frage { font-size: 1.12rem; }
+.ge-frage p, .ge-titel p { margin: 0 0 .5rem; }
+.ge-knoepfe { display: flex; flex-wrap: wrap; gap: .6rem; }
+.ge-knopf { flex: 1 1 13rem; padding: .7rem 1rem; text-align: left; font: inherit; font-weight: 600; line-height: 1.4; color: var(--so-akzent, #1a5558); background: var(--so-flaeche, #f4f1ea); border: 2px solid var(--so-linie, #cfc7b6); border-radius: var(--so-rund-klein, 12px); cursor: pointer; }
+.ge-knopf:hover { border-color: var(--so-akzent, #1a5558); }
+.ge-knopf[aria-pressed=true] { color: var(--so-auf-akzent, #fff); background: var(--so-akzent, #1a5558); border-color: var(--so-akzent, #1a5558); }
+.entscheidung .wahl { margin-top: 1rem; }
+.entscheidung .wahl > :last-child { margin-bottom: 0; }
+.ge-an .ge-titel { display: none; }
+.ge-hinweis { margin: .8rem 0 0; font-size: .92rem; color: var(--so-leise, #655f55); }

@@ -109,7 +109,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 **Kritik:** Einzelne könnten für das Glück der Mehrheit geopfert werden. Folgen lassen sich schwer vorhersagen und Glück kaum messen.
 
 ::: {.mehr titel="Beispiel und Kritik"}
-**Beispiel:** Eine Straßenbahn rast auf fünf Menschen zu. Du kannst sie auf ein Gleis umleiten, auf dem nur einer steht. Viele würden umleiten. Fünf ist mehr als eins.
+**Beispiel:** Eine Straßenbahn rast auf fünf Menschen zu. Du kannst sie auf ein Gleis umleiten, auf dem nur einer steht. Viele würden umleiten. Fünf ist mehr als eins. (Zum Selbstentscheiden: [Weiche und Brücke](../gedankenexperimente/index.qmd#weiche-und-brücke))
 
 **Dieselbe Rechnung, anderer Fall:** Eine Ärztin könnte fünf Kranke retten, wenn sie einen Gesunden tötet und seine Organe verteilt. Hier sagen fast alle Nein. Die Zahlen sind gleich. Also zählt für uns noch etwas anderes.
 
@@ -140,7 +140,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Habermas** ersetzt Kants einsames Nachdenken durch ein Gespräch. Ich soll nicht allein prüfen, ob alle zustimmen *könnten*. Alle sollen es selbst sagen. *Kritik:* Kinder, Tiere und künftige Generationen können nicht mitreden.
 
-**Max Weber** (*Politik als Beruf*, 1919) unterscheidet zwei Haltungen: *Gesinnungsethik* tut das Richtige und überlässt die Folgen anderen. *Verantwortungsethik* steht für die absehbaren Folgen ein. Wer Politik macht, braucht nach Weber beides.
+**Max Weber** (*Politik als Beruf*, 1919) unterscheidet zwei Haltungen: *Gesinnungsethik* tut, was sie für richtig hält, und stellt den Erfolg Gott anheim. *Verantwortungsethik* steht für die absehbaren Folgen ein. Wer Politik macht, braucht nach Weber beides.
 :::
 
 ## Angewandte Ethik
@@ -170,7 +170,7 @@ Ein Auto kann nicht mehr bremsen. Fährt es geradeaus, trifft es fünf Menschen,
 **Vertreterinnen:** Carol Gilligan (*Die andere Stimme*, 1982), Nel Noddings (*Caring*, 1984)
 
 ::: {.mehr titel="Beispiel und Kritik"}
-**Beispiel:** Eine Frau ist todkrank. Ihr Mann kann das Medikament nicht bezahlen. Darf er es stehlen? Der Psychologe Lawrence Kohlberg legte dieses *Heinz-Dilemma* Kindern vor. Am höchsten bewertete er Antworten, die Rechte gegeneinander abwägen. Gilligan fiel auf, dass manche Mädchen anders fragten: Kann er nicht mit dem Apotheker reden? Was wird aus der Frau, wenn er ins Gefängnis muss? Das sei keine niedrigere Stufe, sondern ein anderer Blick.
+**Beispiel:** Eine Frau ist todkrank. Ihr Mann kann das Medikament nicht bezahlen. Darf er es stehlen? Der Psychologe Lawrence Kohlberg legte dieses *Heinz-Dilemma* Kindern und Jugendlichen vor, in seiner ersten Studie nur Jungen. Am höchsten bewertete er Antworten, die Rechte gegeneinander abwägen. Gilligan fiel auf, dass manche Mädchen anders fragten: Kann er nicht mit dem Apotheker reden? Was wird aus der Frau, wenn er ins Gefängnis muss? Das sei keine niedrigere Stufe, sondern ein anderer Blick.
 
 **Kritik:** Wer das für *weiblich* hält, schreibt alte Rollen fest. Und wer sorgt für die, die niemandem nahestehen? Deshalb verbinden viele heute beides, Fürsorge und Gerechtigkeit.
 :::

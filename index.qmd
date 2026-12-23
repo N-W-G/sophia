@@ -51,6 +51,12 @@ Was ist Pflicht? Suche nach Fach, Jahr und Kurs.
 
 :::: {.wege}
 ::: {}
+<i class="bi bi-lightbulb" aria-hidden="true"></i>
+
+### [Gedankenexperimente](gedankenexperimente/index.qmd)
+Entscheide selbst, dann lies, was dagegen spricht.
+:::
+::: {}
 <i class="bi bi-input-cursor-text" aria-hidden="true"></i>
 
 ### [Quiz](quiz/index.qmd)

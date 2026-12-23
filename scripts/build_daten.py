@@ -114,7 +114,7 @@ for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):
                      "kurz": md(p["kurz"]), "abstract": md(p["abstract"]), "abitur": pruefungen(p["id"]), "verwandt": p.get("verwandt", [])})
     sammle_karten(meta, meta["title"], "Personen", seite, quelle)
 
-for pfad in sorted([*(WURZEL / "denkrichtungen").glob("*.qmd"), *(WURZEL / "religion").glob("*.qmd"), *(WURZEL / "gottesbeweise").glob("*.qmd")]):
+for pfad in sorted([*(WURZEL / "denkrichtungen").glob("*.qmd"), *(WURZEL / "religion").glob("*.qmd"), *(WURZEL / "gottesbeweise").glob("*.qmd"), *(WURZEL / "gedankenexperimente").glob("*.qmd")]):
     quelle = pfad.relative_to(WURZEL).as_posix()
     meta = kopf(pfad)
     sammle_karten(meta, meta.get("kartenstapel", meta.get("title")), "Themen", quelle.replace(".qmd", ".html"), quelle)

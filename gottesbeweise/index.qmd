@@ -140,7 +140,7 @@ Die moderne Fassung arbeitet mit *möglichen Welten*, also mit Weisen, wie alles
 
 Schritt 3 folgt aus einer anerkannten Form der Modallogik (S5). Existenz wird hier nicht als Eigenschaft gebraucht, nur *notwendige* Existenz. Damit soll Kants Einwand umgangen sein.
 
-**Kurt Gödel** ersetzt „vollkommen“ durch den Begriff *positiver Eigenschaften*. Sein Beweis wurde erst nach seinem Tod (1978) veröffentlicht. 2013 haben Christoph Benzmüller und Bruno Woltzenlogel Paleo ihn am Computer geprüft: Der Schluss stimmt. Aus den ursprünglichen Annahmen folgt aber auch, dass *alles*, was wahr ist, notwendig wahr ist. Das wollen die wenigsten zugeben.
+**Kurt Gödel** ersetzt „vollkommen“ durch den Begriff *positiver Eigenschaften*. Sein Beweis wurde erst nach seinem Tod (1978) veröffentlicht. 2013 haben Christoph Benzmüller und Bruno Woltzenlogel Paleo ihn am Computer geprüft. Gödels eigene Annahmen widersprechen sich, was vorher niemand bemerkt hatte. In der leicht geänderten Fassung von Dana Scott stimmt der Schluss. Aus ihr folgt aber auch, dass *alles*, was wahr ist, notwendig wahr ist. Das wollen die wenigsten zugeben.
 :::
 :::
 

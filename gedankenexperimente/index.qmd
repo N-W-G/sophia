@@ -1,0 +1,207 @@
+---
+title: "Gedankenexperimente"
+subtitle: "Entscheide zuerst selbst. Danach siehst du, was gegen deine Antwort spricht."
+kartenstapel: "Gedankenexperimente"
+karten:
+  ged-zweck: ["Wozu dient ein Gedankenexperiment?", "Man stellt sich eine Lage vor, in der nur das zählt, worum es geht. So prüft man, ob ein Grundsatz oder ein Begriff hält, was er verspricht."]
+  ged-gyges: ["Welche Frage stellt der Ring des Gyges?", "Ob Menschen nur aus Angst vor Strafe gerecht sind. Wer sich unsichtbar machen kann, muss keine Folgen fürchten (Platon, *Politeia* II)."]
+  ged-weiche: ["Warum stellen viele die Weiche um, stoßen aber niemanden von der Brücke?", "An der Weiche ist der Tod des einen eine Nebenfolge. Auf der Brücke wird der Mensch als Mittel benutzt."]
+  ged-maschine: ["Was soll Nozicks Erlebnismaschine zeigen?", "Dass uns mehr wichtig ist als angenehme Erlebnisse. Wir wollen etwas wirklich tun und jemand sein. Das spricht gegen den Hedonismus."]
+  ged-theseus: ["Was fragt das Schiff des Theseus?", "Ob ein Ding dasselbe bleibt, wenn nach und nach alle seine Teile ersetzt werden."]
+karten2:
+  ged-teich: ["Was folgert Singer aus dem Kind im Teich?", "Wer ohne vergleichbares Opfer Schlimmes verhindern kann, soll es tun. Entfernung spielt dabei keine Rolle, also gilt das auch für Hunger in fernen Ländern."]
+  ged-mary: ["Was soll Jacksons Mary zeigen?", "Mary weiß alles Physikalische über Farben und lernt beim ersten Rot trotzdem etwas Neues. Also ist nicht alles Wissen physikalisch. Jackson selbst gab das Argument später auf."]
+  ged-tank: ["Wie antwortet Putnam auf das Gehirn im Tank?", "Wörter bedeuten etwas durch die Verbindung zu den Dingen. Ein Gehirn, das immer im Tank war, könnte mit „Tank“ gar keinen echten Tank meinen. „Ich bin ein Gehirn im Tank“ wäre also falsch."]
+---
+
+## Wozu das gut ist
+
+Ein Gedankenexperiment lässt alles weg, was stört. Übrig bleibt eine einzige Frage. Es *beweist* selten etwas, aber es zeigt dir, was du eigentlich schon glaubst, und ob deine Überzeugungen zusammenpassen.
+
+Deine Antworten werden nicht gespeichert.
+
+## Der Ring des Gyges
+
+Ein Hirte findet einen Ring, der ihn unsichtbar macht. Er nutzt ihn, tötet den König und übernimmt die Herrschaft. Stell dir vor, *du* hättest den Ring. Niemand würde je erfahren, was du tust.
+
+::: {.entscheidung frage="Würdest du dich weiter an die Regeln halten?"}
+::: {.wahl titel="Ja, im Großen und Ganzen"}
+Dann widersprichst du **Glaukon**. Er erzählt die Geschichte, um zu zeigen, dass niemand freiwillig gerecht ist. **[Sokrates](../personen/philosophie/sokrates.qmd)** gäbe dir recht: Wer Unrecht tut, bringt seine eigene Seele durcheinander, auch wenn es keiner merkt.
+
+**Gegen dich:** Woher weißt du das? Niemand von uns hat den Ring je gehabt.
+:::
+::: {.wahl titel="Nein, vermutlich nicht"}
+Dann stimmst du **Glaukon** zu: Gerechtigkeit ist ein Kompromiss. Am liebsten täten wir Unrecht, ohne bestraft zu werden. Weil wir es aber auch nicht erleiden wollen, einigen wir uns auf Regeln. Ähnlich denkt später [Hobbes](../denkrichtungen/staat.qmd#vertragstheorien).
+
+**Gegen dich:** Dass man etwas *täte*, heißt nicht, dass es *richtig* wäre.
+:::
+:::
+
+*Fundstelle:* [Platon](../personen/philosophie/platon.qmd), *Politeia* II, 359d–360d.
+
+## Weiche und Brücke
+
+Eine Straßenbahn rast auf fünf Menschen zu. Du stehst an einer Weiche und kannst sie auf ein anderes Gleis lenken. Dort steht ein einzelner Mensch.
+
+::: {.entscheidung frage="Stellst du die Weiche um?"}
+::: {.wahl titel="Ja, ich stelle um"}
+So antworten die meisten. In einer Umfrage unter Fachleuten für Philosophie (2009) waren es 68 Prozent. Nur 8 Prozent wollten nicht umstellen. **Utilitaristisch** ist der Fall klar: Ein Toter ist weniger schlimm als fünf.
+
+**Gegen dich:** Der eine war nicht in Gefahr, bis du eingegriffen hast. Lies jetzt den zweiten Fall.
+:::
+::: {.wahl titel="Nein, ich greife nicht ein"}
+Du machst einen Unterschied zwischen *töten* und *sterben lassen*. Wer umstellt, führt den Tod des einen selbst herbei.
+
+**Gegen dich:** Auch Nichtstun ist eine Entscheidung. Kannst du den fünf erklären, warum du den Hebel nicht berührt hast?
+:::
+:::
+
+**Zweiter Fall:** Du stehst auf einer Brücke über dem Gleis. Neben dir steht ein sehr schwerer Mann. Stößt du ihn hinunter, hält sein Körper die Bahn auf. Er stirbt, die fünf überleben.
+
+::: {.entscheidung frage="Stößt du ihn?"}
+::: {.wahl titel="Ja, die Rechnung ist dieselbe"}
+Das ist folgerichtig, wenn nur die Folgen zählen. Die meisten Menschen schrecken trotzdem davor zurück.
+
+**Gegen dich:** Dürfte eine Ärztin dann auch einen Gesunden töten, um mit seinen Organen fünf Kranke zu retten?
+:::
+::: {.wahl titel="Nein, das ist etwas anderes"}
+Dann brauchst du einen Grund, *was* anders ist. Ein Vorschlag: Der Mann auf dem Gleis stirbt als Nebenfolge. Wäre er nicht da, umso besser. Den Mann auf der Brücke *brauchst* du dagegen. Du benutzt ihn als Mittel, und das verbietet [Kant](../personen/philosophie/kant.qmd).
+
+**Gegen dich:** Vielleicht stört dich nur, dass du ihn anfassen musst. Und wenn es statt des Stoßes eine Falltür mit Hebel gäbe?
+:::
+:::
+
+*Fundstellen:* Philippa Foot (1967) und Judith Jarvis Thomson (1976, 1985). Mehr zu den Theorien unter [Utilitarismus](../denkrichtungen/ethik.qmd#utilitarismus).
+
+## Das Kind im Teich
+
+Auf dem Weg zur Schule siehst du ein kleines Kind in einem flachen Teich ertrinken. Du kannst es leicht herausziehen, nur deine Kleidung wird schmutzig. Natürlich hilfst du. Nun stirbt ein Kind weit weg an einer Krankheit, die eine kleine Spende verhindert hätte.
+
+::: {.entscheidung frage="Bist du zur Spende genauso verpflichtet wie zum Retten?"}
+::: {.wahl titel="Ja, es ist dasselbe"}
+So sieht es **Peter Singer**: Wer etwas Schlimmes verhindern kann, ohne etwas von vergleichbarer Bedeutung zu opfern, soll es tun. Wie weit weg jemand ist, ändert daran nichts.
+
+**Gegen dich:** Nach der ersten Spende stirbt wieder ein Kind. Wann darfst du aufhören? Für den Kinobesuch bliebe nie Geld übrig.
+:::
+::: {.wahl titel="Nein, das ist ein Unterschied"}
+Dafür lassen sich Gründe nennen: Am Teich kannst nur *du* helfen, und du siehst, dass es wirkt. Außerdem kann eine Moral, die immer mehr verlangt, Menschen überfordern.
+
+**Gegen dich:** Stünden am Teich zehn andere, die nichts tun, müsstest du dann nicht mehr helfen?
+:::
+:::
+
+*Fundstelle:* Peter Singer, *Famine, Affluence, and Morality* (1972).
+
+## Die Erlebnismaschine
+
+Eine Maschine kann dir jedes Erlebnis verschaffen, das du dir wünschst: Freundschaft, Erfolg, ein großes Werk. In Wirklichkeit liegst du in einem Tank. Bist du angeschlossen, hältst du alles für echt.
+
+::: {.entscheidung frage="Schließt du dich fürs ganze Leben an?"}
+::: {.wahl titel="Ja"}
+Dann zählt für dich, wie sich das Leben *anfühlt*. Das ist der Kern des [Hedonismus](../denkrichtungen/ethik.qmd#hedonismus-und-stoa).
+
+**Gegen dich:** Deine Freunde in der Maschine gibt es nicht. Wäre es dir egal, wenn deine jetzigen Freunde dich nur spielten, solange du es nie merkst?
+:::
+::: {.wahl titel="Nein"}
+**Robert Nozick** erwartet diese Antwort. Wir wollen etwas *tun* und nicht nur das Gefühl haben, es zu tun. Wir wollen *jemand sein*. Also ist Lust nicht das Einzige, was zählt.
+
+**Gegen dich:** Vielleicht hängst du nur am Gewohnten. Der Philosoph Felipe De Brigard drehte die Frage um: Du bist *schon* in der Maschine, willst du heraus? Knapp die Hälfte der Befragten wollte bleiben.
+:::
+:::
+
+*Fundstelle:* Robert Nozick, *Anarchie, Staat, Utopia* (1974).
+
+## Der Schleier des Nichtwissens
+
+Du wählst die Regeln einer Gesellschaft, in der du danach leben wirst. Du weißt aber nicht, ob du reich oder arm, gesund oder krank sein wirst.
+
+::: {.entscheidung frage="Welche Gesellschaft wählst du?"}
+::: {.wahl titel="A: im Schnitt sehr reich, aber einige leben im Elend"}
+Du rechnest mit dem Durchschnitt und gehst das Risiko ein. Ähnlich argumentierte der Ökonom **John Harsanyi**: Wer nicht weiß, wo er landet, wählt den größten Durchschnittsnutzen.
+
+**Gegen dich:** Du wettest um dein ganzes Leben und kannst nur einmal würfeln.
+:::
+::: {.wahl titel="B: insgesamt ärmer, aber niemand fällt tief"}
+So wählt man nach **John Rawls**. Weil du der Schwächste sein könntest, sorgst du dafür, dass es ihm möglichst gut geht.
+
+**Gegen dich:** Ist das gerecht oder nur vorsichtig? Und würdest du sehr viel Wohlstand opfern, damit es einem Einzigen ein klein wenig besser geht?
+:::
+:::
+
+*Fundstelle:* John Rawls, *Eine Theorie der Gerechtigkeit* (1971). Mehr unter [Gerechtigkeit heute](../denkrichtungen/staat.qmd#gerechtigkeit-heute).
+
+## Das Schiff des Theseus
+
+Die Athener bewahren das Schiff ihres Helden auf. Ist eine Planke morsch, wird sie ersetzt. Irgendwann ist kein altes Brett mehr übrig.
+
+::: {.entscheidung frage="Ist es noch dasselbe Schiff?"}
+::: {.wahl titel="Ja"}
+Dann kommt es dir auf Form und Geschichte an, nicht auf den Stoff. Dafür spricht, dass auch dein Körper seine Stoffe ständig austauscht.
+
+**Gegen dich:** Thomas Hobbes fragt weiter: Jemand hat alle alten Planken gesammelt und daraus wieder ein Schiff gebaut. Nun gibt es zwei. Welches ist das echte?
+:::
+::: {.wahl titel="Nein"}
+Dann hängt für dich ein Ding an seinem Material.
+
+**Gegen dich:** Bei welcher Planke hat es aufgehört, dasselbe zu sein? Bei der ersten? Dann wäre jedes reparierte Fahrrad ein neues.
+:::
+:::
+
+*Fundstellen:* Plutarch, *Leben des Theseus* 23; Thomas Hobbes, *De corpore* (1655). Dahinter steckt die Frage nach [Stoff und Form](../denkrichtungen/metaphysik.qmd#aristotelismus).
+
+## Mary im schwarz-weißen Zimmer
+
+Mary hat ihr Leben in einem schwarz-weißen Raum verbracht. Sie weiß alles, was die Naturwissenschaft über das Farbensehen sagen kann. Eines Tages geht sie hinaus und sieht eine rote Tomate.
+
+::: {.entscheidung frage="Lernt sie dabei etwas Neues?"}
+::: {.wahl titel="Ja, wie Rot aussieht"}
+Dann gibt es Wissen, das in keinem Physikbuch steht. **Frank Jackson** schloss daraus 1982, dass der [Materialismus](../denkrichtungen/metaphysik.qmd#materialismus) falsch ist.
+
+**Gegen dich:** Vielleicht lernt Mary keine neue *Tatsache*, sondern erwirbt eine *Fähigkeit*: Sie kann sich Rot nun vorstellen und es wiedererkennen. Jackson selbst hat sein Argument später aufgegeben.
+:::
+::: {.wahl titel="Nein, sie wusste ja schon alles"}
+Dann nimmst du das Wort *alles* ernst. Wir können uns nur schwer vorstellen, was jemand wüsste, der wirklich alles weiß.
+
+**Gegen dich:** Trotzdem würde Mary wohl staunen. Worüber, wenn nicht über etwas Neues?
+:::
+:::
+
+*Fundstelle:* Frank Jackson, *Epiphenomenal Qualia* (1982). Verwandt sind [Fledermaus und chinesisches Zimmer](../denkrichtungen/anthropologie.qmd#leib-und-seele).
+
+## Das Gehirn im Tank
+
+Eine Forscherin hat dein Gehirn in eine Nährlösung gelegt und an einen Computer angeschlossen. Er liefert dir alle Eindrücke, auch diesen Text.
+
+::: {.entscheidung frage="Kannst du ausschließen, dass es so ist?"}
+::: {.wahl titel="Nein"}
+Dann bist du nah bei **Descartes**. Bei ihm täuscht ein böser Geist, sicher bleibt nur das eigene Denken. Siehe [Rationalismus](../denkrichtungen/erkenntnistheorie.qmd#rationalismus).
+
+**Gegen dich:** Weißt du dann auch nicht, dass du zwei Hände hast? Vielleicht verlangst du vom Wissen zu viel. Es muss nicht *unfehlbar* sein.
+:::
+::: {.wahl titel="Ja"}
+Unterstützung bekommst du von **Hilary Putnam**. Wörter bedeuten etwas, weil wir mit den Dingen zu tun haben. Ein Gehirn, das *immer* im Tank war, hatte nie mit einem echten Tank zu tun. Sagt es „Ich bin im Tank“, meint es gar keinen echten Tank. Der Satz wäre also falsch.
+
+**Gegen dich:** Und wenn du erst gestern in den Tank gekommen bist? Dann hilft das Argument nicht.
+:::
+:::
+
+*Fundstellen:* René Descartes, *Meditationen* I (1641); Hilary Putnam, *Vernunft, Wahrheit und Geschichte* (1981).
+
+## In der Klausur
+
+Ein Gedankenexperiment untersuchst du in drei Schritten:
+
+1. **Frage:** Welche These soll geprüft werden?
+2. **Szenario:** Was wird angenommen, und was wird weggelassen?
+3. **Auswertung:** Was folgt daraus? Und folgt es wirklich?
+
+::: {.mehr titel="Was man gegen Gedankenexperimente einwenden kann"}
+- **Unwirklich:** Im Leben weiß man nie sicher, dass fünf sterben und einer überlebt.
+- **Gelenkt:** Kleine Änderungen in der Erzählung ändern die Antwort. Dann misst man vielleicht eher den Text als die Überzeugung.
+- **Nur Bauchgefühl:** Eine spontane Reaktion ist noch kein Argument. Sie zeigt aber, wo man eines braucht.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Gedankenexperimente"}
+:::

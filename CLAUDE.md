@@ -8,6 +8,7 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 |---|---|
 | `personen/<bereich>/<id>.qmd` | eine Seite pro Person; Bereiche bisher `philosophie`, `christentum`. Weitere Religionen = neuer Ordner |
 | `denkrichtungen/`, `gottesbeweise/`, `quiz/` | Themenseiten |
+| `gedankenexperimente/` | neun Entscheidungsfragen mit Gegenargument zu jeder Antwort |
 | `religion/` | sechs Themenseiten zum Religionsabitur, geordnet nach den Inhaltsfeldern |
 | `abitur.qmd`, `_daten/abitur.yml` | Suche nach Abiturvorgaben NRW. Aus der YAML-Datei kommen auch die Hinweise auf den Personenseiten und der Schalter „Nur Abitur“ |
 | `_daten/epochen.yml`, `richtungen.yml`, `texte.yml` | Epochen, Denkrichtungen (mit Zielanker), Volltexte mit Herkunft und Rechten |
@@ -16,6 +17,7 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 | `_extensions/lebensbilder/` | Zeitstrahl, Pop-up, Personenliste (sortierbar nach Name oder Lebenszeit), Kopf der Personenseite mit Porträt, Werke, PDF-Leser, Vertiefungen zum Ausklappen (`::: {.mehr titel="…"}`). Heißt nicht `personen`, weil Quarto sonst den gleichnamigen Ordner als Filter ausführen will |
 | `_extensions/rahmen/` | Rahmen ohne Kopfbalken: Werkzeugfeld (Sonne/Mond, Suche, ☰), einklappbare Leisten, Schublade am Handy |
 | `_extensions/karteikarten/` | Karteikarten nach Leitner, unabhängig von dieser Seite nutzbar (Doku im Kopf der `.lua`) |
+| `_extensions/gedankenexperiment/` | `::: {.entscheidung frage="…"}` mit `::: {.wahl titel="…"}`, speichert nichts |
 | `_extensions/lueckentext/` | Lückentexte: `[Lösung]{.luecke auch="x\|y"}` |
 
 ## Person hinzufügen

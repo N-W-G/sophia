@@ -15,6 +15,7 @@ project:
     - "personen/**/*.qmd"
     - "denkrichtungen/*.qmd"
     - "gottesbeweise/*.qmd"
+    - "gedankenexperimente/*.qmd"
     - "religion/*.qmd"
     - "quiz/*.qmd"
 
@@ -44,6 +45,7 @@ website:
           - {text: "Gottesbeweise", icon: chat-square-quote, href: "gottesbeweise/index.qmd"}
           - {text: "Religion", icon: book, href: "religion/index.qmd"}
           - {text: "Abitur in NRW", icon: mortarboard, href: "abitur.qmd"}
+          - {text: "Gedankenexperimente", icon: lightbulb, href: "gedankenexperimente/index.qmd"}
           - {text: "Quiz", icon: input-cursor-text, href: "quiz/index.qmd"}
           - {text: "Karteikarten", icon: stack, href: "karteikarten.qmd"}
           - text: "---"
@@ -85,6 +87,7 @@ website:
           - religion/ethik.qmd
           - religion/hoffnung.qmd
       - abitur.qmd
+      - gedankenexperimente/index.qmd
       - section: "Quiz"
         href: quiz/index.qmd
         contents:
@@ -114,7 +117,7 @@ format:
     link-external-newwindow: true
     smooth-scroll: true
 
-filters: [rahmen, lebensbilder, karteikarten, lueckentext]
+filters: [rahmen, lebensbilder, karteikarten, lueckentext, gedankenexperiment]
 
 karteikarten:
   projekt: sophia
