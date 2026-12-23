@@ -72,7 +72,7 @@
         el('p', { html: p.abstract }),
         el('p', { class: 'pe-klein' }, el('strong', {}, 'Hauptwerke: '), el('span', { html: p.werke.map((w) => w.titel_html).join(' · ') })),
         el('p', {}, ...p.richtungen.flatMap((r) => [el('a', { class: 'pe-chip', href: pfad + richtungen[r].seite }, richtungen[r].name), ' '])),
-        el('a', { class: 'btn btn-primary pe-weiter', href: pfad + p.seite, autofocus: true }, `Zur Seite von ${p.name} →`));
+        el('a', { class: 'btn btn-primary pe-weiter', href: pfad + p.seite, autofocus: true }, `Zur Seite: ${p.name} →`));
     }
 
     const buehne = el('div', { class: 'pe-buehne' });

@@ -114,14 +114,14 @@ Christen hoffen, dass Gott den Menschen im Tod nicht fallen lässt. Paulus vergl
 | **Unsterbliche Seele** ([Platon](../personen/philosophie/platon.qmd)) | Die Seele löst sich vom Körper. |
 | **Auferstehung** | Gott schafft den *ganzen* Menschen neu. |
 | **Reinkarnation** (etwa Hinduismus) | Neue Leben, bis zur Erlösung. |
-| **Kein Danach** (Epikur) | Mit dem Tod endet alles. |
+| **Kein Danach** ([Epikur](../personen/philosophie/epikur.qmd)) | Mit dem Tod endet alles. |
 
 ::: {.mehr titel="Genauer"}
 **Katholische Lehre:** Im Tod trennt sich die Seele vom Leib. Sie lebt weiter und wartet auf die Auferstehung. Gleich nach dem Tod gibt es ein *besonderes* Gericht, am Ende das allgemeine. Das *Purgatorium* ist kein Ort der Qual, sondern Läuterung. *Hölle* heißt, sich selbst endgültig von Gott zu trennen.
 
 **Auferstehung im Tod:** Gisbert Greshake und Gerhard Lohfink sagen, sie geschehe schon im Tod, denn bei Gott gebe es unsere Zeit nicht. Joseph Ratzinger widersprach.
 
-**Evangelisch** vertraten Karl Barth und andere die *Ganztodthese*: Der ganze Mensch stirbt. Die Hoffnung liegt allein in Gottes Treue. Ein Fegefeuer lehnt die evangelische Kirche ab, weil dafür die biblische Grundlage fehle.
+**Evangelisch** vertraten [Karl Barth](../personen/christentum/barth.qmd) und andere die *Ganztodthese*: Der ganze Mensch stirbt. Die Hoffnung liegt allein in Gottes Treue. Ein Fegefeuer lehnt die evangelische Kirche ab, weil dafür die biblische Grundlage fehle.
 
 **Leiblich** heißt nicht, dass Knochen wieder zusammengesetzt werden. Gemeint ist: Ich bleibe ich, mit meiner Geschichte und meinen Beziehungen.
 :::
@@ -142,7 +142,7 @@ Christen hoffen, dass Gott den Menschen im Tod nicht fallen lässt. Paulus vergl
 Die christliche Hoffnung sagt: Vollenden kann nur Gott. Das entlastet den Menschen, entlässt ihn aber nicht.
 
 ::: {.mehr titel="Genauer"}
-***Spe salvi*** würdigt, wie genau Marx die Not seiner Zeit beschrieb. Sein Irrtum sei gewesen zu glauben, mit der Wirtschaft werde auch der Mensch gut (Nr. 20–21). Technischer Fortschritt lässt sich ansammeln, moralischer nicht. Jeder Mensch muss sich neu entscheiden (Nr. 24).
+***Spe salvi*** würdigt, wie genau [Marx](../personen/philosophie/marx.qmd) die Not seiner Zeit beschrieb. Sein Irrtum sei gewesen zu glauben, mit der Wirtschaft werde auch der Mensch gut (Nr. 20–21). Technischer Fortschritt lässt sich ansammeln, moralischer nicht. Jeder Mensch muss sich neu entscheiden (Nr. 24).
 
 **Der Gegenvorwurf** stammt von Marx selbst: Religion vertröste auf das Jenseits. Darauf antwortet das Konzil: Die Erwartung der neuen Erde darf die Sorge für diese nicht schwächen, sondern soll sie anspornen. Irdischer Fortschritt und Reich Gottes sind aber zu unterscheiden (*Gaudium et spes* 39).
 

@@ -1,0 +1,120 @@
+---
+title: "Thomas Hobbes"
+person:
+  id: hobbes
+  nachname: Hobbes
+  geboren: 1588
+  gestorben: 1679
+  lebensdaten: "1588–1679"
+  orte: "Malmesbury, Paris, London"
+  epoche: fruehe-neuzeit
+  richtungen: [vertragstheorie, materialismus]
+  kurz: "Ohne Staat herrscht Krieg aller gegen alle. Deshalb geben alle ihre Macht an einen Souverän ab, der den Frieden erzwingt."
+  abstract: "Hobbes erlebte den englischen Bürgerkrieg. Er fragt, wie Menschen ohne Staat leben würden, und antwortet: in ständiger Angst. Nicht weil sie böse wären, sondern weil keiner dem anderen trauen kann. Aus Vernunft schließen sie einen Vertrag und übertragen ihr Recht auf alles einem Souverän. Dessen Macht ist fast unbegrenzt, sie endet nur dort, wo er das Leben nicht mehr schützt."
+  werke:
+    - titel: "Leviathan"
+      jahr: "1651"
+      inhalt: "**Teil 1** beschreibt den Menschen als Wesen, das von Begierden und Furcht bewegt wird. In Kapitel 13 steht der Naturzustand. **Teil 2** begründet den Staat (Kapitel 17) und die Rechte des Souveräns. **Teil 3 und 4** wenden sich gegen den Machtanspruch der Kirchen. Der Titel nennt ein biblisches Ungeheuer (Hiob 40–41)."
+      extern: {name: "Englischer Originaltext bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/3207"}
+    - titel: "De Cive (Vom Bürger)"
+      jahr: "1642"
+      inhalt: "Erste Fassung der Staatslehre auf Latein. Hier steht die Formel vom Krieg aller gegen alle (*bellum omnium contra omnes*) und in der Widmung der Satz, der Mensch sei dem Menschen ein Wolf und ein Gott."
+    - titel: "Behemoth"
+      jahr: "1668 verfasst, erst nach Druckverbot erschienen"
+      inhalt: "Gespräch über die Ursachen des englischen Bürgerkriegs. Hobbes gibt vor allem Predigern und Gelehrten die Schuld, die den Gehorsam untergraben hätten."
+  verwandt:
+    - {name: "Niccolò Machiavelli", art: aehnlich, text: "Betrachtet Politik ebenfalls nüchtern und ohne moralische Wünsche."}
+    - {name: "John Rawls", art: aehnlich, text: "Nutzt wieder den gedachten Vertrag, aber unter fairen Bedingungen und für gerechte Regeln."}
+    - {name: "Aristoteles", art: kritik, text: "Der Mensch lebt von Natur in Gemeinschaft. Der Staat ist nichts Künstliches."}
+    - {name: "John Locke", art: kritik, text: "Auch ohne Staat gelten Rechte. Und wer schützt die Bürger vor einem Souverän mit unbegrenzter Macht?"}
+    - {name: "Jean-Jacques Rousseau", art: kritik, text: "Hobbes beschreibe nicht den Naturmenschen, sondern den Menschen, den die Gesellschaft verdorben hat."}
+    - {name: "Immanuel Kant", art: kritik, text: "Bürger behalten auch gegenüber dem Herrscher Rechte. Hobbes’ Gegenthese nennt er erschreckend."}
+karten:
+  hobbes-natur: ["Wie beschreibt Hobbes den Naturzustand?", "Als Krieg aller gegen alle. Das Leben ist „einsam, armselig, scheußlich, tierisch und kurz“."]
+  hobbes-gruende: ["Welche drei Gründe für Streit nennt Hobbes?", "Konkurrenz (um Gewinn), Misstrauen (um Sicherheit) und Ruhmsucht (um Ansehen)."]
+  hobbes-gleich: ["Warum macht Gleichheit den Naturzustand gefährlich?", "Auch der Schwächste kann den Stärksten töten, durch List oder mit anderen zusammen. Niemand ist sicher."]
+  hobbes-vertrag: ["Wer schließt bei Hobbes mit wem den Vertrag?", "Jeder mit jedem, zugunsten eines Dritten. Der Souverän ist selbst *nicht* Vertragspartner und kann den Vertrag deshalb nicht brechen."]
+  hobbes-leviathan: ["Was ist der Leviathan?", "Der Staat als künstlicher, übermächtiger Mensch, zusammengesetzt aus allen Bürgern. Hobbes nennt ihn auch den sterblichen Gott."]
+karten2:
+  hobbes-krieg: ["Bedeutet Krieg bei Hobbes, dass ständig gekämpft wird?", "Nein. Krieg ist auch die Zeit, in der man jederzeit mit Kampf rechnen muss, so wie schlechtes Wetter mehr ist als ein einzelner Schauer."]
+  hobbes-naturrecht: ["Was ist das natürliche Recht bei Hobbes?", "Die Freiheit eines jeden, alles zu tun, was er zu seiner Selbsterhaltung für nötig hält, im Naturzustand also ein Recht auf alles."]
+  hobbes-gesetz: ["Was fordert das erste natürliche Gesetz?", "Suche Frieden, solange Hoffnung darauf besteht. Sonst darfst du dich mit allen Mitteln verteidigen."]
+  hobbes-grenze: ["Wo endet die Pflicht zum Gehorsam?", "Wo der Staat mich nicht mehr schützt oder mir ans Leben will. Das Recht, sich zu verteidigen, kann niemand abgeben."]
+  hobbes-dilemma: ["Was hat das Gefangenendilemma mit Hobbes zu tun?", "Für jeden Einzelnen ist es klug, zu misstrauen. Tun das alle, geht es allen schlechter. Der Souverän macht Vertrauen erst möglich."]
+---
+
+## Leben
+
+Hobbes kam zu früh auf die Welt. Angeblich hatte seine Mutter von der spanischen Armada gehört, die England bedrohte. Er schrieb später, sie habe Zwillinge geboren: ihn und die Furcht. Er arbeitete fast sein Leben lang als Lehrer und Sekretär der Adelsfamilie Cavendish. 1640 floh er vor den politischen Unruhen nach Paris und blieb elf Jahre. Dort unterrichtete er den späteren König Karl II. in Mathematik. Er wurde 91 Jahre alt.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Von 1642 bis 1649 kämpften in England König und Parlament gegeneinander. Am Ende wurde König Karl I. hingerichtet. Hobbes traf auf seinen Reisen Galilei und übertrug dessen Denkweise auf den Menschen: Alles ist Bewegung von Körpern, auch Gefühle und Gedanken. Mit dem *Leviathan* machte er sich fast alle zu Feinden. Den Anhängern des Königs gefiel nicht, dass jeder Herrscher recht hat, der Frieden schafft. Den Kirchen gefiel nicht, dass sie dem Staat gehorchen sollen. 1666 suchte das Parlament nach einem Schuldigen für den Brand von London und die Pest und nannte auch Hobbes’ Buch als Zeichen der Gottlosigkeit.
+:::
+
+## Grundgedanken
+
+### Der Mensch
+
+Menschen wollen vor allem eines: am Leben bleiben und bekommen, was sie begehren. Sie sind dabei ungefähr gleich stark. Der Schwächste kann den Stärksten im Schlaf töten. Wenn zwei dasselbe wollen und nicht beide es haben können, werden sie Feinde.
+
+### Der Naturzustand
+
+Hobbes denkt sich den Staat weg. Was bleibt?
+
+> Es gibt … keine Künste, keine Schriften, keine Gesellschaft und, was das Schlimmste ist, ständige Furcht und die Gefahr eines gewaltsamen Todes. Und das Leben des Menschen ist einsam, armselig, scheußlich, tierisch und kurz.
+>
+> *Leviathan*, Kapitel 13 (eigene Übersetzung)
+
+Drei Dinge treiben die Menschen zum Streit: **Konkurrenz**, **Misstrauen** und **Ruhmsucht**.
+
+::: {.mehr titel="Genauer: Ist der Mensch böse?"}
+Hobbes sagt das nicht. Begierden sind für ihn keine Sünde. Entscheidend ist das Misstrauen. Auch wer friedlich ist, muss fürchten, dass der andere es nicht ist, und schlägt vorsichtshalber zuerst zu. Hobbes fragt seine Leser: Verschließt du nicht nachts die Tür, sogar deine Truhen im eigenen Haus? Dann denkst du über deine Mitmenschen nicht besser als ich.
+
+Hat es den Naturzustand je gegeben? Nach Hobbes nie auf der ganzen Welt. Er verweist aber auf Bürgerkriege und auf die Staaten, die einander wie bewaffnete Gladiatoren gegenüberstehen. Dass er auch Völker Amerikas nennt, zeigt das Vorurteil seiner Zeit.
+:::
+
+### Der Vertrag
+
+Die Vernunft rät zum Frieden. Aber wer allein die Waffen ablegt, wird zur Beute. Versprechen helfen nicht, solange niemand sie durchsetzt. Also vereinbart jeder mit jedem: Ich gebe mein Recht, mich selbst zu regieren, diesem Menschen oder dieser Versammlung, *wenn du es auch tust*. So entsteht der Staat, der große *Leviathan*.
+
+| Schritt | Was geschieht |
+|---|---|
+| 1. Naturzustand | Alle haben ein Recht auf alles, keiner ist sicher. |
+| 2. Vernunft | Frieden wäre für alle besser. |
+| 3. Vertrag | Jeder verzichtet, wenn alle verzichten. |
+| 4. Souverän | Ein Dritter setzt die Regeln mit Gewalt durch. |
+
+::: {.mehr titel="Genauer: Warum so viel Macht?"}
+Der Souverän verspricht nichts, denn er ist kein Vertragspartner. Deshalb kann ihm niemand Vertragsbruch vorwerfen. Er macht Gesetze, urteilt und entscheidet über Krieg, und er bestimmt auch, was öffentlich gelehrt wird. Teilt man die Macht, streiten sich die Teile, und der Bürgerkrieg ist wieder da. Der Souverän kann ein König sein, aber auch ein Parlament. Hobbes hält den König für praktischer.
+
+Eine Grenze gibt es: Niemand kann das Recht abgeben, sein Leben zu verteidigen. Wer zum Tod verurteilt ist, darf sich wehren. Und wenn der Staat nicht mehr schützt, endet die Pflicht zum Gehorsam (Kapitel 21).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Locke:** Wer aus Angst vor Mardern und Füchsen Schutz bei einem Löwen sucht, handelt nicht klug.
+- **Rousseau:** Neid und Ruhmsucht entstehen erst in der Gesellschaft. Hobbes legt sie schon in den Naturzustand.
+- **Menschenbild:** Auch ohne Staat helfen Menschen einander. Hobbes unterschätzt Vertrauen, Familie und Mitgefühl.
+- **Wirkung:** Dass Herrschaft sich vor den *Einzelnen* rechtfertigen muss und nicht vor Gott, war neu. Darin ist Hobbes trotz allem ein Vorläufer des liberalen Denkens. In der Politikwissenschaft beruft man sich auf ihn, wenn man das Verhältnis der Staaten zueinander beschreibt.
+
+Zum Vergleich der drei Verträge siehe [Vertragstheorien](../../denkrichtungen/staat.qmd#vertragstheorien).
+
+## Lückentext
+
+::: {.lueckentext extra="Liebe|Behemoth|Gewaltenteilung|Rousseau"}
+Hobbes erlebte in England den [Bürgerkrieg]{.luecke}. Ohne Staat herrscht der [Naturzustand]{.luecke}, ein [Krieg]{.luecke} aller gegen alle. Gründe für Streit sind Konkurrenz, [Misstrauen]{.luecke} und Ruhmsucht. Durch einen [Vertrag]{.luecke} übertragen alle ihr Recht einem [Souverän]{.luecke auch="Herrscher"}. Das Hauptwerk heißt [Leviathan]{.luecke}. Nicht abgeben kann man das Recht, sein [Leben]{.luecke} zu verteidigen.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Thomas Hobbes"}
+:::
+
+## Zum Weiterlesen
+
+[Hobbes’s Moral and Political Philosophy](https://plato.stanford.edu/entries/hobbes-moral/) in der Stanford Encyclopedia of Philosophy

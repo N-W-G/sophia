@@ -1,0 +1,129 @@
+---
+title: "Vorsokratiker"
+person:
+  id: vorsokratiker
+  geboren: -624
+  gestorben: -370
+  lebensdaten: "um 600 bis 370 v. Chr."
+  orte: "Milet, Ephesos, Elea, Abdera"
+  epoche: antike
+  richtungen: [naturphilosophie]
+  kurz: "Die ersten Philosophen Europas. Sie erklären die Welt nicht mehr durch Göttergeschichten, sondern suchen nach einem Grund, den man begreifen kann."
+  abstract: "Vorsokratiker nennt man die griechischen Denker vor Sokrates und einige seiner Zeitgenossen. Sie fragen, woraus alles besteht (*Archē*), ob sich alles verändert oder nichts, und wie viel wir wissen können. Thales nennt das Wasser, Heraklit betont den Wandel, Parmenides bestreitet ihn, Demokrit denkt sich Atome. Von ihren Schriften sind nur Bruchstücke erhalten."
+  werke:
+    - titel: "Die Fragmente der Vorsokratiker"
+      jahr: "gesammelt 1903"
+      inhalt: "Kein Buch dieser Denker ist vollständig erhalten. Wir kennen sie aus Zitaten und Berichten späterer Autoren. Hermann Diels hat sie gesammelt und nummeriert. **B** steht für wörtliche Bruchstücke, **A** für Berichte. „DK 22 B 12“ heißt also: Diels/Kranz, Kapitel 22 (Heraklit), Bruchstück 12."
+      extern: {name: "Ausgaben von Hermann Diels, verlinkt bei Wikisource", url: "https://de.wikisource.org/wiki/Hermann_Diels"}
+    - titel: "Parmenides: Über die Natur"
+      jahr: "um 480 v. Chr."
+      inhalt: "Ein Lehrgedicht. Eine Göttin zeigt dem Dichter zwei Wege: den der Wahrheit und den der bloßen Meinungen der Menschen. Auf dem ersten Weg gibt es nur das eine, unveränderliche Sein."
+      extern: {name: "Übersetzung von Hermann Diels bei Zeno.org", url: "http://www.zeno.org/Philosophie/M/Parmenides+aus+Elea/Fragmente/Aus:+%C3%9Cber+die+Natur"}
+  verwandt:
+    - {name: "Platon", art: aehnlich, text: "Will Heraklit und Parmenides versöhnen: Die sichtbare Welt fließt, die Ideen bleiben."}
+    - {name: "Epikur", art: aehnlich, text: "Übernimmt von Demokrit die Lehre von den Atomen und baut darauf seine Ethik."}
+    - {name: "Friedrich Nietzsche", art: aehnlich, text: "Bewundert vor allem Heraklit, weil er das Werden nicht wegerklärt."}
+    - {name: "Sokrates", art: kritik, text: "Wendet sich von der Natur ab und fragt stattdessen, wie man leben soll."}
+    - {name: "Aristoteles", art: kritik, text: "Seine wichtigste Quelle über sie. Er meint, sie hätten nur einen Teil der Ursachen gesehen, vor allem den Stoff."}
+karten:
+  vorsok-frage: ["Was unterscheidet die Vorsokratiker vom Mythos?", "Sie erklären die Welt aus einem natürlichen, begreifbaren Grund und nicht durch Geschichten von Göttern. Man kann ihre Antworten prüfen und bestreiten."]
+  vorsok-arche: ["Was bedeutet *Archē*?", "Anfang und Prinzip zugleich: das, woraus alles entsteht und besteht."]
+  vorsok-milesier: ["Welchen Urgrund nennen Thales, Anaximander und Anaximenes?", "Thales: Wasser. Anaximander: das Unbegrenzte (*Apeiron*). Anaximenes: Luft."]
+  vorsok-heraklit: ["Wofür steht Heraklit?", "Für den Wandel und die Einheit der Gegensätze. Im Wechsel herrscht aber eine Ordnung, der *Logos*."]
+  vorsok-parmenides: ["Was behauptet Parmenides?", "Nur das Sein ist, Nichtsein kann man nicht einmal denken. Deshalb gibt es kein echtes Entstehen, Vergehen oder Verändern. Die Sinne täuschen."]
+  vorsok-demokrit: ["Was lehrt Demokrit?", "Es gibt nur Atome und leeren Raum. Farbe und Geschmack gehören nicht zu den Dingen selbst."]
+karten2:
+  vorsok-empedokles: ["Wie verbindet Empedokles Heraklit und Parmenides?", "Vier Elemente (Erde, Wasser, Luft, Feuer) bleiben unverändert. Liebe und Streit mischen und trennen sie. So entsteht Wandel."]
+  vorsok-zenon: ["Was soll Zenons Achilles zeigen?", "Dass Bewegung sich widerspricht: Achilles muss immer erst dorthin, wo die Schildkröte schon war. Zenon verteidigt damit seinen Lehrer Parmenides."]
+  vorsok-xenophanes: ["Was kritisiert Xenophanes an den Göttern Homers?", "Die Menschen stellen sich Götter nach ihrem eigenen Bild vor. Könnten Rinder malen, sähen ihre Götter aus wie Rinder."]
+  vorsok-fliessen: ["Hat Heraklit „Alles fließt“ gesagt?", "Überliefert ist der Satz bei ihm nicht wörtlich. Er ist eine spätere Zusammenfassung. Echt ist das Bild vom Fluss, in dem immer anderes Wasser strömt."]
+  vorsok-anaxagoras: ["Was ist der *Nous* bei Anaxagoras?", "Der Geist, der die ungeordnete Mischung der Stoffe in Bewegung setzt und ordnet."]
+---
+
+## Wer sie waren
+
+„Vorsokratiker“ ist ein Name aus der Neuzeit. Die Gruppe war keine Schule. Sie lebten über zwei Jahrhunderte verteilt an den Rändern der griechischen Welt, vor allem an der Küste der heutigen Türkei und in Süditalien. Manche waren sogar jünger als Sokrates oder etwa gleich alt.
+
+| Wer, wann (v. Chr.), wo | Kerngedanke |
+|---|---|
+| **Thales**, um 624–546, Milet | Alles kommt aus dem Wasser. |
+| **Anaximander**, um 610–546, Milet | Ursprung ist das Unbegrenzte (*Apeiron*). |
+| **Anaximenes**, 6. Jh., Milet | Alles ist verdichtete oder verdünnte Luft. |
+| **Pythagoras**, um 570–500, Kroton | Zahlen ordnen die Welt. Die Seele wandert. |
+| **Xenophanes**, um 570–475, Kolophon, Elea | Menschen machen sich Götter nach ihrem Bild. |
+| **Heraklit**, um 500, Ephesos | Wandel und Einheit der Gegensätze |
+| **Parmenides**, um 500, Elea | Nur das Sein ist. Wandel ist Schein. |
+| **Empedokles**, um 495–435, Akragas | vier Elemente, Liebe und Streit |
+| **Anaxagoras**, um 500–428, Klazomenai, Athen | Der Geist (*Nous*) ordnet alles. |
+| **Demokrit**, um 460–370, Abdera | Atome und leerer Raum |
+
+Die Jahreszahlen sind Schätzungen.
+
+::: {.mehr titel="Geschichten und was daran stimmt"}
+Thales soll beim Betrachten der Sterne in einen Brunnen gefallen sein, und eine Magd lachte ihn aus. Platon erzählt das im *Theaitetos* (174a) als Bild für den weltfremden Philosophen. Aristoteles erzählt das Gegenstück: Thales sah eine gute Olivenernte voraus, mietete rechtzeitig alle Ölpressen und wurde reich (*Politik* I, 11). Ob eines davon geschehen ist, weiß niemand. Zusammen zeigen sie, wie früh man sich fragte, wozu Philosophie gut ist.
+:::
+
+## Grundgedanken
+
+### Vom Mythos zum Logos
+
+Warum bebt die Erde? Der Mythos antwortet: Poseidon ist zornig. Thales soll geantwortet haben: Die Erde schwimmt auf Wasser und schwankt manchmal. Die Antwort ist falsch, aber sie ist von neuer Art. Man kann sie prüfen, und man kann ihr widersprechen. Genau das tat schon sein Nachfolger Anaximander.
+
+::: {.mehr titel="Genauer"}
+Anaximander fragte: Wenn die Erde auf Wasser ruht, worauf ruht das Wasser? Er ließ die Erde frei schweben, weil sie überall gleich weit vom Rand entfernt sei und keinen Grund habe, sich zu einer Seite zu bewegen. Auch sein Urgrund ist kein bestimmter Stoff. Wäre alles Wasser, wie könnte dann das Gegenteil entstehen, das Feuer?
+
+**Vorsicht bei „vom Mythos zum Logos“:** Die Formel klingt nach einem plötzlichen Schritt. Parmenides lässt noch eine Göttin sprechen, Pythagoras gründete eine religiöse Gemeinschaft, und Thales soll gesagt haben, alles sei voll von Göttern.
+:::
+
+### Fließt alles, oder steht alles still?
+
+**Heraklit** sieht überall Wandel. In denselben Fluss steigen wir, und doch strömt immer anderes Wasser heran (B 12). Gegensätze gehören zusammen: Der Weg hinauf und der Weg hinab sind derselbe (B 60). Der Wechsel ist aber kein Durcheinander. In ihm herrscht ein Gesetz, der *Logos*.
+
+**Parmenides** widerspricht. Was ist, das ist. Was nicht ist, kann man nicht einmal denken. Würde etwas entstehen, käme es aus dem Nichts, und das gibt es nicht. Also gibt es kein Entstehen und keine Veränderung. Die Sinne zeigen uns etwas anderes, aber die Sinne täuschen.
+
+::: {.mehr titel="Genauer: Achilles und die Schildkröte"}
+Zenon verteidigt seinen Lehrer Parmenides mit einem Rätsel. Achilles gibt der Schildkröte einen Vorsprung. Bis er dort ist, wo sie war, ist sie ein Stück weiter. Bis er dieses Stück gelaufen ist, wieder ein kleines. Er müsste unendlich viele Strecken zurücklegen und holt sie scheinbar nie ein. Natürlich überholt er sie. Aber *warum* der Gedankengang falsch ist, war lange unklar. Die Mathematik zeigt heute, dass unendlich viele immer kleinere Strecken zusammen eine endliche Länge ergeben können. Ob das Zenons Frage ganz erledigt, wird weiter diskutiert.
+
+**Warum der Streit wichtig ist:** Hier trennen sich zum ersten Mal *Denken* und *Wahrnehmen*. Parmenides folgt dem Denken auch dann, wenn der Augenschein dagegenspricht. Das ist der Anfang des [Rationalismus](../../denkrichtungen/erkenntnistheorie.qmd#rationalismus).
+:::
+
+### Atome und leerer Raum
+
+**Demokrit** und sein Lehrer Leukipp suchen einen Mittelweg. Es gibt etwas, das sich nie verändert, wie Parmenides es will: winzige, unteilbare Teilchen (*atomos* heißt unteilbar). Sie bewegen sich im leeren Raum, stoßen zusammen und bilden Dinge. So gibt es auch Wandel, wie Heraklit es will.
+
+> Scheinbar ist Farbe, scheinbar Süßigkeit, scheinbar Bitterkeit: wirklich nur Atome und Leeres.
+>
+> Demokrit, B 125, übersetzt von Hermann Diels
+
+::: {.mehr titel="Genauer"}
+Demokrit kam durch Nachdenken auf seine Atome, nicht durch Versuche. Mit den Atomen der heutigen Physik haben sie wenig mehr als den Namen gemeinsam. Unsere Atome sind teilbar.
+
+Demokrit sah auch die Schwierigkeit. In einem anderen Bruchstück derselben Überlieferung antworten die Sinne dem Verstand: Von uns nimmst du deine Beweise und willst uns damit niederwerfen? Dein Sieg ist dein Fall. Wer den Sinnen gar nicht traut, dem fehlt der Ausgangspunkt. Diese Frage nehmen später [Descartes](descartes.qmd) und [Locke](locke.qmd) wieder auf.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Aristoteles** ordnet sie als Vorläufer seiner eigenen Lehre ein. Weil wir viel nur durch ihn wissen, sehen wir sie oft mit seinen Augen.
+- **Spekulation:** Sie beobachten wenig und schließen schnell auf alles. Trotzdem beginnt hier das Verfahren, Erklärungen durch bessere zu ersetzen. [Karl Popper](popper.qmd) hat sie genau dafür gelobt.
+- **Religionskritik:** Xenophanes nimmt vorweg, was [Feuerbach](feuerbach.qmd) im 19. Jahrhundert ausarbeitet.
+- **Blick über Griechenland hinaus:** Etwa zur gleichen Zeit entstehen auch in Indien und China große philosophische Lehren.
+
+## Lückentext
+
+::: {.lueckentext extra="Feuer|Sokrates|Zahlen|Idee"}
+Die Vorsokratiker suchen nach dem Urgrund, griechisch [Archē]{.luecke auch="Arche"}. Thales nennt das [Wasser]{.luecke}. Anaximander nennt das Unbegrenzte, das [Apeiron]{.luecke}. Für den Wandel steht [Heraklit]{.luecke}. Dass es Veränderung gar nicht gibt, behauptet [Parmenides]{.luecke}. Vier Elemente nimmt [Empedokles]{.luecke} an. Nach Demokrit gibt es nur [Atome]{.luecke} und leeren Raum.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Vorsokratiker"}
+:::
+
+## Zum Weiterlesen
+
+[Presocratic Philosophy](https://plato.stanford.edu/entries/presocratics/) in der Stanford Encyclopedia of Philosophy

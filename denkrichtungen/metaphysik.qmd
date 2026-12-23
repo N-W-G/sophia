@@ -15,6 +15,20 @@ karten2:
 
 Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es nur Materie? Existiert „die Gerechtigkeit“ oder nur gerechte Handlungen? Hat die Welt einen Grund? Die Lehre vom Seienden heißt auch *Ontologie*.
 
+## Naturphilosophie der Vorsokratiker
+
+**Standpunkt:** Die Welt hat einen Grund, den man durch Nachdenken finden kann. Göttergeschichten reichen als Erklärung nicht.
+
+**Vertreter:** Thales, Anaximander, Heraklit, Parmenides, Empedokles, Demokrit. Alle zusammen haben die Seite [Vorsokratiker](../personen/philosophie/vorsokratiker.qmd).
+
+**In den Büchern:** Erhalten sind nur Bruchstücke. Thales hält das Wasser für den Ursprung. Heraklit sieht überall Wandel, der einem Gesetz folgt. Parmenides antwortet in einem Lehrgedicht: Was ist, kann nicht werden und nicht vergehen. Demokrit verbindet beides mit unveränderlichen Atomen, die sich immer neu mischen.
+
+::: {.mehr titel="Kritik und Wirkung"}
+**Kritik:** Aus wenigen Beobachtungen schließen sie auf alles. Aristoteles meint, sie hätten vor allem nach dem Stoff gefragt und Form und Zweck übersehen.
+
+**Wirkung:** Der Streit zwischen Heraklit und Parmenides bestimmt die Metaphysik bis heute: Was bleibt gleich, wenn sich etwas verändert? Platon antwortet mit den Ideen.
+:::
+
 ## Platonismus
 
 **Standpunkt:** Das eigentlich Wirkliche sind ewige, nur denkbare Ideen. Die sinnlichen Dinge haben an ihnen teil.
@@ -75,7 +89,7 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 
 **Standpunkt:** Alles ist Materie oder entsteht aus ihr, auch Denken und Fühlen.
 
-**Vertreter:** Demokrit, Epikur, La Mettrie, Karl Marx (*historischer* Materialismus)
+**Vertreter:** [Demokrit](../personen/philosophie/vorsokratiker.qmd), [Epikur](../personen/philosophie/epikur.qmd), La Mettrie, [Karl Marx](../personen/philosophie/marx.qmd) (*historischer* Materialismus)
 
 **In den Büchern:** La Mettrie beschreibt in *Der Mensch als Maschine* (1747) den Menschen als Uhrwerk. Marx und Engels wenden den Gedanken in der *Deutschen Ideologie* auf die Geschichte an: Die Art, wie Menschen produzieren, prägt ihr Denken.
 
@@ -98,7 +112,7 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 ::: {.mehr titel="Beispiel und Kritik"}
 **Beispiel:** Beschreibe einen Apfel. Du nennst Farbe, Geschmack, Festigkeit. Das sind alles Wahrnehmungen. Was bleibt übrig, wenn man sie wegnimmt? Nichts, sagt Berkeley. Der Baum im leeren Park verschwindet trotzdem nicht, denn Gott nimmt ihn wahr.
 
-**Kritik:** Marx wollte Hegel vom Kopf auf die Füße stellen: Nicht der Geist macht die Verhältnisse, sondern die Verhältnisse prägen den Geist. G. E. Moore wirft Berkeley 1903 vor, das *Wahrnehmen* mit dem *Wahrgenommenen* zu verwechseln.
+**Kritik:** [Marx](../personen/philosophie/marx.qmd) wollte Hegel vom Kopf auf die Füße stellen: Nicht der Geist macht die Verhältnisse, sondern die Verhältnisse prägen den Geist. G. E. Moore wirft Berkeley 1903 vor, das *Wahrnehmen* mit dem *Wahrgenommenen* zu verwechseln.
 
 **Achtung:** Mit „Ideale haben“ hat der Begriff nichts zu tun.
 :::
@@ -109,7 +123,7 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 
 | Person | Wie viele Substanzen? | Werk |
 |---|---|---|
-| Descartes | zwei: Denkendes und Ausgedehntes (dazu Gott) | *Meditationen* (1641) |
+| [Descartes](../personen/philosophie/descartes.qmd) | zwei: Denkendes und Ausgedehntes (dazu Gott) | *Meditationen* (1641) |
 | Spinoza | eine: Gott oder die Natur | *Ethik* (1677), aufgebaut wie ein Geometriebuch |
 | Leibniz | unendlich viele Monaden | *Monadologie* (1714) |
 

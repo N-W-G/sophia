@@ -1,0 +1,119 @@
+---
+title: "Dietrich Bonhoeffer"
+person:
+  id: bonhoeffer
+  nachname: Bonhoeffer
+  geboren: 1906
+  gestorben: 1945
+  lebensdaten: "1906–1945"
+  orte: "Breslau, Berlin, Finkenwalde, Flossenbürg"
+  epoche: moderne
+  richtungen: [dialektische-theologie]
+  kurz: "Glaube heißt Nachfolge, auch wenn es das Leben kostet. Kirche ist nur Kirche, wenn sie für andere da ist."
+  abstract: "Bonhoeffer war lutherischer Pfarrer und Theologe. Früh stellte er sich gegen den Nationalsozialismus und die Verfolgung der Juden. Er leitete ein illegales Predigerseminar und schloss sich später dem Widerstand an. Billige Gnade, sagt er, vergibt ohne Folgen, teure Gnade ruft in die Nachfolge. In der Haft dachte er darüber nach, wie man in einer Welt ohne Religion von Gott reden kann. Kurz vor Kriegsende wurde er ermordet."
+  werke:
+    - titel: "Nachfolge"
+      jahr: "1937"
+      inhalt: "Auslegung der Bergpredigt, entstanden aus dem Unterricht in Finkenwalde. Das erste Kapitel unterscheidet billige und teure Gnade. Christsein heißt, dem Ruf Jesu wirklich zu gehorchen."
+    - titel: "Gemeinsames Leben"
+      jahr: "1939"
+      inhalt: "Erfahrungen aus der Gemeinschaft im Predigerseminar: Gebet, Stille, Zuhören, Beichte."
+    - titel: "Ethik"
+      jahr: "entstanden 1940–1943, erschienen 1949"
+      inhalt: "Unvollendetes Hauptwerk. Es geht nicht um ein sauberes Gewissen, sondern um *verantwortliches Handeln*. Wer Verantwortung übernimmt, muss bereit sein, Schuld auf sich zu nehmen."
+    - titel: "Widerstand und Ergebung"
+      jahr: "1951"
+      inhalt: "Briefe aus der Haft, herausgegeben von seinem Freund Eberhard Bethge. Darin stehen die Gedanken zur *mündigen Welt* und zum *religionslosen Christentum* und das Gedicht *Von guten Mächten*."
+  verwandt:
+    - {name: "Martin Luther", art: aehnlich, text: "Bonhoeffer will ihn richtig verstehen: Allein aus Gnade heißt nicht, dass alles bleiben kann, wie es ist."}
+    - {name: "Karl Barth", art: aehnlich, text: "Sein wichtigster Lehrer unter den Zeitgenossen. In der Haft kritisiert er ihn als zu starr."}
+    - {name: "Hans Jonas", art: aehnlich, text: "Fragt nach Auschwitz ebenfalls nach einem Gott ohne Allmacht."}
+    - {name: "Dorothee Sölle", art: aehnlich, text: "Führt den Gedanken vom ohnmächtigen, mitleidenden Gott weiter und macht ihn politisch."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Bonhoeffer las ihn genau. Gegen ihn zeigt er, dass Christsein kein Nein zum Leben ist."}
+    - {name: "Immanuel Kant", art: kritik, text: "Dass man nicht einmal einen Mörder belügen darf, hält Bonhoeffer für einen Irrtum: Ein reines Gewissen darf nicht wichtiger sein als der Freund."}
+karten:
+  bonh-gnade: ["Was unterscheidet billige von teurer Gnade?", "Billige Gnade ist Vergebung ohne Umkehr und ohne Folgen. Teure Gnade ruft in die Nachfolge und kostet etwas, weil sie Gott seinen Sohn gekostet hat."]
+  bonh-kirche: ["Wann ist Kirche nach Bonhoeffer Kirche?", "Nur wenn sie für andere da ist."]
+  bonh-rad: ["Welche drei Möglichkeiten hat die Kirche 1933 gegenüber dem Staat?", "Ihn fragen, ob er rechtmäßig handelt. Den Opfern helfen, auch wenn sie nicht zur Gemeinde gehören. Dem Rad selbst in die Speichen fallen."]
+  bonh-ohnmacht: ["Wie hilft Gott nach Bonhoeffer?", "Nicht durch seine Allmacht, sondern durch seine Schwäche und sein Leiden: Er ist bei den Menschen am Kreuz."]
+  bonh-tod: ["Wie starb Bonhoeffer?", "Am 9. April 1945 wurde er im KZ Flossenbürg gehängt, wenige Wochen vor Kriegsende."]
+karten2:
+  bonh-schuld: ["Was bedeutet Schuldübernahme bei Bonhoeffer?", "Wer verantwortlich handelt, kann schuldig werden, etwa beim Tyrannenmord. Er soll das nicht wegreden, sondern tragen und auf Gottes Vergebung hoffen."]
+  bonh-muendig: ["Was meint er mit der mündigen Welt?", "Die Menschen erklären und regeln die Welt ohne Gott. Das soll die Kirche nicht beklagen, sondern anerkennen."]
+  bonh-luecke: ["Was kritisiert er am Lückenbüßer-Gott?", "Gott werde nur dort eingesetzt, wo das Wissen oder die Kraft endet. So wird er immer weiter zurückgedrängt. Man soll ihn in der Mitte des Lebens finden."]
+  bonh-vorletzt: ["Was meint er mit Letztem und Vorletztem?", "Das Letzte ist Gottes Rechtfertigung. Das Vorletzte ist das irdische Leben. Es ist nicht gleichgültig: Hungernde brauchen Brot, damit sie das Wort hören können."]
+  bonh-esgibt: ["Was meint „Einen Gott, den ‚es gibt‘, gibt es nicht“?", "Gott ist kein Gegenstand, den man wie andere feststellen kann. Er begegnet nur in der Beziehung."]
+---
+
+## Leben
+
+Bonhoeffer wuchs in einer großen, gebildeten Familie in Berlin auf. Mit 21 war er Doktor der Theologie. 1930/31 studierte er in New York. In Harlem erlebte er die schwarzen Kirchengemeinden und den Rassismus gegen sie. Schon im April 1933 schrieb er gegen die Ausgrenzung der Juden. Ab 1935 bildete er in Finkenwalde Pfarrer der Bekennenden Kirche aus, bis die Gestapo das Seminar schloss.
+
+Im Sommer 1939 hätte er in den USA bleiben können. Er kehrte nach wenigen Wochen zurück. Er arbeitete zum Schein für den militärischen Geheimdienst, tatsächlich für den Widerstand. Im April 1943 wurde er verhaftet, am 9. April 1945 im KZ Flossenbürg gehängt.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Seine Rückkehr begründete er damit, dass er nach dem Krieg kein Recht habe, am Aufbau des christlichen Lebens in Deutschland mitzuwirken, wenn er die Prüfungen dieser Zeit nicht mit seinem Volk teile.
+
+Im Januar 1943 verlobte er sich mit Maria von Wedemeyer. Zum Jahreswechsel 1944/45 schickte er ihr und der Familie das Gedicht *Von guten Mächten*. Es ist heute eines der bekanntesten geistlichen Lieder. Auch sein Bruder Klaus und zwei Schwäger, Hans von Dohnanyi und Rüdiger Schleicher, wurden als Widerstandskämpfer ermordet. Ein deutsches Gericht sprach einen der beteiligten Richter noch 1956 vom Vorwurf der Beihilfe zu diesem Mord frei. Rehabilitiert wurde Bonhoeffer erst Jahrzehnte nach dem Krieg.
+:::
+
+## Grundgedanken
+
+### Billige und teure Gnade
+
+> Billige Gnade heißt Gnade als Schleuderware, verschleuderte Vergebung, verschleuderter Trost, verschleudertes Sakrament …
+>
+> *Nachfolge* (1937), Kapitel 1
+
+Luther hatte gelehrt: Der Mensch wird allein aus Gnade gerecht. Daraus war Bequemlichkeit geworden. Mir ist vergeben, also kann ich bleiben, wie ich bin. Teure Gnade dagegen verändert. Sie ist *teuer*, weil sie in die Nachfolge ruft, und *Gnade*, weil sie das Leben schenkt.
+
+::: {.mehr titel="Genauer: Widerspricht das Luther?"}
+Bonhoeffer meint: Nein. Dass wir aus Gnade leben, ist die Antwort am *Ende* eines Weges, nicht die Ausrede am *Anfang*. Sein Merksatz lautet sinngemäß: Nur wer glaubt, gehorcht, und nur wer gehorcht, glaubt. Beides lässt sich nicht trennen. 1944 schrieb er allerdings, er sehe jetzt auch die Gefahren dieses Buches. Man lernt nicht glauben, indem man versucht, ein Heiliger zu werden, sondern mitten im irdischen Leben.
+:::
+
+### Dem Rad in die Speichen fallen
+
+Was darf Kirche gegenüber einem Staat, der Unrecht tut? In *Die Kirche vor der Judenfrage* (April 1933) nennt Bonhoeffer drei Stufen:
+
+1. Den Staat **fragen**, ob sein Handeln rechtmäßig ist.
+2. Den **Opfern** helfen, auch wenn sie keine Christen sind.
+3. Nicht nur die Opfer unter dem Rad verbinden, sondern **dem Rad selbst in die Speichen fallen**.
+
+::: {.mehr titel="Genauer: Darf ein Christ töten?"}
+Der Widerstand plante, Hitler umzubringen. Bonhoeffer hielt das nicht für erlaubt oder gerecht, sondern für notwendig, und trotzdem für Schuld. Wer tatenlos zusieht, wird auch schuldig. Der Verantwortliche nimmt die Schuld auf sich, statt sein Gewissen rein zu halten, und vertraut auf Vergebung. Mit [Max Weber](../../denkrichtungen/ethik.qmd#verantwortungs--und-diskursethik) lässt sich das gut vergleichen.
+
+**Schwierig am Text von 1933:** Bonhoeffer benutzt darin auch alte christliche Vorurteile, etwa dass auf dem jüdischen Volk ein Fluch liege. Später änderte sich sein Ton deutlich.
+:::
+
+### Gott in einer mündigen Welt
+
+In den Briefen aus Tegel fragt Bonhoeffer, wer Christus für uns heute eigentlich ist. Die Menschen kommen in Wissenschaft, Kunst und Moral ohne Gott aus. Die Kirche soll sie nicht klein machen, damit sie Gott wieder brauchen. Sie soll Gott nicht an den Grenzen suchen, sondern in der Mitte des Lebens.
+
+Gott lässt sich aus der Welt hinausdrängen ans Kreuz. Gerade so ist er bei uns. Der Mensch soll sein Leiden an der gottlosen Welt mitleiden. Mehr dazu unter [Der solidarische Gott](../../religion/gott.qmd#der-solidarische-gott).
+
+::: {.mehr titel="Genauer: Religionsloses Christentum"}
+Mit *Religion* meint Bonhoeffer eine bestimmte Form: nur Innerlichkeit, nur Jenseits, ein Gott als Nothelfer. Er will Bibel und Gebet nicht abschaffen. Für die Zukunft nennt er zwei Dinge, die bleiben: Beten und das Tun des Gerechten. Fertig ausgearbeitet hat er das nicht, denn es sind Briefe. Deshalb berufen sich sehr verschiedene Theologien auf ihn.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Unfertig:** Die berühmtesten Gedanken stehen in Briefen. Was *religionslos* genau bedeutet, blieb offen.
+- **Religion lebt:** Dass die Welt religionslos wird, hat sich weltweit nicht bestätigt.
+- **Vereinnahmt:** Sehr verschiedene politische Gruppen berufen sich auf seinen Widerstand. Entscheidend war für ihn die Hilfe für Verfolgte.
+- **Wirkung:** Sein Leben und seine Theologie gehören zusammen. Er beeinflusste die Befreiungstheologie und den Kampf der Kirchen gegen die Apartheid in Südafrika.
+
+## Lückentext
+
+::: {.lueckentext extra="reiche|Buchenwald|Macht|Regeln"}
+Bonhoeffer unterscheidet [billige]{.luecke} und teure Gnade. Teure Gnade ruft in die [Nachfolge]{.luecke}. In [Finkenwalde]{.luecke} bildete er Pfarrer der [Bekennenden]{.luecke} Kirche aus. Man soll dem Rad selbst in die [Speichen]{.luecke} fallen. Kirche ist nur Kirche, wenn sie für [andere]{.luecke} da ist. 1945 wurde er im KZ [Flossenbürg]{.luecke} ermordet.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Dietrich Bonhoeffer"}
+:::

@@ -1,0 +1,122 @@
+---
+title: "Karl Popper"
+person:
+  id: popper
+  nachname: Popper
+  geboren: 1902
+  gestorben: 1994
+  lebensdaten: "1902–1994"
+  orte: "Wien, Christchurch (Neuseeland), London"
+  epoche: moderne
+  richtungen: [wissenschaftstheorie, liberalismus]
+  kurz: "Wir können Theorien nie beweisen, nur widerlegen. Deshalb kommt es darauf an, Fehler zu suchen, in der Wissenschaft wie in der Politik."
+  abstract: "Popper fragt, was Wissenschaft von bloßer Behauptung unterscheidet. Seine Antwort: Eine wissenschaftliche Theorie muss an der Erfahrung scheitern *können*. Beweisen lässt sie sich nie, sie kann sich nur vorläufig bewähren. Denselben Gedanken überträgt er auf die Politik. In einer offenen Gesellschaft darf man Regierungen kritisieren und ohne Gewalt abwählen. Wer die Gesetze der Geschichte zu kennen glaubt, bereitet die Unfreiheit vor."
+  werke:
+    - titel: "Logik der Forschung"
+      jahr: "1934 (datiert 1935)"
+      inhalt: "Hauptwerk zur Wissenschaftstheorie. Popper löst Humes Induktionsproblem, indem er auf Induktion verzichtet: Wissenschaft stellt kühne Vermutungen auf und versucht, sie zu widerlegen."
+    - titel: "Die offene Gesellschaft und ihre Feinde"
+      jahr: "1945"
+      inhalt: "Zwei Bände, geschrieben im Exil als Beitrag gegen die Diktaturen. **Band 1** wendet sich gegen Platons Staat, **Band 2** gegen Hegel und Marx. In einer Anmerkung steht das *Paradoxon der Toleranz*."
+    - titel: "Vermutungen und Widerlegungen"
+      jahr: "1963"
+      inhalt: "Aufsätze, gut zum Einstieg. Popper erzählt, wie ihn der Vergleich von Einstein mit Freud, Adler und Marx auf seine Idee brachte."
+    - titel: "Das Ich und sein Gehirn"
+      jahr: "1977, mit John C. Eccles"
+      inhalt: "Popper verteidigt gegen den Materialismus, dass Geist und Gehirn aufeinander wirken. Dazu nimmt er drei Welten an: Dinge, Erlebnisse und Inhalte wie Theorien oder Zahlen."
+  verwandt:
+    - {name: "David Hume", art: aehnlich, text: "Aus Einzelfällen folgt kein Gesetz. Popper stimmt zu und sucht einen Weg ohne Induktion."}
+    - {name: "Sokrates", art: aehnlich, text: "Vorbild für Popper: Man soll wissen, wie wenig man weiß, und andere fragen."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Wir gehen mit eigenen Entwürfen an die Natur heran. Anders als Kant meint Popper, dass sie scheitern können."}
+    - {name: "Paul Feyerabend", art: kritik, text: "Erst Anhänger, dann Gegner. Große Forscher hätten Widerlegungen oft einfach missachtet, zum Glück."}
+    - {name: "Thomas S. Kuhn", art: kritik, text: "Im Alltag prüfen Forscher ihre Grundannahmen nicht. Sie geben sie erst in einer Krise auf."}
+    - {name: "Jürgen Habermas", art: kritik, text: "Im Positivismusstreit: Gesellschaft könne man nicht erforschen wie Natur, die Frage nach dem guten Leben gehöre dazu."}
+    - {name: "Karl Marx", art: kritik, text: "Popper achtet seinen Einsatz für die Armen, hält seine Geschichtsgesetze aber für Aberglauben."}
+    - {name: "Platon", art: kritik, text: "Popper liest dessen *Staat* als Plan für eine geschlossene Gesellschaft. Viele finden das ungerecht."}
+karten:
+  popper-falsi: ["Was ist Falsifizierbarkeit?", "Eine Theorie muss etwas verbieten: Es muss Beobachtungen geben, die ihr widersprechen würden."]
+  popper-schwan: ["Warum beweisen tausend weiße Schwäne nichts?", "Der nächste könnte schwarz sein. Ein einziger schwarzer Schwan widerlegt den Satz „Alle Schwäne sind weiß“."]
+  popper-abgrenzung: ["Was unterscheidet nach Popper Wissenschaft von Pseudowissenschaft?", "Wissenschaft setzt sich dem Scheitern aus. Lehren, die jeden Fall nachträglich erklären können, sind nicht prüfbar."]
+  popper-offen: ["Was ist eine offene Gesellschaft?", "Eine, in der man Regeln und Regierende kritisieren und ohne Blutvergießen ablösen kann."]
+  popper-toleranz: ["Was ist das Paradoxon der Toleranz?", "Uneingeschränkte Toleranz führt dazu, dass die Toleranz verschwindet. Deshalb darf man Intolerante notfalls nicht dulden."]
+karten2:
+  popper-bewaehrung: ["Was heißt „bewährt“ bei Popper?", "Die Theorie hat ernsthafte Versuche überstanden, sie zu widerlegen. Bewiesen oder wahrscheinlich ist sie dadurch nicht."]
+  popper-demokratie: ["Welche Frage soll man in der Politik stellen?", "Nicht: Wer soll herrschen? Sondern: Wie können wir schlechte Herrscher ohne Gewalt loswerden?"]
+  popper-stueckwerk: ["Was ist Stückwerk-Sozialtechnik?", "Reformen in kleinen Schritten, deren Folgen man prüfen und zurücknehmen kann, statt eines großen Plans für alles."]
+  popper-duhem: ["Warum ist Widerlegen in der Praxis schwierig?", "Geprüft wird immer ein ganzes Bündel: Theorie, Geräte, Annahmen. Bei einem Widerspruch weiß man nicht sofort, was davon falsch ist."]
+  popper-historizismus: ["Was nennt Popper Historizismus?", "Den Glauben, die Geschichte folge festen Gesetzen, aus denen man die Zukunft vorhersagen kann."]
+---
+
+## Leben
+
+Popper wuchs in Wien in einer Familie jüdischer Herkunft auf, die zum evangelischen Glauben übergetreten war. Als Jugendlicher schloss er sich kurz den Kommunisten an. 1919 erschoss die Polizei bei einer Demonstration mehrere junge Leute. Popper wandte sich ab: Man dürfe kein Menschenleben opfern, weil eine Theorie über die Zukunft es angeblich verlangt. Er arbeitete als Tischlerlehrling, Erzieher und Lehrer. 1937 ging er nach Neuseeland, bevor die Nationalsozialisten Österreich besetzten. Ab 1946 lehrte er in London.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+1919 bestätigte eine Sonnenfinsternis Einsteins Vorhersage, dass Licht von der Sonne abgelenkt wird. Popper beeindruckte daran etwas anderes: Einstein hatte gesagt, unter welchen Umständen er seine Theorie aufgeben würde. Bei Marx, Freud und Alfred Adler fand er das nicht. Dort schien jeder Fall zu passen. Rettet ein Mann ein Kind, hat er seine Minderwertigkeitsgefühle überwunden. Stößt er es ins Wasser, wollte er sich beweisen. Eine Theorie, die beides gleich gut erklärt, erklärt nichts.
+:::
+
+## Grundgedanken
+
+### Widerlegen statt beweisen
+
+Hume hatte gezeigt: Aus noch so vielen Beobachtungen folgt kein allgemeines Gesetz. Popper macht daraus eine Tugend. Beweisen und widerlegen sind nicht gleich schwer:
+
+- „Alle Schwäne sind weiß“ kann ich nie beweisen, denn ich müsste alle sehen.
+- *Widerlegen* kann ich es mit einem einzigen schwarzen.
+
+**So arbeitet Wissenschaft nach Popper:**
+
+1. **Problem:** Etwas passt nicht zu unseren Erwartungen.
+2. **Kühne Vermutung:** eine Theorie, die viel ausschließt.
+3. **Strenge Prüfung:** Wo könnte sie scheitern?
+4. **Ergebnis:** Sie ist widerlegt, oder sie hat sich *vorläufig bewährt*.
+
+::: {.mehr titel="Genauer: Was zählt als wissenschaftlich?"}
+| Satz | Falsifizierbar? |
+|---|---|
+| „Morgen regnet es in Köln.“ | ja |
+| „Morgen regnet es, oder es regnet nicht.“ | nein, immer wahr |
+| „Du wirst bald eine wichtige Begegnung haben.“ | kaum, zu ungenau |
+| „Wasser siedet auf Meereshöhe bei 100 Grad.“ | ja |
+
+**Zwei Missverständnisse:** Falsifizierbar heißt nicht *falsch*, sondern: Man könnte es herausfinden, wenn es falsch wäre. Und was nicht falsifizierbar ist, muss kein Unsinn sein. Ethik, Religion und Metaphysik können sinnvoll sein, sie sind nur keine Erfahrungswissenschaft.
+:::
+
+### Die offene Gesellschaft
+
+Auch in der Politik kennt niemand die ganze Wahrheit. Deshalb fragt Popper nicht wie Platon, *wer* herrschen soll. Er fragt, wie man schlechte Herrscher ohne Blutvergießen loswird. Das leistet die Demokratie. Große Pläne für eine vollkommene Welt hält er für gefährlich, denn wer sie stört, wird zum Feind. Besser sind kleine Reformen, deren Folgen man prüfen kann.
+
+> Uneingeschränkte Toleranz führt mit Notwendigkeit zum Verschwinden der Toleranz.
+>
+> *Die offene Gesellschaft und ihre Feinde*, Band 1, Anmerkungen zu Kapitel 7
+
+::: {.mehr titel="Genauer: Was darf man nicht dulden?"}
+Popper will nicht jede intolerante Meinung verbieten. Solange man ihr mit Argumenten und der öffentlichen Meinung begegnen kann, wäre ein Verbot unklug. Man soll sich aber das *Recht* vorbehalten, sie notfalls zu unterdrücken, wenn ihre Anhänger das Gespräch verweigern und mit Fäusten und Pistolen antworten. Im Netz wird diese Einschränkung oft weggelassen. Das Grundgesetz kennt einen verwandten Gedanken, die *wehrhafte Demokratie*. Vergleiche dazu [Mill](mill.qmd) über die Meinungsfreiheit.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Kuhn:** Gute Theorien wirft man wegen einzelner Abweichungen nicht weg. Als der Planet Uranus nicht nach Newtons Gesetzen lief, vermutete man einen weiteren Planeten und fand Neptun.
+- **Feyerabend:** Nach Poppers Regeln hätte man Galilei zurückweisen müssen. Sein Buch gehört zum NRW-Abitur, siehe [Paul Feyerabend](feyerabend.qmd).
+- **Platon und Hegel** habe er zu einseitig gelesen.
+- **Wirkung:** Viele Naturwissenschaftler beschreiben ihre Arbeit bis heute mit seinen Worten. In der Politik beriefen sich Helmut Schmidt und andere auf ihn.
+
+## Lückentext
+
+::: {.lueckentext extra="beweisen|Induktion|Kuhn|geschlossene"}
+Popper sagt: Eine wissenschaftliche Theorie muss [falsifizierbar]{.luecke auch="widerlegbar"} sein. Ein einziger schwarzer [Schwan]{.luecke} widerlegt den Satz, dass alle weiß sind. Hat eine Theorie viele Prüfungen überstanden, hat sie sich nur [bewährt]{.luecke}. In der Politik verteidigt er die [offene]{.luecke} Gesellschaft. Uneingeschränkte [Toleranz]{.luecke} zerstört sich selbst. Sein Schüler und späterer Kritiker war Paul [Feyerabend]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Karl Popper"}
+:::
+
+## Zum Weiterlesen
+
+[Karl Popper](https://plato.stanford.edu/entries/popper/) in der Stanford Encyclopedia of Philosophy

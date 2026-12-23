@@ -1,0 +1,124 @@
+---
+title: "John Rawls"
+person:
+  id: rawls
+  nachname: Rawls
+  geboren: 1921
+  gestorben: 2002
+  lebensdaten: "1921–2002"
+  orte: "Baltimore, Princeton, Harvard"
+  epoche: moderne
+  richtungen: [gerechtigkeit-heute, vertragstheorie]
+  kurz: "Gerecht sind die Regeln, die wir wählen würden, wenn wir nicht wüssten, wer wir in der Gesellschaft sein werden."
+  abstract: "Rawls fragt, wie eine Gesellschaft aussehen muss, die für alle fair ist. Er erneuert dafür die Idee des Gesellschaftsvertrags. Hinter einem *Schleier des Nichtwissens* kennt niemand seine Herkunft, seine Talente oder seinen Glauben. Dann würden wir gleiche Grundfreiheiten wählen und Ungleichheit nur erlauben, wenn sie auch den Schwächsten nützt. Damit wendet er sich vor allem gegen den Utilitarismus."
+  werke:
+    - titel: "Eine Theorie der Gerechtigkeit"
+      jahr: "1971, deutsch 1975"
+      inhalt: "Hauptwerk in drei Teilen. **Teil 1:** Urzustand, Schleier des Nichtwissens und die zwei Grundsätze. **Teil 2:** Was daraus für Verfassung, Wirtschaft und zivilen Ungehorsam folgt. **Teil 3:** Warum eine gerechte Gesellschaft stabil bleiben kann."
+    - titel: "Politischer Liberalismus"
+      jahr: "1993"
+      inhalt: "Wie können Menschen mit verschiedenen Religionen und Weltanschauungen dieselben Regeln anerkennen? Rawls sucht einen *überlappenden Konsens*: Alle stimmen zu, jeder aus seinen eigenen Gründen."
+    - titel: "Das Recht der Völker"
+      jahr: "1999"
+      inhalt: "Überträgt die Idee auf das Verhältnis der Staaten. Reiche Länder sollen armen helfen, bis diese sich selbst gerecht ordnen können. Vielen Kritikern geht das nicht weit genug."
+    - titel: "Gerechtigkeit als Fairneß. Ein Neuentwurf"
+      jahr: "2001"
+      inhalt: "Kürzere Fassung der Theorie, in der Rawls auf Einwände antwortet. Besser zum Einstieg geeignet als das Hauptwerk."
+  verwandt:
+    - {name: "Immanuel Kant", art: aehnlich, text: "Von ihm stammt der Gedanke, dass freie Wesen sich ihre Gesetze unparteiisch selbst geben."}
+    - {name: "Jean-Jacques Rousseau", art: aehnlich, text: "Auch bei ihm ist gerecht, was alle für alle beschließen."}
+    - {name: "Jürgen Habermas", art: aehnlich, text: "Sucht ebenfalls faire Verfahren. Statt eines Gedankenexperiments will er ein wirkliches Gespräch."}
+    - {name: "Robert Nozick", art: kritik, text: "Eigentum, das rechtmäßig erworben wurde, darf der Staat nicht umverteilen."}
+    - {name: "Martha Nussbaum", art: kritik, text: "Ein Vertrag unter etwa Gleichen vergisst Menschen mit Behinderung, andere Länder und die Tiere."}
+    - {name: "Michael Sandel", art: kritik, text: "Ein Ich ohne Herkunft und Bindungen gibt es nicht. So kann niemand wählen."}
+    - {name: "John Stuart Mill", art: kritik, text: "Sein Utilitarismus ist Rawls’ Hauptgegner, weil er das Glück der Einzelnen zusammenrechnet."}
+karten:
+  rawls-schleier: ["Was weiß man hinter dem Schleier des Nichtwissens nicht?", "Den eigenen Platz in der Gesellschaft: Herkunft, Geschlecht, Talente, Gesundheit, Glaube und Lebensziele. Allgemeines Wissen über Menschen und Gesellschaft hat man."]
+  rawls-urzustand: ["Was ist der Urzustand?", "Die gedachte faire Ausgangslage, in der freie und gleiche Menschen die Grundregeln ihrer Gesellschaft wählen. Er ist kein geschichtliches Ereignis."]
+  rawls-grundsatz1: ["Wie lautet Rawls’ erster Grundsatz sinngemäß?", "Alle haben gleiche Grundfreiheiten, so umfassend, wie es für alle zugleich möglich ist."]
+  rawls-grundsatz2: ["Wann sind Ungleichheiten nach dem zweiten Grundsatz erlaubt?", "Wenn (a) sie den am schlechtesten Gestellten den größten Vorteil bringen und (b) die besseren Positionen allen bei fairer Chancengleichheit offenstehen."]
+  rawls-fairness: ["Warum heißt die Theorie „Gerechtigkeit als Fairness“?", "Weil die Grundsätze in einer fairen Lage gewählt werden: Niemand kann sie auf den eigenen Vorteil zuschneiden."]
+karten2:
+  rawls-vorrang: ["Darf man Freiheit gegen Wohlstand tauschen?", "Nein. Der erste Grundsatz hat Vorrang. Freiheit darf nur um der Freiheit willen eingeschränkt werden."]
+  rawls-maximin: ["Was ist die Maximin-Regel?", "Wähle das, dessen schlechtester Fall am besten ist. So würde man nach Rawls hinter dem Schleier entscheiden."]
+  rawls-talente: ["Verdient man die Früchte seines Talents?", "Nicht einfach so. Talent und Elternhaus sind Zufall. Deshalb sollen auch andere etwas davon haben."]
+  rawls-gleichgewicht: ["Was ist das Überlegungsgleichgewicht?", "Man vergleicht Grundsätze mit überlegten Einzelurteilen und passt beide so lange an, bis sie zusammenpassen."]
+  rawls-ungehorsam: ["Wann ist ziviler Ungehorsam erlaubt?", "Bei schwerem Unrecht, wenn legale Mittel versagt haben: öffentlich, gewaltlos, aus Gewissensgründen und mit Blick auf den Gerechtigkeitssinn der Mehrheit."]
+---
+
+## Leben
+
+Als Kind verlor Rawls zwei jüngere Brüder. Beide hatten sich bei ihm mit einer Krankheit angesteckt. Er überlebte, sie nicht. Im Zweiten Weltkrieg kämpfte er als Soldat im Pazifik und sah das zerstörte Hiroshima. Eine Laufbahn als Offizier lehnte er ab. Ursprünglich hatte er daran gedacht, Pfarrer zu werden, verlor aber im Krieg seinen Glauben. Ab 1962 lehrte er in Harvard. Fast zwanzig Jahre arbeitete er an seinem Hauptwerk.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Wie viel im Leben Zufall ist, hatte er früh erfahren. Man kann seine Theorie als Antwort darauf lesen: Eine Gesellschaft soll Pech nicht noch bestrafen. Rawls galt als bescheiden und gab kaum Interviews. 50 Jahre nach der Bombe auf Hiroshima schrieb er einen Aufsatz, in dem er den Abwurf ein schweres Unrecht nannte.
+:::
+
+## Grundgedanken
+
+### Gerechtigkeit zuerst
+
+> Die Gerechtigkeit ist die erste Tugend sozialer Institutionen, so wie die Wahrheit bei Gedankensystemen.
+>
+> *Eine Theorie der Gerechtigkeit*, Abschnitt 1
+
+Eine Gesellschaft kann reich und gut organisiert sein. Ist sie ungerecht, muss man sie trotzdem ändern. Jeder Mensch ist unverletzlich, auch im Namen des Wohls aller. Damit widerspricht Rawls dem [Utilitarismus](../../denkrichtungen/ethik.qmd#utilitarismus): Man darf nicht einige opfern, damit die Summe stimmt.
+
+### Der Schleier des Nichtwissens
+
+Wie findet man faire Regeln? Rawls schlägt ein Gedankenexperiment vor. Wir setzen uns zusammen und wählen die Grundordnung. Niemand weiß aber, wer er sein wird: reich oder arm, gesund oder krank, Mann oder Frau, gläubig oder nicht. Wer das nicht weiß, wählt Regeln, mit denen er *in jeder Lage* leben kann. [Probiere es selbst aus](../../gedankenexperimente/index.qmd#der-schleier-des-nichtwissens).
+
+::: {.mehr titel="Genauer: Was soll das leisten?"}
+Der Schleier ist kein Vorschlag, wirklich zu vergessen. Er ist eine Prüfung: Würdest du diese Regel auch wollen, wenn du auf der anderen Seite stündest? Er übersetzt damit [Kants](kant.qmd) Unparteilichkeit in ein Bild. Die Menschen im Urzustand sind bei Rawls nicht besonders gut. Sie denken an sich. Aber weil sie nicht wissen, wer „sie“ sind, müssen sie an alle denken.
+:::
+
+### Die zwei Grundsätze
+
+1. **Freiheit:** Alle haben die gleichen Grundfreiheiten, etwa Gewissen, Meinung, Wahlrecht.
+2. **Ungleichheit** ist nur erlaubt, wenn
+    - Ämter und Positionen allen bei *fairer Chancengleichheit* offenstehen und
+    - sie den am schlechtesten Gestellten den größten Vorteil bringt (*Differenzprinzip*).
+
+Der erste Grundsatz geht vor. Freiheit darf nicht für mehr Wohlstand verkauft werden.
+
+| | Gesellschaft A | Gesellschaft B | Gesellschaft C |
+|---|---|---|---|
+| Gruppe oben | 10 | 25 | 60 |
+| Gruppe unten | 10 | **15** | 8 |
+| Summe | 20 | 40 | **68** |
+
+Der Utilitarismus wählt C, denn dort ist die Summe am größten. Strenge Gleichheit gibt es in A. Rawls wählt **B**: Es ist ungleich, aber den Schwächsten geht es dort am besten.
+
+::: {.mehr titel="Genauer: Warum so vorsichtig?"}
+Rawls nimmt an, dass man im Urzustand den schlechtesten Fall so gut wie möglich machen will (*Maximin*). Denn es geht um das ganze Leben, und man hat nur einen Versuch. Der Ökonom John Harsanyi widersprach: Vernünftig sei es, mit dem Durchschnitt zu rechnen. Wer nie ein Risiko eingeht, dürfte auch keine Straße überqueren.
+
+Dass eine Ärztin mehr verdient, kann nach Rawls gerecht sein, wenn sonst zu wenige diesen Beruf ergreifen und gerade Kranke darunter leiden. Dass sie es *verdient*, weil sie begabt ist, überzeugt ihn nicht. Für ihre Begabung kann sie nichts.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Nozick:** Rawls schaut nur auf das Ergebnis und nicht darauf, wie es zustande kam. Sein Beispiel vom Basketballspieler steht unter [Gerechtigkeit heute](../../denkrichtungen/staat.qmd#gerechtigkeit-heute).
+- **Nussbaum:** Der Vertrag geht von Menschen aus, die sich gegenseitig nützen. Wer dauerhaft auf Pflege angewiesen ist, kommt zu spät vor. Ihr Buch gehört zum NRW-Abitur, deshalb lohnt der Vergleich.
+- **Sandel:** Niemand steht außerhalb seiner Geschichte.
+- **Susan Moller Okin:** Auch die Familie muss gerecht sein. Rawls hatte sie anfangs kaum behandelt.
+- **Wirkung:** Rawls hat die politische Philosophie neu belebt. Kaum eine Debatte über soziale Gerechtigkeit kommt ohne ihn aus.
+
+## Lückentext
+
+::: {.lueckentext extra="Reichsten|Nutzen|Naturzustand|Nozick"}
+Rawls denkt sich einen fairen [Urzustand]{.luecke}. Dort liegt über allen der [Schleier]{.luecke} des Nichtwissens. Zuerst wählen die Menschen gleiche [Grundfreiheiten]{.luecke auch="Freiheiten"}. Ungleichheit ist nur erlaubt, wenn sie den [Schwächsten]{.luecke auch="Ärmsten"} am meisten nützt. Das heißt [Differenzprinzip]{.luecke auch="Unterschiedsprinzip"}. Seine Theorie nennt er Gerechtigkeit als [Fairness]{.luecke auch="Fairneß"}. Hauptgegner ist der [Utilitarismus]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="John Rawls"}
+:::
+
+## Zum Weiterlesen
+
+[John Rawls](https://plato.stanford.edu/entries/rawls/) und [Original Position](https://plato.stanford.edu/entries/original-position/) in der Stanford Encyclopedia of Philosophy

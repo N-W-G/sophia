@@ -64,6 +64,7 @@ Seit [Aristoteles](../personen/philosophie/aristoteles.qmd) unterscheidet man zw
 - [Mitleidsethik](ethik.qmd#mitleidsethik)
 - [Moralkritik](ethik.qmd#moralkritik)
 - [Mystik](theologie.qmd#mystik)
+- [Naturphilosophie der Vorsokratiker](metaphysik.qmd#naturphilosophie-der-vorsokratiker)
 - [Patristik](theologie.qmd#patristik)
 - [Phänomenologie](erkenntnistheorie.qmd#phänomenologie)
 - [Philosophische Anthropologie](anthropologie.qmd#philosophische-anthropologie)

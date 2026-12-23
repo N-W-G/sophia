@@ -1,0 +1,127 @@
+---
+title: "Karl Marx"
+person:
+  id: marx
+  nachname: Marx
+  geboren: 1818
+  gestorben: 1883
+  lebensdaten: "1818–1883"
+  orte: "Trier, Köln, Paris, Brüssel, London"
+  epoche: 19-jahrhundert
+  richtungen: [marxismus, religionskritik, materialismus]
+  kurz: "Nicht Ideen treiben die Geschichte an, sondern die Art, wie Menschen arbeiten und wem die Produktionsmittel gehören."
+  abstract: "Marx untersucht den Kapitalismus seiner Zeit. Arbeiter schaffen mehr Wert, als sie als Lohn bekommen, und werden ihrer Arbeit entfremdet. Geschichte versteht er als Folge von Klassenkämpfen. Recht, Moral und Religion hängen von den wirtschaftlichen Verhältnissen ab. Religion tröstet über Elend hinweg, statt es zu beseitigen. Ziel ist eine Gesellschaft ohne Klassen. Staaten, die sich auf ihn beriefen, wurden zu Diktaturen."
+  werke:
+    - titel: "Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung"
+      jahr: "1844"
+      inhalt: "Kurzer Aufsatz mit dem Satz von der Religion als „Opium des Volks“. Die Kritik des Himmels soll zur Kritik der Erde werden. Der wichtigste Text für den Religionsunterricht."
+      extern: {name: "Text bei Wikisource", url: "https://de.wikisource.org/wiki/Zur_Kritik_der_Hegel%E2%80%99schen_Rechtsphilosophie"}
+    - titel: "Ökonomisch-philosophische Manuskripte"
+      jahr: "1844, erschienen 1932"
+      inhalt: "Unveröffentlichte Notizen aus Paris. Hier steht die Lehre von der *Entfremdung* in vier Formen: vom Produkt, von der Tätigkeit, vom Gattungswesen und von den anderen Menschen."
+    - titel: "Manifest der Kommunistischen Partei"
+      jahr: "1848, mit Friedrich Engels"
+      inhalt: "Kämpferische Programmschrift. Sie bewundert, was das Bürgertum geschaffen hat, und sagt seinen Untergang voraus. Der Schluss ruft die Proletarier aller Länder auf, sich zu vereinigen."
+      extern: {name: "Text der Ausgabe von 1848 bei Wikisource", url: "https://de.wikisource.org/wiki/Manifest_der_Kommunistischen_Partei_(1848)"}
+    - titel: "Das Kapital"
+      jahr: "Band 1: 1867"
+      inhalt: "Hauptwerk. Marx zerlegt die Ware, das Geld und die Arbeit und erklärt, woher der Gewinn kommt: aus dem *Mehrwert*. Band 2 und 3 gab Engels nach Marx’ Tod heraus."
+  verwandt:
+    - {name: "Georg Wilhelm Friedrich Hegel", art: aehnlich, text: "Von ihm stammt die Dialektik. Marx will sie vom Kopf auf die Füße stellen: Nicht der Geist bewegt die Geschichte, sondern die Arbeit."}
+    - {name: "Ludwig Feuerbach", art: aehnlich, text: "Religion ist Menschenwerk, darin gibt er ihm recht. Feuerbach frage aber nicht, *warum* Menschen sie brauchen."}
+    - {name: "Friedrich Engels", art: aehnlich, text: "Freund, Mitautor und Geldgeber."}
+    - {name: "Theodor W. Adorno", art: aehnlich, text: "Führt mit Max Horkheimer die Kritik am Kapitalismus weiter, ohne an die Revolution zu glauben."}
+    - {name: "Karl Popper", art: kritik, text: "Marx behaupte, Gesetze der Geschichte zu kennen. Solche Vorhersagen seien unwissenschaftlich und politisch gefährlich."}
+    - {name: "Hannah Arendt", art: kritik, text: "Er sehe im Menschen vor allem den Arbeitenden und übersehe das politische Handeln."}
+    - {name: "Hans Jonas", art: kritik, text: "Hält die Utopie für gefährlich. Die Natur habe Grenzen, und Vorsicht sei wichtiger als Hoffnung."}
+karten:
+  marx-opium: ["Was meint Marx mit „Opium des Volks“?", "Religion lindert den Schmerz über elende Verhältnisse, ändert aber die Ursache nicht. Sie ist zugleich Ausdruck des Elends und Protest dagegen."]
+  marx-entfremdung: ["Was ist entfremdete Arbeit?", "Das Produkt gehört dem Arbeiter nicht, die Tätigkeit ist fremdbestimmt, er kann sich darin nicht verwirklichen, und andere werden zu Konkurrenten."]
+  marx-basis: ["Was bedeuten Basis und Überbau?", "Basis: die Wirtschaft, also wie produziert wird und wem die Mittel gehören. Überbau: Recht, Politik, Religion, Moral. Die Basis prägt den Überbau."]
+  marx-klassen: ["Welche zwei Klassen stehen sich im Kapitalismus gegenüber?", "Bourgeoisie (besitzt Fabriken, Maschinen, Kapital) und Proletariat (besitzt nur seine Arbeitskraft)."]
+  marx-mehrwert: ["Was ist Mehrwert?", "Der Wert, den Arbeiter über ihren Lohn hinaus schaffen und den der Eigentümer behält."]
+karten2:
+  marx-these11: ["Was steht in der elften These über Feuerbach?", "Die Philosophen haben die Welt nur verschieden interpretiert, es kommt darauf an, sie zu verändern."]
+  marx-imperativ: ["Was ist Marx’ „kategorischer Imperativ“?", "Alle Verhältnisse umzuwerfen, in denen der Mensch ein erniedrigtes, geknechtetes, verlassenes, verächtliches Wesen ist."]
+  marx-vier: ["Welche vier Formen der Entfremdung nennt Marx?", "Vom Produkt, von der Tätigkeit, vom Gattungswesen (dem, was den Menschen ausmacht), von den Mitmenschen."]
+  marx-feuerbach: ["Was unterscheidet Marx’ Religionskritik von der Feuerbachs?", "Feuerbach erklärt Religion aus dem Wesen *des* Menschen, Marx aus der *Gesellschaft*. Deshalb genügt Aufklärung nicht, die Verhältnisse müssen sich ändern."]
+  marx-kritik: ["Nenne zwei Einwände gegen Marx.", "1. Die vorhergesagte Revolution in den Industrieländern blieb aus. 2. Aus dem Nutzen einer Religion folgt nichts über ihre Wahrheit."]
+---
+
+## Leben
+
+Marx stammte aus einer jüdischen Familie. Der Vater ließ sich taufen, um weiter als Anwalt arbeiten zu können. Marx promovierte in Philosophie, wurde Journalist und bekam bald Ärger mit der Zensur. 1843 ging er nach Paris, wo die Freundschaft mit Friedrich Engels begann. Aus Paris und Brüssel wurde er ausgewiesen. Ab 1849 lebte er mit seiner Frau Jenny in London, oft in bitterer Armut. Engels unterstützte ihn mit Geld aus der Fabrik seiner Familie.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Von den sieben Kindern wurden nur drei Töchter erwachsen. Marx saß jahrelang im Lesesaal des Britischen Museums und las Fabrikberichte über Kinderarbeit und Arbeitstage von zwölf Stunden und mehr. Viele seiner Beispiele stammen daraus. 1864 half er, die Internationale Arbeiterassoziation zu gründen. *Das Kapital* wurde nie fertig.
+
+**Zur anderen Seite gehört:** In seiner Schrift *Zur Judenfrage* (1844) und in Briefen benutzt er judenfeindliche Klischees. Wie das zu bewerten ist, wird diskutiert.
+:::
+
+## Grundgedanken
+
+### Das Sein bestimmt das Bewusstsein
+
+Hegel meint, in der Geschichte entfalte sich der Geist. Marx kehrt das um. Menschen müssen zuerst essen, wohnen und arbeiten. *Wie* sie das tun, prägt, wie sie denken. Wer in einer Adelsgesellschaft lebt, hält Rang für natürlich. Wer im Kapitalismus lebt, hält Konkurrenz für natürlich.
+
+- **Basis:** Werkzeuge, Arbeit und die Frage, wem die Produktionsmittel gehören
+- **Überbau:** Recht, Staat, Moral, Kunst, Religion
+
+::: {.mehr titel="Genauer"}
+Marx meint nicht, dass jeder nur an Geld denkt. Er sagt etwas über Gesellschaften, nicht über den Charakter Einzelner. Strittig ist, wie eng die Bindung ist. Engels schrieb später, der Überbau wirke auch zurück, die Wirtschaft entscheide nur *in letzter Instanz*.
+
+Eine Rückfrage liegt nahe: Wenn alles Denken von der Lage abhängt, gilt das dann auch für die Lehre von Marx?
+:::
+
+### Entfremdung und Mehrwert
+
+Durch Arbeit könnte der Mensch sich entfalten. In der Fabrik geschieht das Gegenteil. Das Produkt gehört einem anderen, die Handgriffe schreibt ein anderer vor, die Kollegin wird zur Konkurrentin. Der Lohn deckt nur, was man zum Leben braucht. Was darüber hinaus erarbeitet wird, der *Mehrwert*, bleibt beim Eigentümer. Ein Rechenbeispiel steht unter [Marxismus](../../denkrichtungen/staat.qmd#marxismus).
+
+::: {.mehr titel="Genauer und Kritik"}
+Der Lohn ist für Marx kein Betrug. Die Arbeitskraft wird zu ihrem Wert bezahlt. Sie hat aber die besondere Eigenschaft, mehr Wert zu schaffen, als sie kostet. Dahinter steht die Lehre, dass der Wert einer Ware von der nötigen Arbeitszeit abhängt. Die meisten heutigen Ökonomen lehnen das ab. Für sie bestimmen Angebot und Nachfrage den Preis, und der Unternehmer trägt ein Risiko. Der Begriff der Entfremdung hat sich davon unabhängig gehalten: Auch wer gut verdient, kann in seiner Arbeit keinen Sinn finden.
+:::
+
+### Religion als Opium
+
+> Das *religiöse* Elend ist in einem der *Ausdruck* des wirklichen Elendes und in einem die *Protestation* gegen das wirkliche Elend. Die Religion ist der Seufzer der bedrängten Kreatur, das Gemüth einer herzlosen Welt, wie sie der Geist geistloser Zustände ist. Sie ist das *Opium* des Volks.
+>
+> *Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung* (1844)
+
+Marx beschimpft die Gläubigen nicht. Opium war damals vor allem ein Schmerzmittel. Religion lindert, aber sie heilt nicht. Es hilft deshalb wenig, Menschen den Glauben auszureden. Man muss die Zustände ändern, die ihn nötig machen.
+
+::: {.mehr titel="Genauer: Für die Klausur"}
+**Oft falsch zitiert:** Bei Marx steht „Opium *des* Volks“, das Volk nimmt es selbst. „Opium *für das* Volk“ klingt, als würde es ihm von oben verabreicht. Die zweite Fassung ist später bekannt geworden.
+
+**Antworten aus der Theologie**
+
+- Der Einwand trifft eine Religion, die auf das Jenseits *vertröstet*. Die Propheten und Jesus kritisieren selbst Unrecht im Hier und Jetzt.
+- Die [Befreiungstheologie](../../denkrichtungen/theologie.qmd#befreiungs--und-feministische-theologie) benutzt Teile seiner Gesellschaftsanalyse, um Armut zu bekämpfen.
+- Dass Glaube tröstet, zeigt nicht, dass er falsch ist.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Geschichte:** Die Lage der Arbeiter besserte sich in vielen Ländern durch Gewerkschaften, Wahlrecht und Sozialstaat, nicht durch Revolution.
+- **Diktaturen:** In der Sowjetunion, in China und anderswo starben Millionen Menschen im Namen des Kommunismus. Ob Marx dafür mitverantwortlich ist, bleibt umstritten. Er schrieb wenig dazu, wie man Macht nach der Revolution begrenzt.
+- **Christliche Hoffnung:** Benedikt XVI. meint, Marx habe vergessen, dass der Mensch frei bleibt, auch zum Bösen. Siehe [Heil ohne Gott](../../religion/hoffnung.qmd#heil-ohne-gott).
+- **Wirkung:** Arbeiterbewegung, Sozialwissenschaften, [Kritische Theorie](../../denkrichtungen/staat.qmd#kritische-theorie).
+
+## Lückentext
+
+::: {.lueckentext extra="Adel|Überfluss|Hegel|Hoffnung"}
+Nach Marx ist die Geschichte eine Geschichte von [Klassenkämpfen]{.luecke auch="Klassenkampf"}. Die Wirtschaft ist die [Basis]{.luecke}, Recht und Religion gehören zum [Überbau]{.luecke}. Was Arbeiter über ihren Lohn hinaus schaffen, heißt [Mehrwert]{.luecke}. Weil ihnen Arbeit und Produkt fremd werden, spricht er von [Entfremdung]{.luecke}. Religion nennt er das [Opium]{.luecke} des Volks. Sein wichtigster Mitstreiter war Friedrich [Engels]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Karl Marx"}
+:::
+
+## Zum Weiterlesen
+
+[Karl Marx](https://plato.stanford.edu/entries/marx/) in der Stanford Encyclopedia of Philosophy

@@ -27,16 +27,16 @@ Politische Philosophie fragt, warum Menschen überhaupt gehorchen sollen und wie
 ::: {.mehr titel="Beispiel und Kritik"}
 **Beispiel:** Eine Hand, die vom Körper getrennt ist, ist nur noch dem Namen nach eine Hand. So sieht Aristoteles den Einzelnen ohne Gemeinschaft (*Politik* I, 2). Wer allein leben kann, ist entweder ein Tier oder ein Gott.
 
-**Heute:** Sandel wirft Rawls vor, sich Menschen ohne Bindungen vorzustellen. In Wirklichkeit gehören Familie, Sprache und Herkunft zu dem, *wer* ich bin. Ich habe sie nicht gewählt wie eine Ware.
+**Heute:** Sandel wirft [Rawls](../personen/philosophie/rawls.qmd) vor, sich Menschen ohne Bindungen vorzustellen. In Wirklichkeit gehören Familie, Sprache und Herkunft zu dem, *wer* ich bin. Ich habe sie nicht gewählt wie eine Ware.
 
-**Kritik:** Wer zuerst an die Gemeinschaft denkt, übergeht leicht, wer nicht hineinpasst. Aristoteles hielt Sklaverei für natürlich und schloss Frauen von der Politik aus. Karl Popper sah in Platons Idealstaat sogar einen Vorläufer totalitärer Staaten.
+**Kritik:** Wer zuerst an die Gemeinschaft denkt, übergeht leicht, wer nicht hineinpasst. Aristoteles hielt Sklaverei für natürlich und schloss Frauen von der Politik aus. [Karl Popper](../personen/philosophie/popper.qmd) sah in Platons Idealstaat sogar einen Vorläufer totalitärer Staaten.
 :::
 
 ## Vertragstheorien
 
 **Standpunkt:** Der Staat ist ein Werk von Menschen und braucht ihre Zustimmung. Der *Naturzustand* ist ein Gedankenexperiment: Wie wäre es ohne Staat?
 
-| | Hobbes | Locke | Rousseau |
+| | [Hobbes](../personen/philosophie/hobbes.qmd) | [Locke](../personen/philosophie/locke.qmd) | Rousseau |
 |---|---|---|---|
 | Werk | *Leviathan* (1651) | *Zwei Abhandlungen über die Regierung* (1689) | *Vom Gesellschaftsvertrag* (1762) |
 | Naturzustand | Krieg aller gegen alle | Freiheit und Gleichheit, aber unsicher | friedlich, bis Eigentum entsteht |
@@ -75,7 +75,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 **Standpunkt:** Die Freiheit des Einzelnen kommt zuerst. Der Staat muss jede Einschränkung begründen.
 
-**Vertreter:** John Locke, Wilhelm von Humboldt, John Stuart Mill, Isaiah Berlin
+**Vertreter:** [John Locke](../personen/philosophie/locke.qmd), Wilhelm von Humboldt, [John Stuart Mill](../personen/philosophie/mill.qmd), Isaiah Berlin
 
 **In den Büchern:** Mill formuliert in *Über die Freiheit* (1859) das *Schadensprinzip*: Zwang ist nur erlaubt, um Schaden von anderen abzuwenden. Das eigene Wohl eines Menschen genügt nicht als Grund.
 
@@ -91,7 +91,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 **Standpunkt:** Geschichte ist eine Geschichte von Klassenkämpfen. Der Kapitalismus entfremdet Menschen von ihrer Arbeit.
 
-**Vertreter:** Karl Marx, Friedrich Engels
+**Vertreter:** [Karl Marx](../personen/philosophie/marx.qmd), Friedrich Engels
 
 **In den Büchern:** Das *Manifest der Kommunistischen Partei* (1848) ist ein zugespitzter Aufruf, *Das Kapital* (Band 1, 1867) eine umfangreiche Analyse der Wirtschaft.
 
@@ -137,7 +137,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Gerechtigkeit heute
 
-- **John Rawls** (*Eine Theorie der Gerechtigkeit*, 1971): Hinter dem *Schleier des Nichtwissens* würden wir gleiche Grundfreiheiten wählen. Ungleichheiten sind nur erlaubt, wenn sie den Schwächsten nützen.
+- **[John Rawls](../personen/philosophie/rawls.qmd)** (*Eine Theorie der Gerechtigkeit*, 1971): Hinter dem *Schleier des Nichtwissens* würden wir gleiche Grundfreiheiten wählen. Ungleichheiten sind nur erlaubt, wenn sie den Schwächsten nützen.
 - **Robert Nozick** (*Anarchie, Staat, Utopia*, 1974): Wer sein Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen.
 - **[Martha Nussbaum](../personen/philosophie/nussbaum.qmd)** (*Die Grenzen der Gerechtigkeit*, 2006): Gerecht ist eine Gesellschaft, die allen ein Mindestmaß an Fähigkeiten sichert. Auszüge gehören zum NRW-Abitur 2029.
 
@@ -153,7 +153,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Frieden zwischen Staaten
 
-Hobbes sieht Staaten untereinander im Naturzustand. [Kant](../personen/philosophie/kant.qmd) entwirft in *Zum ewigen Frieden* (1795) dagegen einen Bund freier Staaten.
+[Hobbes](../personen/philosophie/hobbes.qmd) sieht Staaten untereinander im Naturzustand. [Kant](../personen/philosophie/kant.qmd) entwirft in *Zum ewigen Frieden* (1795) dagegen einen Bund freier Staaten.
 
 ::: {.mehr titel="Kants Bedingungen und der gerechte Krieg"}
 **Kants Bedingungen:** Republiken führen seltener Krieg, weil die mitentscheiden, die ihn bezahlen müssen. Ein Weltstaat wäre gefährlich, denn er könnte zur Despotie werden. Darum ein *Bund* von Staaten.

@@ -1,0 +1,131 @@
+---
+title: "Ludwig Feuerbach"
+person:
+  id: feuerbach
+  nachname: Feuerbach
+  geboren: 1804
+  gestorben: 1872
+  lebensdaten: "1804–1872"
+  orte: "Landshut, Berlin, Bruckberg, Nürnberg"
+  epoche: 19-jahrhundert
+  richtungen: [religionskritik, materialismus]
+  kurz: "Der Mensch hat sich Gott nach seinem eigenen Bild gemacht. Wer Gott verstehen will, muss den Menschen verstehen."
+  abstract: "Feuerbach begann als Schüler Hegels und wurde zum bekanntesten Religionskritiker seiner Zeit. In Gott verehrt der Mensch, was er selbst ist oder sein möchte: Vernunft, Güte, Liebe, unbegrenztes Leben. Er überträgt sein Wesen nach außen und macht sich dabei klein (*Projektion*). Diese Kräfte soll er zurückholen. Aus Theologie wird Anthropologie, aus der Liebe zu Gott die Liebe zum Menschen."
+  werke:
+    - titel: "Das Wesen des Christentums"
+      jahr: "1841"
+      inhalt: "Hauptwerk. Die **Einleitung** erklärt das Wesen des Menschen und der Religion. **Teil 1** zeigt den wahren, menschlichen Kern des Glaubens: Schöpfung, Menschwerdung und Dreifaltigkeit als Bilder menschlicher Wünsche. **Teil 2** zeigt die Widersprüche, die entstehen, wenn man die Bilder für Tatsachen hält."
+      extern: {name: "Volltext bei Zeno.org", url: "http://www.zeno.org/Philosophie/M/Feuerbach,+Ludwig/Das+Wesen+des+Christentums"}
+    - titel: "Grundsätze der Philosophie der Zukunft"
+      jahr: "1843"
+      inhalt: "Kurze Abschnitte. Philosophie soll beim sinnlichen, leiblichen Menschen anfangen, nicht beim reinen Denken. Der Mensch wird erst in der Gemeinschaft Mensch, im Verhältnis von *Ich und Du*."
+    - titel: "Vorlesungen über das Wesen der Religion"
+      jahr: "gehalten 1848/49, erschienen 1851"
+      inhalt: "Vor Studenten, Arbeitern und Bürgern im Heidelberger Rathaus. Feuerbach bezieht nun die Naturreligionen ein: Religion entsteht aus dem Gefühl der Abhängigkeit."
+  verwandt:
+    - {name: "Vorsokratiker", art: aehnlich, text: "Xenophanes spottete schon im 6. Jahrhundert vor Christus, dass jedes Volk sich Götter nach seinem Bild macht."}
+    - {name: "Karl Marx", art: aehnlich, text: "Übernimmt die Projektionsthese und fragt weiter: Welche Gesellschaft bringt Menschen dazu?"}
+    - {name: "Sigmund Freud", art: aehnlich, text: "Erklärt den Vorgang psychologisch, aus dem Wunsch nach einem schützenden Vater."}
+    - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Bei ihm kommt Gott im Menschen zu sich selbst. Feuerbach dreht das um: Der Mensch kommt in Gott zu sich selbst."}
+    - {name: "Karl Barth", art: kritik, text: "Gibt ihm bei der *Religion* recht. Der Gott der Offenbarung sei aber gerade kein Wunschbild."}
+    - {name: "Hans Küng", art: kritik, text: "Aus dem Wunsch nach Gott folgt weder, dass es ihn gibt, noch, dass es ihn nicht gibt."}
+karten:
+  feuer-projektion: ["Was besagt die Projektionsthese?", "Der Mensch überträgt sein eigenes Wesen und seine Wünsche auf ein Wesen außerhalb und verehrt es als Gott."]
+  feuer-satz: ["Welchen Satz der Bibel kehrt Feuerbach um?", "Nicht Gott schuf den Menschen nach seinem Bild, sondern der Mensch schuf Gott nach seinem Bild (vgl. Gen 1,27)."]
+  feuer-arm: ["Warum macht Religion den Menschen nach Feuerbach arm?", "Alles Gute schreibt er Gott zu und sich selbst nur Schwäche. Je größer Gott, desto kleiner der Mensch."]
+  feuer-anthropologie: ["Was ist nach Feuerbach das Geheimnis der Theologie?", "Die Anthropologie: Aussagen über Gott sind in Wahrheit Aussagen über den Menschen."]
+  feuer-ziel: ["Was soll an die Stelle der Religion treten?", "Die Liebe zum Menschen. Aus „Gott ist die Liebe“ wird „Die Liebe ist göttlich“."]
+karten2:
+  feuer-stufen: ["In welchen drei Schritten läuft die Projektion ab?", "1. Der Mensch erlebt seine Grenzen und wünscht sich mehr. 2. Er denkt sich ein Wesen ohne diese Grenzen. 3. Er vergisst, dass es sein Gedanke ist, und unterwirft sich ihm."]
+  feuer-gattung: ["Warum sind göttliche Eigenschaften für Feuerbach nicht einfach erfunden?", "Sie gehören der *Gattung* Mensch: Alle zusammen wissen und können immer mehr. Dem Einzelnen fehlen sie, deshalb sucht er sie bei Gott."]
+  feuer-einwand: ["Nenne den logischen Haupteinwand.", "Aus der Entstehung eines Glaubens folgt nichts über seine Wahrheit. Dass Gott den Wünschen entspricht, schließt nicht aus, dass es ihn gibt."]
+  feuer-unbequem: ["Welche biblische Beobachtung spricht gegen ein bloßes Wunschbild?", "Der Gott der Bibel fordert, widerspricht und richtet. Ein gekreuzigter Gott ist kein naheliegender Wunsch."]
+  feuer-atheist: ["Warum sah Feuerbach sich nicht nur als Verneiner?", "Er verneint Gott, um den Menschen zu bejahen. Aus Gottesfreunden sollen Menschenfreunde werden."]
+---
+
+## Leben
+
+Feuerbach wollte Pfarrer werden und studierte Theologie. In Berlin hörte er Hegel und wechselte zur Philosophie. 1830 veröffentlichte er ohne Namen eine Schrift, die die persönliche Unsterblichkeit bestreitet. Sie wurde verboten, und man fand heraus, wer sie geschrieben hatte. Professor konnte er danach nicht mehr werden. Er lebte in dem Dorf Bruckberg, wo die Familie seiner Frau an einer Porzellanfabrik beteiligt war. Dort entstanden seine wichtigsten Bücher. Als die Fabrik um 1860 bankrottging, verarmte er.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+*Das Wesen des Christentums* schlug 1841 ein. Friedrich Engels schrieb rückblickend, die Begeisterung sei allgemein gewesen, alle seien für einen Augenblick Feuerbachianer geworden. 1848, im Jahr der Revolution, luden Studenten ihn nach Heidelberg ein. Die Universität gab ihm keinen Hörsaal, also sprach er im Rathaus. Unter den Zuhörern saß der Dichter Gottfried Keller, der danach seinen Glauben an die Unsterblichkeit aufgab. Bei Feuerbachs Begräbnis in Nürnberg folgten Tausende dem Sarg.
+:::
+
+## Grundgedanken
+
+### Gott als Spiegel
+
+Was sagen Menschen über Gott? Er weiß alles, er liebt, er ist gerecht, er stirbt nicht. Feuerbach fragt: Woher kennen wir Wissen, Liebe und Gerechtigkeit? Von uns selbst. Nur sind sie bei uns begrenzt. Im Gedanken an Gott nehmen wir die Grenzen weg.
+
+> Denn nicht Gott schuf den Menschen nach seinem Bilde, wie es in der Bibel heißt, sondern der Mensch schuf … Gott nach seinem Bilde.
+>
+> *Vorlesungen über das Wesen der Religion*, 20. Vorlesung
+
+| Der Mensch ist … | Er wünscht sich … | Gott ist … |
+|---|---|---|
+| unwissend | alles zu wissen | allwissend |
+| schwach | alles zu können | allmächtig |
+| sterblich | nie zu sterben | ewig |
+| oft lieblos | ganz geliebt zu werden | die Liebe |
+
+::: {.mehr titel="Genauer: Einzelner und Gattung"}
+Feuerbach sagt nicht einfach: Gott ist eine Einbildung. Die Eigenschaften Gottes sind *wirklich*, aber sie gehören der Menschheit als Ganzer. Ich weiß wenig, alle zusammen wissen sehr viel. Ich sterbe, die Menschheit lebt weiter. Der Einzelne spürt, dass er hinter dem zurückbleibt, was Menschsein bedeutet, und verlegt es in ein höheres Wesen.
+
+**Wie es entsteht:** Im Bewusstsein von Dingen unterscheide ich mich vom Gegenstand. Beim religiösen Gegenstand fallen beide zusammen. Im Bewusstsein Gottes ist sich der Mensch seiner selbst bewusst, *ohne es zu merken*. Religion ist für Feuerbach deshalb das kindliche Wesen der Menschheit.
+:::
+
+### Der reiche Gott und der arme Mensch
+
+> Um Gott zu bereichern, muß der Mensch arm werden; damit Gott alles sei, der Mensch nichts sein.
+>
+> *Das Wesen des Christentums*, Einleitung
+
+Hier steckt der Vorwurf. Religion ist nicht nur ein Irrtum, sie *kostet* etwas. Wer alle Güte bei Gott sucht, traut sich selbst keine mehr zu. Wer auf den Himmel wartet, vernachlässigt die Erde.
+
+### Den Menschen lieben
+
+Feuerbach will das Gute an der Religion retten. Nicht weil Gott sie befiehlt, ist Liebe heilig, sondern aus sich selbst. Der Mensch soll dem Menschen das Höchste sein. Zum Menschen gehört dabei immer das *Du*: Allein ist niemand ganz Mensch.
+
+::: {.mehr titel="Für die Klausur: Wie man die These prüft"}
+**Stärken**
+
+- Sie erklärt, warum Gottesbilder sich nach Zeit und Kultur unterscheiden.
+- Sie warnt vor einem Gott, der nur meine Wünsche bestätigt. Darin trifft sie sich mit dem biblischen [Bilderverbot](../../religion/gott.qmd#reden-in-bildern).
+
+**Einwände**
+
+1. **Logisch:** *Woher* ein Gedanke kommt, entscheidet nicht, ob er *wahr* ist. Ein Durstiger wünscht sich Wasser, und es gibt Wasser.
+2. **Umkehrbar:** Auch der Atheismus kann einem Wunsch entspringen, etwa dem, niemandem Rechenschaft zu schulden.
+3. **Biblisch:** Der Gott der Bibel ist oft unbequem. Propheten wehren sich gegen ihren Auftrag. Einen Gekreuzigten hätte sich kaum jemand ausgedacht.
+4. **Theologisch:** Wenn der Mensch Gottes Bild ist, überrascht es nicht, dass beide sich ähneln.
+5. **An Feuerbach selbst:** Er macht *den Menschen* zum Höchsten. Ist das nicht wieder ein idealisiertes Bild?
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Marx:** Feuerbach bleibt beim allgemeinen Menschen stehen. Es kommt auf die Gesellschaft an, in der er lebt.
+- **Barth** empfahl Theologen, Feuerbach gründlich zu lesen. Wer von Gott redet, müsse sich fragen lassen, ob er nicht nur mit lauter Stimme vom Menschen redet.
+- **Erfüllte Vorhersage?** Feuerbach erwartete, dass die Religion abstirbt. Weltweit ist das bisher nicht geschehen.
+- **Wirkung:** Marx, Freud, die moderne Religionskritik und die Philosophie des Dialogs, etwa bei Martin Buber.
+
+Im Zusammenhang steht er unter [Religionskritik](../../denkrichtungen/theologie.qmd#religionskritik).
+
+## Lückentext
+
+::: {.lueckentext extra="Vernunft|Hoffnung|Freud|Kosmologie"}
+Feuerbach war zuerst ein Schüler von [Hegel]{.luecke}. Der Mensch überträgt seine Wünsche auf Gott. Das nennt man [Projektion]{.luecke}. Weil der Mensch sterblich ist, denkt er sich Gott als [ewig]{.luecke auch="unsterblich"}. Damit Gott reich wird, muss der Mensch [arm]{.luecke} werden. Das Geheimnis der Theologie ist die [Anthropologie]{.luecke}. An die Stelle der Gottesliebe tritt die Liebe zum [Menschen]{.luecke auch="Mitmenschen"}. Marx warf ihm vor, die [Gesellschaft]{.luecke} zu übersehen.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Ludwig Feuerbach"}
+:::
+
+## Zum Weiterlesen
+
+[Ludwig Andreas Feuerbach](https://plato.stanford.edu/entries/ludwig-feuerbach/) in der Stanford Encyclopedia of Philosophy

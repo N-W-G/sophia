@@ -42,21 +42,21 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 **Standpunkt:** Verlässliches Wissen stammt aus der Vernunft. Manche Einsichten sind angeboren.
 
-**Vertreter:** René Descartes, Baruch de Spinoza, Gottfried Wilhelm Leibniz
+**Vertreter:** [René Descartes](../personen/philosophie/descartes.qmd), Baruch de Spinoza, Gottfried Wilhelm Leibniz
 
 **In den Büchern:** Descartes erzählt in den *Meditationen* (1641) in der Ich-Form von einem Experiment: Er zweifelt an allem, sogar an Mathematik, weil ein böser Geist ihn täuschen könnte. Übrig bleibt das denkende Ich. Von dort aus baut er das Wissen neu auf.
 
 ::: {.mehr titel="Beispiel und Kritik"}
 **Beispiel:** Descartes betrachtet ein Stück Wachs. Es ist hart, duftet und klingt, wenn man daraufklopft. Neben dem Feuer ändert sich alles: Geruch, Form, Härte. Trotzdem wissen wir, dass es *dasselbe* Wachs ist. Die Sinne können uns das nicht sagen, also der Verstand.
 
-**Kritik:** Wären Ideen angeboren, müssten sie allen bekannt sein, auch kleinen Kindern, sagt Locke. Außerdem droht bei Descartes ein Zirkel: Gott garantiert, dass klare Einsichten wahr sind. Dass es Gott gibt, weiß er aber aus klaren Einsichten.
+**Kritik:** Wären Ideen angeboren, müssten sie allen bekannt sein, auch kleinen Kindern, sagt [Locke](../personen/philosophie/locke.qmd). Außerdem droht bei Descartes ein Zirkel: Gott garantiert, dass klare Einsichten wahr sind. Dass es Gott gibt, weiß er aber aus klaren Einsichten.
 :::
 
 ## Empirismus
 
 **Standpunkt:** Der Geist ist bei der Geburt ein unbeschriebenes Blatt. Alles Wissen beginnt mit Erfahrung.
 
-**Vertreter:** John Locke, George Berkeley, David Hume
+**Vertreter:** [John Locke](../personen/philosophie/locke.qmd), George Berkeley, David Hume
 
 **In den Büchern:** Hume führt in der *Untersuchung über den menschlichen Verstand* (1748) alle Vorstellungen auf Eindrücke zurück. Dann fragt er nach dem Eindruck von *Ursache*: Wir sehen nur, dass eine Billardkugel nach der anderen rollt, nie die Notwendigkeit. Die ergänzen wir aus Gewohnheit. Die Abschnitte 2 bis 5 gehören zum [NRW-Abitur 2029](../quellen.qmd).
 
@@ -132,7 +132,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 | Person | Standpunkt | Werk |
 |---|---|---|
-| Karl Popper | Theorien lassen sich nur widerlegen, nie beweisen. | *Logik der Forschung* (1934) |
+| [Karl Popper](../personen/philosophie/popper.qmd) | Theorien lassen sich nur widerlegen, nie beweisen. | *Logik der Forschung* (1934) |
 | Thomas S. Kuhn | Wissenschaft verläuft in Paradigmen und Revolutionen. | *Die Struktur wissenschaftlicher Revolutionen* (1962) |
 | [Paul Feyerabend](../personen/philosophie/feyerabend.qmd) | Keine Methode gilt immer. | *Wider den Methodenzwang* (1975) |
 

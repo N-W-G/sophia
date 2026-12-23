@@ -24,7 +24,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 |---|---|---|
 | [Aristoteles](../personen/philosophie/aristoteles.qmd) | ein vernunftbegabtes Gemeinschaftswesen | *Politik*, *Nikomachische Ethik* |
 | [Augustinus](../personen/christentum/augustinus.qmd) | auf Gott hin geschaffen und durch die Sünde verletzt | *Bekenntnisse* |
-| Thomas Hobbes | von Eigennutz und Furcht bestimmt | *Leviathan* (1651) |
+| [Thomas Hobbes](../personen/philosophie/hobbes.qmd) | von Eigennutz und Furcht bestimmt | *Leviathan* (1651) |
 | [Jean-Jacques Rousseau](../personen/philosophie/rousseau.qmd) | von Natur gut, durch Gesellschaft verdorben | *Diskurs über die Ungleichheit* (1755) |
 | [Kant](../personen/philosophie/kant.qmd) | Naturwesen und zugleich freies Vernunftwesen | *Grundlegung* (1785) |
 
@@ -38,7 +38,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 ## Leib und Seele
 
-- **Dualismus:** Körper und Geist sind verschieden. [Platon](../personen/philosophie/platon.qmd) (*Phaidon*) und Descartes (*Meditationen*). Schwierigkeit: Wie wirken sie aufeinander?
+- **Dualismus:** Körper und Geist sind verschieden. [Platon](../personen/philosophie/platon.qmd) (*Phaidon*) und [Descartes](../personen/philosophie/descartes.qmd) (*Meditationen*). Schwierigkeit: Wie wirken sie aufeinander?
 - **Materialismus:** Geistiges ist nichts anderes als Vorgänge im Gehirn. Schwierigkeit: Wie entsteht daraus Erleben? Thomas Nagel fragt 1974, *wie es ist, eine Fledermaus zu sein*.
 - **Funktionalismus:** Geist ist, was ein System *tut*, egal woraus es besteht. Dann könnten auch Maschinen denken. John Searle widerspricht 1980 mit dem *chinesischen Zimmer*: Wer Zeichen nach Regeln verschiebt, versteht sie noch nicht.
 

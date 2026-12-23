@@ -38,7 +38,9 @@ Abgefragt wird nur, was jemand aufnimmt (Wunsch des Nutzers, damit es nicht zu v
 
 **Pflicht (Vorgabe des Nutzers):** Alles, was in den Abiturvorgaben NRW steht, muss hier vorkommen, in Philosophie und beiden Religionslehren. Jedes Jahr die neuen Vorgaben prüfen und `abitur.yml` ergänzen; der Build bricht ab, wenn dort eine Person ohne Seite steht.
 
-Nächste sinnvolle Personen: Descartes, Anselm, Mill, Feuerbach, Bonhoeffer, Barth.
+Der Nutzer will möglichst viele im Unterricht behandelte Philosophen und Theologen. Die Vorsokratiker haben bewusst eine gemeinsame Seite. Nächste sinnvolle Personen: Kierkegaard, Pascal, Leibniz, Hegel, Beauvoir, Camus, Gehlen, Plessner, Singer, Kuhn, Schleiermacher, Bultmann, Rahner, Moltmann, Küng, Sölle.
+
+Ohne Porträt, weil kein in Deutschland sicher freies Bild bekannt ist: Rawls, Popper, Anselm.
 
 ## Recht
 

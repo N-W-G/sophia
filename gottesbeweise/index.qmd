@@ -24,10 +24,10 @@ karten2:
 
 | Beweis | Ausgangspunkt | Fürsprecher | Kritiker |
 |---|---|---|---|
-| **ontologisch** (*a priori*) | der Begriff Gottes | Anselm, Descartes, Leibniz, Gödel, Plantinga | Gaunilo, Thomas, Hume, Kant |
+| **ontologisch** (*a priori*) | der Begriff Gottes | [Anselm](../personen/christentum/anselm.qmd), [Descartes](../personen/philosophie/descartes.qmd), Leibniz, Gödel, Plantinga | Gaunilo, Thomas, Hume, Kant |
 | **kosmologisch** (*a posteriori*) | die Existenz der Welt | Aristoteles, Thomas, Leibniz, Craig | Hume, Kant, Russell |
 | **teleologisch** (*a posteriori*) | die Ordnung der Natur | Thomas, Paley, Swinburne | Hume, Kant, Darwin, Dawkins |
-| **moralisch** (praktisch) | das moralische Bewusstsein | Kant, Newman, Lewis, Adams | Nietzsche, Freud, Mackie |
+| **moralisch** (praktisch) | das moralische Bewusstsein | Kant, Newman, Lewis, Adams | Nietzsche, [Freud](../personen/philosophie/freud.qmd), Mackie |
 
 : {tbl-colwidths="[24,22,28,26]"}
 
@@ -44,7 +44,7 @@ So heißt keiner der klassischen Beweise. *Deontologisch* nennt man eine [Ethik 
 ## Der ontologische Beweis
 
 ::: {.zug .argument}
-**Anselm von Canterbury**, *Proslogion*, Kapitel 2–4 (1077/78)
+**[Anselm von Canterbury](../personen/christentum/anselm.qmd)**, *Proslogion*, Kapitel 2–4 (1077/78)
 
 1. Gott ist das, worüber hinaus nichts Größeres gedacht werden kann. Das versteht auch, wer Gott leugnet.
 2. Also existiert es zumindest im Verstand.
@@ -52,7 +52,7 @@ So heißt keiner der klassischen Beweise. *Deontologisch* nennt man eine [Ethik 
 4. Existierte es nur im Verstand, könnte man etwas Größeres denken. Das widerspricht Satz 1.
 5. Also existiert Gott auch in Wirklichkeit.
 
-**René Descartes** (*Meditationen* V) formuliert es kürzer: Gott ist das vollkommene Wesen. Existenz gehört zur Vollkommenheit wie die Winkelsumme zum Dreieck.
+**[René Descartes](../personen/philosophie/descartes.qmd)** (*Meditationen* V) formuliert es kürzer: Gott ist das vollkommene Wesen. Existenz gehört zur Vollkommenheit wie die Winkelsumme zum Dreieck.
 
 ::: {.mehr titel="Genauer: Wie der Beweis gebaut ist"}
 **Der Anlass.** Anselm sucht ein einziges Argument, das ohne andere Voraussetzungen auskommt. Er schreibt es als Gebet. Sein Gegner ist der Tor aus Psalm 14, der in seinem Herzen spricht, es gebe keinen Gott.
@@ -408,7 +408,7 @@ Ein Gegenbild bietet **Albert Camus**: In *Die Pest* (1947) kämpft der Arzt Rie
 :::
 
 ::: {.zug .einwand}
-**[Nietzsche](../personen/philosophie/nietzsche.qmd)** und **Freud** erklären das Gewissen aus verinnerlichten Zwängen. **John Leslie Mackie** bestreitet, dass es objektive Werte gibt. Die Evolutionstheorie erklärt Moral aus den Vorteilen der Zusammenarbeit.
+**[Nietzsche](../personen/philosophie/nietzsche.qmd)** und **[Freud](../personen/philosophie/freud.qmd)** erklären das Gewissen aus verinnerlichten Zwängen. **John Leslie Mackie** bestreitet, dass es objektive Werte gibt. Die Evolutionstheorie erklärt Moral aus den Vorteilen der Zusammenarbeit.
 
 ::: {.mehr titel="Genauer: Drei Erklärungen der Moral ohne Gott"}
 - **Nietzsche** (*Zur Genealogie der Moral*, 1887): Als Menschen in Staaten leben mussten, konnten sie ihre Grausamkeit nicht mehr nach außen richten. Sie wandte sich nach innen. So entstand das schlechte Gewissen.
@@ -471,8 +471,8 @@ Blaise Pascal (*Pensées*, postum 1670) will nicht beweisen, dass Gott existiert
 
 Zwingend überzeugt hat keiner von ihnen. Trotzdem sind sie nicht wertlos:
 
-- **Theistische Sicht:** Sie zeigen, dass Glaube vernünftig sein kann. Anselm schrieb für Glaubende, die verstehen wollten, was sie glauben (*fides quaerens intellectum*).
-- **Kritik aus der Theologie:** Pascal unterscheidet den Gott der Philosophen vom Gott Abrahams, Isaaks und Jakobs. Karl Barth lehnt natürliche Theologie ganz ab. Bonhoeffer schreibt: „Einen Gott, den ‚es gibt‘, gibt es nicht.“
+- **Theistische Sicht:** Sie zeigen, dass Glaube vernünftig sein kann. [Anselm](../personen/christentum/anselm.qmd) schrieb für Glaubende, die verstehen wollten, was sie glauben (*fides quaerens intellectum*).
+- **Kritik aus der Theologie:** Pascal unterscheidet den Gott der Philosophen vom Gott Abrahams, Isaaks und Jakobs. [Karl Barth](../personen/christentum/barth.qmd) lehnt natürliche Theologie ganz ab. [Bonhoeffer](../personen/christentum/bonhoeffer.qmd) schreibt: „Einen Gott, den ‚es gibt‘, gibt es nicht.“
 - **Umgekehrt:** Dass die Beweise scheitern, beweist nicht, dass es keinen Gott gibt. Das bekannteste Argument *gegen* Gott ist die [Theodizee](../denkrichtungen/theologie.qmd#theodizee).
 
 ## Üben

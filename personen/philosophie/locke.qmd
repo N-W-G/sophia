@@ -1,0 +1,124 @@
+---
+title: "John Locke"
+person:
+  id: locke
+  nachname: Locke
+  geboren: 1632
+  gestorben: 1704
+  lebensdaten: "1632–1704"
+  orte: "Wrington, Oxford, London, Niederlande"
+  epoche: fruehe-neuzeit
+  richtungen: [empirismus, vertragstheorie, liberalismus]
+  kurz: "Alles Wissen kommt aus der Erfahrung, und jede Regierung braucht die Zustimmung der Bürger, deren Rechte sie schützt."
+  abstract: "Locke ist in zwei Gebieten wichtig. In der Erkenntnistheorie bestreitet er angeborene Ideen: Der Verstand ist anfangs ein leeres Blatt, das die Erfahrung beschreibt. In der politischen Philosophie lehrt er, dass Menschen von Natur aus Rechte auf Leben, Freiheit und Eigentum haben. Der Staat soll sie schützen. Tut er das Gegenteil, darf das Volk Widerstand leisten. Damit prägte er die modernen Verfassungen."
+  werke:
+    - titel: "Zwei Abhandlungen über die Regierung"
+      jahr: "1689"
+      inhalt: "Die erste widerlegt, dass Könige ihre Macht von Adam geerbt hätten. Die **zweite** ist die wichtige: Naturzustand (Kapitel 2), Eigentum (5), Zweck des Staates (9), Gewaltenteilung (12) und Widerstandsrecht (19)."
+      extern: {name: "Zweite Abhandlung, englischer Originaltext bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/7370"}
+    - titel: "Versuch über den menschlichen Verstand"
+      jahr: "1689 (datiert 1690)"
+      inhalt: "Hauptwerk des Empirismus in vier Büchern. Buch I bestreitet angeborene Ideen. Buch II erklärt, wie aus einfachen Vorstellungen zusammengesetzte werden. Buch III behandelt die Sprache, Buch IV das Wissen und seine Grenzen."
+    - titel: "Brief über Toleranz"
+      jahr: "1689"
+      inhalt: "Der Staat ist für das irdische Wohl zuständig, nicht für das Heil der Seelen. Glaube lässt sich nicht erzwingen. Ausgenommen sind bei Locke allerdings Atheisten und solche, die einem fremden Herrscher gehorchen, womit er vor allem Katholiken meint."
+    - titel: "Gedanken über Erziehung"
+      jahr: "1693"
+      inhalt: "Kinder sollen durch Übung, Spiel und Vorbild lernen, nicht durch Prügel. Charakter ist wichtiger als Gelehrsamkeit."
+  verwandt:
+    - {name: "David Hume", art: aehnlich, text: "Führt den Empirismus weiter und zieht Folgen, vor denen Locke haltmacht."}
+    - {name: "Jean-Jacques Rousseau", art: aehnlich, text: "Gründet Herrschaft ebenfalls auf Zustimmung, will aber, dass das Volk selbst die Gesetze macht."}
+    - {name: "John Stuart Mill", art: aehnlich, text: "Verteidigt wie er die Freiheit des Einzelnen, begründet sie aber mit dem Nutzen und nicht mit Naturrechten."}
+    - {name: "René Descartes", art: kritik, text: "Nimmt angeborene Ideen an, etwa die Idee Gottes. Locke widerspricht."}
+    - {name: "Thomas Hobbes", art: kritik, text: "Will einen Souverän ohne Schranken. Locke hält das für gefährlicher als den Naturzustand."}
+    - {name: "Gottfried Wilhelm Leibniz", art: kritik, text: "Antwortet Kapitel für Kapitel: Nichts ist im Verstand, was nicht in den Sinnen war, außer dem Verstand selbst."}
+    - {name: "Karl Marx", art: kritik, text: "Hinter dem Recht auf Eigentum sieht er das Interesse der Besitzenden."}
+karten:
+  locke-blatt: ["Was meint Locke mit dem leeren Blatt?", "Der Verstand hat bei der Geburt keine Inhalte. Alle Vorstellungen kommen aus der Erfahrung."]
+  locke-quellen: ["Welche zwei Quellen der Erfahrung nennt Locke?", "*Sensation*: Wahrnehmung der Außenwelt. *Reflexion*: Wahrnehmung dessen, was in uns selbst vorgeht."]
+  locke-natur: ["Wie unterscheidet sich Lockes Naturzustand von dem bei Hobbes?", "Er ist kein Krieg. Es gilt schon ein Gesetz der Vernunft: Niemand soll anderen an Leben, Gesundheit, Freiheit oder Besitz schaden."]
+  locke-eigentum: ["Wie entsteht nach Locke Eigentum?", "Durch Arbeit. Mein Körper gehört mir, also auch meine Arbeit. Was ich bearbeite, mache ich zu meinem."]
+  locke-widerstand: ["Wann darf das Volk Widerstand leisten?", "Wenn die Regierung das Vertrauen bricht und die Rechte angreift, die sie schützen soll."]
+karten2:
+  locke-maengel: ["Was fehlt im Naturzustand, sodass man einen Staat braucht?", "Ein bekanntes Gesetz, ein unparteiischer Richter und eine Macht, die das Urteil durchsetzt."]
+  locke-grenze: ["Welche Grenzen hat die Aneignung?", "Man darf nur nehmen, was man brauchen kann, ohne dass es verdirbt, und muss anderen genug und gleich Gutes übrig lassen."]
+  locke-geld: ["Wie verändert das Geld die Lage?", "Es verdirbt nicht. Deshalb kann man unbegrenzt anhäufen, und Ungleichheit wird möglich."]
+  locke-qualitaeten: ["Primäre und sekundäre Qualitäten: Was ist der Unterschied?", "Primäre (Größe, Gestalt, Bewegung) gehören zum Ding selbst. Sekundäre (Farbe, Geruch) sind Wirkungen auf unsere Sinne."]
+  locke-person: ["Was macht nach Locke eine Person über die Zeit zur selben?", "Das Bewusstsein: Ich bin, wer ich war, soweit ich mich an mein früheres Tun erinnern kann."]
+  locke-sklaverei: ["Welcher Widerspruch wird Locke vorgeworfen?", "Er lehrt natürliche Freiheit, war aber am Sklavenhandel finanziell beteiligt und arbeitete an einer Kolonialverfassung mit, die Sklaverei erlaubte."]
+---
+
+## Leben
+
+Locke studierte in Oxford und wurde Arzt. 1667 kam er in den Haushalt des Politikers Lord Shaftesbury, dem er mit einer Operation wohl das Leben rettete. Shaftesbury stellte sich gegen den König und musste fliehen. Auch Locke ging 1683 in die Niederlande. Erst nach der *Glorreichen Revolution* kehrte er 1689 zurück. Im selben Jahr erschienen seine wichtigsten Bücher, die politischen ohne seinen Namen.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Lange dachte man, Locke habe die *Zwei Abhandlungen* geschrieben, um die Revolution von 1688 zu rechtfertigen. Heute nimmt man an, dass sie großenteils schon um 1680 entstanden, also als Aufruf *vor* der Tat. Dass er der Verfasser war, gab er erst in seinem Testament zu.
+
+**Der Schatten:** Locke besaß Anteile an der Royal African Company, die mit versklavten Menschen handelte. Als Sekretär der Eigentümer von Carolina arbeitete er an einer Verfassung mit, die Herren volle Gewalt über ihre Sklaven gab. Wie das zu seiner Lehre passt, wird intensiv diskutiert.
+:::
+
+## Grundgedanken
+
+### Der leere Verstand
+
+Woher kommen unsere Vorstellungen? Descartes meint: Einige sind angeboren. Locke hält dagegen, dass man sie dann bei allen Menschen finden müsste, auch bei kleinen Kindern. Das tut man nicht. Der Verstand gleicht zuerst einem weißen Blatt. Beschrieben wird es von der Erfahrung, der äußeren und der inneren. Aus *einfachen* Vorstellungen (rot, süß, rund) baut der Verstand *zusammengesetzte* (Apfel).
+
+::: {.mehr titel="Genauer: Was gehört zum Ding?"}
+Locke unterscheidet zwei Arten von Eigenschaften. *Primäre* wie Größe und Gestalt hat das Ding auch dann, wenn niemand hinsieht. *Sekundäre* wie Farbe und Geschmack entstehen erst, wenn es auf unsere Sinne wirkt. Ein Beispiel: Halte eine Hand in kaltes und eine in heißes Wasser, dann beide in lauwarmes. Es fühlt sich für die eine warm und für die andere kalt an. Beides zugleich kann das Wasser nicht sein.
+
+George Berkeley fragt zurück: Kenne ich Größe und Gestalt nicht *auch* nur durch meine Sinne? Damit wackelt die ganze Unterscheidung.
+:::
+
+### Rechte vor dem Staat
+
+> Der Naturzustand hat ein natürliches Gesetz, das ihn regiert und jeden verpflichtet. Und die Vernunft, die dieses Gesetz ist, lehrt alle Menschen, die sie nur befragen wollen: Da alle gleich und unabhängig sind, soll niemand einem anderen an seinem Leben, seiner Gesundheit, seiner Freiheit oder seinem Besitz schaden.
+>
+> *Zweite Abhandlung*, § 6 (eigene Übersetzung)
+
+Warum braucht man dann einen Staat? Weil jeder Richter in eigener Sache wäre. Es fehlen ein festes Gesetz, ein unparteiischer Richter und jemand, der das Urteil durchsetzt. Diese Aufgabe überträgt man der Regierung, aber nur zu diesem Zweck.
+
+### Eigentum durch Arbeit
+
+Die Erde gehört am Anfang allen. Wie wird daraus *mein* Apfel? Mein Körper gehört mir und damit auch meine Arbeit. Indem ich pflücke, mische ich meine Arbeit mit dem Apfel. Zwei Grenzen gelten: Ich darf nichts verderben lassen, und für andere muss genug übrig bleiben.
+
+::: {.mehr titel="Genauer und Kritik"}
+Mit dem Geld ändert sich alles. Gold verdirbt nicht, also darf ich davon beliebig viel sammeln. Da die Menschen dem Geld stillschweigend zugestimmt hätten, sei auch die Ungleichheit erlaubt, die daraus folgt.
+
+**Kritik:** Robert Nozick fragt, warum man beim Mischen etwas *gewinnt* und nicht verliert. Wenn ich meinen Tomatensaft ins Meer schütte, gehört mir dann das Meer? Andere weisen darauf hin, dass Locke Land in Amerika als ungenutzt ansah. Damit ließ sich die Vertreibung der dort lebenden Völker rechtfertigen.
+:::
+
+### Begrenzte Macht und Widerstand
+
+Die Regierung hat ihre Macht nur *geliehen*, als Vertrauen (*trust*). Wer Gesetze macht, soll sie nicht auch ausführen, sonst nimmt er sich selbst davon aus. Bricht die Regierung das Vertrauen, fällt die Macht an das Volk zurück.
+
+::: {.mehr titel="Genauer: Führt das nicht ständig zu Aufruhr?"}
+Locke sagt Nein. Menschen ertragen lange viele Fehler. Erst eine ganze Reihe von Übergriffen, die alle in dieselbe Richtung gehen, bringt sie zum Aufstand. Und der eigentliche Rebell sei der Herrscher, der das Recht bricht. In der amerikanischen Unabhängigkeitserklärung von 1776 klingt das deutlich nach. Dort heißen die Rechte „Leben, Freiheit und das Streben nach Glück“.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Hume:** Kaum jemand hat der Regierung je zugestimmt. Wer im Land bleibt, stimmt damit nicht zu, so wenig wie ein Matrose, den man schlafend aufs Schiff trug.
+- **Leibniz:** Der Verstand selbst mit seinen Fähigkeiten stammt nicht aus der Erfahrung.
+- **Toleranz mit Lücken:** Atheisten traut Locke keinen Eid zu und schließt sie aus.
+- **Wirkung:** Grundrechte, Gewaltenteilung und Regierung auf Zeit. Auch das Widerstandsrecht in Artikel 20 Absatz 4 des Grundgesetzes steht in dieser Denktradition.
+
+## Lückentext
+
+::: {.lueckentext extra="Geburt|Vernunft|Krieg|Hobbes"}
+Nach Locke ist der Verstand am Anfang ein leeres [Blatt]{.luecke auch="Papier"}. Alles Wissen kommt aus der [Erfahrung]{.luecke}, deshalb zählt er zum [Empirismus]{.luecke}. Schon im Naturzustand hat jeder ein Recht auf Leben, [Freiheit]{.luecke} und Besitz. Eigentum entsteht durch [Arbeit]{.luecke}. Bricht die Regierung das Vertrauen, hat das Volk ein Recht auf [Widerstand]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="John Locke"}
+:::
+
+## Zum Weiterlesen
+
+[Locke’s Political Philosophy](https://plato.stanford.edu/entries/locke-political/) in der Stanford Encyclopedia of Philosophy

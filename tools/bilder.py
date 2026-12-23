@@ -28,6 +28,19 @@ SCHNITT = {
     "feyerabend": ("feyerabend.jpg", 170, 30, 330),
     "habermas": ("habermas.jpg", 240, 220, 2000),
     "comte-sponville": ("comte.jpg", 60, 0, 2050),
+    "vorsokratiker": ("vorsokratiker.img", 0, 0, 330),
+    "epikur": ("epikur.img", 40, 60, 2450),
+    "descartes": ("descartes.img", 190, 70, 480),
+    "hobbes": ("hobbes.img", 250, 100, 1150),
+    "locke": ("locke.img", 130, 20, 480),
+    "mill": ("mill.img", 60, 20, 1000),
+    "schopenhauer": ("schopenhauer.img", 285, 90, 1350),
+    "marx": ("marx.img", 315, 230, 480),
+    "feuerbach": ("feuerbach.img", 106, 15, 300),
+    "freud": ("freud.img", 300, 60, 1000),
+    "jonas": ("jonas.img", 900, 200, 2600),
+    "barth": ("barth.img", 45, 20, 230),
+    "bonhoeffer": ("bonhoeffer.img", 60, 0, 330),
 }
 ZIEL.mkdir(exist_ok=True)
 for name, (datei, x, y, b) in SCHNITT.items():

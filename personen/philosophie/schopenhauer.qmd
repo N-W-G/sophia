@@ -1,0 +1,131 @@
+---
+title: "Arthur Schopenhauer"
+person:
+  id: schopenhauer
+  nachname: Schopenhauer
+  geboren: 1788
+  gestorben: 1860
+  lebensdaten: "1788–1860"
+  orte: "Danzig, Dresden, Berlin, Frankfurt am Main"
+  epoche: 19-jahrhundert
+  richtungen: [mitleidsethik]
+  kurz: "Hinter allem steckt ein blinder Wille, der nie zufrieden ist. Deshalb ist Leben Leiden, und Moral beginnt beim Mitleid."
+  abstract: "Schopenhauer knüpft an Kant an: Die Welt, die wir sehen, ist unsere Vorstellung. Was dahintersteckt, erfahren wir am eigenen Leib, nämlich als *Wille*, als Drang ohne Ziel und Vernunft. Weil dieser Wille nie satt wird, überwiegt das Leiden. Erlösung gibt es für Momente in der Kunst und auf Dauer nur, wenn der Wille verneint wird. Grundlage der Moral ist nicht Pflicht, sondern Mitleid mit allen Wesen, auch den Tieren."
+  werke:
+    - titel: "Die Welt als Wille und Vorstellung"
+      jahr: "1819, erweitert 1844"
+      inhalt: "Hauptwerk in vier Büchern: die Welt als Vorstellung (Erkenntnis), die Welt als Wille (Natur), die Kunst als Atempause vom Wollen, Bejahung und Verneinung des Willens (Ethik)."
+    - titel: "Über die Grundlage der Moral"
+      jahr: "1840, gedruckt 1841"
+      inhalt: "Der wichtigste Text für die Schule. Er besteht aus einer scharfen Kritik an Kants Ethik und dem eigenen Vorschlag, dem Mitleid. Es war die einzige Antwort auf eine Preisfrage der dänischen Akademie. Den Preis bekam sie trotzdem nicht."
+    - titel: "Über die Freiheit des menschlichen Willens"
+      jahr: "1839"
+      inhalt: "Ich kann tun, was ich will. Aber kann ich auch *wollen*, was ich will? Schopenhauer sagt Nein: Unser Handeln folgt aus Charakter und Motiv. Diese Schrift gewann den Preis der norwegischen Gesellschaft."
+    - titel: "Parerga und Paralipomena"
+      jahr: "1851"
+      inhalt: "Kleinere Schriften, darunter die *Aphorismen zur Lebensweisheit* und die Fabel von den Stachelschweinen. Erst dieses Buch machte ihn berühmt."
+      extern: {name: "Die Stachelschweine und weitere Texte bei Wikisource", url: "https://de.wikisource.org/wiki/Arthur_Schopenhauer"}
+  verwandt:
+    - {name: "Immanuel Kant", art: aehnlich, text: "Von ihm übernimmt er die Unterscheidung von Erscheinung und Ding an sich. Seine Ethik lehnt er ab."}
+    - {name: "Platon", art: aehnlich, text: "In der Kunst erkennen wir nach Schopenhauer die Ideen hinter den einzelnen Dingen."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Erst Verehrer, dann Gegner. Er bejaht den Willen und hält Mitleid für schädlich."}
+    - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Schopenhauer hielt ihn für einen Scharlatan. Hegel sieht in der Geschichte Vernunft, Schopenhauer nur Wiederholung."}
+    - {name: "Sigmund Freud", art: aehnlich, text: "Räumt ein, dass Schopenhauers unbewusster Wille dem nahekommt, was er Triebe nennt."}
+karten:
+  schop-vorstellung: ["Was heißt „Die Welt ist meine Vorstellung“?", "Ich kenne nie die Dinge selbst, sondern nur, wie sie einem erkennenden Wesen erscheinen."]
+  schop-wille: ["Was meint Schopenhauer mit dem *Willen*?", "Einen blinden, ziellosen Drang, der in allem wirkt: in der Schwerkraft, im Wachsen der Pflanze, in unseren Trieben. Nicht einen vernünftigen Entschluss."]
+  schop-mitleid: ["Warum ist Mitleid die Grundlage der Moral?", "Nur im Mitleid wird das Leid des anderen unmittelbar zu meinem Motiv. Alles andere bleibt letztlich Eigennutz."]
+  schop-satz: ["Wie lautet sein oberster Grundsatz der Moral?", "Verletze niemanden, vielmehr hilf allen, soweit du kannst."]
+  schop-tiere: ["Warum bezieht er Tiere ein?", "Auch sie leiden. Es kommt auf das Leiden an, nicht auf die Vernunft."]
+karten2:
+  schop-triebfedern: ["Welche drei Triebfedern des Handelns nennt er?", "Egoismus (will das eigene Wohl), Bosheit (will das fremde Leid), Mitleid (will das fremde Wohl). Nur die dritte ist moralisch."]
+  schop-tugenden: ["Welche zwei Haupttugenden folgen aus dem Mitleid?", "Gerechtigkeit (nicht verletzen) und Menschenliebe (helfen)."]
+  schop-kantkritik: ["Was wirft er Kants Ethik vor?", "Ein „Du sollst“ ohne Gesetzgeber ergibt keinen Sinn. Kant habe das Gebot heimlich aus der Theologie übernommen. Außerdem bewege reine Vernunft niemanden."]
+  schop-pessimismus: ["Warum überwiegt für ihn das Leiden?", "Wollen entsteht aus Mangel. Wird ein Wunsch erfüllt, kommt der nächste oder die Langeweile."]
+  schop-freiheit: ["Gibt es nach Schopenhauer einen freien Willen?", "Im einzelnen Handeln nicht. Der Mensch kann tun, was er will, aber nicht wollen, was er will."]
+---
+
+## Leben
+
+Schopenhauer war der Sohn eines reichen Kaufmanns und sollte selbst einer werden. Als Jugendlicher reiste er durch Europa und sah in Toulon Sträflinge in Ketten. Er verglich das später mit der Erfahrung des jungen Buddha. Nach dem Tod des Vaters konnte er vom Erbe leben und studieren. Mit dreißig Jahren hatte er sein Hauptwerk fertig. Fast niemand kaufte es. In Berlin legte er seine Vorlesung auf dieselbe Stunde wie der berühmte Hegel und blieb nahezu ohne Hörer. Ab 1833 lebte er zurückgezogen in Frankfurt.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Er hielt sich Pudel, die er *Atman* nannte, nach dem indischen Wort für Seele oder Atem. Mit seiner Mutter Johanna, einer damals bekannten Schriftstellerin, zerstritt er sich endgültig. Als einer der ersten europäischen Philosophen nahm er indische Schriften ernst, die Upanischaden und den Buddhismus. Berühmt wurde er erst mit über sechzig.
+
+**Zur anderen Seite gehört:** Sein Aufsatz *Über die Weiber* ist voller Verachtung für Frauen, und an vielen Stellen äußert er sich judenfeindlich, sogar dort, wo er für den Tierschutz wirbt. Mitleid mit allen Wesen zu lehren, schützt offenbar nicht vor Vorurteilen.
+:::
+
+## Grundgedanken
+
+### Vorstellung und Wille
+
+Mit Kant sagt Schopenhauer: Wir kennen die Dinge nur, wie sie uns erscheinen. Kant meint, was dahinterliegt, bleibe verborgen. Schopenhauer widerspricht. *Ein* Ding kenne ich auch von innen: meinen eigenen Leib. Von außen ist er ein Körper unter anderen. Von innen erlebe ich ihn als *Wollen*: Hunger, Angst, Begehren. So sei es mit allem. Das Innere der Welt ist *Wille*, ein Drang ohne Ziel.
+
+::: {.mehr titel="Genauer und Kritik"}
+Das Wort ist missverständlich. Ein Stein will nichts in dem Sinn, dass er einen Plan hätte. Schopenhauer benutzt *Wille*, weil wir diese Kraft an uns selbst am besten kennen. Man kann fragen, ob der Schritt erlaubt ist. Woher weiß ich, dass das, was ich in *mir* finde, auch in Pflanzen, Magneten und Steinen steckt? Es ist ein Schluss vom Teil auf das Ganze. Und wenn das Ding an sich nach Kant nicht erkennbar ist, warum dann hier doch?
+:::
+
+### Leben ist Leiden
+
+Wer etwas will, dem fehlt etwas. Bekommt er es, freut er sich kurz, und dann kommt der nächste Wunsch. Fehlt auch der, kommt die Langeweile. Schopenhauer vergleicht das Leben mit einem Pendel zwischen Schmerz und Langeweile. Auswege:
+
+- **Kunst**, vor allem Musik: Für Augenblicke vergesse ich mein Wollen.
+- **Mitleid:** Ich erkenne im anderen dasselbe Wesen wie in mir.
+- **Askese:** Der Wille kommt zur Ruhe, wie bei Heiligen und Mönchen.
+
+::: {.mehr titel="Genauer: Ist das nur schlechte Laune?"}
+Schopenhauer rechnet: Vergleiche das Vergnügen des Tieres, das ein anderes frisst, mit dem Schmerz des Tieres, das gefressen wird. Wer so hinsieht, kann die Welt nicht für die beste aller möglichen halten, wie Leibniz es tat.
+
+Dagegen kann man sagen: Wünschen ist nicht nur Mangel. Vorfreude, Spiel und Anstrengung können selbst schön sein. Und vom Selbstmord rät Schopenhauer ab. Wer sich tötet, verneint nicht den Willen, sondern will nur ein *anderes* Leben. Wenn dich solche Gedanken belasten, sprich mit jemandem, zum Beispiel kostenlos und anonym bei der Telefonseelsorge unter 0800 111 0 111.
+:::
+
+### Mitleid statt Pflicht
+
+Kant gründet die Moral auf Vernunft. Schopenhauer hält das für lebensfremd. Niemand hilft, weil er eine Maxime geprüft hat. Man hilft, weil einem das Leid des anderen nahegeht.
+
+| Triebfeder | will | moralisch? |
+|---|---|---|
+| Egoismus | das eigene Wohl | nein |
+| Bosheit | das fremde Leid | nein |
+| **Mitleid** | das fremde Wohl | **ja** |
+
+Daraus folgt der Grundsatz *Neminem laede, imo omnes, quantum potes, iuva*: Verletze niemanden, vielmehr hilf allen, soweit du kannst. Er schließt die Tiere ein:
+
+> Mitleid mit den Thieren hängt mit der Güte des Charakters so genau zusammen, daß man zuversichtlich behaupten darf, wer gegen Thiere grausam ist, könne kein guter Mensch seyn.
+>
+> *Über die Grundlage der Moral*, § 19
+
+::: {.mehr titel="Genauer: Wie ist Mitleid möglich?"}
+Eigentlich ist es rätselhaft. Dein Zahnschmerz tut *dir* weh, nicht mir. Warum bewegt er mich trotzdem? Schopenhauer antwortet mit seiner Metaphysik: Dass wir getrennte Wesen sind, gehört nur zur Vorstellung. Im Grunde sind wir derselbe Wille. Wer Mitleid hat, durchschaut diese Trennung.
+
+Man kann seine Ethik auch ohne diese Lehre vertreten. Die Psychologie erklärt Mitgefühl heute anders. Beispiele und Einwände stehen unter [Mitleidsethik](../../denkrichtungen/ethik.qmd#mitleidsethik).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Parteiisch:** Mitleid gilt dem, den ich sehe. Gerechtigkeit braucht auch Regeln für die, die ich nicht sehe.
+- **Nietzsche:** Mitleid vermehrt das Leid und beschämt den anderen.
+- **Kein Sollen:** Wer kein Mitleid fühlt, dem kann diese Ethik nichts vorschreiben. Schopenhauer gibt das zu. Er will Moral erklären, nicht befehlen.
+- **Wirkung:** Auf Richard Wagner, Thomas Mann, Nietzsche und Freud, außerdem auf die Tierethik.
+
+Im Leistungskurs passt er zum Schwerpunkt *Unterschiedliche Grundlagen moralischer Orientierungen*.
+
+## Lückentext
+
+::: {.lueckentext extra="Pflicht|Vernunft|Hegel|Hoffnung"}
+Für Schopenhauer ist die Welt, wie wir sie sehen, unsere [Vorstellung]{.luecke}. Dahinter steckt ein blinder [Wille]{.luecke auch="Willen"}. Das Leben pendelt zwischen Schmerz und [Langeweile]{.luecke}. Triebfedern des Handelns sind Egoismus, [Bosheit]{.luecke} und Mitleid. Moralisch ist nur das [Mitleid]{.luecke}. Es gilt auch für [Tiere]{.luecke}. Damit widerspricht er der Ethik von [Kant]{.luecke auch="Immanuel Kant"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Arthur Schopenhauer"}
+:::
+
+## Zum Weiterlesen
+
+[Arthur Schopenhauer](https://plato.stanford.edu/entries/schopenhauer/) in der Stanford Encyclopedia of Philosophy

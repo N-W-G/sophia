@@ -1,0 +1,134 @@
+---
+title: "René Descartes"
+person:
+  id: descartes
+  nachname: Descartes
+  geboren: 1596
+  gestorben: 1650
+  lebensdaten: "1596–1650"
+  orte: "La Haye (Touraine), Niederlande, Stockholm"
+  epoche: fruehe-neuzeit
+  richtungen: [rationalismus]
+  kurz: "Zweifelt an allem, um etwas zu finden, woran man nicht zweifeln kann, und findet das eigene Denken."
+  abstract: "Descartes will das Wissen auf einen sicheren Grund stellen. Dazu zweifelt er methodisch an allem: an den Sinnen, an der Wachheit, sogar an der Mathematik. Unbezweifelbar bleibt, dass er denkt und also existiert. Von dort aus beweist er Gott und gewinnt die Welt zurück. Geist und Körper sind für ihn zwei verschiedene Substanzen. Wie sie zusammenwirken, ist bis heute eine Streitfrage."
+  werke:
+    - titel: "Meditationen über die Erste Philosophie"
+      jahr: "1641"
+      inhalt: "Hauptwerk, erzählt als Nachdenken an sechs Tagen. **1:** Zweifel an allem. **2:** Ich bin, ich existiere; das Stück Wachs. **3:** Gottesbeweis aus der Idee des Unendlichen. **4:** Woher Irrtum kommt. **5:** zweiter Gottesbeweis. **6:** Die Körperwelt existiert, und der Geist ist vom Körper verschieden."
+      extern: {name: "Lateinischer Text bei The Latin Library", url: "https://www.thelatinlibrary.com/descartes/des.med2.shtml"}
+    - titel: "Discours de la méthode (Abhandlung über die Methode)"
+      jahr: "1637"
+      inhalt: "Auf Französisch geschrieben, damit nicht nur Gelehrte es lesen. Lebensbericht und Programm zugleich, mit vier Regeln für das Denken. Hier steht „Ich denke, also bin ich“ (*je pense, donc je suis*)."
+      extern: {name: "Englische Übersetzung bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/59"}
+    - titel: "Prinzipien der Philosophie"
+      jahr: "1644"
+      inhalt: "Lehrbuch in kurzen Abschnitten: Erkenntnis, Natur, Himmel, Erde. Hier steht die lateinische Fassung *ego cogito, ergo sum*."
+    - titel: "Die Leidenschaften der Seele"
+      jahr: "1649"
+      inhalt: "Wie Körper und Seele in Gefühlen zusammenwirken. Descartes vermutet die Verbindung in der Zirbeldrüse im Gehirn. Das Buch entstand aus dem Briefwechsel mit Elisabeth von der Pfalz."
+  verwandt:
+    - {name: "Platon", art: aehnlich, text: "Traut wie er der Vernunft mehr als den Sinnen und trennt die Seele vom Körper."}
+    - {name: "Augustinus", art: aehnlich, text: "Kennt schon ein ähnliches Argument: Selbst wenn ich mich täusche, bin ich."}
+    - {name: "Anselm von Canterbury", art: aehnlich, text: "Vorläufer des Beweises aus dem Begriff Gottes, den Descartes in der fünften Meditation führt."}
+    - {name: "John Locke", art: kritik, text: "Bestreitet angeborene Ideen. Ohne Erfahrung ist der Verstand leer."}
+    - {name: "David Hume", art: kritik, text: "Findet in sich nur einzelne Eindrücke, aber kein Ich, das sie hat."}
+    - {name: "Immanuel Kant", art: kritik, text: "Aus „Ich denke“ folgt nicht, dass es eine Seele als eigenes Ding gibt."}
+karten:
+  desc-zweifel: ["Wozu zweifelt Descartes?", "Als *Methode*. Er will alles Unsichere wegräumen, um etwas Unbezweifelbares zu finden. Er ist kein Skeptiker."]
+  desc-stufen: ["Welche drei Stufen hat der Zweifel?", "1. Die Sinne täuschen manchmal. 2. Vielleicht träume ich. 3. Vielleicht täuscht mich ein mächtiger böser Geist, sogar beim Rechnen."]
+  desc-cogito: ["Warum kann ich nicht bezweifeln, dass ich existiere?", "Wer zweifelt, denkt. Wer denkt, muss da sein. Selbst ein Betrüger könnte mich nur täuschen, wenn es mich gibt."]
+  desc-dualismus: ["Welche zwei Substanzen unterscheidet Descartes?", "Das Denkende (*res cogitans*), also den Geist, und das Ausgedehnte (*res extensa*), also den Körper."]
+  desc-wachs: ["Was zeigt das Beispiel vom Wachs?", "Am Feuer ändert sich alles, was die Sinne zeigen. Dass es dasselbe Wachs ist, erkennt der Verstand."]
+karten2:
+  desc-wechselwirkung: ["Welche Frage stellt Elisabeth von der Pfalz?", "Wie kann ein nicht ausgedehnter Geist einen Körper bewegen, wenn Bewegung durch Stoß entsteht?"]
+  desc-zirkel: ["Was ist der cartesische Zirkel?", "Dass klare Einsichten wahr sind, garantiert Gott. Dass es Gott gibt, weiß Descartes aber durch klare Einsichten."]
+  desc-regel: ["Wie lautet Descartes’ Wahrheitsregel?", "Wahr ist, was ich ganz klar und deutlich einsehe."]
+  desc-gott: ["Wie beweist Descartes Gott in der dritten Meditation?", "Ich habe die Idee eines unendlichen, vollkommenen Wesens. Ich bin endlich und kann sie nicht selbst hervorgebracht haben. Also stammt sie von Gott."]
+  desc-irrtum: ["Woher kommen Irrtümer, wenn Gott nicht täuscht?", "Der Wille reicht weiter als der Verstand. Wir urteilen über Dinge, die wir noch nicht klar erkannt haben."]
+  desc-tiere: ["Wie denkt Descartes über Tiere?", "Sie sind wie Automaten ohne Geist. Diese Ansicht wird heute stark kritisiert."]
+---
+
+## Leben
+
+Descartes besuchte eine Jesuitenschule, studierte Jura und zog als Soldat durch Europa. 1619, in einem Winterquartier in Süddeutschland, kam ihm der Gedanke einer neuen, einheitlichen Wissenschaft. Ab 1628/29 lebte er meist in den Niederlanden, wo man freier schreiben konnte. Als er 1633 von der Verurteilung Galileis hörte, hielt er sein Buch über die Welt zurück. 1649 folgte er einer Einladung der Königin Christina nach Stockholm. Dort starb er wenige Monate später.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Descartes war auch ein großer Mathematiker. Dass man Punkte durch Zahlen angeben und Kurven durch Gleichungen beschreiben kann, geht wesentlich auf ihn zurück. Das *kartesische* Koordinatensystem trägt seinen Namen. Er hatte eine Tochter, Francine, die 1640 mit fünf Jahren starb. In Stockholm musste er der Königin am frühen Morgen Unterricht geben, obwohl er gewohnt war, lange im Bett zu bleiben. Nach dem üblichen Bericht starb er an einer Lungenentzündung.
+:::
+
+## Grundgedanken
+
+### Der methodische Zweifel
+
+Vieles, was Descartes gelernt hatte, erwies sich als falsch. Also reißt er einmal im Leben alles ein und baut neu. Er muss nicht jede Meinung einzeln prüfen. Es genügt, die Fundamente anzugreifen:
+
+1. **Die Sinne täuschen.** Ein Turm sieht von Weitem rund aus und ist eckig.
+2. **Ich könnte träumen.** Auch im Traum glaube ich, wach zu sein.
+3. **Ein böser Geist könnte mich täuschen.** Dann wäre selbst 2 + 3 = 5 nicht sicher.
+
+::: {.mehr titel="Genauer"}
+Jede Stufe geht weiter als die vorige. Die Sinne täuschen bei *fernen* Dingen, aber dass ich hier am Feuer sitze, scheint sicher. Das Traumargument trifft auch das. Im Traum bleibt aber ein Quadrat viereckig. Erst der *genius malignus*, der böse Geist, erreicht auch die Mathematik. Descartes glaubt nicht, dass es ihn gibt. Es genügt, dass er ihn nicht ausschließen kann. Die moderne Fassung ist das [Gehirn im Tank](../../gedankenexperimente/index.qmd#das-gehirn-im-tank).
+
+**Nicht verwechseln:** Der antike Skeptiker zweifelt, um *beim* Zweifel zu bleiben. Descartes zweifelt, um ihn loszuwerden.
+:::
+
+### Ich bin, ich existiere
+
+> … so muss man schließlich festhalten: Der Satz *Ich bin, ich existiere* ist notwendig wahr, sooft ich ihn ausspreche oder im Geist erfasse.
+>
+> *Meditationen* II, 3 (eigene Übersetzung)
+
+Wer zweifelt, denkt. Und wer denkt, ist. Das kann auch der stärkste Betrüger nicht zerstören, denn er braucht jemanden, den er betrügt. Was bin ich also? Zunächst nur eines: ein *denkendes Ding*. Zum Denken zählt Descartes auch zweifeln, wollen, sich etwas vorstellen und empfinden.
+
+::: {.mehr titel="Genauer"}
+Der Satz wirkt wie ein Schluss: Alles, was denkt, existiert. Ich denke. Also existiere ich. Dann müsste der erste Satz aber vorher sicher sein. Descartes antwortet, man *sehe* den Zusammenhang unmittelbar an sich selbst.
+
+Bekannt ist ein Einwand von Georg Christoph Lichtenberg: Man dürfe eigentlich nur sagen „Es denkt“, so wie man sagt „Es blitzt“. Dass ein *Ich* dahintersteckt, sei schon eine Annahme.
+:::
+
+### Zurück zur Welt: über Gott
+
+Aus dem Ich allein kommt Descartes nicht heraus. Er braucht jemanden, der dafür bürgt, dass klare Einsichten stimmen. Deshalb beweist er Gott: Ich habe die Idee eines unendlichen Wesens. Ein endliches Wesen kann sie nicht erzeugt haben, also stammt sie von Gott selbst. Ein vollkommener Gott täuscht nicht. Also darf ich dem trauen, was ich klar und deutlich erkenne.
+
+::: {.mehr titel="Genauer: ein Zirkel?"}
+Schon der Theologe Antoine Arnauld fragte nach: Klare Einsichten sind sicher, weil Gott nicht täuscht. Und dass es Gott gibt, wissen wir, weil wir es klar einsehen. Das dreht sich im Kreis. Descartes antwortet, im Moment der Einsicht brauche man keine Bürgschaft. Man brauche sie nur, wenn man sich später an einen Beweis *erinnert*. Ob das reicht, ist umstritten.
+
+Der zweite Gottesbeweis steht unter [Gottesbeweise](../../gottesbeweise/index.qmd#der-ontologische-beweis).
+:::
+
+### Geist und Körper
+
+Ich kann mir denken, ohne Körper zu sein. Ich kann mir nicht denken, ohne Denken zu sein. Also sind Geist und Körper verschiedene Dinge: Der Geist denkt und ist nicht ausgedehnt, der Körper ist ausgedehnt und denkt nicht. Beim Menschen sind beide eng verbunden.
+
+::: {.mehr titel="Genauer: Elisabeths Frage"}
+Elisabeth von der Pfalz fragte 1643 in einem Brief, wie die Seele den Körper bewegen könne. Bewegung entsteht durch Stoß, und stoßen kann nur etwas Ausgedehntes. Descartes nannte als Ort der Verbindung die Zirbeldrüse. Das verschiebt die Frage aber nur.
+
+Man kann auch das Argument selbst angreifen. Dass ich mir zwei Dinge getrennt *denken* kann, zeigt nicht, dass sie getrennt *sind*. Jemand kann sich Superman ohne Clark Kent denken, und trotzdem ist es dieselbe Figur. Weiter geht es unter [Leib und Seele](../../denkrichtungen/anthropologie.qmd#leib-und-seele).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Empirismus:** Locke und Hume halten angeborene Ideen für unnötig oder falsch.
+- **Gilbert Ryle** (1949) spottet über das „Gespenst in der Maschine“: Descartes behandle den Geist wie ein zweites Ding neben dem Körper.
+- **Tiere** hält Descartes für Automaten. Das hat man als Freibrief benutzt, sie rücksichtslos zu behandeln.
+- **Wirkung:** Er gilt als Begründer der neuzeitlichen Philosophie, weil er beim denkenden Ich anfängt und nicht bei Gott oder der Welt.
+
+## Lückentext
+
+::: {.lueckentext extra="Erfahrung|Materie|Gefühl|Paris"}
+Descartes zweifelt nicht aus Verzweiflung, sondern als [Methode]{.luecke}. Zuerst misstraut er den [Sinnen]{.luecke auch="Sinne"}, dann fragt er, ob er [träumt]{.luecke}. Zuletzt nimmt er einen bösen [Geist]{.luecke auch="Dämon"} an. Sicher bleibt: Ich [denke]{.luecke}, also bin ich. Der Geist ist die *res* [cogitans]{.luecke}, der Körper die *res* [extensa]{.luecke}. Diese Lehre heißt [Dualismus]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="René Descartes"}
+:::
+
+## Zum Weiterlesen
+
+[René Descartes](https://plato.stanford.edu/entries/descartes/) in der Stanford Encyclopedia of Philosophy

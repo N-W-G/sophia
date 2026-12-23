@@ -122,7 +122,7 @@ Du rechnest mit dem Durchschnitt und gehst das Risiko ein. Ähnlich argumentiert
 **Gegen dich:** Du wettest um dein ganzes Leben und kannst nur einmal würfeln.
 :::
 ::: {.wahl titel="B: insgesamt ärmer, aber niemand fällt tief"}
-So wählt man nach **John Rawls**. Weil du der Schwächste sein könntest, sorgst du dafür, dass es ihm möglichst gut geht.
+So wählt man nach **[John Rawls](../personen/philosophie/rawls.qmd)**. Weil du der Schwächste sein könntest, sorgst du dafür, dass es ihm möglichst gut geht.
 
 **Gegen dich:** Ist das gerecht oder nur vorsichtig? Und würdest du sehr viel Wohlstand opfern, damit es einem Einzigen ein klein wenig besser geht?
 :::
@@ -138,7 +138,7 @@ Die Athener bewahren das Schiff ihres Helden auf. Ist eine Planke morsch, wird s
 ::: {.wahl titel="Ja"}
 Dann kommt es dir auf Form und Geschichte an, nicht auf den Stoff. Dafür spricht, dass auch dein Körper seine Stoffe ständig austauscht.
 
-**Gegen dich:** Thomas Hobbes fragt weiter: Jemand hat alle alten Planken gesammelt und daraus wieder ein Schiff gebaut. Nun gibt es zwei. Welches ist das echte?
+**Gegen dich:** [Thomas Hobbes](../personen/philosophie/hobbes.qmd) fragt weiter: Jemand hat alle alten Planken gesammelt und daraus wieder ein Schiff gebaut. Nun gibt es zwei. Welches ist das echte?
 :::
 ::: {.wahl titel="Nein"}
 Dann hängt für dich ein Ding an seinem Material.
@@ -174,7 +174,7 @@ Eine Forscherin hat dein Gehirn in eine Nährlösung gelegt und an einen Compute
 
 ::: {.entscheidung frage="Kannst du ausschließen, dass es so ist?"}
 ::: {.wahl titel="Nein"}
-Dann bist du nah bei **Descartes**. Bei ihm täuscht ein böser Geist, sicher bleibt nur das eigene Denken. Siehe [Rationalismus](../denkrichtungen/erkenntnistheorie.qmd#rationalismus).
+Dann bist du nah bei **[Descartes](../personen/philosophie/descartes.qmd)**. Bei ihm täuscht ein böser Geist, sicher bleibt nur das eigene Denken. Siehe [Rationalismus](../denkrichtungen/erkenntnistheorie.qmd#rationalismus).
 
 **Gegen dich:** Weißt du dann auch nicht, dass du zwei Hände hast? Vielleicht verlangst du vom Wissen zu viel. Es muss nicht *unfehlbar* sein.
 :::

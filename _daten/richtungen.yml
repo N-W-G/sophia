@@ -21,3 +21,13 @@ kritische-theorie: {name: "Kritische Theorie",    seite: "denkrichtungen/staat.h
 empirismus:        {name: "Empirismus",           seite: "denkrichtungen/erkenntnistheorie.html#empirismus"}
 skeptizismus:      {name: "Skeptizismus",         seite: "denkrichtungen/erkenntnistheorie.html#skeptizismus"}
 vertragstheorie:   {name: "Vertragstheorie",      seite: "denkrichtungen/staat.html#vertragstheorien"}
+naturphilosophie:  {name: "Naturphilosophie", seite: "denkrichtungen/metaphysik.html#naturphilosophie-der-vorsokratiker"}
+rationalismus:     {name: "Rationalismus", seite: "denkrichtungen/erkenntnistheorie.html#rationalismus"}
+utilitarismus:     {name: "Utilitarismus", seite: "denkrichtungen/ethik.html#utilitarismus"}
+hedonismus:        {name: "Hedonismus", seite: "denkrichtungen/ethik.html#hedonismus-und-stoa"}
+mitleidsethik:     {name: "Mitleidsethik", seite: "denkrichtungen/ethik.html#mitleidsethik"}
+verantwortungsethik: {name: "Verantwortungsethik", seite: "denkrichtungen/ethik.html#verantwortungs--und-diskursethik"}
+materialismus:     {name: "Materialismus", seite: "denkrichtungen/metaphysik.html#materialismus"}
+marxismus:         {name: "Marxismus", seite: "denkrichtungen/staat.html#marxismus"}
+liberalismus:      {name: "Liberalismus", seite: "denkrichtungen/staat.html#liberalismus"}
+dialektische-theologie: {name: "Dialektische Theologie", seite: "denkrichtungen/theologie.html#theologie-seit-der-aufklärung"}

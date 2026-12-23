@@ -1,0 +1,130 @@
+---
+title: "Sigmund Freud"
+person:
+  id: freud
+  nachname: Freud
+  geboren: 1856
+  gestorben: 1939
+  lebensdaten: "1856–1939"
+  orte: "Freiberg (Mähren), Wien, London"
+  epoche: moderne
+  richtungen: [religionskritik]
+  kurz: "Das Ich ist nicht Herr im eigenen Haus. Vieles, was wir tun und glauben, auch die Religion, kommt aus unbewussten Wünschen."
+  abstract: "Freud war Arzt und begründete die Psychoanalyse. Unser Verhalten wird stark von Unbewusstem bestimmt. Die Seele beschreibt er als Zusammenspiel von Es, Ich und Über-Ich. Das Gewissen entsteht aus verinnerlichten Geboten der Eltern. Religion deutet er als Illusion: Der erwachsene Mensch wünscht sich angesichts seiner Hilflosigkeit wieder einen starken Vater. Vieles an seiner Lehre gilt heute als überholt, die Fragen bleiben."
+  werke:
+    - titel: "Die Traumdeutung"
+      jahr: "1899 (datiert 1900)"
+      inhalt: "Träume haben einen Sinn. Sie erfüllen in verkleideter Form Wünsche, die wir uns im Wachen nicht eingestehen."
+    - titel: "Totem und Tabu"
+      jahr: "1913"
+      inhalt: "Freuds gewagte Vermutung über den Ursprung der Religion: In einer Urhorde töten die Söhne den Vater, bereuen es und verehren ihn später als Gott. Ethnologen halten das für nicht haltbar."
+    - titel: "Das Ich und das Es"
+      jahr: "1923"
+      inhalt: "Das Modell der drei Instanzen Es, Ich und Über-Ich. Grundlage für Freuds Verständnis des Gewissens."
+    - titel: "Die Zukunft einer Illusion"
+      jahr: "1927"
+      inhalt: "Der wichtigste Text zur Religionskritik, geschrieben als Gespräch mit einem gedachten Gegner. Religion erfüllt die ältesten und stärksten Wünsche der Menschheit. Freud hofft, dass die Menschheit aus ihr herauswächst wie ein Kind aus einer Neurose."
+    - titel: "Das Unbehagen in der Kultur"
+      jahr: "1930"
+      inhalt: "Kultur verlangt, dass wir auf Triebe verzichten, vor allem auf Aggression. Diese richtet sich dann gegen uns selbst, als Schuldgefühl. Das Gebot der Nächstenliebe hält Freud für unerfüllbar."
+  verwandt:
+    - {name: "Ludwig Feuerbach", art: aehnlich, text: "Religion als Wunschbild. Freud nennt ihn als Vorgänger und ergänzt die psychologische Erklärung."}
+    - {name: "Friedrich Nietzsche", art: aehnlich, text: "Führt das schlechte Gewissen ebenfalls auf nach innen gewendete Triebe zurück."}
+    - {name: "Arthur Schopenhauer", art: aehnlich, text: "Schon bei ihm lenkt ein blinder Wille den Verstand."}
+    - {name: "Karl Popper", art: kritik, text: "Die Psychoanalyse kann jeden Fall nachträglich erklären. Deshalb sei sie keine Wissenschaft."}
+    - {name: "Carl Gustav Jung", art: kritik, text: "Früherer Schüler. Er hält Religion für eine gesunde Kraft der Seele, nicht für eine Krankheit."}
+    - {name: "Jean-Paul Sartre", art: kritik, text: "Bestreitet das Unbewusste. Wer sich darauf beruft, belügt sich selbst und drückt sich vor der Verantwortung."}
+    - {name: "Immanuel Kant", art: kritik, text: "Das Gewissen ist für ihn die Stimme der Vernunft, nicht die der Eltern."}
+karten:
+  freud-instanzen: ["Was sind Es, Ich und Über-Ich?", "Es: Triebe und Wünsche. Über-Ich: verinnerlichte Gebote und Ideale. Ich: vermittelt zwischen beiden und der Wirklichkeit."]
+  freud-illusion: ["Was versteht Freud unter einer Illusion?", "Einen Glauben, der aus einem Wunsch entsteht. Er muss nicht falsch sein, aber er kümmert sich nicht um Beweise."]
+  freud-vater: ["Wie entsteht nach Freud der Glaube an Gott?", "Das Kind fühlt sich hilflos und findet Schutz beim Vater. Der Erwachsene bleibt hilflos und schafft sich einen mächtigeren Vater."]
+  freud-gewissen: ["Woher kommt nach Freud das Gewissen?", "Aus dem Über-Ich: Das Kind macht die Verbote der Eltern zu seinen eigenen."]
+  freud-haus: ["Was meint Freud mit „nicht Herr im eigenen Haus“?", "Das bewusste Ich steuert nur einen Teil von dem, was in uns vorgeht."]
+karten2:
+  freud-kraenkungen: ["Welche drei Kränkungen der Menschheit nennt Freud?", "Kopernikus: Die Erde ist nicht der Mittelpunkt. Darwin: Der Mensch stammt vom Tier ab. Psychoanalyse: Das Ich ist nicht Herr im eigenen Haus."]
+  freud-neurose: ["Womit vergleicht Freud die Religion?", "Mit einer Zwangsneurose der Menschheit, wie sie Kinder durchmachen und meist überwinden."]
+  freud-ersatz: ["Was soll nach Freud an die Stelle der Religion treten?", "Vernunft und Wissenschaft. Moral soll man mit ihrem Nutzen für das Zusammenleben begründen, nicht mit Gott."]
+  freud-einwand: ["Wie lautet der wichtigste theologische Einwand?", "Dass ein Glaube einem Wunsch entspricht, sagt nichts darüber, ob er wahr ist. Freud räumt das selbst ein."]
+  freud-gewissenkritik: ["Was spricht dagegen, das Gewissen nur als Über-Ich zu sehen?", "Es kann sich auch *gegen* die Eltern und die Gesellschaft richten, etwa im Widerstand."]
+---
+
+## Leben
+
+Freud kam als Kind nach Wien, wo er fast sein ganzes Leben blieb. Er wurde Nervenarzt. Bei Patientinnen mit Beschwerden ohne körperliche Ursache begann er zuzuhören, statt nur zu untersuchen. Daraus entstand die Psychoanalyse. Er stammte aus einer jüdischen Familie, war selbst aber nicht gläubig. 1933 verbrannten die Nationalsozialisten seine Bücher. 1938 floh er nach London, wo er ein Jahr später starb. Vier seiner Schwestern wurden im Holocaust ermordet.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Jahrzehntelang empfing Freud Patienten in der Berggasse 19. Sie lagen auf einer Couch und sollten alles sagen, was ihnen einfiel. Seit 1923 litt er an Krebs im Mund, wohl auch vom Rauchen, und wurde über dreißigmal operiert. Den Glauben nahm er als Gegner ernst: Mit dem Zürcher Pfarrer Oskar Pfister, der selbst Psychoanalyse betrieb, war er befreundet. Pfister antwortete auf *Die Zukunft einer Illusion* mit einem Aufsatz, der *Die Illusion einer Zukunft* heißt.
+:::
+
+## Grundgedanken
+
+### Drei Mächte in uns
+
+| Instanz | will | Beispiel |
+|---|---|---|
+| **Es** | Lust, sofort | „Ich nehme mir das Handy einfach.“ |
+| **Über-Ich** | Gehorsam gegenüber Geboten | „So etwas tut man nicht.“ |
+| **Ich** | einen Weg, der möglich ist | „Ich spare darauf.“ |
+
+Vieles davon läuft *unbewusst* ab. Es zeigt sich in Träumen, in Versprechern und in Symptomen. Das Ich ist für Freud wie ein Reiter, der sein Pferd oft dorthin führt, wohin es ohnehin will.
+
+### Das Gewissen
+
+Ein kleines Kind kennt kein Gewissen, nur Angst vor Strafe und davor, die Liebe der Eltern zu verlieren. Nach und nach nimmt es deren Stimme in sich auf. Jetzt genügt es, etwas *zu wollen*, um sich schuldig zu fühlen.
+
+::: {.mehr titel="Genauer und Kritik"}
+Freud erklärt damit, warum das Gewissen übertrieben streng sein kann und warum Menschen verschiedener Herkunft bei Verschiedenem Schuld empfinden. **Im Vergleich:** Für [Kant](kant.qmd) ist das Gewissen ein innerer Gerichtshof der Vernunft, christlich ist es ein Ort der Begegnung mit Gott, siehe [Gewissen](../../religion/mensch.qmd#gewissen).
+
+**Einwand:** Menschen haben aus Gewissensgründen gegen alles gehandelt, was man ihnen beigebracht hatte. Ein reifes Gewissen *prüft* Gebote. Man kann deshalb zwischen dem Über-Ich des Kindes und dem Gewissen des Erwachsenen unterscheiden.
+:::
+
+### Religion als Illusion
+
+Die Natur ist übermächtig: Krankheit, Unwetter, Tod. Das kennen wir aus der Kindheit. Damals half der Vater, den wir liebten und fürchteten. Der Erwachsene merkt, dass er immer hilflos bleibt, und schafft sich einen Vater im Himmel. Er bittet ihn um Schutz und gehorcht ihm.
+
+**Illusion** heißt bei Freud nicht *Irrtum*. Ein Bürgermädchen kann sich vorstellen, dass ein Prinz kommt und es heiratet. Das ist möglich, aber es glaubt daran, *weil es sich das wünscht*.
+
+::: {.mehr titel="Für die Klausur: Wie weit trägt das?"}
+**Freuds eigene Einschränkung:** Ob religiöse Lehren wahr sind, könne die Psychoanalyse nicht entscheiden. Er finde es nur auffällig, dass die Welt genau so sein soll, wie wir sie uns wünschen.
+
+**Einwände**
+
+1. Ein Wunsch macht seinen Inhalt nicht falsch.
+2. Religion tröstet nicht nur. Sie fordert, beunruhigt und verlangt Opfer.
+3. Nicht jede Religion kennt einen Vatergott. Zum frühen Buddhismus passt die Erklärung schlecht.
+4. Der Spieß lässt sich umdrehen: Auch wer Gott ablehnt, kann damit einen Streit mit dem eigenen Vater austragen.
+
+**Was bleibt:** Freuds Kritik hilft, einen kindlichen Glauben von einem erwachsenen zu unterscheiden.
+:::
+
+### Die leise Stimme der Vernunft
+
+> … die Stimme des Intellekts ist leise, aber sie ruht nicht, ehe sie sich Gehör geschafft hat.
+>
+> *Die Zukunft einer Illusion*, Kapitel X
+
+Freud setzt auf Wissenschaft. Er nennt sie keine Illusion, denn sie lässt sich korrigieren. Moral soll man begründen, indem man zeigt, wozu sie dient. Dann bricht sie auch nicht zusammen, wenn der Glaube schwindet.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Wissenschaftlich:** Viele Annahmen, etwa über die Entwicklung der Sexualität, sind nicht belegt. [Popper](popper.qmd) hält die Lehre für nicht prüfbar.
+- **Frauenbild:** Freud beschreibt Mädchen als unvollständige Jungen. Simone de Beauvoir und andere haben das scharf kritisiert.
+- **Zu optimistisch:** Auch im Namen der Wissenschaft wurde Schreckliches getan. Pfister hielt Freud vor, *seine* Hoffnung sei die Illusion.
+- **Wirkung:** Dass uns nicht alles bewusst ist, was uns lenkt, bestreitet heute kaum jemand. Freud prägte Therapie, Literatur, Film und unsere Alltagssprache.
+
+## Lückentext
+
+::: {.lueckentext extra="Irrtum|Mutter|Seele|Berlin"}
+Freud begründete die [Psychoanalyse]{.luecke}. Triebe gehören zum [Es]{.luecke}, verinnerlichte Gebote zum [Über-Ich]{.luecke auch="Überich"}. Zwischen beiden vermittelt das [Ich]{.luecke}. Vieles in uns bleibt [unbewusst]{.luecke}. Religion nennt er eine [Illusion]{.luecke}, weil sie aus einem Wunsch entsteht. Gott ist für ihn ein erhöhter [Vater]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Sigmund Freud"}
+:::

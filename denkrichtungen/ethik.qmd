@@ -67,7 +67,7 @@ karten2:
 
 Zwei Antworten der Antike auf die Frage nach dem Glück:
 
-- **Epikur** (*Brief an Menoikeus*) setzt auf Lust, versteht darunter aber Schmerzfreiheit und Seelenruhe. Der Tod gehe uns nichts an: Solange wir sind, ist er nicht da.
+- **[Epikur](../personen/philosophie/epikur.qmd)** (*Brief an Menoikeus*) setzt auf Lust, versteht darunter aber Schmerzfreiheit und Seelenruhe. Der Tod gehe uns nichts an: Solange wir sind, ist er nicht da.
 - Die **Stoa** (Seneca, Epiktet, Marc Aurel) rät, nur das wichtig zu nehmen, was in unserer Macht steht.
 
 ::: {.mehr titel="Beispiel und Kritik"}
@@ -84,7 +84,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Standpunkt:** Eine Handlung ist richtig, wenn sie einer Pflicht entspricht, die für alle vernünftigen Wesen gilt. Die Folgen entscheiden nicht.
 
-**Vertreter:** [Immanuel Kant](../personen/philosophie/kant.qmd), W. D. Ross; in veränderter Form Rawls und Habermas
+**Vertreter:** [Immanuel Kant](../personen/philosophie/kant.qmd), W. D. Ross; in veränderter Form [Rawls](../personen/philosophie/rawls.qmd) und Habermas
 
 **In den Büchern:** Kant geht in der *Grundlegung* vom alltäglichen Urteil aus (Was halten wir für gut?) und steigt zum obersten Prinzip auf. Beispiele wie das falsche Versprechen zeigen, wie der kategorische Imperativ angewendet wird.
 
@@ -102,7 +102,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Standpunkt:** Richtig ist, was das Glück aller Betroffenen insgesamt am meisten fördert.
 
-**Vertreter:** Jeremy Bentham, John Stuart Mill, Henry Sidgwick, Peter Singer
+**Vertreter:** Jeremy Bentham, [John Stuart Mill](../personen/philosophie/mill.qmd), Henry Sidgwick, Peter Singer
 
 **In den Büchern:** Bentham entwirft in der *Einführung in die Prinzipien der Moral und Gesetzgebung* (1789) eine Rechnung für Freud und Leid. Mill verteidigt in *Utilitarismus* (1861) den Ansatz gegen den Vorwurf, eine Lehre für Schweine zu sein: Geistige Freuden sind wertvoller. Singer bezieht in der *Praktischen Ethik* (1979) leidensfähige Tiere ein.
 
@@ -122,7 +122,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Standpunkt:** Grundlage der Moral ist nicht Vernunft, sondern Mitleid.
 
-**Vertreter:** Arthur Schopenhauer (*Über die Grundlage der Moral*, 1840)
+**Vertreter:** [Arthur Schopenhauer](../personen/philosophie/schopenhauer.qmd) (*Über die Grundlage der Moral*, 1840)
 
 ::: {.mehr titel="Beispiel und Kritik"}
 **Beispiel:** Du siehst, wie jemand stürzt, und zuckst selbst zusammen. Für einen Augenblick ist die Grenze zwischen dir und ihm aufgehoben. Aus dieser Erfahrung stammen nach Schopenhauer Gerechtigkeit („Schade niemandem“) und Menschenliebe („Hilf, wo du kannst“). Sie schließt ausdrücklich die Tiere ein.
@@ -132,7 +132,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 ## Verantwortungs- und Diskursethik
 
-- **Hans Jonas** (*Das Prinzip Verantwortung*, 1979): Technik wirkt weit in die Zukunft. Deshalb sind wir auch für kommende Generationen und die Natur verantwortlich.
+- **[Hans Jonas](../personen/philosophie/jonas.qmd)** (*Das Prinzip Verantwortung*, 1979): Technik wirkt weit in die Zukunft. Deshalb sind wir auch für kommende Generationen und die Natur verantwortlich.
 - **[Jürgen Habermas](../personen/philosophie/habermas.qmd)** und **Karl-Otto Apel**: Gültig sind Normen, denen alle Betroffenen in einem fairen Gespräch zustimmen könnten.
 
 ::: {.mehr titel="Beispiele und Kritik, dazu Max Weber"}
@@ -152,7 +152,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 | Kant | Wird jemand bloß als Mittel benutzt? Kann ich die Maxime als Gesetz wollen? |
 | Utilitarismus | Welche Folgen hat es für alle, die davon betroffen sind? |
 | Aristoteles | Was täte ein kluger und gerechter Mensch? |
-| Jonas | Was bedeutet es für die, die nach uns kommen? |
+| [Jonas](../personen/philosophie/jonas.qmd) | Was bedeutet es für die, die nach uns kommen? |
 | Diskursethik | Könnten alle Betroffenen in einem fairen Gespräch zustimmen? |
 
 ::: {.mehr titel="Ein Fall, fünf Blicke: das selbstfahrende Auto"}
@@ -196,7 +196,7 @@ Der Unterschied zwischen *beschreiben* und *bewerten* hilft: Dass es verschieden
 
 **Standpunkt:** Moral ist nicht einfach gegeben, sondern hat eine Geschichte und dient bestimmten Interessen.
 
-**Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), Karl Marx, Michel Foucault
+**Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), [Karl Marx](../personen/philosophie/marx.qmd), Michel Foucault
 
 **In den Büchern:** Die *Genealogie der Moral* nennt sich im Untertitel „eine Streitschrift“. Nietzsche argumentiert mit Wortgeschichte, Psychologie und bewusster Provokation.
 

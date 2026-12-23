@@ -1,0 +1,127 @@
+---
+title: "Hans Jonas"
+person:
+  id: jonas
+  nachname: Jonas
+  geboren: 1903
+  gestorben: 1993
+  lebensdaten: "1903–1993"
+  orte: "Mönchengladbach, Jerusalem, New York"
+  epoche: moderne
+  richtungen: [verantwortungsethik]
+  kurz: "Unsere Technik wirkt weit in die Zukunft. Deshalb sind wir auch für Menschen verantwortlich, die es noch gar nicht gibt."
+  abstract: "Jonas meint, dass die alte Ethik nicht mehr reicht. Sie kannte nur Nahes: den Nachbarn und den nächsten Tag. Moderne Technik kann die Lebensbedingungen der ganzen Menschheit zerstören. Also braucht es eine Ethik der Zukunft, die im Zweifel der schlechteren Prognose glaubt. In einem Vortrag von 1984 fragt er außerdem, wie man nach Auschwitz von Gott reden kann, und verzichtet auf dessen Allmacht."
+  werke:
+    - titel: "Das Prinzip Verantwortung"
+      jahr: "1979"
+      inhalt: "Hauptwerk, Untertitel: *Versuch einer Ethik für die technologische Zivilisation*. Kapitel 1 zeigt, wie sich das menschliche Handeln verändert hat, und nennt den neuen Imperativ. Kapitel 2 entwickelt die *Heuristik der Furcht*. Kapitel 4 nimmt die Sorge der Eltern als Urbild der Verantwortung. Der Titel antwortet auf Ernst Blochs *Das Prinzip Hoffnung*."
+    - titel: "Der Gottesbegriff nach Auschwitz"
+      jahr: "1984"
+      inhalt: "Kurzer Vortrag, gut im Religionsunterricht zu lesen. Jonas erzählt einen selbst erdachten Mythos: Gott hat sich seiner Macht entäußert, als er die Welt werden ließ. Er leidet mit, kann aber nicht eingreifen."
+    - titel: "Das Prinzip Leben"
+      jahr: "englisch 1966, deutsch 1973 als *Organismus und Freiheit*"
+      inhalt: "Philosophie der Biologie. Schon der Stoffwechsel ist eine erste Form von Freiheit. Leben will leben und hat deshalb einen Wert."
+    - titel: "Technik, Medizin und Ethik"
+      jahr: "1985"
+      inhalt: "Anwendungen auf konkrete Fälle, etwa Versuche an Menschen, Hirntod und Eingriffe in das Erbgut."
+  verwandt:
+    - {name: "Immanuel Kant", art: aehnlich, text: "Jonas formt den kategorischen Imperativ um: von der Übereinstimmung der Vernunft mit sich selbst zu den Folgen für die Zukunft."}
+    - {name: "Hannah Arendt", art: aehnlich, text: "Freundin seit dem Studium in Marburg. Über ihr Eichmann-Buch zerstritten sie sich für einige Zeit."}
+    - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Spricht ebenfalls von einem ohnmächtigen Gott in der Welt, denkt dabei aber an das Kreuz Christi."}
+    - {name: "Martin Heidegger", art: kritik, text: "Sein Lehrer. Jonas wandte sich wegen dessen Einsatz für den Nationalsozialismus von ihm ab."}
+    - {name: "Ernst Bloch", art: kritik, text: "Setzt auf Hoffnung und Utopie. Jonas hält Bescheidenheit und Vorsicht für nötiger."}
+    - {name: "Karl-Otto Apel", art: kritik, text: "Überleben allein genügt nicht als Ziel. Auch Gerechtigkeit und Fortschritt müssen weitergehen."}
+karten:
+  jonas-imperativ: ["Wie lautet Jonas’ Imperativ?", "Handle so, dass die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen Lebens auf Erden."]
+  jonas-neu: ["Warum braucht es nach Jonas eine neue Ethik?", "Technik wirkt weltweit, auf lange Zeit und oft unumkehrbar. Die alte Ethik kannte nur Folgen in der Nähe."]
+  jonas-furcht: ["Was ist die Heuristik der Furcht?", "Furcht hilft zu erkennen, was auf dem Spiel steht. Bei ungewissen Folgen soll die schlechtere Prognose mehr zählen als die bessere."]
+  jonas-kind: ["Welches Urbild der Verantwortung nennt Jonas?", "Das neugeborene Kind. Sein bloßes Dasein fordert die Fürsorge der Eltern, ohne dass es etwas zurückgibt."]
+  jonas-auschwitz: ["Welche Eigenschaft Gottes gibt Jonas nach Auschwitz auf?", "Die Allmacht. Sonst wäre Gott entweder nicht gut oder ganz unverständlich."]
+karten2:
+  jonas-gegenseitig: ["Warum passt Gegenseitigkeit nicht auf künftige Generationen?", "Sie können uns nichts zurückgeben und keine Rechte einklagen. Verantwortung ist hier einseitig, wie bei Eltern."]
+  jonas-kant: ["Wie unterscheidet sich sein Imperativ von dem Kants?", "Kant prüft, ob eine Maxime widerspruchsfrei gedacht oder gewollt werden kann. Jonas fragt nach den wirklichen Folgen für das Fortbestehen der Menschheit."]
+  jonas-sein-sollen: ["Welchen Schritt verteidigt Jonas, den Hume verbietet?", "Vom Sein zum Sollen. Leben hat Zwecke, also Werte in sich. Daraus soll eine Pflicht folgen, es zu erhalten."]
+  jonas-drei: ["Welche drei Eigenschaften Gottes lassen sich nach Jonas nicht zugleich halten?", "Güte, Allmacht und Verstehbarkeit."]
+  jonas-kritik: ["Nenne einen Einwand gegen die Heuristik der Furcht.", "Auch Verzicht hat Risiken. Wer immer das Schlimmste annimmt, kann gar nichts mehr entscheiden."]
+---
+
+## Leben
+
+Jonas wuchs in einer jüdischen Familie in Mönchengladbach auf. Er studierte bei Martin Heidegger und Rudolf Bultmann. 1933 verließ er Deutschland und schwor sich, nur als Soldat einer siegreichen Armee zurückzukommen. So geschah es: 1945 kam er mit der Jüdischen Brigade der britischen Armee. Da erfuhr er, dass seine Mutter in Auschwitz ermordet worden war. Ab 1955 lehrte er in New York. Sein Hauptwerk schrieb er mit über siebzig wieder auf Deutsch.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+In seinen jungen Jahren erforschte Jonas die *Gnosis*, eine religiöse Strömung der Spätantike, für die die Welt ein fremder, böser Ort ist. Im Krieg hatte er keine Bücher und dachte über das nach, was er vor Augen hatte: das verletzliche Leben. Daraus wurde seine Philosophie der Biologie. *Das Prinzip Verantwortung* erschien 1979, als in Deutschland über Atomkraft gestritten wurde und die Grünen entstanden. 1987 bekam er den Friedenspreis des Deutschen Buchhandels. An seinem Elternhaus erinnert ein Stolperstein an die Mutter.
+:::
+
+## Grundgedanken
+
+### Warum die alte Ethik nicht reicht
+
+„Liebe deinen Nächsten“, „Lüge nicht“: Solche Regeln gelten weiter. Aber sie rechnen mit Menschen, die mir begegnen. Heute kann ich jemandem schaden, der in 200 Jahren lebt, etwa durch Atommüll oder Klimawandel. Drei Dinge sind neu:
+
+- Die Folgen reichen **weit**, in Raum und Zeit.
+- Sie **häufen sich an** und lassen sich oft nicht umkehren.
+- Wir **wissen** weniger über sie, als wir bewirken können.
+
+### Der neue Imperativ
+
+> Handle so, dass die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen Lebens auf Erden.
+>
+> *Das Prinzip Verantwortung*, S. 36
+
+*Permanenz* heißt Fortdauer. *Echt* heißt: Es genügt nicht, dass Menschen irgendwie überleben. Sie sollen auch künftig frei und verantwortlich leben können.
+
+::: {.mehr titel="Genauer: Kant und Jonas"}
+Jonas meint, Kants Prüfung versage hier. Dass es irgendwann keine Menschen mehr gibt, ist kein *logischer* Widerspruch. Ich könnte sogar wollen, dass die heutige Generation gut lebt und die nächste nicht mehr kommt. Trotzdem haben wir dazu nach Jonas kein Recht. Ich darf mein eigenes Leben wagen, aber nicht das der Menschheit.
+
+| | [Kant](kant.qmd) | Jonas |
+|---|---|---|
+| richtet sich an | den Einzelnen | auch an Politik und Gesellschaft |
+| prüft | die Maxime | die Folgen |
+| Zeit | jederzeit | die ferne Zukunft |
+:::
+
+### Heuristik der Furcht
+
+Ob eine Technik gut ausgeht, wissen wir oft nicht. Was dann? Jonas rät: Höre mehr auf die schlechte Prognose als auf die gute. Es ist wie bei einer Wette. Man darf viel einsetzen, aber nicht *alles*. Mit *Furcht* meint er keine Panik, sondern Sorge um andere. Was uns wertvoll ist, merken wir oft erst, wenn wir uns seinen Verlust vorstellen.
+
+::: {.mehr titel="Genauer: Woher kommt die Pflicht?"}
+Künftige Menschen haben keine Stimme und können nichts zurückgeben. Jonas zeigt am Säugling, dass es Verantwortung ohne Gegenseitigkeit gibt. Sein bloßes Atmen richtet ein „Du sollst“ an seine Umgebung.
+
+Dahinter steht eine starke These: Lebewesen *wollen* leben, also gibt es in der Natur Zwecke und damit Werte. Wer Humes Gesetz ernst nimmt, wird fragen, wie aus „Es will leben“ ein „Es soll leben“ folgt. Man kann Jonas’ Imperativ auch ohne diese Begründung vertreten, etwa aus Gerechtigkeit gegenüber den Kommenden.
+:::
+
+### Gott nach Auschwitz
+
+Drei Sätze passen nach Jonas nicht zusammen: Gott ist **gut**. Gott ist **allmächtig**. Gott ist **verstehbar**. Nach Auschwitz muss einer weichen. Güte gehört zum Gottesbegriff. Einen völlig unverständlichen Gott kennt das Judentum nicht, denn er hat sich in der Tora mitgeteilt. Also ist er nicht allmächtig. Er schwieg nicht, weil er nicht wollte, sondern weil er nicht konnte.
+
+::: {.mehr titel="Genauer"}
+Jonas knüpft an einen Gedanken der jüdischen Mystik an, den *Zimzum*: Gott zieht sich zusammen, damit neben ihm etwas anderes Platz hat. Bei Jonas zieht er sich ganz zurück. Nun liegt es am Menschen, dass es Gott nicht reuen muss, die Welt geschaffen zu haben. Beispiele dafür sind die Gerechten, die im Verborgenen Verfolgte retteten.
+
+**Einwände:** Worauf kann man noch hoffen, wenn Gott nicht eingreifen *kann*? Wozu beten? Viele Theologen halten an der Allmacht fest und verstehen sie als Macht der Liebe. Jonas nannte seinen Vortrag selbst ein Stück unverhüllt spekulativer Theologie. Mehr dazu unter [Theodizee](../../denkrichtungen/theologie.qmd#theodizee).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Lähmung:** Zu fast jeder Technik gibt es eine schreckliche Prognose, auch zum Verzicht auf sie.
+- **Demokratie:** Jonas zweifelte zeitweise, ob Demokratien harte Einschränkungen durchsetzen können. Das brachte ihm den Vorwurf ein, mit einer Öko-Diktatur zu liebäugeln.
+- **Nur der Mensch?** Jonas denkt an künftige *Menschen*. Tierethiker fordern mehr. Er selbst gestand der Natur aber einen eigenen Wert zu.
+- **Wirkung:** Der Gedanke der *Nachhaltigkeit* und das Vorsorgeprinzip sind ihm verwandt. In Artikel 20a des Grundgesetzes steht seit 1994 die Verantwortung für die künftigen Generationen.
+
+Im Abitur passt er zum Schwerpunkt *Verantwortung in ethischen Anwendungskontexten*.
+
+## Lückentext
+
+::: {.lueckentext extra="Hoffnung|Güte|Gegenwart|Pflicht"}
+Das Hauptwerk von Jonas heißt *Das Prinzip* [Verantwortung]{.luecke}. Wir sollen so handeln, dass echtes menschliches [Leben]{.luecke} auf der Erde fortdauern kann. Bei Ungewissheit gilt die Heuristik der [Furcht]{.luecke}: Die [schlechtere]{.luecke auch="schlechte"} Prognose zählt mehr. Urbild der Verantwortung ist das neugeborene [Kind]{.luecke}. Nach Auschwitz kann Gott für ihn nicht mehr als [allmächtig]{.luecke} gedacht werden.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Hans Jonas"}
+:::

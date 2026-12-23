@@ -53,11 +53,11 @@ Kein Bild genügt allein. Erst zusammen ergeben sie einen Eindruck.
 ::: {.mehr titel="Genauer"}
 Das Vierte Laterankonzil (1215) hat die Regel für die *Analogie* formuliert: Zwischen Schöpfer und Geschöpf lässt sich keine Ähnlichkeit nennen, ohne dass die Unähnlichkeit noch größer wäre. [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd) hat die Lehre ausgebaut.
 
-Karl Barth war misstrauisch. Von sich aus könne der Mensch nicht angemessen von Gott sprechen. Gott müsse sich selbst zeigen, und das habe er in Christus getan. Mehr dazu unter [Theologie seit der Aufklärung](../denkrichtungen/theologie.qmd#theologie-seit-der-aufklärung).
+[Karl Barth](../personen/christentum/barth.qmd) war misstrauisch. Von sich aus könne der Mensch nicht angemessen von Gott sprechen. Gott müsse sich selbst zeigen, und das habe er in Christus getan. Mehr dazu unter [Theologie seit der Aufklärung](../denkrichtungen/theologie.qmd#theologie-seit-der-aufklärung).
 
 **Vater, Mutter, Herr:** Feministische Theologie zeigt, dass rein männliche Bilder das Denken prägen: Wer Gott nur als Mann denkt, hält leicht Männer für gottähnlicher. Die Bibel kennt auch weibliche Bilder, etwa die tröstende Mutter (Jes 66,13).
 
-**Gegen Projektion:** Feuerbach meint, der Mensch male in Gott nur sich selbst. Das Bilderverbot nimmt diese Gefahr ernst.
+**Gegen Projektion:** [Feuerbach](../personen/philosophie/feuerbach.qmd) meint, der Mensch male in Gott nur sich selbst. Das Bilderverbot nimmt diese Gefahr ernst.
 :::
 
 ## Der dreieine Gott
@@ -106,7 +106,7 @@ Der katholische Theologe **Gisbert Greshake** machte den Gedanken 1978 mit dem B
 Hier wird das Leid nicht erklärt. Gefragt wird: *Wo ist Gott, wenn Menschen leiden?* Die Antwort: bei ihnen. Jesus stirbt mit dem Ruf „Mein Gott, mein Gott, warum hast du mich verlassen?“ (Mt 27,46). Wenn in ihm Gott da ist, dann kennt Gott das Leiden von innen.
 
 ::: {.mehr titel="Genauer"}
-**Dietrich Bonhoeffer** schreibt am 16. Juli 1944 aus der Haft: „Gott ist ohnmächtig und schwach in der Welt und gerade und nur so ist er bei uns und hilft uns.“ Damit wendet er sich gegen einen Gott als Lückenbüßer, der einspringt, wenn wir nicht weiterwissen.
+**[Dietrich Bonhoeffer](../personen/christentum/bonhoeffer.qmd)** schreibt am 16. Juli 1944 aus der Haft: „Gott ist ohnmächtig und schwach in der Welt und gerade und nur so ist er bei uns und hilft uns.“ Damit wendet er sich gegen einen Gott als Lückenbüßer, der einspringt, wenn wir nicht weiterwissen.
 
 **Jürgen Moltmann** führt das in *Der gekreuzigte Gott* weiter, siehe [Theodizee](../denkrichtungen/theologie.qmd#theodizee).
 
@@ -135,7 +135,7 @@ Die Bibel kennt noch einen Weg: Gott das Leid vorhalten. Viele Psalmen klagen la
 
 **Der Tun-Ergehen-Zusammenhang** ist die Vorstellung, dass es Guten gut und Bösen schlecht geht. Hiobs Freunde schließen daraus rückwärts: Du leidest, also hast du gesündigt. Das Buch weist diesen Schluss zurück, und auch Jesus lehnt ihn ab (Joh 9,3).
 
-**Nach Auschwitz** ist die Frage schärfer geworden. Hans Jonas verzichtet auf Gottes Allmacht. Johann Baptist Metz will die Frage offen halten und an die Opfer erinnern.
+**Nach Auschwitz** ist die Frage schärfer geworden. [Hans Jonas](../personen/philosophie/jonas.qmd) verzichtet auf Gottes Allmacht. Johann Baptist Metz will die Frage offen halten und an die Opfer erinnern.
 
 **Für die Klausur:** Unterscheide *erklären* (Preis der Freiheit), *mittragen* (solidarischer Gott) und *anklagen* (Hiob). Frage bei jedem Ansatz, wem er hilft: dem Denkenden oder dem Leidenden?
 :::

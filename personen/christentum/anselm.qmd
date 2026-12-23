@@ -1,0 +1,125 @@
+---
+title: "Anselm von Canterbury"
+person:
+  id: anselm
+  geboren: 1033
+  gestorben: 1109
+  lebensdaten: "um 1033–1109"
+  orte: "Aosta, Bec (Normandie), Canterbury"
+  epoche: mittelalter
+  richtungen: [scholastik]
+  kurz: "Will verstehen, was er glaubt, und findet einen Gottesbeweis, der allein aus dem Begriff Gottes folgen soll."
+  abstract: "Anselm war Mönch, Abt und Erzbischof. Glaube und Vernunft gehören für ihn zusammen: Der Glaube kommt zuerst, aber er will verstehen (*fides quaerens intellectum*). Berühmt ist sein Gottesbeweis im *Proslogion*, der ohne Erfahrung auskommt. In *Cur deus homo* erklärt er, warum Gott Mensch werden musste: um die Schuld auszugleichen, die der Mensch allein nicht begleichen kann. Er gilt als Vater der Scholastik."
+  werke:
+    - titel: "Proslogion"
+      jahr: "1077/78"
+      inhalt: "Kurze Schrift in Form eines Gebets. Kapitel 1 bittet Gott, sich zu zeigen. Die Kapitel 2 bis 4 enthalten den Gottesbeweis. Danach folgert Anselm, wie Gott sein muss: allmächtig, barmherzig, gerecht. Angehängt sind Gaunilos Einwand und Anselms Antwort."
+      extern: {name: "Lateinischer Text bei The Latin Library", url: "http://www.thelatinlibrary.com/anselmproslogion.html"}
+    - titel: "Monologion"
+      jahr: "um 1076"
+      inhalt: "Der Vorgänger. Mönche hatten Anselm gebeten, über Gott nachzudenken, ohne sich auf die Bibel zu berufen. Er schließt von den Stufen des Guten in der Welt auf ein höchstes Gutes."
+    - titel: "Cur deus homo (Warum Gott Mensch wurde)"
+      jahr: "vollendet 1098"
+      inhalt: "Gespräch mit seinem Schüler Boso. Sünde ist eine unendliche Schuld gegenüber Gott. Der Mensch muss sie begleichen, aber nur Gott kann es. Also braucht es einen, der beides ist."
+  verwandt:
+    - {name: "Augustinus", art: aehnlich, text: "Sein großes Vorbild. Auch bei ihm geht der Glaube dem Verstehen voraus."}
+    - {name: "René Descartes", art: aehnlich, text: "Erneuert den Beweis: Zur Vollkommenheit gehört das Dasein."}
+    - {name: "Karl Barth", art: aehnlich, text: "Liest den Beweis nicht als Philosophie, sondern als Nachdenken eines Glaubenden über den, an den er glaubt."}
+    - {name: "Gaunilo von Marmoutiers", art: kritik, text: "So könnte man auch eine vollkommene Insel herbeidenken."}
+    - {name: "Thomas von Aquin", art: kritik, text: "Wir kennen Gottes Wesen nicht gut genug, um aus seinem Begriff zu schließen."}
+    - {name: "Immanuel Kant", art: kritik, text: "Dasein ist keine Eigenschaft, die man einem Begriff hinzufügen kann."}
+karten:
+  anselm-fides: ["Was heißt *fides quaerens intellectum*?", "Der Glaube, der nach Einsicht sucht. Anselm glaubt nicht, weil er versteht, sondern will verstehen, was er glaubt."]
+  anselm-formel: ["Wie lautet Anselms Begriff von Gott?", "Etwas, worüber hinaus nichts Größeres gedacht werden kann."]
+  anselm-kern: ["Warum muss dieses Wesen wirklich existieren?", "Gäbe es das nur im Verstand, könnte man etwas Größeres denken: dasselbe in Wirklichkeit. Das wäre ein Widerspruch."]
+  anselm-satisfaktion: ["Was besagt Anselms Satisfaktionslehre?", "Die Sünde verletzt Gottes Ehre. Der Mensch schuldet Ausgleich, kann ihn aber nicht leisten. Christus als Gott und Mensch leistet ihn freiwillig."]
+karten2:
+  anselm-scholastik: ["Warum heißt Anselm „Vater der Scholastik“?", "Er klärt Glaubensfragen mit Mitteln der Vernunft und verzichtet dabei bewusst auf Bibelzitate als Beweis."]
+  anselm-kap3: ["Was fügt Kapitel 3 des Proslogion hinzu?", "Gott existiert nicht nur, man kann ihn nicht einmal als nicht existierend *denken*. Er existiert notwendig."]
+  anselm-tor: ["Wie kann der Tor dann sagen, es gebe keinen Gott?", "Er spricht nur die Worte und denkt die Sache nicht wirklich (Kapitel 4)."]
+  anselm-kritik-satis: ["Was wendet man gegen die Satisfaktionslehre ein?", "Gott wirkt wie ein beleidigter Fürst, der ohne Ausgleich nicht vergeben kann. Im Gleichnis vom verlorenen Sohn vergibt der Vater ohne Bedingung."]
+  anselm-barth: ["Wie deutet Karl Barth den Beweis?", "Als Auslegung des Glaubens: „Worüber hinaus nichts Größeres gedacht werden kann“ sei ein Name Gottes, den der Glaubende empfängt, keine neutrale Definition."]
+---
+
+## Leben
+
+Anselm wurde in Aosta geboren, im heutigen Italien. Nach Streit mit dem Vater zog er durch Frankreich und wurde 1060 Mönch im Kloster Bec in der Normandie. Er leitete dort die Schule und später das ganze Kloster. 1093 wurde er gegen seinen Willen Erzbischof von Canterbury in England. Mit den Königen stritt er darüber, ob sie Bischöfe einsetzen dürfen, und musste zweimal ins Exil.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Sein Schüler Eadmer hat das Leben aufgeschrieben. Er erzählt, dass Anselm lange nach dem *einen* Argument suchte und darüber Schlaf und Appetit verlor. Er wollte schon aufgeben und hielt den Gedanken für eine Versuchung des Teufels. Dann kam ihm die Lösung nachts beim Gebet. Als Lehrer war er für seine Zeit ungewöhnlich mild. Einem Abt, der seine Schüler schlug, sagte er: Wenn du einen jungen Baum von allen Seiten einengst, wächst er krumm. Seit 1720 trägt er in der katholischen Kirche den Titel Kirchenlehrer.
+:::
+
+## Grundgedanken
+
+### Glauben, um zu verstehen
+
+> Denn ich suche nicht zu verstehen, um zu glauben, sondern ich glaube, um zu verstehen.
+>
+> *Proslogion*, Kapitel 1 (eigene Übersetzung)
+
+Anselm zweifelt nicht an Gott. Aber ein Glaube, der nicht nachdenkt, kommt ihm nachlässig vor. Neu ist sein Verfahren: Er will so argumentieren, dass auch jemand folgen kann, der die Bibel nicht anerkennt.
+
+### Der Beweis im Gebet
+
+> Und zwar glauben wir, dass du etwas bist, worüber hinaus nichts Größeres gedacht werden kann.
+>
+> *Proslogion*, Kapitel 2 (eigene Übersetzung)
+
+1. Auch wer Gott leugnet, versteht diese Worte. Also ist das Gemeinte in seinem Verstand.
+2. Wäre es *nur* im Verstand, könnte man es sich auch als wirklich denken, und das wäre größer.
+3. Dann könnte man über das, worüber hinaus nichts Größeres gedacht werden kann, doch etwas Größeres denken. Das ist unmöglich.
+4. Also existiert es im Verstand und in Wirklichkeit.
+
+Die ganze Debatte, von Gaunilos Insel über Kants Taler bis zur modernen Logik, steht unter [Der ontologische Beweis](../../gottesbeweise/index.qmd#der-ontologische-beweis).
+
+::: {.mehr titel="Genauer: Beweis oder Meditation?"}
+Der Text ist an Gott gerichtet: „Du bist“, nicht „Er ist“. Deshalb streiten Fachleute, was Anselm eigentlich wollte.
+
+- **Philosophisch gelesen** ist es ein Beweis, der jeden überzeugen soll, auch den Toren aus Psalm 14.
+- **Theologisch gelesen**, etwa von [Karl Barth](barth.qmd), denkt hier ein Glaubender dem nach, was er schon glaubt.
+
+Für die erste Lesart spricht, dass Anselm sagt, er würde nun auch dann einsehen, dass Gott existiert, wenn er es nicht glauben *wollte* (Kapitel 4). Für die zweite spricht die Form des Gebets.
+:::
+
+### Warum Gott Mensch wurde
+
+Wie kann der Tod eines Menschen andere retten? Anselm denkt in den Begriffen seiner Zeit. Wer die Ehre eines Herrn verletzt, schuldet Ausgleich, *satisfactio*. Je höher der Herr, desto größer die Schuld.
+
+1. Sünde verletzt die Ehre Gottes. Die Schuld ist unendlich groß.
+2. Einfach darüber hinwegzusehen, wäre ungerecht und ließe die Welt in Unordnung.
+3. Der Mensch *muss* es ausgleichen, denn er ist schuldig. Er *kann* es nicht, denn alles, was er hat, schuldet er Gott ohnehin.
+4. Nur Gott kann es. Also muss einer beides sein: Gott und Mensch.
+
+::: {.mehr titel="Genauer und Kritik"}
+Anselm verdrängte damit eine ältere Vorstellung: Gott habe die Menschen dem Teufel abkaufen müssen. Der Teufel, sagt Anselm, hat keinerlei Rechte.
+
+**Oft missverstanden:** Bei Anselm wird Christus nicht *bestraft*. Er gibt freiwillig etwas, das er nicht schuldet, sein Leben. Die Lehre, dass er die Strafe an unserer Stelle erleidet, wurde erst in der Reformation ausgebaut.
+
+**Kritik:** Schon Petrus Abaelardus fragte, wie es Gott gefallen könne, dass ein Unschuldiger stirbt. Der Tod Jesu zeige vielmehr Gottes Liebe und wecke Liebe in uns. Weitere Deutungen findest du unter [Für uns gestorben](../../religion/jesus.qmd#für-uns-gestorben).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Gaunilo, Thomas, Kant:** Aus einem Begriff folgt kein Dasein.
+- **Gottesbild:** Die Satisfaktionslehre klingt nach Lehnsherr und Ehre. Vielen ist das heute fremd.
+- **Wirkung:** Der Gottesbeweis wird seit über 900 Jahren verteidigt und angegriffen. Dass Theologie Gründe geben muss, ist zum Maßstab geworden.
+
+## Lückentext
+
+::: {.lueckentext extra="Beweis|Teufel|Thomas|Erfahrung"}
+Anselms Leitsatz ist der Glaube, der nach [Einsicht]{.luecke auch="Verstehen|Verständnis"} sucht. Sein Gottesbeweis steht im [Proslogion]{.luecke}. Gott ist das, worüber hinaus nichts [Größeres]{.luecke} gedacht werden kann. Der Mönch [Gaunilo]{.luecke} hielt ihm die vollkommene Insel entgegen. In *Cur deus homo* fragt er, warum Gott [Mensch]{.luecke} wurde. Die Sünde verletzt Gottes [Ehre]{.luecke}. Anselm gilt als Vater der [Scholastik]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Anselm von Canterbury"}
+:::
+
+## Zum Weiterlesen
+
+[Anselm of Canterbury](https://plato.stanford.edu/entries/anselm/) in der Stanford Encyclopedia of Philosophy

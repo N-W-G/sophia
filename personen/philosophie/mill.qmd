@@ -1,0 +1,132 @@
+---
+title: "John Stuart Mill"
+person:
+  id: mill
+  nachname: Mill
+  geboren: 1806
+  gestorben: 1873
+  lebensdaten: "1806–1873"
+  orte: "London, Avignon"
+  epoche: 19-jahrhundert
+  richtungen: [utilitarismus, liberalismus, empirismus]
+  kurz: "Richtig ist, was das Glück aller fördert. Dabei zählt nicht nur die Menge der Freude, sondern auch ihre Art. Und die Freiheit des Einzelnen endet erst, wo anderen Schaden droht."
+  abstract: "Mill verteidigt und verfeinert den Utilitarismus Benthams. Handlungen sind richtig, soweit sie Glück fördern. Geistige Freuden sind aber wertvoller als sinnliche. In *Über die Freiheit* begründet er, warum Staat und Gesellschaft den Einzelnen nur einschränken dürfen, um andere vor Schaden zu schützen. Gemeinsam mit Harriet Taylor Mill stritt er für die Gleichberechtigung der Frauen."
+  werke:
+    - titel: "Utilitarismus"
+      jahr: "1861"
+      inhalt: "Kurzes Buch in fünf Kapiteln. **2:** Was Utilitarismus ist, mit Antworten auf Einwände. **3:** Was uns zum moralischen Handeln bewegt. **4:** Der umstrittene Beweis des Prinzips. **5:** Wie Gerechtigkeit und Nützlichkeit zusammenhängen."
+      extern: {name: "Englischer Originaltext bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/11224"}
+    - titel: "Über die Freiheit"
+      jahr: "1859"
+      inhalt: "Kapitel 1 nennt das Schadensprinzip. Kapitel 2 verteidigt die Freiheit der Meinung, Kapitel 3 die Vielfalt der Lebensweisen. Mill widmet das Buch seiner gerade verstorbenen Frau Harriet, die daran mitgearbeitet hat."
+      extern: {name: "Englischer Originaltext bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/34901"}
+    - titel: "Die Unterwerfung der Frauen"
+      jahr: "1869"
+      inhalt: "Mill vergleicht die Ehe seiner Zeit mit Sklaverei. Was man die Natur der Frau nennt, sei künstlich erzeugt. Niemand könne wissen, was Frauen können, solange man es ihnen verbietet."
+    - titel: "System der Logik"
+      jahr: "1843"
+      inhalt: "Wie man aus Erfahrung schließt. Mill beschreibt Methoden, mit denen man Ursachen findet, etwa den Vergleich zweier Fälle, die sich nur in einem Punkt unterscheiden."
+  verwandt:
+    - {name: "Jeremy Bentham", art: aehnlich, text: "Freund des Vaters und Begründer des Utilitarismus. Er misst Freude nur nach der Menge, Mill auch nach der Qualität."}
+    - {name: "Epikur", art: aehnlich, text: "Lust als höchstes Gut lehrte schon er. Mill nennt ihn ausdrücklich als Vorgänger."}
+    - {name: "Peter Singer", art: aehnlich, text: "Führt den Utilitarismus heute weiter, vor allem für Tiere und für Menschen in Armut."}
+    - {name: "Immanuel Kant", art: kritik, text: "Für ihn entscheidet der Wille, nicht die Folge. Ein Mensch darf nie bloß Mittel zum Glück anderer sein."}
+    - {name: "John Rawls", art: kritik, text: "Der Utilitarismus nehme die Verschiedenheit der Menschen nicht ernst: Das Leid des einen werde mit der Freude des anderen verrechnet."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Spottet, nur der Engländer strebe nach Glück."}
+karten:
+  mill-prinzip: ["Wie lautet das Prinzip des größten Glücks bei Mill?", "Handlungen sind richtig, soweit sie Glück fördern, und falsch, soweit sie das Gegenteil bewirken. Glück heißt Freude und Freisein von Schmerz."]
+  mill-qualitaet: ["Was ändert Mill an Benthams Utilitarismus?", "Er unterscheidet Freuden auch nach *Qualität*. Geistige Freuden sind mehr wert als bloß körperliche."]
+  mill-sokrates: ["Was sagt Mill über Sokrates und den Narren?", "Es ist besser, ein unzufriedener Sokrates zu sein als ein zufriedener Narr."]
+  mill-schaden: ["Was besagt das Schadensprinzip?", "Zwang gegen jemanden ist nur erlaubt, um Schaden von *anderen* abzuwenden. Sein eigenes Wohl genügt nicht."]
+  mill-meinung: ["Warum soll man auch falsche Meinungen zulassen?", "Sie könnten doch wahr sein oder einen wahren Teil enthalten. Und ohne Widerspruch wird auch die Wahrheit zum toten Dogma."]
+karten2:
+  mill-richter: ["Wer entscheidet, welche Freude höher steht?", "Die, die beide kennen. Was fast alle von ihnen vorziehen, ist die wertvollere Freude."]
+  mill-unparteiisch: ["Wessen Glück zählt?", "Das aller Betroffenen gleich. Man soll so unparteiisch urteilen wie ein wohlwollender Zuschauer."]
+  mill-beweis: ["Was kritisiert man an Mills Beweis?", "Aus „Etwas wird gewünscht“ folgt nicht „Es ist wünschenswert“. Und dass jeder *sein* Glück will, heißt nicht, dass jeder das Glück *aller* will."]
+  mill-regeln: ["Muss man nach Mill vor jeder Tat die Folgen ausrechnen?", "Nein. Die Menschheit hat Erfahrung gesammelt. Regeln wie „Lüge nicht“ sind Wegweiser. Das Prinzip braucht man vor allem, wenn Regeln sich widersprechen."]
+  mill-tyrannei: ["Was ist die Tyrannei der Mehrheit?", "Nicht nur Gesetze können unterdrücken, auch der Druck der öffentlichen Meinung."]
+---
+
+## Leben
+
+Mill hatte keine gewöhnliche Kindheit. Sein Vater unterrichtete ihn selbst: Griechisch mit drei, Latein mit acht Jahren. Er sollte der beste Kopf der Utilitaristen werden. Mit zwanzig brach er innerlich zusammen. Er fragte sich, ob er glücklich wäre, wenn alle seine Ziele erreicht wären, und musste Nein sagen. Gedichte halfen ihm heraus. Danach wusste er, dass Glück mehr ist als eine Rechnung.
+
+::: {.mehr titel="Harriet Taylor und die Politik"}
+1830 lernte Mill Harriet Taylor kennen, die verheiratet war. Über zwanzig Jahre waren sie eng befreundet, 1851 heirateten sie nach dem Tod ihres Mannes. Bei der Hochzeit verzichtete er schriftlich auf die Rechte, die das Gesetz einem Ehemann über seine Frau gab. Er schrieb ihr großen Anteil an seinen Büchern zu. Sie starb 1858 in Avignon.
+
+Beruflich arbeitete Mill 35 Jahre bei der Ostindien-Kompanie. Von 1865 bis 1868 saß er im Parlament und beantragte dort das Wahlrecht für Frauen. Der Antrag scheiterte. Zur anderen Seite gehört: Er hielt Kolonialherrschaft für erlaubt, wenn sie angeblich unreife Völker voranbringe.
+:::
+
+## Grundgedanken
+
+### Das größte Glück
+
+> Handlungen sind richtig in dem Maß, in dem sie dazu neigen, Glück zu fördern, und falsch in dem Maß, in dem sie das Gegenteil von Glück hervorbringen.
+>
+> *Utilitarismus*, Kapitel 2 (eigene Übersetzung)
+
+**So prüfst du eine Handlung:**
+
+1. Wer ist betroffen?
+2. Welche Freude und welches Leid entstehen für jeden, kurz und lang?
+3. Welche Freuden sind dabei höherwertig?
+4. Welche andere Handlung hätte insgesamt bessere Folgen?
+
+Mein eigenes Glück zählt genau so viel wie das jedes anderen.
+
+### Sokrates und das Schwein
+
+Kritiker nannten den Utilitarismus eine Lehre für Schweine. Mill antwortet: Der Vorwurf beleidigt die Menschen, nicht die Lehre. Menschen haben Freuden, die kein Schwein kennt.
+
+> Es ist besser, ein unzufriedener Mensch zu sein als ein zufriedenes Schwein, besser ein unzufriedener Sokrates als ein zufriedener Narr.
+>
+> *Utilitarismus*, Kapitel 2 (eigene Übersetzung)
+
+Und wer entscheidet? Die, die *beide* Arten von Freude kennen.
+
+::: {.mehr titel="Genauer und Kritik"}
+Bentham hatte Freude nur gemessen: wie stark, wie lange, wie sicher. Dann wäre ein Kinderspiel so gut wie ein Gedicht, wenn beide gleich viel Freude machen. Mill will das nicht. Aber woran misst er dann die *Qualität*? Wenn eine Freude besser ist, obwohl sie weniger Freude macht, gibt es offenbar noch einen anderen Wert als Freude. Damit hätte Mill den Hedonismus verlassen. Außerdem: Viele kennen beides, Buch und Serie, und wählen abends die Serie. Mill antwortet, das sei Schwäche oder Gewöhnung.
+:::
+
+### Die Grenze der Freiheit
+
+> Der einzige Zweck, zu dem Macht über ein Mitglied einer zivilisierten Gemeinschaft gegen seinen Willen rechtmäßig ausgeübt werden darf, ist, Schaden von anderen abzuwenden.
+>
+> *Über die Freiheit*, Kapitel 1 (eigene Übersetzung)
+
+Wer sich selbst schadet, den darf man warnen, bitten und überreden, aber nicht zwingen. Für Kinder gilt das nicht.
+
+::: {.mehr titel="Genauer: Schwierige Fälle"}
+- **Helmpflicht und Drogen:** Schadet man nur sich selbst? Es gibt Angehörige, Rettungskräfte und Kosten für alle.
+- **Hassrede:** Ist eine Meinung nur eine Meinung oder schon ein Schaden? Mill zieht die Grenze bei der Aufhetzung: Dass Kornhändler die Armen aushungern, darf man in der Zeitung schreiben, aber nicht einer wütenden Menge vor dem Haus eines Händlers zurufen.
+- **Passt das zum Utilitarismus?** Was, wenn Zwang insgesamt glücklicher machte? Mill meint, auf lange Sicht mache Freiheit mehr Menschen glücklich, weil jeder am besten weiß, was zu ihm passt. Kritiker sagen: Dann hängt die Freiheit an einer Vermutung.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Rechte:** Dürfte man einen Unschuldigen opfern, um viele zu retten? Mill sagt, Gerechtigkeit schütze so wichtige Interessen, dass man sie fast nie verletzen darf. Kritikern ist „fast nie“ zu wenig.
+- **Überforderung:** Wenn das Glück aller gleich zählt, darf ich dann je etwas nur für mich oder meine Freunde tun?
+- **G. E. Moore** wirft Mill einen Fehlschluss vor: Er schließe von dem, was Menschen wünschen, auf das, was sie wünschen *sollen*.
+- **Wirkung:** In Politik und Wirtschaft wird oft utilitaristisch abgewogen. Das Schadensprinzip prägt bis heute Debatten über Verbote.
+
+Beispiele und den Vergleich mit anderen Ansätzen findest du unter [Utilitarismus](../../denkrichtungen/ethik.qmd#utilitarismus). Im Abitur gehört er zum Schwerpunkt *Nützlichkeit und Pflicht als ethische Prinzipien*.
+
+## Lückentext
+
+::: {.lueckentext extra="Pflicht|Menge|Hobbes|Willen"}
+Mill gehört zum [Utilitarismus]{.luecke}. Richtig ist, was das [Glück]{.luecke} aller fördert. Anders als [Bentham]{.luecke auch="Jeremy Bentham"} unterscheidet er Freuden auch nach ihrer [Qualität]{.luecke}. Besser ein unzufriedener [Sokrates]{.luecke} als ein zufriedener Narr. Zwang ist nur erlaubt, um [Schaden]{.luecke} von anderen abzuwenden. An seinen Büchern arbeitete [Harriet]{.luecke auch="Harriet Taylor|Harriet Taylor Mill"} Taylor mit.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="John Stuart Mill"}
+:::
+
+## Zum Weiterlesen
+
+[Mill’s Moral and Political Philosophy](https://plato.stanford.edu/entries/mill-moral-political/) in der Stanford Encyclopedia of Philosophy

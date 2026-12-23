@@ -1,0 +1,117 @@
+---
+title: "Karl Barth"
+person:
+  id: barth
+  nachname: Barth
+  geboren: 1886
+  gestorben: 1968
+  lebensdaten: "1886–1968"
+  orte: "Basel, Safenwil, Bonn"
+  epoche: moderne
+  richtungen: [dialektische-theologie]
+  kurz: "Gott ist Gott und der Mensch ist Mensch. Von sich aus findet der Mensch nicht zu Gott, Gott muss sich selbst zeigen, und das tat er in Jesus Christus."
+  abstract: "Barth war reformierter Pfarrer und Professor aus der Schweiz. Er brach mit einer Theologie, die beim religiösen Gefühl oder bei der Kultur beginnt. Gott ist der ganz Andere und wird nur erkannt, weil er sich offenbart. Daraus zog er politische Folgen: 1934 verfasste er wesentlich die *Barmer Theologische Erklärung* gegen die „Deutschen Christen“. Sein Hauptwerk, die *Kirchliche Dogmatik*, umfasst rund 9000 Seiten und blieb unvollendet."
+  werke:
+    - titel: "Der Römerbrief"
+      jahr: "1919, völlig neu 1922"
+      inhalt: "Auslegung des Paulusbriefs, die wie ein Weckruf wirkte. Zwischen Gott und Mensch besteht ein unendlicher Unterschied. Auch die Religion ist Menschenwerk und steht unter Gottes Gericht."
+    - titel: "Barmer Theologische Erklärung"
+      jahr: "1934"
+      inhalt: "Sechs Thesen der Bekennenden Kirche, zum großen Teil von Barth entworfen. These 1: Jesus Christus ist das eine Wort Gottes. Andere Mächte sind keine Quelle der Verkündigung."
+      extern: {name: "Text bei der EKD", url: "https://www.ekd.de/Barmer-Theologische-Erklarung-Thesen-11296.htm"}
+    - titel: "Nein! Antwort an Emil Brunner"
+      jahr: "1934"
+      inhalt: "Streitschrift gegen einen Freund. Brunner meinte, im Menschen gebe es einen *Anknüpfungspunkt* für Gottes Wort. Barth lehnt jede natürliche Theologie ab."
+    - titel: "Kirchliche Dogmatik"
+      jahr: "1932–1967"
+      inhalt: "Hauptwerk in dreizehn Teilbänden. Alles wird von Jesus Christus her gedacht: Gott, Schöpfung und Versöhnung. Auch die Lehre von der Erwählung baut Barth um: Erwählt und verworfen ist zuerst Christus selbst, zugunsten aller."
+  verwandt:
+    - {name: "Søren Kierkegaard", art: aehnlich, text: "Von ihm stammt die Formel vom unendlichen qualitativen Unterschied zwischen Gott und Mensch."}
+    - {name: "Martin Luther", art: aehnlich, text: "Allein Christus, allein die Gnade. Die Trennung der zwei Regimente sieht Barth dagegen kritisch."}
+    - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Von Barth geprägt, vermisst bei ihm später aber eine Antwort für die nichtreligiöse Welt."}
+    - {name: "Anselm von Canterbury", art: aehnlich, text: "An ihm lernte Barth, dass Theologie ein Nach-Denken des Glaubens ist."}
+    - {name: "Friedrich Schleiermacher", art: kritik, text: "Beginnt beim Gefühl des Menschen. Für Barth redet man so am Ende nur über sich selbst."}
+    - {name: "Ludwig Feuerbach", art: kritik, text: "Hält alle Rede von Gott für Rede vom Menschen. Barth: Das gilt für die Religion, nicht für Gottes Offenbarung."}
+    - {name: "Rudolf Bultmann", art: kritik, text: "Will den Glauben vom Menschen und seiner Existenz her auslegen. Barth fürchtet, dass Gott dabei verloren geht."}
+karten:
+  barth-andere: ["Was meint Barth mit Gott als dem „ganz Anderen“?", "Gott gehört nicht zur Welt und ist nicht die Verlängerung menschlicher Ideale. Zwischen Gott und Mensch besteht ein unendlicher Unterschied."]
+  barth-offenbarung: ["Wie erkennt der Mensch nach Barth Gott?", "Nur weil Gott sich selbst offenbart, in Jesus Christus. Kein Weg führt von unten nach oben."]
+  barth-religion: ["Warum kritisiert Barth die Religion?", "Sie ist der Versuch des Menschen, sich Gott selbst zurechtzumachen. Barth nennt sie Unglaube, auch im Christentum."]
+  barth-1914: ["Welches Ereignis erschütterte Barths Vertrauen in die liberale Theologie?", "1914 stellten sich viele seiner theologischen Lehrer hinter die deutsche Kriegspolitik."]
+  barth-barmen: ["Was sagt die erste These von Barmen?", "Jesus Christus ist das eine Wort Gottes, auf das wir zu hören haben. Andere Ereignisse und Mächte sind keine Offenbarung Gottes."]
+karten2:
+  barth-dialektisch: ["Warum heißt diese Theologie *dialektisch*?", "Der Mensch soll von Gott reden, kann es aber nicht. Beides muss man zugleich sagen, Ja und Nein."]
+  barth-brunner: ["Worum ging es im Streit mit Emil Brunner?", "Ob es im Menschen einen Anknüpfungspunkt für Gottes Wort gibt. Barth antwortete mit einer Schrift namens *Nein!*"]
+  barth-koenig: ["Was heißt Königsherrschaft Christi?", "Kein Lebensbereich ist Christus entzogen, auch die Politik nicht. Gegenmodell zu einer strengen Trennung der zwei Reiche."]
+  barth-positivismus: ["Was meint Bonhoeffer mit „Offenbarungspositivismus“?", "Den Vorwurf, Barth stelle Glaubenssätze einfach hin, nach dem Motto: Friss, Vogel, oder stirb."]
+  barth-schuld: ["Welches Versäumnis hat Barth später eingeräumt?", "Dass die Barmer Erklärung zur Verfolgung der Juden schweigt."]
+---
+
+## Leben
+
+Barth wurde in Basel als Sohn eines Theologen geboren. Von 1911 bis 1921 war er Pfarrer im Arbeiterdorf Safenwil. Er half, Gewerkschaften aufzubauen, und hieß deshalb „der rote Pfarrer“. Sein *Römerbrief* machte ihn berühmt und ohne Doktortitel zum Professor. In Bonn verweigerte er 1934 den unbeschränkten Eid auf Hitler und verlor 1935 seine Stelle. Danach lehrte er in Basel, bis er in den Ruhestand ging.
+
+::: {.mehr titel="Mehr aus dem Leben"}
+Im Herbst 1914 unterschrieben 93 deutsche Gelehrte einen Aufruf, der den Krieg rechtfertigte. Darunter waren Theologen, die Barth verehrt hatte. Er sah darin den Bankrott ihrer ganzen Lehre: Wer Gott und Kultur so eng verbindet, segnet am Ende auch Kanonen.
+
+Jeden Morgen hörte Barth Mozart. Er vermutete, dass die Engel unter sich Mozart spielen. In Basel predigte er oft im Gefängnis. Zu seinem Leben gehört auch eine schwierige Geschichte: Seine engste Mitarbeiterin Charlotte von Kirschbaum lebte jahrzehntelang mit in seinem Haus, neben Frau und Kindern. Ihr Anteil an der *Dogmatik* wurde lange verschwiegen.
+:::
+
+## Grundgedanken
+
+### Gott ist Gott
+
+Viele Theologen des 19. Jahrhunderts fragten nach der Religion im Menschen: nach Gefühl, Gewissen, Kultur. Barth hält das für einen Irrweg. Wer beim Menschen anfängt, kommt nie über den Menschen hinaus. Darin hat [Feuerbach](../philosophie/feuerbach.qmd) recht. Gott ist kein besseres Ich und kein höchster Wert. Er ist der *ganz Andere*. Er steht nicht am Ende unserer Suche, sondern kommt uns entgegen.
+
+::: {.mehr titel="Genauer: Religion ist Unglaube"}
+Der Satz steht in der *Kirchlichen Dogmatik* (§ 17). Er richtet sich nicht gegen andere Religionen, sondern zuerst gegen das Christentum. Wo Menschen sich Gott selbst ausdenken oder sich mit frommen Leistungen absichern, bauen sie einen Götzen. *Wahre* Religion gibt es nach Barth nur so, wie es einen gerechtfertigten Sünder gibt: durch Gnade.
+
+**Folge für die [Gottesbeweise](../../gottesbeweise/index.qmd):** Barth braucht sie nicht. Ein Gott, den man beweisen könnte, wäre ein Teil unserer Welt.
+:::
+
+### Offenbarung in Christus
+
+Woher weiß Barth das alles, wenn der Mensch Gott nicht erkennen kann? Weil Gott gesprochen hat. Sein Wort hat drei Gestalten:
+
+1. **Jesus Christus** selbst,
+2. die **Bibel**, die von ihm Zeugnis gibt,
+3. die **Predigt**, die dieses Zeugnis weitergibt.
+
+Die Bibel *ist* also nicht einfach Gottes Wort, sie *wird* es, wenn Gott durch sie spricht.
+
+::: {.mehr titel="Genauer: Vom Nein zum Ja"}
+Im *Römerbrief* betont Barth den Abstand. Später überwiegt das Ja. 1956 hielt er einen Vortrag über *Die Menschlichkeit Gottes*: Gott will gerade nicht ohne den Menschen sein. In der Lehre von der Erwählung wendet er sich gegen Calvin. Gott hat nicht die einen zum Heil und die anderen zur Verdammnis bestimmt. In Christus nimmt er die Verwerfung auf sich selbst und erwählt den Menschen. Ob dann am Ende *alle* gerettet werden, ließ Barth offen.
+:::
+
+### Barmen: Theologie wird politisch
+
+Die „Deutschen Christen“ sahen in Hitler und im Volk eine Offenbarung Gottes. Barths Theologie enthielt die Antwort schon:
+
+> Jesus Christus, wie er uns in der Heiligen Schrift bezeugt wird, ist das eine Wort Gottes, das wir zu hören, dem wir im Leben und im Sterben zu vertrauen und zu gehorchen haben.
+>
+> Barmer Theologische Erklärung, These 1 (1934)
+
+Wer nur auf *ein* Wort hört, kann keinem Führer glauben. Mehr dazu unter [Barmen 1934](../../religion/kirche.qmd#barmen-1934).
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Kein Gespräch möglich:** Wenn nur Offenbarung zählt, was sagt man Menschen, die sie nicht teilen? Die katholische Theologie und viele evangelische halten an der Vernunft als Brücke fest.
+- **Bonhoeffer** warf ihm *Offenbarungspositivismus* vor.
+- **Andere Religionen:** Spricht Gott nur in Christus? Für den Dialog der Religionen ist das schwierig.
+- **Wirkung:** Barth gilt vielen als wichtigster evangelischer Theologe des 20. Jahrhunderts. Nach 1945 warb er für Versöhnung mit Deutschland und wandte sich gegen Atomwaffen.
+
+## Lückentext
+
+::: {.lueckentext extra="Gefühl|Vernunft|Luther|Kultur"}
+Für Barth ist Gott der ganz [Andere]{.luecke}. Der Mensch erkennt ihn nur durch [Offenbarung]{.luecke}. Bekannt wurde er mit der Auslegung des [Römerbriefs]{.luecke auch="Römerbrief"}. 1934 entwarf er die Erklärung von [Barmen]{.luecke}. Nach ihrer ersten These ist Jesus Christus das eine [Wort]{.luecke} Gottes. Sein unvollendetes Hauptwerk heißt *Kirchliche* [Dogmatik]{.luecke}. Weil er den Eid auf [Hitler]{.luecke} nicht unbeschränkt leisten wollte, verlor er seine Stelle.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Karl Barth"}
+:::

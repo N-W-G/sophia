@@ -1,0 +1,122 @@
+---
+title: "Epikur"
+person:
+  id: epikur
+  geboren: -341
+  gestorben: -270
+  lebensdaten: "um 341 bis 271/270 v. Chr."
+  orte: "Samos, Athen"
+  epoche: antike
+  richtungen: [hedonismus, materialismus]
+  kurz: "Das Ziel des Lebens ist Lust. Gemeint ist aber nicht Luxus, sondern ein Leben ohne Schmerz und ohne Angst."
+  abstract: "Epikur gründete in Athen eine Schule in einem Garten. Philosophie soll nach ihm heilen: von der Angst vor den Göttern, vor dem Tod und vor dem Schmerz. Höchstes Gut ist die Lust, verstanden als Freiheit von Schmerz und als Seelenruhe (*Ataraxie*). Wer seine Wünsche prüft und wenig braucht, ist am sichersten glücklich. Freundschaft ist wichtiger als Reichtum und Macht."
+  werke:
+    - titel: "Brief an Menoikeus"
+      jahr: "um 300 v. Chr."
+      inhalt: "Kurze Zusammenfassung seiner Ethik, gut zum Einstieg. Man ist nie zu jung und nie zu alt zum Philosophieren. Götter und Tod muss man nicht fürchten. Wünsche soll man unterscheiden, und Klugheit ist die Grundlage von allem."
+      extern: {name: "Überliefert bei Diogenes Laertios, Buch X, englisch bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/57342"}
+    - titel: "Hauptlehrsätze (*Kyriai doxai*)"
+      jahr: "um 300 v. Chr."
+      inhalt: "Vierzig kurze Sätze zum Auswendiglernen. Die ersten vier vertreiben die vier Ängste: vor den Göttern, vor dem Tod, davor, das Gute nicht zu erreichen, und vor dem Schmerz."
+    - titel: "Lukrez: Über die Natur der Dinge"
+      jahr: "um 55 v. Chr."
+      inhalt: "Nicht von Epikur selbst. Der römische Dichter Lukrez stellt dessen Lehre von Atomen, Seele und Welt in Versen dar. Das Gedicht ist die ausführlichste Quelle, denn von Epikurs vielen Schriften ist fast alles verloren."
+  verwandt:
+    - {name: "Vorsokratiker", art: aehnlich, text: "Von Demokrit stammt die Lehre von den Atomen. Epikur ergänzt eine kleine zufällige Abweichung ihrer Bahn, damit Freiheit möglich bleibt."}
+    - {name: "Jeremy Bentham", art: aehnlich, text: "Auch für ihn zählen nur Lust und Leid. Er fragt aber nach dem Glück aller, nicht nach der eigenen Ruhe."}
+    - {name: "John Stuart Mill", art: aehnlich, text: "Verteidigt Epikur gegen den Vorwurf, eine Lehre für Schweine zu vertreten: Der Mensch hat höhere Freuden."}
+    - {name: "Epiktet", art: kritik, text: "Der Stoiker sucht ebenfalls innere Ruhe, aber durch Pflicht und Tugend. Lust hält er für kein Ziel."}
+    - {name: "Aristoteles", art: kritik, text: "Glück ist Tätigkeit nach der Vernunft. Lust begleitet sie, ist aber nicht das Ziel."}
+    - {name: "Immanuel Kant", art: kritik, text: "Wer das Glück zum Maßstab macht, verfehlt das Moralische. Dieses verlangt Pflicht ohne Rücksicht auf Lust."}
+karten:
+  epikur-lust: ["Was meint Epikur mit Lust?", "Vor allem keinen Schmerz im Körper und keine Unruhe in der Seele. Nicht: möglichst viel Genuss."]
+  epikur-ataraxie: ["Was ist *Ataraxie*?", "Seelenruhe, wörtlich Unerschütterlichkeit: ein Zustand ohne Angst und Aufregung."]
+  epikur-tod: ["Warum geht der Tod uns nach Epikur nichts an?", "Gut und schlecht ist nur, was man empfindet. Solange wir da sind, ist der Tod nicht da. Ist er da, empfinden wir nichts mehr."]
+  epikur-wuensche: ["Welche drei Arten von Wünschen unterscheidet Epikur?", "Natürlich und notwendig (Essen, Schutz), natürlich und nicht notwendig (feines Essen), weder natürlich noch notwendig (Ruhm, Macht)."]
+  epikur-garten: ["Was war an Epikurs Schule ungewöhnlich?", "Im Garten (*Kepos*) lebten Freunde zusammen, darunter auch Frauen und Sklaven."]
+karten2:
+  epikur-goetter: ["Leugnet Epikur die Götter?", "Nein. Sie sind selig und kümmern sich nicht um uns. Deshalb muss man sie nicht fürchten."]
+  epikur-rechnen: ["Soll man nach Epikur jede Lust wählen?", "Nein. Man rechnet ab: Manche Lust bringt später mehr Schmerz, mancher Schmerz später mehr Lust."]
+  epikur-hedonismus: ["Unterschied zwischen Epikur und dem heutigen Wort „Hedonist“?", "Heute denkt man an Party und Konsum. Epikur lobt Brot, Wasser und Freunde."]
+  epikur-nagel: ["Was wendet Thomas Nagel gegen Epikurs Satz über den Tod ein?", "Der Tod kann ein Übel sein, auch wenn man ihn nicht spürt, weil er einem etwas *nimmt*, nämlich weiteres Leben."]
+  epikur-politik: ["Welchen Rat gibt Epikur zur Politik?", "Sich möglichst herauszuhalten und im Verborgenen zu leben. Politik bringt Unruhe."]
+---
+
+## Leben
+
+Epikur wuchs auf der Insel Samos auf, seine Eltern stammten aus Athen. Um 306 v. Chr. kaufte er in Athen ein Haus mit Garten. Dort lebte er mit Freunden, auch mit Frauen und Sklaven, was damals auffiel. Er litt lange an Nierensteinen. In einem Brief von seinem letzten Tag schreibt er, die Freude an früheren Gesprächen wiege die Schmerzen auf.
+
+::: {.mehr titel="Gerüchte über den Garten"}
+Gegner erzählten von Gelagen und Ausschweifungen. Aus Epikurs Texten ergibt sich ein anderes Bild. Er bittet einen Freund um ein Stück Käse, damit er einmal üppig essen könne. In Athen lebte man damals unter fremder Herrschaft, die alten Stadtstaaten hatten ihre Macht verloren. Vielleicht suchten deshalb viele das Glück nicht mehr in der Politik, sondern im eigenen Leben. Die zweite große Schule dieser Zeit ist die [Stoa](../../denkrichtungen/ethik.qmd#hedonismus-und-stoa).
+:::
+
+## Grundgedanken
+
+### Philosophie als Medizin
+
+Was macht Menschen unglücklich? Nach Epikur vor allem vier Ängste. Gegen jede gibt es ein Mittel:
+
+| Angst | Mittel |
+|---|---|
+| vor den Göttern | Sie sind glücklich und kümmern sich nicht um uns. |
+| vor dem Tod | Er geht uns nichts an. |
+| nicht genug zu bekommen | Was man wirklich braucht, ist leicht zu haben. |
+| vor dem Schmerz | Starker Schmerz ist kurz, langer meist erträglich. |
+
+### Der Tod geht uns nichts an
+
+> Der Tod geht uns nichts an. Denn was sich aufgelöst hat, empfindet nichts, und was nichts empfindet, geht uns nichts an.
+>
+> *Hauptlehrsatz* 2 (eigene Übersetzung)
+
+**So ist das Argument gebaut:**
+
+1. Gut und schlecht ist für uns nur, was wir empfinden.
+2. Wer tot ist, empfindet nichts.
+3. Also ist der Tod für uns weder gut noch schlecht.
+
+::: {.mehr titel="Genauer: Überzeugt das?"}
+Man kann bei Satz 1 ansetzen. Wer betrogen wird und es nie erfährt, dem ist trotzdem etwas Schlimmes geschehen. Thomas Nagel sagt deshalb (*Der Tod*, 1970): Der Tod ist ein Übel, weil er uns etwas *wegnimmt*. Lukrez hält dagegen: Vor deiner Geburt warst du auch nicht da, und das hat dich nie gestört. Und noch eine Grenze: Epikur nimmt uns die Angst vor dem *Totsein*. Die Angst vor dem *Sterben* oder um die, die zurückbleiben, ist damit noch nicht weg.
+
+**Im Religionsunterricht** ist Epikur das Gegenbild zur christlichen Hoffnung, siehe [Tod und Auferstehung](../../religion/hoffnung.qmd#tod-und-auferstehung).
+:::
+
+### Wünsche prüfen
+
+Lust ist das Ziel, aber nicht jede Lust ist klug. Epikur teilt die Wünsche ein:
+
+- **Natürlich und notwendig:** satt sein, Schutz, Freunde. Erfülle sie.
+- **Natürlich, nicht notwendig:** feines Essen. Nimm es, wenn es da ist, aber hänge nicht daran.
+- **Weder noch:** Ruhm, Macht, Reichtum. Sie haben keine Grenze, also machen sie nie zufrieden.
+
+::: {.mehr titel="Genauer"}
+Epikur unterscheidet Lust in *Bewegung* (ich trinke, weil ich Durst habe) und Lust in *Ruhe* (ich habe keinen Durst mehr). Die zweite ist das Ziel, und sie lässt sich nicht beliebig steigern. Wer schmerzfrei ist, dem kann Luxus nur noch Abwechslung bieten. Deshalb braucht das glückliche Leben wenig. Die Gegenfrage liegt nahe: Ist „keinen Schmerz haben“ schon Glück, oder nur die Abwesenheit von Unglück?
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Zu wenig:** Wer nur Ruhe sucht, verzichtet vielleicht auch auf Liebe, Risiko und Einsatz für andere.
+- **Rückzug:** Wenn alle im Verborgenen leben, wer kümmert sich dann um Recht und Staat?
+- **Die Erlebnismaschine:** Robert Nozick zweifelt, dass nur Gefühle zählen. [Probiere es selbst aus](../../gedankenexperimente/index.qmd#die-erlebnismaschine).
+- **Theodizee:** Epikur wird die bekannte Frage zugeschrieben, warum ein guter und mächtiger Gott das Übel zulässt. Sie ist erst bei dem Christen Laktanz überliefert, siehe [Theodizee](../../denkrichtungen/theologie.qmd#theodizee).
+- **Wirkung:** Über Lukrez kam der Atomismus in die Neuzeit. [Karl Marx](marx.qmd) schrieb seine Doktorarbeit über Demokrit und Epikur.
+
+## Lückentext
+
+::: {.lueckentext extra="Tugend|Stoa|Ruhm|Akademie"}
+Epikur lehrte in Athen in einem [Garten]{.luecke}. Höchstes Gut ist für ihn die [Lust]{.luecke}. Er meint damit Freiheit von [Schmerz]{.luecke auch="Schmerzen"} und die Seelenruhe, griechisch [Ataraxie]{.luecke auch="Ataraxia"}. Der [Tod]{.luecke} geht uns nichts an, weil wir dann nichts mehr [empfinden]{.luecke auch="spüren|fühlen"}. Von Demokrit übernimmt er die Lehre von den [Atomen]{.luecke auch="Atome"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Epikur"}
+:::
+
+## Zum Weiterlesen
+
+[Epicurus](https://plato.stanford.edu/entries/epicurus/) in der Stanford Encyclopedia of Philosophy
