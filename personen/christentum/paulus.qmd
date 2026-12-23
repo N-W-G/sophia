@@ -1,0 +1,114 @@
+---
+title: "Paulus"
+person:
+  id: paulus
+  bekanntheit: 1
+  geboren: 5
+  gestorben: 64
+  lebensdaten: "vermutlich vor 10 bis nach 60"
+  orte: "Tarsus, Damaskus, Korinth, Rom"
+  epoche: antike
+  richtungen: [urchristentum]
+  kurz: "Vor Gott zählt nicht, was du leistest oder woher du kommst. Es zählt das Vertrauen."
+  abstract: "Paulus war Jude und Pharisäer und verfolgte zuerst die Anhänger Jesu. Dann wurde er ihr wichtigster Missionar. Er brachte den Glauben an Jesus zu Menschen, die keine Juden waren, und verlangte von ihnen weder Beschneidung noch Speisegebote. Seine Briefe sind die ältesten Texte des Neuen Testaments, älter als die Evangelien. Fast alle großen Theologen nach ihm haben sich an ihnen abgearbeitet."
+  werke:
+    - titel: "Erster Brief an die Thessalonicher"
+      jahr: "um 50"
+      inhalt: "Wohl die älteste erhaltene christliche Schrift. Paulus tröstet eine junge Gemeinde, die um ihre Toten trauert."
+    - titel: "Erster Brief an die Korinther"
+      jahr: "um 54"
+      inhalt: "Antworten auf Streit in der Gemeinde. Enthält das *Hohelied der Liebe* (Kapitel 13) und das älteste Zeugnis der Auferweckung (Kapitel 15)."
+    - titel: "Brief an die Galater"
+      jahr: "um 55"
+      inhalt: "Ein zorniger Brief: Wer an Christus glaubt, muss nicht erst Jude werden."
+    - titel: "Brief an die Römer"
+      jahr: "um 56"
+      inhalt: "Sein gedanklich dichtester Brief über Sünde, Gerechtigkeit, Glaube und die bleibende Erwählung Israels."
+  verwandt:
+    - {name: "Augustinus", art: aehnlich, text: "Entwickelt aus dem Römerbrief seine Lehre von Sünde und Gnade."}
+    - {name: "Martin Luther", art: aehnlich, text: "Findet bei ihm die Rechtfertigung allein aus Glauben."}
+    - {name: "Karl Barth", art: aehnlich, text: "Beginnt mit seiner Auslegung des Römerbriefs eine neue Theologie."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Wirft ihm vor, aus dem Leben Jesu eine Lehre von Schuld und Jenseits gemacht zu haben."}
+karten:
+  paul-wer: ["Wer war Paulus?", "Ein jüdischer Pharisäer aus Tarsus. Er verfolgte erst die Christen und wurde dann ihr wichtigster Missionar unter Nichtjuden."]
+  paul-briefe: ["Warum sind die Briefe des Paulus so wichtig?", "Sie sind die ältesten Schriften des Neuen Testaments, entstanden etwa 50 bis 60 n. Chr. Sieben gelten sicher als echt."]
+  paul-rechtfertigung: ["Was meint Paulus mit Rechtfertigung?", "Gott nimmt den Menschen an, weil er vertraut, nicht weil er das Gesetz erfüllt (Röm 3,28)."]
+  paul-gleich: ["Was sagt Gal 3,28?", "In Christus zählen die Unterschiede zwischen Jude und Grieche, Sklave und Freiem, Mann und Frau nicht mehr."]
+karten2:
+  paul-konzil: ["Worum ging es beim Apostelkonzil?", "Ob Nichtjuden sich beschneiden lassen müssen, um Christen zu werden. Paulus setzte durch: Nein."]
+  paul-neu: ["Wie lesen viele Forscher heute die „Werke des Gesetzes“?", "Eher als Zeichen jüdischer Zugehörigkeit (Beschneidung, Speisegebote) und nicht als Versuch, sich den Himmel zu verdienen."]
+  paul-israel: ["Was sagt Paulus in Röm 9–11 über Israel?", "Gott hat sein Volk nicht verstoßen. Die Erwählung bleibt."]
+  paul-frauen: ["Warum ist sein Bild der Frau umstritten?", "Er nennt Frauen als Mitarbeiterinnen und Junia unter den Aposteln. In 1 Kor 14 sollen Frauen aber schweigen. Viele halten das für einen späteren Zusatz."]
+---
+
+## Leben
+
+Paulus, mit jüdischem Namen Saulus, stammte aus Tarsus in der heutigen Türkei. Nach der Apostelgeschichte war er römischer Bürger und verdiente sein Geld als Zeltmacher. Er verfolgte die ersten Christen. Dann, so sagt er selbst, zeigte Gott ihm seinen Sohn (Gal 1,16). Danach reiste er jahrelang durch Kleinasien und Griechenland und gründete Gemeinden. Er wurde verhaftet und nach Rom gebracht. Dort ist er wahrscheinlich hingerichtet worden.
+
+::: {.mehr titel="Vom Saulus zum Paulus?"}
+Die Redensart stimmt nicht ganz. Er trug wohl beide Namen, einen jüdischen und einen römischen. Er wechselte auch nicht einfach die Religion, denn das Christentum gab es noch nicht als eigene. Er blieb Jude und war überzeugt, dass der Messias gekommen ist.
+
+Die Szene mit Licht und Stimme vor Damaskus erzählt die Apostelgeschichte (Kapitel 9). Er selbst beschreibt das Erlebnis viel knapper. Den irdischen Jesus hat er vermutlich nie getroffen.
+:::
+
+## Grundgedanken
+
+### Angenommen ohne Leistung
+
+> So halten wir nun dafür, daß der Mensch gerecht werde ohne des Gesetzes Werke, allein durch den Glauben.
+>
+> Röm 3,28, Lutherbibel 1912 (das Wort *allein* hat Luther ergänzt)
+
+Vor Gott hat niemand etwas vorzuweisen, alle sind schuldig geworden (Röm 3,23f.). Trotzdem nimmt Gott sie an, und zwar umsonst. *Glaube* heißt hier vor allem Vertrauen.
+
+::: {.mehr titel="Genauer: Was sind „Werke des Gesetzes“?"}
+Luther las es so: Kein Mensch kann sich den Himmel mit guten Taten verdienen. Seit den 1970er Jahren widersprechen viele Forscher. Das Judentum lehrte nämlich gar nicht, dass man sich Gottes Liebe erarbeiten muss.
+
+Paulus ging es demnach um eine praktische Frage: Müssen Nichtjuden sich beschneiden lassen und koscher essen, um dazuzugehören? Beides kann zusammenpassen. Wer angenommen ist, muss vorher nichts erfüllen.
+:::
+
+### Eine Gemeinschaft ohne Rangordnung
+
+> Hier ist kein Jude noch Grieche, hier ist kein Knecht noch Freier, hier ist kein Mann noch Weib; denn ihr seid allzumal einer in Christo Jesu.
+>
+> Gal 3,28, Lutherbibel 1912
+
+Die Gemeinde vergleicht er mit einem Körper: Das Auge kann zur Hand nicht sagen, es brauche sie nicht (1 Kor 12,21).
+
+::: {.mehr titel="Kritik: Wie ernst war es ihm damit?"}
+Die Sklaverei hat Paulus nicht angegriffen. Er bittet Philemon nur, seinen Sklaven Onesimus wie einen Bruder aufzunehmen. Frauen nennt er als Mitarbeiterinnen, und Junia zählt er zu den Aposteln (Röm 16,7). In 1 Kor 14,34 steht dagegen, Frauen sollten in der Versammlung schweigen. Viele halten den Satz für einen späteren Zusatz.
+
+Er rechnete damit, dass die Welt bald endet. Das erklärt, warum er sie kaum umbauen wollte. Die Wirkung seines Satzes reicht trotzdem weiter als er selbst.
+:::
+
+### Die Liebe ist die größte
+
+> Nun aber bleibt Glaube, Hoffnung, Liebe, diese drei; aber die Liebe ist die größte unter ihnen.
+>
+> 1 Kor 13,13, Lutherbibel 1912
+
+Man hört den Text oft bei Hochzeiten. Geschrieben ist er an eine zerstrittene Gemeinde. *Liebe* ist hier kein Gefühl, sondern Geduld mit anstrengenden Leuten.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+Sicher echt sind nach heutiger Forschung sieben Briefe: Römer, 1. und 2. Korinther, Galater, Philipper, 1. Thessalonicher und Philemon. Andere tragen seinen Namen, stammen aber wohl teilweise von Schülern.
+
+## Kritik und Wirkung
+
+- **Gründer des Christentums?** Manche sagen, er habe aus dem Prediger Jesus erst den Gottessohn gemacht. Dagegen spricht: Er zitiert ältere Formeln, die es schon gab (1 Kor 15,3–5).
+- **Folgen für Juden:** Seine Worte über das Gesetz wurden später gegen Juden gewendet. Er selbst schreibt, dass Gott sein Volk nicht verstoßen hat (Röm 11,1f.).
+- **Wirkung:** Augustinus, Luther und Barth beginnen jeweils bei seinem Römerbrief neu. Mehr unter [Urchristentum](../../denkrichtungen/theologie.qmd#urchristentum).
+
+## Lückentext
+
+::: {.lueckentext extra="Priester|Werke|Evangelien"}
+Paulus war zuerst ein [Verfolger]{.luecke} der Christen. Seine [Briefe]{.luecke} sind die ältesten Texte des Neuen Testaments. Er schreibt, dass der Mensch durch [Glauben]{.luecke auch="Vertrauen|den Glauben"} gerecht wird. Nichtjuden müssen sich deshalb nicht [beschneiden]{.luecke} lassen. Die Gemeinde vergleicht er mit einem [Körper]{.luecke auch="Leib"}. Von Glaube, Hoffnung und Liebe ist die [Liebe]{.luecke} die größte.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Paulus"}
+:::

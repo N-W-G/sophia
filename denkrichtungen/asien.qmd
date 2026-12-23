@@ -1,0 +1,93 @@
+---
+title: "Asiatisches Denken"
+subtitle: "Philosophie begann nicht nur in Griechenland. Drei große Wege aus China und Indien."
+karten:
+  asi-konfuz: ["Was ist das Ziel des Konfuzianismus?", "Eine gute Ordnung durch Menschen, die an sich arbeiten: Menschlichkeit (*ren*), gelebte Formen (*li*) und Vorbilder."]
+  asi-dao: ["Was heißt *Dao* und was heißt *wuwei*?", "*Dao* ist der Weg, aus dem alles kommt. *Wuwei* heißt handeln, ohne etwas zu erzwingen."]
+  asi-buddh: ["Was ist der Kern des Buddhismus?", "Leid entsteht durch Festhalten. Wer loslässt, wird frei. Der Weg dahin ist der Achtfache Pfad."]
+karten2:
+  asi-streit: ["Worüber streiten Konfuzianer und Daoisten?", "Konfuzianer: Der Mensch wird durch Bildung und Formen gut. Daoisten: Zu viele Regeln verderben das Natürliche."]
+  asi-natur: ["Wie sehen Mengzi und Xunzi die Natur des Menschen?", "Mengzi: Sie ist im Kern gut und muss gepflegt werden. Xunzi: Sie ist eigennützig und muss geformt werden."]
+  asi-schulen: ["Was unterscheidet Theravada und Mahayana?", "Theravada hält sich an die ältesten Lehrreden. Im Mahayana will der *Bodhisattva* nicht nur sich selbst, sondern alle Wesen befreien."]
+---
+
+## Worum es geht
+
+In Schulbüchern beginnt Philosophie oft bei den Griechen. Zur gleichen Zeit dachten Menschen in China und Indien über dieselben Fragen nach: Wie lebt man gut? Was hält eine Gesellschaft zusammen? Wer bin ich? [Karl Jaspers](../personen/philosophie/jaspers.qmd) nannte diese Jahrhunderte die *Achsenzeit*.
+
+Diese Seite zeigt nur einen kleinen Ausschnitt. Es fehlen zum Beispiel der Hinduismus und die Philosophie Japans.
+
+::: {.mehr titel="Ist das Philosophie oder Religion?"}
+Die Trennung stammt aus Europa und passt hier schlecht. Buddhismus und Daoismus haben Tempel, Mönche und Rituale, aber auch strenge Argumente. Konfuzianer sprechen wenig über Götter und opfern trotzdem den Ahnen.
+
+Auch das Wort *asiatisch* ist grob. China und Indien sind so verschieden wie zwei Kontinente. Und innerhalb jeder Lehre wird gestritten, genau wie in Europa.
+:::
+
+## Konfuzianismus
+
+**Standpunkt:** Der Mensch wird durch Bildung, Übung und gute Beziehungen zum Menschen. Wer führen will, muss Vorbild sein.
+
+**Vertreter:** [Konfuzius](../personen/philosophie/konfuzius.qmd), Mengzi (Menzius), Xunzi, Zhu Xi
+
+**In den Büchern:** Die *Gespräche* des Konfuzius sind kurze Szenen: Ein Schüler fragt, der Meister antwortet, oft jedem anders. Das Buch *Mengzi* argumentiert ausführlicher und mit Beispielen.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Ein kleines Kind droht in einen Brunnen zu fallen. Jeder erschrickt und will es halten, ohne an eine Belohnung zu denken. Für Mengzi zeigt das: Der Keim des Guten steckt in allen. Xunzi widerspricht. Von Natur aus wollen wir haben, was uns nützt. Krummes Holz muss erst gerade gebogen werden.
+
+**Fünf Beziehungen** tragen die Gesellschaft: Herrscher und Beamter, Vater und Sohn, Mann und Frau, älterer und jüngerer Bruder, Freunde.
+
+**Kritik:** Nur die Freunde stehen auf gleicher Höhe. Frauen sollten sich unterordnen. Mozi fand außerdem ungerecht, dass die eigene Familie mehr zählt als Fremde.
+:::
+
+## Daoismus
+
+**Standpunkt:** Alles folgt einem Weg, dem *Dao*. Wer nicht dagegen ankämpft, lebt leichter und erreicht mehr.
+
+**Vertreter:** [Laozi](../personen/philosophie/laozi.qmd), [Zhuangzi](../personen/philosophie/zhuangzi.qmd)
+
+**In den Büchern:** Das *Daodejing* besteht aus 81 knappen, rätselhaften Kapiteln. Das Buch *Zhuangzi* erzählt witzige Geschichten.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Beim Schwimmen gehen Ungeübte unter, *weil* sie strampeln. Wer sich dem Wasser anvertraut, wird getragen. Das ist *wuwei*: nicht nichts tun, sondern nichts erzwingen.
+
+**Gegen [Konfuzius](../personen/philosophie/konfuzius.qmd):** Erst wenn die Menschen nicht mehr von selbst gut sind, redet man ständig von Moral.
+
+**Kritik:** Manche Zustände ändern sich nur, wenn sich jemand anstrengt. Kann man einem Unterdrückten raten, mit dem Strom zu schwimmen?
+:::
+
+## Buddhismus
+
+**Standpunkt:** Leben ist mit Leid verbunden, weil wir an Vergänglichem hängen. Durch Einsicht und Übung kann man davon frei werden.
+
+**Vertreter:** [Buddha](../personen/buddhismus/buddha.qmd), [Nagarjuna](../personen/buddhismus/nagarjuna.qmd), in Japan Dogen, heute der Dalai Lama
+
+**In den Büchern:** Die Lehrreden sind für das Auswendiglernen gemacht und wiederholen sich oft. Dazwischen stehen einprägsame Gleichnisse wie das vom Floß.
+
+::: {.mehr titel="Die wichtigsten Richtungen"}
+| Richtung | Kennzeichen | Verbreitung |
+|---|---|---|
+| Theravada | hält sich an die ältesten Lehrreden | Sri Lanka, Thailand, Myanmar |
+| Mahayana | der *Bodhisattva* will alle Wesen befreien | China, Korea, Japan, Vietnam |
+| Vajrayana | dazu Rituale, Bilder und Lehrer-Schüler-Bindung | Tibet, Mongolei |
+
+**Zen** gehört zum Mahayana. Es setzt auf stilles Sitzen und manchmal auf Rätsel (*Koan*), die das Denken ins Leere laufen lassen.
+:::
+
+::: {.mehr titel="Vergleich mit dem Christentum"}
+| | Buddhismus | Christentum |
+|---|---|---|
+| Problem | Leid durch Begehren und Unwissen | Sünde, Trennung von Gott |
+| Lösung | Einsicht und eigene Übung | Gottes Gnade |
+| Gott | Götter sind möglich, aber nicht entscheidend | ein Gott, der den Menschen liebt |
+| Ich | kein fester Kern | einmalige Person vor Gott |
+| Nächstenliebe | Mitgefühl mit allen Wesen | Liebe zum Nächsten, auch zum Feind |
+
+Die Tabelle vereinfacht. Im Buddhismus des *Reinen Landes* zum Beispiel vertraut man ganz auf die Hilfe des Buddha Amida. Das klingt fast wie Luther.
+
+**Kritik:** Verliert man mit dem Begehren auch den Antrieb, die Welt zu verbessern? Der *engagierte Buddhismus*, etwa Thich Nhat Hanh, sagt Nein: Mitgefühl muss handeln.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Asiatisches Denken"}
+:::

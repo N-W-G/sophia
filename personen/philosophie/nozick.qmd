@@ -1,0 +1,106 @@
+---
+title: "Robert Nozick"
+person:
+  id: nozick
+  bekanntheit: 2
+  nachname: Nozick
+  geboren: 1938
+  gestorben: 2002
+  lebensdaten: "1938–2002"
+  orte: "New York, Cambridge (Massachusetts)"
+  epoche: moderne
+  richtungen: [liberalismus, gerechtigkeit-heute]
+  kurz: "Was du rechtmäßig erworben hast, gehört dir. Auch der Staat darf es nicht einfach umverteilen."
+  abstract: "Nozick ist der wichtigste Gegenspieler von John Rawls. Beide lehrten in Harvard. Rawls wollte Ungleichheit begrenzen, Nozick verteidigte die Freiheit der Einzelnen. Der Staat darf nur vor Gewalt, Diebstahl und Betrug schützen. Alles darüber hinaus verletzt Rechte. Diese Haltung heißt *Libertarismus*. Berühmt sind auch seine Gedankenexperimente, zum Beispiel die Erlebnismaschine."
+  werke:
+    - titel: "Anarchie, Staat, Utopia"
+      jahr: "1974"
+      inhalt: "Teil 1 begründet einen kleinen Staat gegen Anarchisten. Teil 2 lehnt jeden größeren ab. Teil 3 entwirft viele kleine Gemeinschaften, zwischen denen man wählen kann. Witzig und voller Beispiele."
+    - titel: "Philosophical Explanations"
+      jahr: "1981"
+      inhalt: "Über Wissen, Willensfreiheit und das Ich. Will nicht beweisen, sondern verständlich machen."
+    - titel: "Vom richtigen, guten und glücklichen Leben"
+      jahr: "1989"
+      inhalt: "Nachdenkliche Essays. Hier rückt er von seinem früheren politischen Standpunkt etwas ab."
+  verwandt:
+    - {name: "John Locke", art: aehnlich, text: "Von ihm übernimmt er die natürlichen Rechte und das Eigentum."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Niemand darf bloß als Mittel für andere benutzt werden."}
+    - {name: "John Rawls", art: kritik, text: "Talente sind Glück. Darum müssen Ungleichheiten auch den Schwächsten nützen."}
+    - {name: "Karl Marx", art: kritik, text: "Hinter dem „freien“ Vertrag steckt oft bloßer Zwang, weil der eine Hunger hat."}
+    - {name: "Martha Nussbaum", art: kritik, text: "Freiheit braucht Bildung, Gesundheit und Nahrung. Dafür muss der Staat sorgen."}
+karten:
+  noz-minimal: ["Was darf der Minimalstaat bei Nozick?", "Nur schützen: vor Gewalt, Diebstahl und Betrug, und Verträge durchsetzen. Nicht umverteilen."]
+  noz-anspruch: ["Wann ist Besitz nach der Anspruchstheorie gerecht?", "Wenn er rechtmäßig erworben oder freiwillig übertragen wurde. Früheres Unrecht muss berichtigt werden."]
+  noz-chamberlain: ["Was zeigt das Beispiel von Wilt Chamberlain?", "Freiwillige Zahlungen zerstören jede gleiche Verteilung. Wer sie erhalten will, muss ständig in die Freiheit eingreifen."]
+  noz-maschine: ["Was zeigt die Erlebnismaschine?", "Wir wollen nicht nur angenehme Gefühle, sondern wirklich etwas tun und jemand sein."]
+karten2:
+  noz-steuer: ["Womit vergleicht Nozick die Steuer auf Arbeitslohn?", "Mit Zwangsarbeit: Ein Teil der Arbeitszeit gehört dann anderen."]
+  noz-muster: ["Was kritisiert er an *Verteilungsmustern*?", "Sie schauen nur auf das Ergebnis. Es kommt aber darauf an, wie es zustande kam."]
+  noz-einwand: ["Welchen Einwand macht Amartya Sen?", "Eine Hungersnot kann entstehen, ohne dass jemand Eigentumsrechte verletzt. Dann reichen diese Rechte nicht."]
+---
+
+## Leben
+
+Nozick wuchs in Brooklyn als Sohn eines jüdischen Einwanderers aus Russland auf. Als Student war er Sozialist, bis ihn Argumente vom Gegenteil überzeugten. Mit 30 Jahren wurde er Professor in Harvard. Drei Jahre nach Rawls’ *Theorie der Gerechtigkeit* schrieb er die Antwort darauf und gewann den National Book Award. Danach wandte er sich anderen Themen zu.
+
+## Grundgedanken
+
+### Rechte sind Grenzen
+
+> Einzelne haben Rechte, und es gibt Dinge, die ihnen kein Mensch und keine Gruppe antun darf (ohne ihre Rechte zu verletzen).
+>
+> *Anarchy, State, and Utopia*, Vorwort, eigene Übersetzung
+
+Damit beginnt sein Buch. Wenn das stimmt, bleibt für den Staat wenig Platz. Er soll wie ein Nachtwächter aufpassen, mehr nicht.
+
+::: {.mehr titel="Genauer: Steuern als Zwangsarbeit?"}
+Nimmt dir der Staat den Lohn für fünf Stunden, dann hast du diese Stunden für andere gearbeitet, ob du willst oder nicht. Nozick stellt solche Steuern deshalb neben Zwangsarbeit.
+
+**Dagegen:** Zu Zwangsarbeit wird man geprügelt. Wer Steuern zahlt, kann sich seine Arbeit aussuchen. Außerdem verdient niemand allein: Straßen, Schulen und Gerichte haben andere mitbezahlt.
+:::
+
+### Der Basketballspieler
+
+Alle haben gleich viel Geld. Nun wollen sehr viele den Star Wilt Chamberlain spielen sehen und zahlen ihm gern je 25 Cent. Am Ende ist er reich. Wo ist das Unrecht? Alle haben freiwillig gezahlt.
+
+Nozick folgert: Gerecht ist nicht ein bestimmtes *Ergebnis*, sondern ein sauberer *Weg* dorthin. Das nennt er *Anspruchstheorie*.
+
+::: {.mehr titel="Genauer: Drei Regeln und ein Problem"}
+1. **Aneignung:** Was niemandem gehört, darf man sich nehmen, wenn andere dadurch nicht schlechter dastehen.
+2. **Übertragung:** Schenken und tauschen darf man frei.
+3. **Berichtigung:** Früheres Unrecht muss ausgeglichen werden.
+
+**Das Problem steckt in Regel 3.** Viel Reichtum geht auf Raub, Sklaverei und Kolonien zurück. Nozick gibt das offen zu. Er meint sogar, dafür könnte vorübergehend ein stärkerer Staat nötig sein.
+
+**Zweiter Einwand:** Die Kinder des Stars erben alles, die Kinder der Zuschauer nichts. Sie haben dazu nie Ja gesagt.
+:::
+
+### Die Erlebnismaschine
+
+Eine Maschine gibt dir jedes Erlebnis, das du dir wünschst. Du merkst nicht, dass es nicht echt ist. Gehst du hinein? [Probiere es selbst aus](../../gedankenexperimente/index.qmd#die-erlebnismaschine). Die meisten zögern. Also zählt mehr als das gute Gefühl.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Ohne Fundament:** Thomas Nagel hielt ihm vor, dass er die Rechte nur voraussetzt und nicht begründet.
+- **Hungersnöte:** Amartya Sen zeigte, dass Menschen verhungern können, ohne dass jemand gestohlen hat. Reichen dann Eigentumsrechte?
+- **Wirkung:** Wer weniger Staat und niedrigere Steuern fordert, beruft sich oft auf ihn. Mehr unter [Gerechtigkeit heute](../../denkrichtungen/staat.qmd#gerechtigkeit-heute).
+
+## Lückentext
+
+::: {.lueckentext extra="Utilitarismus|Gleichheit|Marx"}
+Nozick antwortet auf das Buch von [Rawls]{.luecke}. Er erlaubt nur einen [Minimalstaat]{.luecke auch="Nachtwächterstaat"}. Besitz ist gerecht, wenn er rechtmäßig [erworben]{.luecke} oder freiwillig übertragen wurde. Sein Beispiel ist ein [Basketballspieler]{.luecke auch="Sportler"}. Steuern auf Lohn vergleicht er mit [Zwangsarbeit]{.luecke}. Die [Erlebnismaschine]{.luecke} zeigt, dass uns nicht nur Gefühle wichtig sind.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Robert Nozick"}
+:::
+
+## Zum Weiterlesen
+
+[Nozicks politische Philosophie](https://plato.stanford.edu/entries/nozick-political/) in der Stanford Encyclopedia of Philosophy

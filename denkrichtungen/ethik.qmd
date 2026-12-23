@@ -75,7 +75,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Epiktet** war als Sklave geboren. Sein *Handbüchlein* beginnt mit der Unterscheidung, was bei uns liegt (unsere Urteile, unser Wollen) und was nicht (Körper, Besitz, Ruf). Nicht die Dinge beunruhigen uns, sondern unsere Meinungen darüber.
 
-**Kritik am Hedonismus:** Robert Nozick fragt 1974: Würdest du dich an eine Maschine anschließen, die dir ein Leben lang perfekte Erlebnisse vorspielt? Wer Nein sagt, will offenbar mehr als angenehme Gefühle.
+**Kritik am Hedonismus:** [Robert Nozick](../personen/philosophie/nozick.qmd) fragt 1974: Würdest du dich an eine Maschine anschließen, die dir ein Leben lang perfekte Erlebnisse vorspielt? Wer Nein sagt, will offenbar mehr als angenehme Gefühle.
 
 **Kritik an der Stoa:** Wer Armut und Krankheit für gleichgültig erklärt, findet sich vielleicht zu schnell mit Unrecht ab.
 :::
@@ -196,7 +196,7 @@ Der Unterschied zwischen *beschreiben* und *bewerten* hilft: Dass es verschieden
 
 **Standpunkt:** Moral ist nicht einfach gegeben, sondern hat eine Geschichte und dient bestimmten Interessen.
 
-**Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), [Karl Marx](../personen/philosophie/marx.qmd), Michel Foucault
+**Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), [Karl Marx](../personen/philosophie/marx.qmd), [Michel Foucault](../personen/philosophie/foucault.qmd)
 
 **In den Büchern:** Die *Genealogie der Moral* nennt sich im Untertitel „eine Streitschrift“. Nietzsche argumentiert mit Wortgeschichte, Psychologie und bewusster Provokation.
 

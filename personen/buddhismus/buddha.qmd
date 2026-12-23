@@ -1,0 +1,110 @@
+---
+title: "Buddha"
+person:
+  id: buddha
+  bekanntheit: 1
+  geboren: -563
+  gestorben: -483
+  lebensdaten: "wohl 5. Jh. v. Chr. (früher: 563–483 v. Chr.)"
+  orte: "Lumbini, Bodhgaya, Sarnath, Kushinagar"
+  epoche: antike
+  richtungen: [buddhismus]
+  kurz: "Leben ist mit Leid verbunden, weil wir festhalten, was vergeht. Man kann lernen, loszulassen."
+  abstract: "Siddhartha Gautama verließ der Überlieferung nach ein reiches Elternhaus, um einen Weg aus dem Leid zu suchen. Weder Luxus noch strenges Fasten halfen. Unter einem Baum kam er zur Einsicht und hieß seitdem *Buddha*, der Erwachte. Er lehrte die *Vier Edlen Wahrheiten* und den *Achtfachen Pfad*. Einen Schöpfergott braucht seine Lehre nicht. Auch ein festes Ich sucht man nach ihm vergeblich."
+  werke:
+    - titel: "Lehrreden (Palikanon)"
+      jahr: "mündlich überliefert, ab dem 1. Jh. v. Chr. aufgeschrieben"
+      inhalt: "Der Buddha hat nichts geschrieben. Die Lehrreden (*Sutta*) sind eine von drei Abteilungen, daneben stehen Ordensregeln und philosophische Ausarbeitungen."
+      extern: {name: "Auswahl, übersetzt von Karl Eugen Neumann, bei Zeno.org", url: "http://www.zeno.org/Philosophie/M/Gotamo+Buddho/Die+Reden+Gotamo+Buddhos"}
+    - titel: "Dhammapada"
+      jahr: "Teil des Palikanons"
+      inhalt: "423 kurze Verse über Geist, Zorn, Glück und Achtsamkeit. Guter Einstieg."
+      extern: {name: "Englische Übersetzung bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/2017"}
+  verwandt:
+    - {name: "Nagarjuna", art: aehnlich, text: "Denkt seine Lehre weiter: Nichts besteht aus sich selbst."}
+    - {name: "Arthur Schopenhauer", art: aehnlich, text: "Fand im Buddhismus seine eigene Einsicht wieder: Wollen ist Leiden, Mitleid ist gut."}
+    - {name: "David Hume", art: aehnlich, text: "Findet im eigenen Inneren auch kein Ich, nur ein Bündel von Wahrnehmungen."}
+    - {name: "Stoiker", art: aehnlich, text: "Auch sie wollen frei werden von dem, woran das Herz hängt."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Achtet den Buddhismus, sieht in ihm aber eine müde Abkehr vom Leben."}
+karten:
+  budd-wahrheiten: ["Wie lauten die Vier Edlen Wahrheiten?", "Es gibt Leid. Es hat eine Ursache: das Begehren. Es kann enden. Der Weg dahin ist der Achtfache Pfad."]
+  budd-name: ["Was bedeutet *Buddha*?", "Der Erwachte. Es ist ein Ehrentitel, kein Name."]
+  budd-mitte: ["Was ist der Mittlere Weg?", "Ein Weg zwischen Genusssucht und Selbstquälerei."]
+  budd-nichtich: ["Was besagt die Lehre vom Nicht-Ich (*anatta*)?", "Hinter Körper, Gefühlen und Gedanken steckt kein fester, bleibender Kern."]
+karten2:
+  budd-pfeil: ["Was sagt das Gleichnis vom Giftpfeil?", "Wer getroffen ist, lässt sich behandeln und fragt nicht erst nach dem Schützen. Grübeln über letzte Fragen heilt nicht."]
+  budd-floss: ["Was sagt das Gleichnis vom Floß?", "Die Lehre bringt ans andere Ufer. Danach soll man sie nicht mit sich herumtragen."]
+  budd-karma: ["Was bedeutet Karma?", "Tat: Was man mit Absicht tut, hat Folgen für einen selbst, auch über den Tod hinaus."]
+  budd-nirwana: ["Was ist das Nirwana?", "Wörtlich *Verlöschen*: das Ende von Gier, Hass und Verblendung und damit des Kreislaufs der Geburten."]
+---
+
+## Leben
+
+Siddhartha Gautama kam aus einer angesehenen Familie an der Grenze des heutigen Nepal. Der Legende nach sah er bei Ausfahrten einen Alten, einen Kranken, einen Toten und einen Bettelmönch. Mit 29 Jahren verließ er Frau und Kind. Er hungerte sich als Asket fast zu Tode, gab das auf und erlebte mit 35 unter einem Feigenbaum sein *Erwachen*. Danach zog er 45 Jahre lehrend durch Nordindien und gründete Orden für Mönche und auch für Nonnen.
+
+::: {.mehr titel="Legende und Geschichte"}
+Die Lebensgeschichte wurde erst lange nach seinem Tod ausgeschmückt. Auch die Jahreszahlen sind unsicher. Früher rechnete man mit 563 bis 483 v. Chr. Heute nehmen viele an, dass er erst um 400 v. Chr. starb. Nonnen nahm er der Überlieferung nach nur zögernd auf und stellte sie unter die Mönche.
+:::
+
+## Grundgedanken
+
+### Die Vier Edlen Wahrheiten
+
+Sie sind gebaut wie ein Arztbesuch:
+
+1. **Befund:** Leben ist mit Leid (*dukkha*) verbunden. Auch Schönes vergeht.
+2. **Ursache:** Durst, also Begehren und Festhalten.
+3. **Aussicht:** Das Leid kann enden.
+4. **Behandlung:** der Achtfache Pfad.
+
+::: {.mehr titel="Genauer: Der Achtfache Pfad"}
+- **Einsicht:** rechte Sicht, rechte Absicht
+- **Verhalten:** rechte Rede, rechtes Handeln, rechter Lebensunterhalt
+- **Übung:** rechtes Bemühen, rechte Achtsamkeit, rechte Sammlung
+
+Es ist keine Treppe. Alle acht gehören zusammen wie Speichen eines Rades.
+
+**Einwand:** Ist jedes Begehren schlecht? Ohne den Wunsch nach Gerechtigkeit ändert sich nichts. Gemeint ist eher das *Anhaften*, das nicht loslassen kann.
+:::
+
+### Kein festes Ich
+
+Was bist *du*? Dein Körper hat sich verändert, deine Gedanken wechseln ständig. Der Buddha findet nur Vorgänge, keinen Besitzer. Spätere Buddhisten vergleichen das mit einem Wagen: Räder, Achse und Deichsel gibt es, aber keinen „Wagen“ noch dazu.
+
+::: {.mehr titel="Genauer: Wer wird dann wiedergeboren?"}
+Buddhisten antworten mit dem Bild einer Flamme, die eine andere anzündet. Es ist nicht dieselbe, aber auch nicht unabhängig von der ersten. **Frage zum Weiterdenken:** Wenn es kein festes Ich gibt, wer ist dann für eine Tat von vor zehn Jahren verantwortlich?
+:::
+
+### Erst den Pfeil herausziehen
+
+Ist die Welt ewig? Lebt man nach dem Tod weiter? Der Buddha beantwortet solche Fragen nicht. Wer von einem vergifteten Pfeil getroffen ist, fragt auch nicht zuerst nach dem Namen des Schützen. Auch die eigene Lehre soll kein Besitz werden:
+
+> Als Floß, ihr Mönche, will ich euch die Lehre weisen, zum Entrinnen tauglich, nicht zum Festhalten.
+>
+> *Mittlere Sammlung*, 22. Rede, übersetzt von Karl Eugen Neumann
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Pessimistisch?** So klingt es für viele im Westen. Buddhisten widersprechen: Ein Arzt, der eine Krankheit nennt, ist kein Pessimist.
+- **Nicht immer friedlich:** In Myanmar und Sri Lanka haben auch Mönche Gewalt gegen Minderheiten gerechtfertigt.
+- **Wirkung:** Hunderte Millionen Menschen folgen heute seiner Lehre. Achtsamkeit wird auch in der Psychologie benutzt, meist ohne den religiösen Teil. Mehr unter [Buddhismus](../../denkrichtungen/asien.qmd#buddhismus).
+
+## Lückentext
+
+::: {.lueckentext extra="Gott|Seele|Opfer"}
+*Buddha* heißt der [Erwachte]{.luecke}. Die erste Wahrheit sagt, dass es [Leid]{.luecke} gibt. Seine Ursache ist das [Begehren]{.luecke auch="Durst"}. Der Weg heraus ist der [Achtfache]{.luecke} Pfad. Zwischen Luxus und Selbstquälerei liegt der [Mittlere]{.luecke} Weg. Die Lehre ist wie ein [Floß]{.luecke}: zum Übersetzen da, nicht zum Festhalten.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Buddha"}
+:::
+
+## Zum Weiterlesen
+
+[Buddha](https://plato.stanford.edu/entries/buddha/) in der Stanford Encyclopedia of Philosophy

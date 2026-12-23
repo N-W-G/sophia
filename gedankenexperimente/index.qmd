@@ -103,7 +103,7 @@ Dann zählt für dich, wie sich das Leben *anfühlt*. Das ist der Kern des [Hedo
 **Gegen dich:** Deine Freunde in der Maschine gibt es nicht. Wäre es dir egal, wenn deine jetzigen Freunde dich nur spielten, solange du es nie merkst?
 :::
 ::: {.wahl titel="Nein"}
-**Robert Nozick** erwartet diese Antwort. Wir wollen etwas *tun* und nicht nur das Gefühl haben, es zu tun. Wir wollen *jemand sein*. Also ist Lust nicht das Einzige, was zählt.
+**[Robert Nozick](../personen/philosophie/nozick.qmd)** erwartet diese Antwort. Wir wollen etwas *tun* und nicht nur das Gefühl haben, es zu tun. Wir wollen *jemand sein*. Also ist Lust nicht das Einzige, was zählt.
 
 **Gegen dich:** Vielleicht hängst du nur am Gewohnten. Der Philosoph Felipe De Brigard drehte die Frage um: Du bist *schon* in der Maschine, willst du heraus? Knapp die Hälfte der Befragten wollte bleiben.
 :::

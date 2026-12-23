@@ -18,7 +18,21 @@ karten2:
 
 ## Worum es geht
 
-Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von außen, ob er vernünftig ist. Diese Seite behandelt das Christentum. Andere Religionen sollen später eigene Bereiche bekommen.
+Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von außen, ob er vernünftig ist. Diese Seite behandelt das Christentum. Zum Buddhismus siehe [Asiatisches Denken](asien.qmd#buddhismus), zum Islam [Islamische Philosophie](metaphysik.qmd#islamische-philosophie).
+
+## Urchristentum
+
+**Standpunkt:** Jesus ist auferweckt worden, und in ihm hat Gott allen Menschen die Tür geöffnet.
+
+**Vertreter:** [Paulus](../personen/christentum/paulus.qmd), die Evangelisten
+
+**In den Büchern:** Die Briefe des Paulus sind echte Briefe an echte Gemeinden mit Grüßen, Ärger und Dank. Man hört nur eine Seite des Gesprächs.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** In Antiochia aßen Christen jüdischer und nichtjüdischer Herkunft gemeinsam. Als strenge Leute aus Jerusalem kamen, zog sich Petrus vom gemeinsamen Tisch zurück. Paulus stellte ihn vor allen zur Rede (Gal 2,11–14). An der Tischordnung hing die Frage, wer dazugehört.
+
+**Kritik:** Hat Paulus aus der Botschaft *Jesu* vom Reich Gottes eine Botschaft *über* Jesus gemacht? Viele sehen beides verbunden: Wer Jesus als auferweckt glaubt, muss auch über ihn selbst reden.
+:::
 
 ## Patristik
 
@@ -60,7 +74,7 @@ Man muss die Gegenseite also erst so stark wie möglich machen. Als Übung für 
 
 **Standpunkt:** Gott ist unmittelbar in der Seele zu erfahren.
 
-**Vertreter:** Hildegard von Bingen, Mechthild von Magdeburg, [Meister Eckhart](../personen/christentum/eckhart.qmd)
+**Vertreter:** [Hildegard von Bingen](../personen/christentum/hildegard.qmd), Mechthild von Magdeburg, [Meister Eckhart](../personen/christentum/eckhart.qmd)
 
 **In den Büchern:** Meister Eckhart predigt auf Deutsch über die *Abgeschiedenheit*, das Loslassen von allem, was nicht Gott ist.
 
@@ -96,7 +110,7 @@ Man muss die Gegenseite also erst so stark wie möglich machen. Als Übung für 
 | [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd) | Glaube ist ein Sprung, kein Beweis. | *Furcht und Zittern* (1843) |
 | [Karl Barth](../personen/christentum/barth.qmd) | Gott ist der ganz Andere und wird nur durch Offenbarung erkannt. | *Der Römerbrief* (1919, neu 1922) |
 | [Rudolf Bultmann](../personen/christentum/bultmann.qmd) | Das Neue Testament muss entmythologisiert werden. | *Neues Testament und Mythologie* (1941) |
-| Paul Tillich | Gott ist das, was uns unbedingt angeht. | *Systematische Theologie* (1951–1963) |
+| [Paul Tillich](../personen/christentum/tillich.qmd) | Gott ist das, was uns unbedingt angeht. | *Systematische Theologie* (1951–1963) |
 | [Dietrich Bonhoeffer](../personen/christentum/bonhoeffer.qmd) | Christsein heißt Nachfolge in der Welt. | *Nachfolge* (1937), *Widerstand und Ergebung* (postum 1951) |
 | [Karl Rahner](../personen/christentum/rahner.qmd) | Jeder Mensch ist auf Gott hin offen. | *Grundkurs des Glaubens* (1976) |
 | [Dorothee Sölle](../personen/christentum/soelle.qmd) | Gott leidet mit und braucht unser Handeln. | *Leiden* (1973) |
@@ -172,7 +186,7 @@ Barth übernimmt damit Feuerbachs Kritik und richtet sie gegen die *Religion*. D
 
 **Hiob:** In der Bibel erklären die Freunde Hiobs Leid mit seiner Schuld. Gott gibt ihnen unrecht. Hiob, der klagt und streitet, hat richtig geredet. Eine Erklärung bekommt auch er nicht.
 
-**Protest:** Iwan Karamasow will bei Dostojewski die Eintrittskarte zurückgeben. Keine künftige Harmonie sei die Tränen eines einzigen gequälten Kindes wert. Theologinnen und Theologen wie Johann Baptist Metz sagen deshalb: Die Frage darf man nicht beantworten, man muss sie wachhalten.
+**Protest:** Iwan Karamasow will bei Dostojewski die Eintrittskarte zurückgeben. Keine künftige Harmonie sei die Tränen eines einzigen gequälten Kindes wert. Theologinnen und Theologen wie [Johann Baptist Metz](../personen/christentum/metz.qmd) sagen deshalb: Die Frage darf man nicht beantworten, man muss sie wachhalten.
 :::
 
 ## Karteikarten

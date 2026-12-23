@@ -49,7 +49,7 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 
 **Standpunkt:** Wirklich sind die einzelnen Dinge. Jedes besteht aus Stoff und Form; die Form ist im Ding, nicht jenseits davon.
 
-**Vertreter:** [Aristoteles](../personen/philosophie/aristoteles.qmd), Averroes, [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd)
+**Vertreter:** [Aristoteles](../personen/philosophie/aristoteles.qmd), [Averroes](../personen/philosophie/averroes.qmd), [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd)
 
 **In den Büchern:** Die *Metaphysik* untersucht Begriffe wie Substanz, Möglichkeit und Wirklichkeit. Sie argumentiert trocken und schrittweise, ohne Bilder. Thomas baut in der *Summa theologiae* seine Lehre von Gott darauf auf.
 
@@ -64,6 +64,22 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 | Zweck | Wozu? | die Ehrung des Gottes |
 
 **Kritik:** Die neuzeitliche Naturwissenschaft fragt fast nur noch nach der Wirkursache. Ein Stein fällt nicht, *um* unten anzukommen. In der Biologie redet man weiter von Zwecken („das Herz ist zum Pumpen da“), meint damit aber das Ergebnis der Evolution.
+:::
+
+## Islamische Philosophie
+
+**Standpunkt:** Vernunft und Offenbarung führen zur selben Wahrheit. Griechisches Denken lässt sich mit dem Islam verbinden.
+
+**Vertreter:** al-Kindi, al-Farabi, Ibn Sina (Avicenna), [Averroes](../personen/philosophie/averroes.qmd) (Ibn Ruschd); Kritiker: al-Ghazali
+
+**In den Büchern:** Die Gelehrten kommentieren Aristoteles Satz für Satz. Averroes schreibt über das Verhältnis zum Koran aber auch ein kurzes Rechtsgutachten.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Ibn Sina stellt sich einen Menschen vor, der frei in der Luft schwebt, nichts sieht, hört oder berührt. Weiß er trotzdem, dass es ihn gibt? Ja, sagt Ibn Sina. Also ist die Seele etwas anderes als der Körper. Rund 600 Jahre später sucht [Descartes](../personen/philosophie/descartes.qmd) auf ähnliche Weise nach Gewissheit.
+
+**Kritik:** Al-Ghazali hielt den Philosophen vor, sie gäben Vermutungen als Beweise aus. Er benutzte dafür selbst Logik.
+
+**Bedeutung für Europa:** Viele Schriften des Aristoteles kamen erst über arabische Übersetzungen und Kommentare an die lateinischen Universitäten. Ohne sie gäbe es Thomas von Aquin so nicht.
 :::
 
 ## Universalienstreit

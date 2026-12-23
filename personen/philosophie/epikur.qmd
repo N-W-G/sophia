@@ -103,7 +103,7 @@ Epikur unterscheidet Lust in *Bewegung* (ich trinke, weil ich Durst habe) und Lu
 
 - **Zu wenig:** Wer nur Ruhe sucht, verzichtet vielleicht auch auf Liebe, Risiko und Einsatz für andere.
 - **Rückzug:** Wenn alle im Verborgenen leben, wer kümmert sich dann um Recht und Staat?
-- **Die Erlebnismaschine:** Robert Nozick zweifelt, dass nur Gefühle zählen. [Probiere es selbst aus](../../gedankenexperimente/index.qmd#die-erlebnismaschine).
+- **Die Erlebnismaschine:** [Robert Nozick](nozick.qmd) zweifelt, dass nur Gefühle zählen. [Probiere es selbst aus](../../gedankenexperimente/index.qmd#die-erlebnismaschine).
 - **Theodizee:** Epikur wird die bekannte Frage zugeschrieben, warum ein guter und mächtiger Gott das Übel zulässt. Sie ist erst bei dem Christen Laktanz überliefert, siehe [Theodizee](../../denkrichtungen/theologie.qmd#theodizee).
 - **Wirkung:** Über Lukrez kam der Atomismus in die Neuzeit. [Karl Marx](marx.qmd) schrieb seine Doktorarbeit über Demokrit und Epikur.
 

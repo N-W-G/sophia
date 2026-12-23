@@ -6,7 +6,7 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 
 | Pfad | Inhalt |
 |---|---|
-| `personen/<bereich>/<id>.qmd` | eine Seite pro Person; Bereiche bisher `philosophie`, `christentum`. Weitere Religionen = neuer Ordner |
+| `personen/<bereich>/<id>.qmd` | eine Seite pro Person; Bereiche bisher `philosophie`, `christentum`, `buddhismus`. Weitere Religionen = neuer Ordner, Eintrag in `_quarto.yml` und `personen/index.qmd`, Farbe `--so-<bereich>` in `hell.scss`, `dunkel.scss` und `lebensbilder.css` |
 | `denkrichtungen/`, `gottesbeweise/`, `quiz/` | Themenseiten |
 | `gedankenexperimente/` | neun Entscheidungsfragen mit Gegenargument zu jeder Antwort |
 | `religion/` | sechs Themenseiten zum Religionsabitur, geordnet nach den Inhaltsfeldern |
@@ -38,11 +38,11 @@ Abgefragt wird nur, was jemand aufnimmt (Wunsch des Nutzers, damit es nicht zu v
 
 **Pflicht (Vorgabe des Nutzers):** Alles, was in den Abiturvorgaben NRW steht, muss hier vorkommen, in Philosophie und beiden Religionslehren. Jedes Jahr die neuen Vorgaben prüfen und `abitur.yml` ergänzen; der Build bricht ab, wenn dort eine Person ohne Seite steht.
 
-Der Nutzer will möglichst viele im Unterricht behandelte Philosophen und Theologen. Die Vorsokratiker haben bewusst eine gemeinsame Seite. Ebenso die Stoiker. Nächste sinnvolle Personen: Plotin, Averroes, Fichte, Foucault, Nozick, Apel.
+Der Nutzer will möglichst viele im Unterricht behandelte Philosophen und Theologen. Die Vorsokratiker haben bewusst eine gemeinsame Seite. Ebenso die Stoiker. Nächste sinnvolle Personen: Plotin, Fichte, Apel, Gutiérrez, Ratzinger, Zwingli, Montesquieu, Voltaire, Husserl, Gadamer, Horkheimer, Avicenna, Maimonides, Mengzi.
 
 `bekanntheit:` (Pflichtfeld unter `person:`) ist 1 (bekannteste), 2 oder 3 (weniger bekannt). Danach richtet sich, was Zeitstrahl und Personenliste in welcher Stufe zeigen. Wie auf einer Landkarte bringt Hineinzoomen im Zeitstrahl mehr Namen. Suche, Denkrichtung und „Nur Abitur“ gehen immer über alle Stufen.
 
-Ohne Porträt, weil kein in Deutschland sicher freies Bild bekannt ist: Rawls, Popper, Anselm, Camus, Kuhn, Gehlen, Plessner, Bultmann. Bei Meister Eckhart ist gar kein echtes Bildnis überliefert.
+Ohne Porträt, weil kein in Deutschland sicher freies Bild bekannt ist: Rawls, Popper, Anselm, Camus, Kuhn, Gehlen, Plessner, Bultmann, Tillich, Metz, Buber, Foucault, Nozick, Jaspers, Nagarjuna. Bei Meister Eckhart ist gar kein echtes Bildnis überliefert.
 
 ## Recht
 

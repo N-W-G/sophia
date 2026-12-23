@@ -71,8 +71,8 @@ def misch(a, farbe, anteil):
 
 hexa = lambda h: [int(h[i:i + 2], 16) for i in (1, 3, 5)]
 for name, bild, band, farben in [
-    ("hell", hell, BAHN["hell"], ["#2a2118", "#5a4a37", "#1a5558", "#7f2346", "#22552f", "#8a2916", "#6d4604"]),
-    ("dunkel", dunkel, BAHN["dunkel"], ["#f0e6d3", "#c9b99f", "#93d3c7", "#f2abc2", "#a0d6a5", "#f6aa96", "#edc47a"])]:
+    ("hell", hell, BAHN["hell"], ["#2a2118", "#5a4a37", "#1a5558", "#7f2346", "#6b4a0b", "#22552f", "#8a2916", "#6d4604"]),
+    ("dunkel", dunkel, BAHN["dunkel"], ["#f0e6d3", "#c9b99f", "#93d3c7", "#f2abc2", "#f0c36a", "#a0d6a5", "#f6aa96", "#edc47a"])]:
     for flaeche, b in (("Grund", bild), ("Bahn", misch(bild, *band))):
         l = np.quantile(leucht(b), [.0005, .9995])
         k = {h: round(min((max(leucht(hexa(h)), x) + .05) / (min(leucht(hexa(h)), x) + .05) for x in l), 1) for h in farben}

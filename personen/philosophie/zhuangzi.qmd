@@ -1,0 +1,88 @@
+---
+title: "Zhuangzi"
+person:
+  id: zhuangzi
+  bekanntheit: 3
+  geboren: -365
+  gestorben: -290
+  lebensdaten: "um 365–290 v. Chr."
+  orte: "Staat Song (China)"
+  epoche: antike
+  richtungen: [daoismus, skeptizismus]
+  kurz: "Bin ich ein Mensch, der vom Schmetterling träumt, oder ein Schmetterling, der träumt, ein Mensch zu sein?"
+  abstract: "Zhuangzi (auch Dschuang Dsi) ist nach Laozi der wichtigste Denker des Daoismus und einer der witzigsten Autoren der Philosophie. In kurzen Geschichten zeigt er, dass jeder die Welt von seinem Platz aus sieht. Was nützlich, schön oder richtig ist, hängt davon ab, wer fragt. Frei wird, wer sich nicht an einen Standpunkt klammert und seine Sache so übt, dass sie von selbst geht."
+  werke:
+    - titel: "Zhuangzi (Das wahre Buch vom südlichen Blütenland)"
+      jahr: "4. bis 2. Jh. v. Chr."
+      inhalt: "33 Kapitel mit Gleichnissen, Gesprächen und Spott. Die ersten sieben, die *inneren Kapitel*, gelten am ehesten als sein eigenes Werk."
+      extern: {name: "Übersetzung von Richard Wilhelm bei Zeno.org", url: "http://www.zeno.org/Philosophie/M/Zhuang+Zi+(Dschuang+Dsi)/Das+wahre+Buch+vom+s%C3%BCdlichen+Bl%C3%BCtenland"}
+  verwandt:
+    - {name: "Laozi", art: aehnlich, text: "Teilt mit ihm das Dao und das Nicht-Erzwingen."}
+    - {name: "David Hume", art: aehnlich, text: "Auch er zweifelt freundlich und lebt trotzdem gern."}
+    - {name: "René Descartes", art: kritik, text: "Kennt denselben Zweifel am Traum, will ihn aber mit einer sicheren Wahrheit beenden."}
+    - {name: "Konfuzius", art: kritik, text: "Tritt im Buch als Figur auf und muss sich oft belehren lassen."}
+karten:
+  zhua-traum: ["Was erzählt der Schmetterlingstraum?", "Zhuangzi träumt, ein Schmetterling zu sein. Beim Aufwachen weiß er nicht, wer hier wen geträumt hat."]
+  zhua-koch: ["Was lehrt die Geschichte vom Koch?", "Wer den natürlichen Linien folgt, arbeitet mühelos. Sein Messer wird nie stumpf."]
+  zhua-standpunkt: ["Was meint Zhuangzi mit den vielen Standpunkten?", "Nützlich, groß oder richtig ist etwas immer nur von einem bestimmten Platz aus."]
+karten2:
+  zhua-fische: ["Worum geht es bei der Freude der Fische?", "Ob man wissen kann, was ein anderer fühlt. Zhuangzi meint: Ich weiß es aus meiner eigenen Freude hier am Fluss."]
+  zhua-schildkroete: ["Warum lehnt Zhuangzi ein hohes Amt ab?", "Er will lieber wie eine lebende Schildkröte im Schlamm sein als eine tote, die im Tempel verehrt wird."]
+  zhua-baum: ["Wie kann Nutzlosigkeit nützen?", "Der krumme Baum taugt nicht als Bauholz. Deshalb wird er nicht gefällt und wird alt."]
+---
+
+## Leben
+
+Sicher ist fast nichts. Zhuangzi soll einen kleinen Posten in einem „Lackgarten“ gehabt und arm gelebt haben. Ein König bot ihm einen Ministerposten an. Er lehnte ab. Als er im Sterben lag, wollten seine Schüler ihn prächtig begraben. Er sagte, Himmel und Erde seien ihm Sarg genug.
+
+## Grundgedanken
+
+### Der Schmetterlingstraum
+
+> Nun weiß ich nicht, ob Dschuang Dschou geträumt hat, daß er ein Schmetterling sei, oder ob der Schmetterling geträumt hat, daß er Dschuang Dschou sei, obwohl doch zwischen Dschuang Dschou und dem Schmetterling sicher ein Unterschied ist.
+>
+> *Zhuangzi* II, 12, übersetzt von Richard Wilhelm
+
+Kannst du beweisen, dass du gerade wach bist?
+
+::: {.mehr titel="Genauer: Vergleich mit Descartes"}
+[Descartes](descartes.qmd) stellt fast zweitausend Jahre später dieselbe Frage. Ihm macht sie Angst, er sucht festen Boden und findet das *Ich denke*. Zhuangzi bleibt gelassen. Ihm geht es um die *Wandlung der Dinge*: Vielleicht bin ich gar nicht so fest umrissen, wie ich glaube.
+:::
+
+### Der Koch und das Messer
+
+Ein Koch zerlegt ein Rind wie im Tanz. Seit neunzehn Jahren hat er sein Messer nicht geschliffen. Er hackt nicht, er findet die Zwischenräume. So sieht *wuwei* aus: Können, das man nicht mehr merkt. Wer ein Instrument spielt oder Sport macht, kennt das.
+
+### Die Freude der Fische
+
+Zhuangzi sieht Fische springen und sagt: Sie freuen sich. Sein Freund Hui widerspricht: Du bist kein Fisch, woher willst du das wissen? Zhuangzi antwortet: Du bist nicht ich, woher willst du wissen, dass ich es nicht weiß?
+
+::: {.mehr titel="Genauer: Kann man wissen, was andere fühlen?"}
+Hui hat die bessere Logik. Trotzdem behandeln wir andere ständig so, als wüssten wir, wie es ihnen geht, und meist zu Recht. Heute stellt sich die Frage bei Tieren neu. Haben sie Freude und Schmerz, dann hat das Folgen dafür, wie wir mit ihnen umgehen. Vergleiche [Singer](singer.qmd).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Alles egal?** Wenn jeder Standpunkt gleich gut ist, kann man auch Unrecht nicht mehr verurteilen. Zhuangzi zieht sich lieber zurück.
+- **Widerspruch:** Auch der Satz, alles hänge vom Standpunkt ab, kommt von einem Standpunkt. Das Buch weiß das und beendet viele Gespräche mit einer Frage.
+- **Wirkung:** Chinesische Dichtung und Malerei, der Zen-Buddhismus, im deutschen Sprachraum [Buber](buber.qmd), der 1910 eine Auswahl herausgab.
+
+## Lückentext
+
+::: {.lueckentext extra="Vogel|Minister|Tiger"}
+Zhuangzi träumte, er sei ein [Schmetterling]{.luecke}. Der [Koch]{.luecke} muss sein Messer nie schleifen. Am Fluss streitet er mit Hui über die Freude der [Fische]{.luecke}. Lieber als ein Amt ist ihm das Leben einer [Schildkröte]{.luecke} im Schlamm. Er gehört zum [Daoismus]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Zhuangzi"}
+:::
+
+## Zum Weiterlesen
+
+[Zhuangzi](https://plato.stanford.edu/entries/zhuangzi/) in der Stanford Encyclopedia of Philosophy

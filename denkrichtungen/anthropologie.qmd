@@ -86,7 +86,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 **Standpunkt:** Der Mensch hat kein festes Wesen. Er muss wählen, wer er sein will.
 
-**Vertreter:** [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd), [Martin Heidegger](../personen/philosophie/heidegger.qmd), Karl Jaspers, [Jean-Paul Sartre](../personen/philosophie/sartre.qmd), [Simone de Beauvoir](../personen/philosophie/beauvoir.qmd), [Albert Camus](../personen/philosophie/camus.qmd)
+**Vertreter:** [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd), [Martin Heidegger](../personen/philosophie/heidegger.qmd), [Karl Jaspers](../personen/philosophie/jaspers.qmd), [Jean-Paul Sartre](../personen/philosophie/sartre.qmd), [Simone de Beauvoir](../personen/philosophie/beauvoir.qmd), [Albert Camus](../personen/philosophie/camus.qmd)
 
 **In den Büchern:** Sartre verteidigt in *Der Existentialismus ist ein Humanismus* (1946) seine Lehre in einem leicht lesbaren Vortrag. Ein Brieföffner wird nach einem Plan gemacht, der Mensch nicht. Der Text gehört zum [NRW-Abitur 2029](../quellen.qmd). De Beauvoir überträgt den Gedanken in *Das andere Geschlecht* (1949) auf Frauen: Man kommt nicht als Frau zur Welt, man wird es.
 
@@ -98,6 +98,22 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 **Unwahrhaftigkeit:** Wer sagt „Ich kann nicht anders, ich bin eben so“, macht sich nach Sartre zu einem Ding.
 
 **Kritik:** Wie frei ist jemand, der arm, krank oder unterdrückt ist? De Beauvoir nimmt das ernster als der frühe Sartre: Freiheit braucht Umstände, in denen man sie nutzen kann. **Heidegger** war Mitglied der NSDAP. Seine *Schwarzen Hefte* enthalten antisemitische Stellen. Wie weit das sein Denken prägt, wird gestritten.
+:::
+
+## Dialogphilosophie
+
+**Standpunkt:** Der Mensch wird erst durch andere zum Ich.
+
+**Vertreter:** [Martin Buber](../personen/philosophie/buber.qmd), Franz Rosenzweig, [Emmanuel Levinas](../personen/philosophie/levinas.qmd)
+
+**In den Büchern:** Buber schreibt *Ich und Du* (1923) fast wie ein Gedicht. Levinas beschreibt in *Totalität und Unendlichkeit* (1961), was geschieht, wenn mich jemand ansieht.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Jemand erzählt dir von seinem Kummer. Du kannst überlegen, was ihm fehlt und welcher Rat passt. Oder du hörst wirklich zu. Im ersten Fall ist er für dich ein *Es*, im zweiten ein *Du*.
+
+**Der Unterschied:** Bei Buber begegnen sich zwei gegenseitig. Bei Levinas bin ich dem anderen verpflichtet, auch wenn nichts zurückkommt.
+
+**Kritik:** Wie wird aus der Begegnung von zweien eine gerechte Gesellschaft für Millionen? Dafür braucht es Regeln, die für alle gelten, auch für die, denen ich nie begegne.
 :::
 
 ## Freiheit und Determinismus

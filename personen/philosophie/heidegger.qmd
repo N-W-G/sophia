@@ -76,7 +76,7 @@ Trends und Likes sind ein gutes Beispiel. Wer entscheidet, was „man“ gerade 
 Fast alles kann ein anderer für mich tun, nur nicht sterben. Der Tod ist *mein* Tod. Wer das nicht verdrängt, merkt: Meine Zeit ist begrenzt, also kommt es darauf an, was ich mit ihr anfange. Das nennt Heidegger *eigentlich* leben.
 
 ::: {.mehr titel="Genauer und Kritik"}
-Gemeint ist nicht, ständig ans Sterben zu denken. **Einwände:** Heidegger sagt nicht, *wofür* man sich entscheiden soll. Entschlossen kann auch ein Fanatiker sein. Emmanuel Levinas hält dagegen: Wichtiger als mein Tod ist der des anderen, denn er fordert mich.
+Gemeint ist nicht, ständig ans Sterben zu denken. **Einwände:** Heidegger sagt nicht, *wofür* man sich entscheiden soll. Entschlossen kann auch ein Fanatiker sein. [Emmanuel Levinas](levinas.qmd) hält dagegen: Wichtiger als mein Tod ist der des anderen, denn er fordert mich.
 :::
 
 ### Technik

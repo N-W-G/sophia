@@ -48,7 +48,7 @@ karten2:
 
 ## Leben
 
-Schopenhauer war der Sohn eines reichen Kaufmanns und sollte selbst einer werden. Als Jugendlicher reiste er durch Europa und sah in Toulon Sträflinge in Ketten. Er verglich das später mit der Erfahrung des jungen Buddha. Nach dem Tod des Vaters konnte er vom Erbe leben und studieren. Mit dreißig Jahren hatte er sein Hauptwerk fertig. Fast niemand kaufte es. In Berlin legte er seine Vorlesung auf dieselbe Stunde wie der berühmte [Hegel](hegel.qmd) und blieb nahezu ohne Hörer. Ab 1833 lebte er zurückgezogen in Frankfurt.
+Schopenhauer war der Sohn eines reichen Kaufmanns und sollte selbst einer werden. Als Jugendlicher reiste er durch Europa und sah in Toulon Sträflinge in Ketten. Er verglich das später mit der Erfahrung des jungen [Buddha](../buddhismus/buddha.qmd). Nach dem Tod des Vaters konnte er vom Erbe leben und studieren. Mit dreißig Jahren hatte er sein Hauptwerk fertig. Fast niemand kaufte es. In Berlin legte er seine Vorlesung auf dieselbe Stunde wie der berühmte [Hegel](hegel.qmd) und blieb nahezu ohne Hörer. Ab 1833 lebte er zurückgezogen in Frankfurt.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Er hielt sich Pudel, die er *Atman* nannte, nach dem indischen Wort für Seele oder Atem. Mit seiner Mutter Johanna, einer damals bekannten Schriftstellerin, zerstritt er sich endgültig. Als einer der ersten europäischen Philosophen nahm er indische Schriften ernst, die Upanischaden und den Buddhismus. Berühmt wurde er erst mit über sechzig.

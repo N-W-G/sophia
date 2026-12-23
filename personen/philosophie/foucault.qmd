@@ -1,0 +1,118 @@
+---
+title: "Michel Foucault"
+person:
+  id: foucault
+  bekanntheit: 2
+  nachname: Foucault
+  geboren: 1926
+  gestorben: 1984
+  lebensdaten: "1926–1984"
+  orte: "Poitiers, Paris"
+  epoche: moderne
+  richtungen: [machtkritik, moralkritik]
+  kurz: "Macht sitzt nicht nur oben. Sie steckt in Schulen, Akten und Regeln und formt, wer wir sind."
+  abstract: "Foucault untersuchte, wie Gesellschaften bestimmen, was als verrückt, kriminell oder normal gilt. Dafür ging er in Archive und las Krankenakten, Gefängnisordnungen und alte Lehrbücher. Sein Ergebnis: Macht verbietet nicht nur, sie bringt auch etwas hervor, zum Beispiel Wissen, Gewohnheiten und unser Bild von uns selbst. Was uns selbstverständlich vorkommt, ist geworden. Also könnte es auch anders sein."
+  werke:
+    - titel: "Wahnsinn und Gesellschaft"
+      jahr: "1961"
+      inhalt: "Wie Europa begann, Menschen als wahnsinnig auszusondern und einzusperren."
+    - titel: "Die Ordnung der Dinge"
+      jahr: "1966"
+      inhalt: "Jede Zeit hat ein eigenes Raster, nach dem sie Wissen ordnet. Auch *der Mensch* als Gegenstand der Wissenschaft ist jung. Schwierig."
+    - titel: "Überwachen und Strafen"
+      jahr: "1975"
+      inhalt: "Vom öffentlichen Foltern zum Gefängnis. Beginnt mit einer grausamen Hinrichtung und einem Tagesplan. Der beste Einstieg."
+    - titel: "Der Wille zum Wissen (Sexualität und Wahrheit 1)"
+      jahr: "1976"
+      inhalt: "Über Sexualität wird nicht zu wenig, sondern ständig geredet. Enthält seine bekannteste Beschreibung der Macht."
+  verwandt:
+    - {name: "Friedrich Nietzsche", art: aehnlich, text: "Von ihm lernt er die Genealogie: fragen, wie Werte entstanden sind."}
+    - {name: "Jeremy Bentham", art: aehnlich, text: "Entwarf das Panopticon. Für Bentham war es ein Fortschritt, für Foucault ein Bild moderner Macht."}
+    - {name: "Theodor W. Adorno", art: aehnlich, text: "Auch er sieht in der Vernunft der Aufklärung ein Mittel der Herrschaft."}
+    - {name: "Jürgen Habermas", art: kritik, text: "Wenn alles Macht ist, womit begründet Foucault dann seine Kritik?"}
+    - {name: "Karl Marx", art: kritik, text: "Macht hängt an Eigentum und Klasse. Foucault findet sie überall, auch dort, wo es nicht um Geld geht."}
+karten:
+  fouc-macht: ["Was ist neu an Foucaults Begriff der Macht?", "Macht ist kein Besitz der Mächtigen. Sie steckt in Beziehungen überall, und sie bringt etwas hervor, statt nur zu verbieten."]
+  fouc-panopticon: ["Was ist das Panopticon?", "Ein Gefängnisentwurf von Bentham: Vom Turm sieht man alle Zellen, aber die Gefangenen sehen nicht, ob jemand schaut. Also überwachen sie sich selbst."]
+  fouc-disziplin: ["Was heißt Disziplin bei Foucault?", "Übung, Zeitplan, Beobachtung und Prüfung machen Körper nützlich und fügsam, in Kaserne, Fabrik, Klinik und Schule."]
+  fouc-wissen: ["Wie hängen Macht und Wissen zusammen?", "Wer beobachtet und prüft, erzeugt Wissen über Menschen. Dieses Wissen gibt wieder Macht über sie."]
+karten2:
+  fouc-diskurs: ["Was ist ein Diskurs bei Foucault?", "Die Regeln, nach denen in einer Zeit über etwas geredet werden kann und wer als glaubwürdig gilt."]
+  fouc-normal: ["Was meint Normalisierung?", "Menschen werden an einem Durchschnitt gemessen. Abweichungen gelten als Fehler, die man korrigieren muss."]
+  fouc-widerstand: ["Ist man der Macht bei Foucault ausgeliefert?", "Nein. Wo es Macht gibt, gibt es auch Widerstand. Er kommt aber nicht von außen."]
+  fouc-habermas: ["Was wendet Habermas ein?", "Foucault kritisiert Macht, sagt aber nicht, nach welchem Maßstab. Ohne ihn fehlt der Grund, warum man sich wehren soll."]
+---
+
+## Leben
+
+Foucault kam aus einer Arztfamilie in Poitiers. Als schwuler junger Mann erlebte er früh, wie es ist, als *nicht normal* zu gelten. Seit 1970 lehrte er am berühmten Collège de France. Nebenbei gründete er eine Gruppe, die Gefangene über ihre Haft berichten ließ. Er starb 1984 an den Folgen von AIDS.
+
+::: {.mehr titel="Umstrittenes"}
+1978 berichtete er begeistert über die Revolution im Iran und unterschätzte, was danach kam. 1977 unterschrieb er mit anderen französischen Intellektuellen eine Petition zum Sexualstrafrecht und trat für ein niedrigeres Schutzalter ein. Das wird ihm bis heute scharf vorgeworfen. Der Vorwurf von 2021, er habe selbst Kinder missbraucht, wurde nie belegt.
+:::
+
+## Grundgedanken
+
+### Der Turm in der Mitte
+
+Stell dir ein rundes Gefängnis vor. In der Mitte steht ein Turm mit dunklen Fenstern. Du weißt nie, ob gerade jemand schaut. Also benimmst du dich immer. Irgendwann braucht der Turm gar keinen Wärter mehr.
+
+Dieses *Panopticon* hat [Bentham](bentham.qmd) entworfen. Foucault sieht darin ein Bild für die moderne Gesellschaft: Wir überwachen uns selbst.
+
+::: {.mehr titel="Genauer: Und die Schule?"}
+Sitzordnung, Stundenplan, Klingel, Noten, Akten: Vieles davon kam in derselben Zeit auf wie Kasernen und Fabriken. Die *Prüfung* verbindet beides. Sie macht Einzelne sichtbar und vergleicht sie.
+
+> Die Aufklärung, welche die Freiheiten entdeckt hat, hat auch die Disziplinen erfunden.
+>
+> *Überwachen und Strafen*, 1975
+
+**Heute:** Schrittzähler, Lesebestätigungen, Kameras. Passt das Panopticon noch? Ein Unterschied fällt auf: Vieles davon zeigen wir freiwillig.
+:::
+
+### Macht ist überall
+
+> Die Macht ist nicht etwas, was man erwirbt, wegnimmt, teilt, was man bewahrt oder verliert; die Macht ist etwas, was sich von unzähligen Punkten aus und im Spiel ungleicher und beweglicher Beziehungen vollzieht.
+>
+> *Der Wille zum Wissen*, 1976
+
+Macht ist also nicht nur der König, der Nein sagt. Sie zeigt sich auch darin, was als gesunder Körper gilt oder welche Berufe man sich zutraut. Sie *macht* etwas aus uns.
+
+::: {.mehr titel="Genauer: Kann man sich wehren?"}
+> Wo es Macht gibt, gibt es Widerstand.
+>
+> *Der Wille zum Wissen*, 1976
+
+**Beispiel:** Die Medizin erfand im 19. Jahrhundert *den Homosexuellen* als krankhaften Typ. Später nutzten Betroffene genau diesen Namen, um gemeinsam Rechte zu fordern.
+
+**Kritik:** Wenn Macht überall ist, verschwimmt der Unterschied zwischen einer Lehrerin und einem Diktator. Foucault trennte später deutlicher zwischen Macht und *Herrschaft*, in der sich nichts mehr bewegt.
+:::
+
+### Was gilt als normal?
+
+Wer verrückt oder kriminell ist, scheint eine Frage der Tatsachen zu sein. Foucault zeigt, dass sich die Grenzen verschoben haben. Er sagt nicht, dass es keine Krankheiten gibt. Er fragt, *wer* einteilen darf und was das mit den Eingeteilten macht.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Fehlt ein Maßstab?** Er zeigt, was ist, sagt aber selten, was besser wäre. Das hielt ihm vor allem [Habermas](habermas.qmd) vor.
+- **Historische Fehler:** Fachleute haben manche seiner Beispiele korrigiert, etwa zur Geschichte der Irrenhäuser.
+- **Wirkung:** Geschichte, Soziologie, Pädagogik und die Geschlechterforschung, etwa Judith Butler. Mehr unter [Machtkritik](../../denkrichtungen/staat.qmd#machtkritik).
+
+## Lückentext
+
+::: {.lueckentext extra="Geld|Könige|Freiheit"}
+Foucault nutzt Benthams [Panopticon]{.luecke} als Bild moderner Macht. Wer sich beobachtet glaubt, überwacht sich [selbst]{.luecke}. Macht verbietet nicht nur, sie bringt auch etwas [hervor]{.luecke}. Macht und [Wissen]{.luecke} gehören zusammen. Wo es Macht gibt, gibt es auch [Widerstand]{.luecke}. Von [Nietzsche]{.luecke} übernahm er die Methode der Genealogie.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Michel Foucault"}
+:::
+
+## Zum Weiterlesen
+
+[Michel Foucault](https://plato.stanford.edu/entries/foucault/) in der Stanford Encyclopedia of Philosophy

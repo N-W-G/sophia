@@ -1,0 +1,100 @@
+---
+title: "Paul Tillich"
+person:
+  id: tillich
+  bekanntheit: 2
+  nachname: Tillich
+  geboren: 1886
+  gestorben: 1965
+  lebensdaten: "1886–1965"
+  orte: "Starzeddel, Frankfurt am Main, New York, Chicago"
+  epoche: moderne
+  richtungen: [moderne-theologie, existenzphilosophie]
+  kurz: "Gott ist das, was dich unbedingt angeht. Jeder Mensch hat so etwas, die Frage ist nur, was."
+  abstract: "Tillich wollte zwischen Kirche und moderner Welt vermitteln. Theologie muss für ihn auf Fragen antworten, die Menschen wirklich haben: Angst, Schuld, Sinnlosigkeit. Gott ist kein Wesen irgendwo über den Wolken, sondern der Grund, aus dem alles lebt. Reden kann man von ihm nur in Symbolen. 1933 entließen ihn die Nationalsozialisten. In den USA wurde er einer der bekanntesten Theologen des Jahrhunderts."
+  werke:
+    - titel: "Die sozialistische Entscheidung"
+      jahr: "1933"
+      inhalt: "Kritik am Nationalsozialismus und Entwurf eines religiösen Sozialismus. Kurz nach dem Erscheinen verlor er seine Stelle."
+    - titel: "Systematische Theologie"
+      jahr: "1951–1963"
+      inhalt: "Sein Hauptwerk in drei Bänden. Jeder Teil beginnt mit einer Frage des Menschen und sucht dann die christliche Antwort."
+    - titel: "Der Mut zum Sein"
+      jahr: "1952"
+      inhalt: "Vorträge über Angst und Mut. Gut lesbar und auch für Menschen ohne Glauben geschrieben."
+  verwandt:
+    - {name: "Friedrich Schleiermacher", art: aehnlich, text: "Beginnt ebenfalls beim Menschen und seiner Erfahrung."}
+    - {name: "Rudolf Bultmann", art: aehnlich, text: "Will die Mythen deuten, nicht streichen. Tillich hält sie als Symbole für unverzichtbar."}
+    - {name: "Karl Rahner", art: aehnlich, text: "Findet auf katholischer Seite im Menschen eine Offenheit für Gott."}
+    - {name: "Karl Barth", art: kritik, text: "Gott antwortet nicht auf unsere Fragen. Er stellt sie erst."}
+    - {name: "Ludwig Feuerbach", art: kritik, text: "Wenn Gott mein höchstes Anliegen ist, dann rede ich doch nur von mir."}
+karten:
+  till-unbedingt: ["Was ist für Tillich der Gegenstand der Theologie?", "Das, was uns unbedingt angeht: was über unser Sein oder Nichtsein entscheidet."]
+  till-goetze: ["Was ist nach Tillich ein Götze?", "Etwas Vorläufiges, das man behandelt, als wäre es unbedingt: etwa Erfolg oder die Nation."]
+  till-korrelation: ["Was ist die Methode der Korrelation?", "Die Philosophie arbeitet die Fragen des Menschen heraus. Die Theologie bezieht die christliche Botschaft als Antwort darauf."]
+  till-symbol: ["Was unterscheidet ein Symbol von einem Zeichen?", "Ein Zeichen verweist nur. Ein Symbol hat teil an dem, was es zeigt, und öffnet etwas, das sich anders nicht sagen lässt."]
+karten2:
+  till-sein: ["Warum sagt Tillich, Gott sei nicht *ein* Wesen?", "Dann wäre er nur ein Ding neben anderen. Er ist das Sein-Selbst, der Grund von allem."]
+  till-angst: ["Welche drei Formen der Angst nennt er?", "Vor Schicksal und Tod, vor Schuld und Verdammung, vor Leere und Sinnlosigkeit."]
+  till-kritik: ["Was wirft man der Korrelation vor?", "Die Fragen bestimmen schon, welche Antwort passt. Dann hört man nichts Neues mehr."]
+---
+
+## Leben
+
+Tillich war Sohn eines Pfarrers. Als Militärpfarrer erlebte er im Ersten Weltkrieg das Massensterben, danach konnte er nicht weiter reden wie zuvor. Er lehrte unter anderem in Marburg, Dresden und Frankfurt und war Religiöser Sozialist. 1933 wurde er entlassen und ging nach New York. Mit 47 Jahren musste er in einer neuen Sprache neu anfangen. Später lehrte er in Harvard und Chicago.
+
+## Grundgedanken
+
+### Was uns unbedingt angeht
+
+> Das, was uns unbedingt angeht, ist das, was über unser Sein oder Nichtsein entscheidet.
+>
+> *Systematische Theologie* I, Einleitung
+
+Viele Dinge sind wichtig: Noten, Geld, Freunde. Aber was wäre so wichtig, dass ohne es alles zerbräche? Wer das nennt, nennt seinen Gott, auch wenn er ihn nicht so bezeichnet. Darum gibt es für Tillich kaum Menschen ganz ohne Glauben.
+
+::: {.mehr titel="Genauer: Glaube und Götzen"}
+**Beispiel:** Jemand lebt nur für den Beruf. Dann kommt die Kündigung, und alles bricht zusammen. Etwas Vorläufiges hatte den Platz des Unbedingten. Tillich nennt das *Götzendienst*. Das schlimmste Beispiel war für ihn die Nation im Nationalsozialismus.
+
+**Einwand:** Macht er damit nicht auch Atheisten heimlich zu Gläubigen? Manche fühlen sich davon vereinnahmt, ähnlich wie bei Rahners *anonymen Christen*.
+:::
+
+### Frage und Antwort
+
+Tillich verbindet beide Seiten in der *Methode der Korrelation*. Philosophie, Kunst und Psychologie zeigen, was Menschen bedrängt. Die Theologie sagt, was die Botschaft dazu beiträgt. Eine Antwort auf eine Frage, die niemand stellt, nützt nichts.
+
+### Gott ist kein Ding
+
+Gibt es Gott so, wie es Tische gibt? Nein, sagt Tillich. Dann wäre er nur ein besonders großes Ding. Gott ist das *Sein-Selbst*, der Grund, der alles trägt. Fast alles, was wir sagen (Vater, Hirte, König), ist ein *Symbol*.
+
+::: {.mehr titel="Genauer: „Nur“ ein Symbol?"}
+Wer so redet, hat Tillich missverstanden. Ein Straßenschild ist ein Zeichen, man kann es austauschen. Eine Fahne ist ein Symbol: Wer sie verbrennt, trifft Menschen. Symbole haben teil an dem, was sie zeigen. Sie können auch sterben, wenn sie niemandem mehr etwas sagen.
+
+**Kritik:** Kann man zum *Grund des Seins* beten? Viele vermissen einen Gott, der ein Du ist. Vergleiche [Buber](../philosophie/buber.qmd).
+:::
+
+### Mut trotz Angst
+
+Der Mensch weiß, dass er stirbt, dass er schuldig wird und dass alles sinnlos sein könnte. Mut heißt nicht, keine Angst zu haben. Mut heißt, sich trotzdem zu bejahen. Das kann man nach Tillich, weil man schon bejaht *ist*.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Zu angepasst?** Bestimmen unsere Fragen, was Gott antworten darf? So sah es die Schule Barths.
+- **Schwere Begriffe:** *Sein-Selbst* klingt nach Philosophie und wenig nach Bibel.
+- **Wirkung:** Der Religionsunterricht in Deutschland arbeitet bis heute oft *korrelativ*: Er bringt Lebensfragen und Glaubenstradition miteinander ins Gespräch.
+
+## Lückentext
+
+::: {.lueckentext extra="Zeichen|Beweis|Kirche"}
+Gott ist für Tillich das, was uns [unbedingt]{.luecke} angeht. Setzt man etwas Vorläufiges an diese Stelle, wird es zum [Götzen]{.luecke auch="Götze"}. Die Methode, Fragen und Antworten zu verbinden, heißt [Korrelation]{.luecke}. Von Gott kann man nur in [Symbolen]{.luecke} reden. Er ist kein einzelnes Ding, sondern das [Sein-Selbst]{.luecke auch="Sein selbst"}. Wer sich trotz Angst bejaht, hat [Mut]{.luecke} zum Sein.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Paul Tillich"}
+:::

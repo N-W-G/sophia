@@ -1,0 +1,107 @@
+---
+title: "Martin Buber"
+person:
+  id: buber
+  bekanntheit: 2
+  nachname: Buber
+  geboren: 1878
+  gestorben: 1965
+  lebensdaten: "1878–1965"
+  orte: "Wien, Lemberg, Heppenheim, Jerusalem"
+  epoche: moderne
+  richtungen: [dialogphilosophie]
+  kurz: "Ich werde erst ich selbst, wenn ich einem anderen wirklich begegne."
+  abstract: "Buber war jüdischer Religionsphilosoph, Bibelübersetzer und Erzähler. Er unterscheidet zwei Arten, der Welt gegenüberzutreten. Im *Ich-Es* benutze, ordne und beobachte ich. Im *Ich-Du* begegne ich jemandem ganz. Beides braucht man, aber nur in der Begegnung wird man Mensch. In jedem Du klingt für ihn das *ewige Du* an, also Gott. Sein kleines Buch *Ich und Du* wirkt bis in Pädagogik und Therapie."
+  werke:
+    - titel: "Ich und Du"
+      jahr: "1923"
+      inhalt: "Kurz, dichterisch und nicht ganz leicht. Teil 1 beschreibt die beiden Haltungen, Teil 2 die Gesellschaft, Teil 3 Gott als das ewige Du."
+    - titel: "Die Schrift (mit Franz Rosenzweig)"
+      jahr: "ab 1925, vollendet 1961"
+      inhalt: "Neue Übersetzung der hebräischen Bibel. Sie will den Klang des Originals hörbar machen und klingt deshalb fremd."
+    - titel: "Die Erzählungen der Chassidim"
+      jahr: "1949"
+      inhalt: "Kurze Geschichten aus einer frommen Bewegung des osteuropäischen Judentums. Ein leichter Einstieg."
+    - titel: "Gottesfinsternis"
+      jahr: "1953"
+      inhalt: "Warum die moderne Welt Gott nicht mehr sieht. Wie bei einer Sonnenfinsternis hat sich etwas dazwischengeschoben."
+  verwandt:
+    - {name: "Ludwig Feuerbach", art: aehnlich, text: "Von ihm hat er den Gedanken, dass der Mensch erst in Ich und Du ganz ist."}
+    - {name: "Søren Kierkegaard", art: aehnlich, text: "Auch bei ihm zählt die gelebte Beziehung mehr als das System. Buber vermisst aber die Mitmenschen."}
+    - {name: "Karl Jaspers", art: aehnlich, text: "Findet Wahrheit ebenfalls im Gespräch von Mensch zu Mensch."}
+    - {name: "Emmanuel Levinas", art: kritik, text: "Die Begegnung ist nicht gegenseitig. Der andere steht über mir und fordert mich."}
+    - {name: "Martin Heidegger", art: kritik, text: "Bei ihm ist der Mensch am Ende allein vor seinem Tod, hält Buber ihm vor."}
+karten:
+  bub-grundworte: ["Welche zwei Grundworte unterscheidet Buber?", "*Ich-Du* (Begegnung) und *Ich-Es* (benutzen, beobachten, ordnen)."]
+  bub-begegnung: ["Wie lautet Bubers bekanntester Satz?", "„Alles wirkliche Leben ist Begegnung.“"]
+  bub-ewig: ["Was ist das ewige Du?", "Gott. Er kann nie zum Es werden, also nie zum Gegenstand. Er wird in jeder echten Begegnung mit angesprochen."]
+  bub-es: ["Ist die Es-Welt für Buber schlecht?", "Nein. Ohne sie kann man nicht leben. Wer aber *nur* in ihr lebt, verfehlt das Menschsein."]
+karten2:
+  bub-ich: ["Was heißt: „Der Mensch wird am Du zum Ich“?", "Das Ich ist nicht zuerst fertig da und sucht dann Kontakt. Es entsteht in der Beziehung, schon beim Säugling."]
+  bub-finsternis: ["Was meint Gottesfinsternis?", "Gott ist nicht tot. Etwas hat sich zwischen uns und ihn geschoben, vor allem das Denken in Ich-Es."]
+  bub-politik: ["Wofür trat Buber in Palästina ein?", "Für eine Verständigung zwischen Juden und Arabern in einem gemeinsamen Staat."]
+---
+
+## Leben
+
+Buber war drei, als seine Mutter die Familie verließ. Er wuchs bei den Großeltern in Lemberg auf. Für die verpasste Begegnung mit ihr erfand er später das Wort *Vergegnung*. Er sammelte chassidische Geschichten, schrieb *Ich und Du* und übersetzte mit Franz Rosenzweig die Bibel. In der NS-Zeit stärkte er die jüdische Erwachsenenbildung, bis er Redeverbot bekam. 1938 ging er nach Jerusalem. 1953 nahm er den Friedenspreis des Deutschen Buchhandels an, was manche in Israel ihm vorwarfen.
+
+## Grundgedanken
+
+### Zwei Arten zu leben
+
+> Alles wirkliche Leben ist Begegnung.
+>
+> *Ich und Du*, 1923
+
+Eine Ärztin betrachtet einen Patienten: Blutdruck, Alter, Befund. Das ist *Ich-Es*, und es ist nötig. Dann sieht sie auf, und beide sehen sich an. Für einen Augenblick ist er kein Fall. Das ist *Ich-Du*.
+
+::: {.mehr titel="Genauer: Kann man das machen?"}
+Eine Begegnung lässt sich nicht herstellen. Sie braucht beide und immer ein Stück *Gnade*, wie Buber sagt. Und sie bleibt nicht: Jedes Du wird wieder zum Es, sobald ich darüber nachdenke. Es kann aber wieder zum Du werden.
+
+Er meint nicht nur Menschen. Auch ein Baum kann mir so gegenübertreten, dass ich ihn nicht mehr einordne. **Einwand:** Ein Baum antwortet nicht. Ist das dann noch eine Begegnung?
+:::
+
+### Das Ich entsteht zwischen uns
+
+> Der Mensch wird am Du zum Ich.
+>
+> *Ich und Du*, 1923
+
+Ein Baby ist nicht erst ein fertiges Ich und sucht dann Anschluss. Es wird angesprochen, angesehen, gehalten. So lernt es, wer es ist.
+
+### Das ewige Du
+
+Über Gott kann man nach Buber nicht gut *reden*, aber man kann *zu* ihm reden. Er ist das Du, das nie zum Es wird. Man findet ihn nicht abseits der Welt. In jeder echten Begegnung blickt man durch zu ihm.
+
+::: {.mehr titel="Genauer: Gottesfinsternis"}
+Nietzsche sagt, Gott sei tot. Buber antwortet mit einem anderen Bild. Bei einer Sonnenfinsternis ist die Sonne nicht weg, es steht nur etwas davor. Heute steht das *Ich-Es* davor: Wir berechnen und verwalten alles, auch Gott.
+
+**Kritik:** Hilft das Bild nach der Schoah? Oder nimmt es Gott zu schnell in Schutz? Vergleiche [Jonas](jonas.qmd).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Zu schön?** Ein kurzer Moment der Nähe löst weder Armut noch Unrecht. Buber sah das und dachte über Gemeinschaften wie den Kibbuz nach.
+- **Chassidismus:** Der Religionshistoriker Gershom Scholem warf ihm vor, die Geschichten nach eigenem Geschmack ausgewählt zu haben.
+- **Wirkung:** Pädagogik (Erziehung als Beziehung), Gesprächstherapie und das jüdisch-christliche Gespräch. Mehr unter [Dialogphilosophie](../../denkrichtungen/anthropologie.qmd#dialogphilosophie).
+
+## Lückentext
+
+::: {.lueckentext extra="Wissen|Kampf|Natur"}
+Wenn ich etwas benutze oder beobachte, spreche ich das Grundwort Ich-[Es]{.luecke}. Wirkliches Leben ist für Buber [Begegnung]{.luecke}. Der Mensch wird am [Du]{.luecke} zum Ich. Gott nennt er das [ewige]{.luecke} Du. Dass wir ihn nicht sehen, vergleicht er mit einer [Finsternis]{.luecke auch="Sonnenfinsternis|Gottesfinsternis"}. Mit Rosenzweig übersetzte er die [Bibel]{.luecke auch="Schrift"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Martin Buber"}
+:::
+
+## Zum Weiterlesen
+
+[Martin Buber](https://plato.stanford.edu/entries/buber/) in der Stanford Encyclopedia of Philosophy

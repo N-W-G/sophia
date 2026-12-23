@@ -98,7 +98,7 @@ In der Vorrede zum *Zarathustra* steht dem Übermenschen ein Gegenbild gegenübe
 - **Nationalsozialismus:** Die Nationalsozialisten beriefen sich auf den Übermenschen. Nietzsche verachtete Nationalismus und Antisemitismus. Er schrieb aber auch abfällig über Schwache und Kranke und lehnte Gleichheit ab.
 - **Genetischer Fehlschluss:** Woher eine Überzeugung stammt, sagt noch nicht, ob sie wahr ist. Selbst wenn Moral aus Ressentiment entstand, kann sie richtig sein.
 - **Theologie:** Seine Kritik trifft ein Christentum, das auf das Jenseits vertröstet. Dietrich Bonhoeffer und andere fordern dagegen einen Glauben, der dem Diesseits zugewandt ist.
-- **Wirkung:** Existenzphilosophie, Psychoanalyse und Michel Foucault knüpfen an ihn an.
+- **Wirkung:** Existenzphilosophie, Psychoanalyse und [Michel Foucault](foucault.qmd) knüpfen an ihn an.
 
 ## Lückentext
 

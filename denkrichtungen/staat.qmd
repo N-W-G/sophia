@@ -121,6 +121,22 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 **Kritik:** Wenn alle verblendet sind, woher weiß es dann der Kritiker? Adornos Urteil über Jazz gilt vielen als bloße Geschmacksfrage.
 :::
 
+## Machtkritik
+
+**Standpunkt:** Macht sitzt nicht nur im Parlament. Sie steckt in Schulen, Kliniken, Wörtern und Gewohnheiten und bestimmt, was als normal gilt.
+
+**Vertreter:** [Michel Foucault](../personen/philosophie/foucault.qmd), Judith Butler
+
+**In den Büchern:** *Überwachen und Strafen* (1975) beginnt mit einer öffentlichen Folter und stellt einen Tagesplan für junge Häftlinge daneben. Zwischen beiden liegen nur rund achtzig Jahre.
+
+::: {.mehr titel="Beispiel und Kritik"}
+**Beispiel:** Eine Fitness-App zählt deine Schritte. Niemand zwingt dich. Trotzdem gehst du abends noch einmal um den Block, um den Durchschnitt zu schaffen.
+
+**Zum Namen:** Foucault wird oft zum *Poststrukturalismus* gezählt. Er selbst mochte solche Schubladen nicht.
+
+**Kritik:** Sieht man überall Macht, wird es schwer zu sagen, welche davon schlimm ist. [Habermas](../personen/philosophie/habermas.qmd) vermisst einen Maßstab.
+:::
+
 ## Politische Theorie
 
 **Standpunkt:** Politik ist mehr als Verwalten und Herrschen. Sie geschieht, wo Menschen öffentlich miteinander reden und handeln.
@@ -138,7 +154,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 ## Gerechtigkeit heute
 
 - **[John Rawls](../personen/philosophie/rawls.qmd)** (*Eine Theorie der Gerechtigkeit*, 1971): Hinter dem *Schleier des Nichtwissens* würden wir gleiche Grundfreiheiten wählen. Ungleichheiten sind nur erlaubt, wenn sie den Schwächsten nützen.
-- **Robert Nozick** (*Anarchie, Staat, Utopia*, 1974): Wer sein Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen.
+- **[Robert Nozick](../personen/philosophie/nozick.qmd)** (*Anarchie, Staat, Utopia*, 1974): Wer sein Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen.
 - **[Martha Nussbaum](../personen/philosophie/nussbaum.qmd)** (*Die Grenzen der Gerechtigkeit*, 2006): Gerecht ist eine Gesellschaft, die allen ein Mindestmaß an Fähigkeiten sichert. Auszüge gehören zum NRW-Abitur 2029.
 
 ::: {.mehr titel="Torte, Basketball und Fähigkeiten"}

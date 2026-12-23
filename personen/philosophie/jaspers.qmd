@@ -1,0 +1,115 @@
+---
+title: "Karl Jaspers"
+person:
+  id: jaspers
+  bekanntheit: 2
+  nachname: Jaspers
+  geboren: 1883
+  gestorben: 1969
+  lebensdaten: "1883–1969"
+  orte: "Oldenburg, Heidelberg, Basel"
+  epoche: moderne
+  richtungen: [existenzphilosophie]
+  kurz: "In Grenzsituationen wie Tod und Schuld hilft kein Trick mehr. Dort zeigt sich, wer du bist."
+  abstract: "Jaspers war zuerst Psychiater und wurde dann Philosoph. Ihn interessierte, was die Wissenschaft nicht erklären kann: die *Existenz*, das also, was jemand aus sich macht. In Grenzsituationen wird sie spürbar. Allein findet man sie nicht, man braucht das offene Gespräch. In der NS-Zeit hielt er zu seiner jüdischen Frau und verlor sein Amt. Nach dem Krieg fragte er als einer der Ersten, worin die Schuld der Deutschen bestand."
+  werke:
+    - titel: "Allgemeine Psychopathologie"
+      jahr: "1913"
+      inhalt: "Lehrbuch der Psychiatrie. Unterscheidet, was man an Kranken *erklären* und was man *verstehen* kann."
+    - titel: "Philosophie"
+      jahr: "1932"
+      inhalt: "Hauptwerk in drei Bänden: Weltorientierung, Existenzerhellung, Metaphysik. Im zweiten stehen die Grenzsituationen."
+    - titel: "Die Schuldfrage"
+      jahr: "1946"
+      inhalt: "Vorlesung in den Trümmern. Unterscheidet vier Arten von Schuld. Kurz und bis heute sehr lesenswert."
+    - titel: "Vom Ursprung und Ziel der Geschichte"
+      jahr: "1949"
+      inhalt: "Entwirft die These von der Achsenzeit."
+    - titel: "Einführung in die Philosophie"
+      jahr: "1950"
+      inhalt: "Zwölf Radiovorträge in einfacher Sprache. Der beste Einstieg."
+  verwandt:
+    - {name: "Søren Kierkegaard", art: aehnlich, text: "Von ihm kommt der Gedanke, dass jeder selbst existieren muss."}
+    - {name: "Hannah Arendt", art: aehnlich, text: "Seine Doktorandin und lebenslange Freundin."}
+    - {name: "Martin Buber", art: aehnlich, text: "Auch er sieht Wahrheit zwischen Menschen entstehen."}
+    - {name: "Martin Heidegger", art: kritik, text: "Einst ein Freund. Die Freundschaft zerbrach an Heideggers Einsatz für den Nationalsozialismus."}
+    - {name: "Rudolf Bultmann", art: kritik, text: "Stritt mit ihm über die Entmythologisierung. Jaspers wollte den Mythos als Chiffre behalten."}
+karten:
+  jasp-grenz: ["Was sind Grenzsituationen?", "Lagen, denen niemand ausweichen kann: Tod, Leiden, Kampf und Schuld. In ihnen kann man zu sich selbst finden."]
+  jasp-kommunikation: ["Welche Rolle spielt das Gespräch bei Jaspers?", "Ich werde nur ich selbst zusammen mit anderen. Wahrheit entsteht in offener Kommunikation."]
+  jasp-schuld: ["Welche vier Begriffe von Schuld unterscheidet Jaspers?", "Kriminelle, politische, moralische und metaphysische Schuld."]
+  jasp-achse: ["Was ist die Achsenzeit?", "Die Zeit etwa von 800 bis 200 v. Chr. In China, Indien, Israel und Griechenland begannen Menschen unabhängig voneinander, grundsätzlich nachzudenken."]
+karten2:
+  jasp-metaphysisch: ["Was ist metaphysische Schuld?", "Dass ich weiterlebe, während neben mir Unrecht geschieht, ohne alles getan zu haben, um es zu verhindern."]
+  jasp-kollektiv: ["Gibt es für Jaspers eine Kollektivschuld?", "Nur politisch: Alle Bürger haften für ihren Staat. Kriminell oder moralisch schuldig sind immer nur Einzelne."]
+  jasp-chiffre: ["Was ist eine Chiffre?", "Ein Zeichen, in dem etwas aufscheint, das größer ist als die Welt, etwa Natur, Kunst oder Mythos. Es ist kein Beweis."]
+---
+
+## Leben
+
+Jaspers war von Geburt an krank an den Bronchien, oft schwach und rechnete mit einem kurzen Leben. Er teilte seine Kraft streng ein und wurde 86. In Heidelberg war er erst Psychiater, dann Professor für Philosophie. Weil er sich nicht von seiner jüdischen Frau Gertrud trennte, musste er 1937 gehen und durfte nicht mehr veröffentlichen. Beide hatten Gift bereitliegen. Ihre Deportation war für den 14. April 1945 geplant, am 1. April kamen die Amerikaner. 1948 wechselte er nach Basel.
+
+## Grundgedanken
+
+### Grenzsituationen
+
+Die meisten Probleme lassen sich lösen oder umgehen. Bei manchen geht das nicht: Du wirst sterben. Du wirst leiden. Du wirst dich durchsetzen müssen und schuldig werden. Man kann davor die Augen schließen. Wer sie öffnet, fragt sich plötzlich ernsthaft, worauf es ankommt.
+
+::: {.mehr titel="Genauer: Ein Beispiel"}
+Ein Freund stirbt bei einem Unfall. Vorher ging es um Noten und Pläne. Jetzt wirkt vieles davon lächerlich, anderes wird wichtig. Eine Lösung gibt es nicht. Verändert ist nur, *wie* du lebst. Diese Bewegung nennt Jaspers *Existenz*.
+
+**Einwand:** Manche zerbrechen an Leid und wachsen nicht daran. Als Pflicht verstanden wäre der Gedanke grausam.
+:::
+
+### Wahrheit braucht andere
+
+Allein kann ich mir alles einreden. Erst wenn jemand ehrlich widerspricht, prüfe ich mich. Jaspers nennt das einen *liebenden Kampf*: Beide kämpfen, aber nicht um den Sieg, sondern um Klarheit.
+
+> Ungewiß zwar ist es, ob in der Freiheit die Wahrheit sich verwirklicht. Gewiß aber ist, daß unter Zensur sie verkehrt wird.
+>
+> *Lebensfragen der deutschen Politik*, 1963
+
+### Vier Arten von Schuld
+
+| Schuld | Worum es geht | Wer urteilt? |
+|---|---|---|
+| kriminell | Verstoß gegen Gesetze | das Gericht |
+| politisch | Bürger haften für die Taten ihres Staates | der Sieger, die Völkergemeinschaft |
+| moralisch | was ich getan oder mitgemacht habe | das eigene Gewissen |
+| metaphysisch | dass ich Unrecht neben mir geschehen ließ | Gott allein |
+
+::: {.mehr titel="Genauer: Waren alle schuldig?"}
+1946 sagten viele Deutsche: Wir haben nichts gewusst. Andere sagten: Alle Deutschen sind Verbrecher. Jaspers weist beides zurück. Ein ganzes Volk kann man nicht moralisch verurteilen. Doch *haften* müssen alle, und fragen muss sich jeder selbst.
+
+**Kritik:** Die metaphysische Schuld trifft auch Menschen, die nichts tun konnten. Wird der Begriff dann nicht zu weit? Arendt fand außerdem, für solche Verbrechen reiche das Wort *Schuld* gar nicht mehr aus.
+:::
+
+### Die Achsenzeit
+
+[Konfuzius](konfuzius.qmd), [Laozi](laozi.qmd), der [Buddha](../buddhismus/buddha.qmd), die Propheten Israels und die griechischen Philosophen lebten in wenigen Jahrhunderten, ohne voneinander zu wissen. Jaspers sieht darin eine *Achse* der Geschichte. Philosophie hat also nicht nur in Griechenland begonnen.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Glaube ohne Kirche:** Sein *philosophischer Glaube* war Theologen zu vage und Naturwissenschaftlern zu fromm.
+- **Achsenzeit:** Historiker streiten, ob man so verschiedene Jahrhunderte und Länder zusammenfassen darf. Mose, Jesus und Mohammed fallen heraus.
+- **Wirkung:** Psychiatrie, Erinnerungskultur und das Gespräch zwischen den Kulturen. Mehr unter [Existenzphilosophie](../../denkrichtungen/anthropologie.qmd#existenzphilosophie).
+
+## Lückentext
+
+::: {.lueckentext extra="Beweis|Naturgesetz|juristische"}
+Tod, Leiden, Kampf und Schuld sind [Grenzsituationen]{.luecke}. Zu sich selbst findet man nach Jaspers nur in offener [Kommunikation]{.luecke}. Für die Taten ihres Staates tragen alle Bürger [politische]{.luecke} Schuld. Über moralische Schuld urteilt das eigene [Gewissen]{.luecke}. Die Zeit von etwa 800 bis 200 v. Chr. nennt er [Achsenzeit]{.luecke}. Seine berühmteste Schülerin war Hannah [Arendt]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Karl Jaspers"}
+:::
+
+## Zum Weiterlesen
+
+[Karl Jaspers](https://plato.stanford.edu/entries/jaspers/) in der Stanford Encyclopedia of Philosophy

@@ -57,7 +57,7 @@ karten2:
 
 ## Leben
 
-Arendt wurde in Linden bei Hannover geboren und wuchs in Königsberg in einer jüdischen Familie auf. Sie studierte in Marburg bei [Martin Heidegger](heidegger.qmd), mit dem sie eine geheime Liebesbeziehung hatte, und promovierte 1928 in Heidelberg bei Karl Jaspers. 1933 nahm die Gestapo sie kurz in Haft. Danach floh sie nach Paris und arbeitete für jüdische Hilfsorganisationen. 1940 wurde sie im Lager Gurs interniert, 1941 kam sie nach New York. Sie blieb staatenlos, bis sie 1951 die amerikanische Staatsbürgerschaft erhielt. Später lehrte sie unter anderem in Chicago und New York.
+Arendt wurde in Linden bei Hannover geboren und wuchs in Königsberg in einer jüdischen Familie auf. Sie studierte in Marburg bei [Martin Heidegger](heidegger.qmd), mit dem sie eine geheime Liebesbeziehung hatte, und promovierte 1928 in Heidelberg bei [Karl Jaspers](jaspers.qmd). 1933 nahm die Gestapo sie kurz in Haft. Danach floh sie nach Paris und arbeitete für jüdische Hilfsorganisationen. 1940 wurde sie im Lager Gurs interniert, 1941 kam sie nach New York. Sie blieb staatenlos, bis sie 1951 die amerikanische Staatsbürgerschaft erhielt. Später lehrte sie unter anderem in Chicago und New York.
 
 Philosophin wollte sie nicht genannt werden, ihr Beruf sei politische Theorie. Über ihr Schreiben sagte sie:
 

@@ -1,0 +1,102 @@
+---
+title: "Johann Baptist Metz"
+person:
+  id: metz
+  bekanntheit: 3
+  nachname: Metz
+  geboren: 1928
+  gestorben: 2019
+  lebensdaten: "1928–2019"
+  orte: "Welluck (Oberpfalz), Münster"
+  epoche: moderne
+  richtungen: [politische-theologie]
+  kurz: "Wer von Gott redet, darf den Leidenden nicht den Rücken zukehren."
+  abstract: "Metz war katholischer Priester und lehrte in Münster. Er begründete die *neue Politische Theologie*. Glaube ist für ihn keine Privatsache, denn er erinnert an einen Gekreuzigten und damit an alle Opfer der Geschichte. Nach Auschwitz kann man nicht weiter Theologie treiben, als wäre nichts geschehen. Das Leid soll man nicht wegerklären. Man soll es im Gedächtnis behalten und Gott danach fragen."
+  werke:
+    - titel: "Zur Theologie der Welt"
+      jahr: "1968"
+      inhalt: "Frühe Aufsätze. Hier fordert er, den Glauben aus dem Privaten zu holen."
+    - titel: "Glaube in Geschichte und Gesellschaft"
+      jahr: "1977"
+      inhalt: "Sein Hauptwerk über Erinnerung, Erzählung und Solidarität. Anspruchsvoll, aber voller kurzer, scharfer Sätze."
+    - titel: "Memoria passionis"
+      jahr: "2006"
+      inhalt: "Zusammenfassung seines Denkens: ein *provozierendes Gedächtnis* des Leidens in einer Gesellschaft vieler Meinungen."
+  verwandt:
+    - {name: "Karl Rahner", art: aehnlich, text: "Sein Lehrer und Freund. Metz vermisst bei ihm aber die Geschichte und die Opfer."}
+    - {name: "Jürgen Moltmann", art: aehnlich, text: "Entwickelt auf evangelischer Seite zur gleichen Zeit eine politische Theologie."}
+    - {name: "Dorothee Sölle", art: aehnlich, text: "Auch sie fragt nach Auschwitz neu nach Gott und verbindet Beten mit Handeln."}
+    - {name: "Theodor W. Adorno", art: aehnlich, text: "Von der Kritischen Theorie lernt er, dass Denken das Leid zur Sprache bringen muss."}
+    - {name: "Gottfried Wilhelm Leibniz", art: kritik, text: "Die beste aller möglichen Welten: genau so darf man das Leid nach Metz nicht rechtfertigen."}
+karten:
+  metz-politisch: ["Was meint Metz mit Politischer Theologie?", "Der Glaube ist keine Privatsache. Er muss sich fragen lassen, was er für die Leidenden in der Gesellschaft bedeutet."]
+  metz-gefaehrlich: ["Was ist eine *gefährliche Erinnerung*?", "Die Erinnerung an Leid und Scheitern, vor allem an das Kreuz. Gefährlich ist sie, weil sie die Gegenwart in Frage stellt."]
+  metz-unterbrechung: ["Wie lautet Metz’ kürzeste Definition von Religion?", "Unterbrechung."]
+  metz-theodizee: ["Wie geht Metz mit der Theodizeefrage um?", "Er beantwortet sie nicht. Man soll sie wachhalten und an Gott richten."]
+karten2:
+  metz-compassion: ["Was meint *Compassion*?", "Mitleidenschaft: das Leid anderer wahrnehmen und sich davon bewegen lassen, auch das der Feinde. Daraus entstanden Sozialpraktika an Schulen."]
+  metz-autoritaet: ["Welche Autorität erkennen nach Metz alle Religionen und auch die Vernunft an?", "Die Autorität der Leidenden."]
+  metz-rahner: ["Was kritisiert er an seinem Lehrer Rahner?", "Er redet vom Menschen allgemein. Es fehlt die wirkliche Geschichte mit ihren Katastrophen."]
+---
+
+## Leben
+
+Metz wuchs in einem kleinen Ort in der Oberpfalz auf. Mit 16 Jahren wurde er am Kriegsende eingezogen. Eines Abends schickte man ihn mit einer Meldung fort. Als er zurückkam, waren die anderen seiner Kompanie tot. Diese Erfahrung hat er später oft erzählt. Er studierte bei [Karl Rahner](rahner.qmd), wurde 1954 Priester und lehrte von 1963 bis 1993 in Münster.
+
+::: {.mehr titel="Konflikt um eine Professur"}
+1979 sollte Metz nach München berufen werden. Der bayerische Kultusminister Hans Maier lehnte ab, und auch Erzbischof Joseph Ratzinger war gegen ihn. Rahner protestierte öffentlich. Vorher hatte Metz für die Synode der deutschen Bistümer in Würzburg den Text *Unsere Hoffnung* entworfen. Er enthält ein Bekenntnis zur Mitschuld gegenüber den Juden.
+:::
+
+## Grundgedanken
+
+### Unterbrechung
+
+> Kürzeste Definition von Religion: Unterbrechung.
+>
+> *Glaube in Geschichte und Gesellschaft*, 1977
+
+Alles soll immer weitergehen: mehr Tempo, mehr Fortschritt. Religion unterbricht das. Wer um einen Toten trauert oder sich Zeit für jemanden nimmt, steigt für einen Moment aus.
+
+### Gefährliche Erinnerung
+
+Geschichte wird meist von Siegern erzählt. Christen erinnern an einen, der verloren hat und hingerichtet wurde. Nimmt man das ernst, kann man auch die anderen Verlierer nicht vergessen.
+
+::: {.mehr titel="Genauer: Warum gefährlich?"}
+**Beispiel:** Eine Stadt feiert ihre Gründung. Jemand fragt, wer dafür vertrieben wurde. Die Stimmung kippt. Solche Erinnerungen stören, weil sie zeigen, dass es auch anders hätte kommen können und dass noch etwas offen ist.
+
+Metz nennt das *Memoria passionis*, Gedächtnis des Leidens. Hoffnung gibt es für ihn nur, wenn sie auch die Toten einschließt.
+
+**Einwand:** Auch mit Erinnerung an eigenes Leid lässt sich Hass schüren. Metz antwortet: Entscheidend ist das Leid der *anderen*, sogar das der Feinde.
+:::
+
+### Nach Auschwitz
+
+Christen gingen sonntags zur Messe, während ihre Nachbarn deportiert wurden. Eine Theologie, die das übergeht, ist für Metz unglaubwürdig. Eine Antwort auf die Frage, warum Gott das zuließ, gibt er nicht. Er hält sie für eine Frage, die man *Gott selbst* stellen muss, im Gebet und in der Klage.
+
+::: {.mehr titel="Genauer: Compassion im Unterricht"}
+Jesu erster Blick, sagt Metz, galt dem Leid der anderen und nicht ihrer Sünde. Dafür benutzt er das Wort *Compassion*, weil „Mitleid“ zu sehr nach Gefühl klingt. Schulen haben daraus Projekte gemacht: Jugendliche arbeiten einige Wochen in Pflegeheimen oder Behinderteneinrichtungen und werten das im Unterricht aus.
+
+**Kritik:** Wer nur *für* andere hofft und fragt, tröstet sie noch nicht. Manche vermissen bei Metz den Zuspruch, dass Gott schon da ist.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Glaube oder Politik?** Kritiker fürchteten, die Kirche werde zur Partei. Metz wollte kein Programm, sondern einen wachen Blick.
+- **Moltmanns Rückfrage:** Leidet Gott selbst mit? [Moltmann](moltmann.qmd) sagt Ja. Metz war skeptisch: Damit werde das Leid doch wieder in Gott aufgehoben.
+- **Wirkung:** Die Befreiungstheologie, zum Beispiel Gustavo Gutiérrez, stand mit ihm im Austausch. Mehr unter [Theodizee](../../denkrichtungen/theologie.qmd#theodizee).
+
+## Lückentext
+
+::: {.lueckentext extra="Privatsache|Beweis|Fortschritt"}
+Die kürzeste Definition von Religion lautet [Unterbrechung]{.luecke}. Christen bewahren eine [gefährliche]{.luecke} Erinnerung an das Leid. Metz gründete die neue [Politische]{.luecke} Theologie. Sein Lehrer war Karl [Rahner]{.luecke}. Die Frage nach dem Leid will er [wachhalten]{.luecke auch="offen halten"} und nicht beantworten. Den Blick für das Leid anderer nennt er [Compassion]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Johann Baptist Metz"}
+:::

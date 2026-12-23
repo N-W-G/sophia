@@ -63,6 +63,14 @@ SCHNITT = {
     "weber": ("weber.img", 290, 70, 330),
     "calvin": ("calvin.img", 260, 110, 440),
     "morus": ("morus.img", 240, 50, 540),
+    "paulus": ("paulus.img", 245, 130, 377),
+    "levinas": ("levinas.img", 155, 138, 570),
+    "hildegard": ("hildegard.img", 253, 404, 560),
+    "averroes": ("averroes.img", 88, 0, 176),
+    "konfuzius": ("konfuzius.img", 56, 19, 200),
+    "laozi": ("laozi.img", 300, 100, 348),
+    "zhuangzi": ("zhuangzi.img", 366, 341, 427),
+    "buddha": ("buddha.img", 238, 48, 470),
 }
 ZIEL.mkdir(exist_ok=True)
 for name, (datei, x, y, b) in SCHNITT.items():

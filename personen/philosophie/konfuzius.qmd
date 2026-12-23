@@ -1,0 +1,97 @@
+---
+title: "Konfuzius"
+person:
+  id: konfuzius
+  bekanntheit: 1
+  geboren: -551
+  gestorben: -479
+  lebensdaten: "551–479 v. Chr."
+  orte: "Qufu im Staat Lu (China)"
+  epoche: antike
+  richtungen: [konfuzianismus, tugendethik]
+  kurz: "Eine gute Gesellschaft entsteht nicht durch Strafen, sondern durch Menschen, die an sich arbeiten."
+  abstract: "Konfuzius (chinesisch *Kong Fuzi*, Meister Kong) lebte in einer Zeit, in der die alte Ordnung Chinas zerfiel. Er wollte sie erneuern, aber nicht mit Gewalt. Wer Menschlichkeit (*ren*) übt und die Formen des Umgangs (*li*) achtet, wird zum *Edlen*, ganz gleich, woher er kommt. Das beginnt in der Familie und endet beim Herrscher. Seine Schüler sammelten seine Worte in den *Gesprächen*. Sie prägten Ostasien mehr als zweitausend Jahre."
+  werke:
+    - titel: "Gespräche (Lunyu)"
+      jahr: "nach seinem Tod gesammelt"
+      inhalt: "Zwanzig kurze Bücher mit Aussprüchen und kleinen Szenen, von Schülern über lange Zeit zusammengestellt. Kein System, eher ein Lehrer im Gespräch."
+      extern: {name: "Übersetzung von Richard Wilhelm bei Zeno.org", url: "http://www.zeno.org/Philosophie/M/Kong+Fu+Zi+(Konfuzius)/Lunyu+-+Gespr%C3%A4che"}
+  verwandt:
+    - {name: "Aristoteles", art: aehnlich, text: "Auch er versteht Tugend als Übung und sucht die Mitte."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Die Goldene Regel erinnert an den kategorischen Imperativ. Kant hielt sie aber für zu ungenau."}
+    - {name: "Laozi", art: kritik, text: "Wo man Regeln und Moral predigt, ist das natürliche Gute schon verloren."}
+    - {name: "Zhuangzi", art: kritik, text: "Macht sich in vielen Geschichten über Riten und Ämter lustig."}
+    - {name: "Mozi", art: kritik, text: "Man soll alle Menschen gleich lieben und nicht die eigene Familie bevorzugen."}
+karten:
+  konf-regel: ["Wie lautet die Goldene Regel bei Konfuzius?", "„Was du selbst nicht wünschest, tu nicht an andern.“ (*Gespräche* XV, 23)"]
+  konf-ren: ["Was bedeutet *ren*?", "Menschlichkeit, Mitmenschlichkeit. Konfuzius erklärt sie auch einfach als Menschenliebe."]
+  konf-li: ["Was bedeutet *li*?", "Riten und gute Umgangsformen, vom Opfer bis zum Gruß. Sie formen den Charakter."]
+  konf-edler: ["Wer ist der *Edle* (*junzi*)?", "Ein Mensch, der sich gebildet hat und anständig handelt. Es kommt nicht auf die Geburt an."]
+karten2:
+  konf-familie: ["Warum ist die Familie so wichtig?", "Achtung und Liebe lernt man zuerst gegenüber Eltern und Geschwistern (*xiao*, Kindespflicht)."]
+  konf-herrscher: ["Wie soll ein Herrscher regieren?", "Durch sein Vorbild. Gesetze und Strafen allein erzeugen nur Ausweichen, keine Scham."]
+  konf-lernen: ["Wie gehören Lernen und Denken zusammen?", "Lernen ohne Denken ist nichtig, Denken ohne Lernen ist ermüdend. (*Gespräche* II, 15)"]
+---
+
+## Leben
+
+Konfuzius verlor früh den Vater und wuchs in einfachen Verhältnissen bei der Mutter auf. Er arbeitete in der Verwaltung seines Heimatstaates Lu und soll mit etwa fünfzig Jahren ein hohes Amt bekommen haben. Enttäuscht gab er es auf und zog mit Schülern von Hof zu Hof. Kein Fürst setzte seine Ideen um. Erst Jahrhunderte später wurde seine Lehre zur Grundlage des chinesischen Staates.
+
+::: {.mehr titel="Was wir wirklich wissen"}
+Alles Wichtige über ihn wurde erst nach seinem Tod aufgeschrieben. Auch die *Gespräche* sind nicht von ihm selbst. Der Name *Konfuzius* ist die lateinische Form, die Jesuiten in Europa bekannt gemacht haben. Damit ähnelt er [Sokrates](sokrates.qmd): ein Lehrer, den wir nur durch seine Schüler kennen.
+:::
+
+## Grundgedanken
+
+### Menschlichkeit
+
+> Dsï Gung fragte und sprach: „Gibt es Ein Wort, nach dem man das ganze Leben hindurch handeln kann?“ Der Meister sprach: „Die Nächstenliebe. Was du selbst nicht wünschest, tu nicht an andern.“
+>
+> *Gespräche* XV, 23, übersetzt von Richard Wilhelm
+
+Du musst dafür keine Lehre kennen. Du musst dich nur fragen, wie es dir ginge.
+
+::: {.mehr titel="Genauer: Die Goldene Regel"}
+Fast alle Kulturen kennen diese Regel. In der Bibel steht sie positiv: Was ihr wollt, das euch die Leute tun sollen, das tut ihnen auch (Mt 7,12).
+
+**Einwände:** Menschen sind verschieden. Was mir recht ist, kann dich stören. [Kant](kant.qmd) meinte außerdem, ein Verbrecher könnte sich mit der Regel gegen seinen Richter wehren.
+:::
+
+### Formen, die uns formen
+
+Warum gibt man sich die Hand oder steht auf, wenn jemand trauert? Die Geste drückt Achtung aus, und wer sie oft übt, wird achtsamer. Deshalb nimmt Konfuzius Riten (*li*) so ernst. Ohne das richtige Gefühl sind sie aber leer.
+
+### Regieren durch Vorbild
+
+Wer mit Strafen regiert, bekommt Menschen, die sich nicht erwischen lassen. Wer mit gutem Beispiel vorangeht, bekommt Menschen, die sich schämen, Unrecht zu tun (*Gespräche* II, 3). Jeder hat dabei seine Rolle: Fürst, Vater, Sohn. Wer sie nicht ausfüllt, verdient auch den Namen nicht.
+
+::: {.mehr titel="Kritik: Ordnung oder Unterordnung?"}
+In den Rollen steckt viel Oben und Unten. Frauen kommen kaum vor, und wenn, dann als Untergeordnete. Herrscher haben sich gern auf Konfuzius berufen, um Gehorsam zu verlangen. In der Kulturrevolution wurde er deshalb als reaktionär bekämpft, heute wirbt China wieder mit seinem Namen.
+
+**Dagegen:** Pflichten gelten bei ihm in beide Richtungen. Sein Nachfolger Menzius schrieb sogar, ein Tyrann sei kein Herrscher mehr, und man dürfe ihn stürzen.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Religion oder Philosophie?** Er sprach wenig über Götter und das Leben nach dem Tod. Später gab es trotzdem Tempel für ihn.
+- **Wirkung:** China, Korea, Japan und Vietnam. In Europa bewunderten ihn Leibniz und Voltaire als Beleg, dass Moral ohne Offenbarung möglich ist. Mehr unter [Konfuzianismus](../../denkrichtungen/asien.qmd#konfuzianismus).
+
+## Lückentext
+
+::: {.lueckentext extra="Strafen|Götter|Krieger"}
+Konfuzius lebte in [China]{.luecke}. Seine Worte stehen in den [Gesprächen]{.luecke auch="Lunyu"}. *Ren* bedeutet [Menschlichkeit]{.luecke auch="Mitmenschlichkeit"}, *li* meint die [Riten]{.luecke auch="Umgangsformen"}. Wer sich bildet und gut handelt, wird zum [Edlen]{.luecke}. Ein Herrscher soll durch sein [Vorbild]{.luecke} wirken.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Konfuzius"}
+:::
+
+## Zum Weiterlesen
+
+[Confucius](https://plato.stanford.edu/entries/confucius/) in der Stanford Encyclopedia of Philosophy

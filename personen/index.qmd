@@ -13,3 +13,8 @@ toc: false
 
 ::: {.personenliste bereich="christentum"}
 :::
+
+## Buddhismus
+
+::: {.personenliste bereich="buddhismus"}
+:::

@@ -86,7 +86,7 @@ Die Erde gehört am Anfang allen. Wie wird daraus *mein* Apfel? Mein Körper geh
 ::: {.mehr titel="Genauer und Kritik"}
 Mit dem Geld ändert sich alles. Gold verdirbt nicht, also darf ich davon beliebig viel sammeln. Da die Menschen dem Geld stillschweigend zugestimmt hätten, sei auch die Ungleichheit erlaubt, die daraus folgt.
 
-**Kritik:** Robert Nozick fragt, warum man beim Mischen etwas *gewinnt* und nicht verliert. Wenn ich meinen Tomatensaft ins Meer schütte, gehört mir dann das Meer? Andere weisen darauf hin, dass Locke Land in Amerika als ungenutzt ansah. Damit ließ sich die Vertreibung der dort lebenden Völker rechtfertigen.
+**Kritik:** [Robert Nozick](nozick.qmd) fragt, warum man beim Mischen etwas *gewinnt* und nicht verliert. Wenn ich meinen Tomatensaft ins Meer schütte, gehört mir dann das Meer? Andere weisen darauf hin, dass Locke Land in Amerika als ungenutzt ansah. Damit ließ sich die Vertreibung der dort lebenden Völker rechtfertigen.
 :::
 
 ### Begrenzte Macht und Widerstand

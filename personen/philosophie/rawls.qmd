@@ -103,7 +103,7 @@ Dass eine Ärztin mehr verdient, kann nach Rawls gerecht sein, wenn sonst zu wen
 
 ## Kritik und Wirkung
 
-- **Nozick:** Rawls schaut nur auf das Ergebnis und nicht darauf, wie es zustande kam. Sein Beispiel vom Basketballspieler steht unter [Gerechtigkeit heute](../../denkrichtungen/staat.qmd#gerechtigkeit-heute).
+- **[Nozick](nozick.qmd):** Rawls schaut nur auf das Ergebnis und nicht darauf, wie es zustande kam. Sein Beispiel vom Basketballspieler steht unter [Gerechtigkeit heute](../../denkrichtungen/staat.qmd#gerechtigkeit-heute).
 - **Nussbaum:** Der Vertrag geht von Menschen aus, die sich gegenseitig nützen. Wer dauerhaft auf Pflege angewiesen ist, kommt zu spät vor. Ihr Buch gehört zum NRW-Abitur, deshalb lohnt der Vergleich.
 - **Sandel:** Niemand steht außerhalb seiner Geschichte.
 - **Susan Moller Okin:** Auch die Familie muss gerecht sein. Rawls hatte sie anfangs kaum behandelt.

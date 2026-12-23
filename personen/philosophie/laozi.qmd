@@ -1,0 +1,96 @@
+---
+title: "Laozi"
+person:
+  id: laozi
+  bekanntheit: 2
+  geboren: -571
+  gestorben: -490
+  lebensdaten: "angeblich 6. Jh. v. Chr."
+  orte: "China"
+  epoche: antike
+  richtungen: [daoismus]
+  kurz: "Nicht alles besser machen wollen. Wer dem Lauf der Dinge folgt, erreicht mehr als der, der drängt."
+  abstract: "Laozi (auch Laotse) heißt „Alter Meister“. Ob es ihn gab, ist ungewiss. Ihm wird das *Daodejing* zugeschrieben, ein schmales Buch aus 81 rätselhaften Kapiteln. Es spricht vom *Dao*, dem Weg, aus dem alles kommt und der sich nicht in Worte fassen lässt. Weise ist, wer *wuwei* übt, das Handeln ohne Zwang. Sein Bild dafür ist das Wasser: weich, bescheiden und am Ende stärker als Stein."
+  werke:
+    - titel: "Daodejing (Tao Te King)"
+      jahr: "wohl 4. bis 3. Jh. v. Chr."
+      inhalt: "81 kurze Kapitel in Versen und Bildern, vermutlich von mehreren Händen. Teil 1 vom Weg (*Dao*), Teil 2 von seiner Kraft (*De*). Eines der am häufigsten übersetzten Bücher der Welt."
+      extern: {name: "Übersetzung von Richard Wilhelm bei Zeno.org", url: "http://www.zeno.org/Philosophie/M/Laozi+(Laotse)/Tao+Te+King+-+Das+Buch+des+Alten+vom+Sinn+und+Leben"}
+  verwandt:
+    - {name: "Zhuangzi", art: aehnlich, text: "Der zweite große Daoist. Er erzählt Geschichten, wo Laozi Verse schreibt."}
+    - {name: "Meister Eckhart", art: aehnlich, text: "Auch er spricht vom Loslassen und von etwas, das keinen Namen hat."}
+    - {name: "Stoiker", art: aehnlich, text: "Leben im Einklang mit der Natur. Sie vertrauen aber auf die Vernunft, Laozi eher nicht."}
+    - {name: "Martin Heidegger", art: aehnlich, text: "Las das Buch und versuchte sich 1946 an einer Übersetzung."}
+    - {name: "Konfuzius", art: kritik, text: "Bildung, Riten und Pflichten machen den Menschen gut, nicht das bloße Lassen."}
+karten:
+  lao-dao: ["Was ist das *Dao*?", "Der Weg: Ursprung und Lauf aller Dinge. Man kann es nicht richtig benennen."]
+  lao-wuwei: ["Was heißt *wuwei*?", "Nicht-Erzwingen: so handeln, dass man dem Lauf der Dinge folgt. Es heißt nicht Faulheit."]
+  lao-wasser: ["Wofür steht das Wasser?", "Es nützt allen, drängt sich nicht vor und besiegt trotzdem das Harte."]
+karten2:
+  lao-leere: ["Was zeigt das Beispiel vom Gefäß?", "Der Ton macht das Gefäß, aber brauchbar ist es durch die Leere darin. Auch das Nichts hat einen Nutzen."]
+  lao-herrscher: ["Welcher Herrscher ist nach Laozi der beste?", "Der, von dem man kaum merkt, dass er da ist. Die Leute sagen: Das haben wir selbst getan."]
+  lao-person: ["Hat Laozi gelebt?", "Ungewiss. Das Buch ist wahrscheinlich über längere Zeit gewachsen und jünger als die Legende."]
+---
+
+## Leben
+
+Der Legende nach war Laozi Archivar am Hof der Zhou. Als er sah, wie das Reich verfiel, ritt er auf einem Büffel nach Westen. Am Grenzpass bat ihn der Wächter, seine Weisheit aufzuschreiben. So sei das *Daodejing* entstanden. Danach habe niemand mehr von ihm gehört. Bertolt Brecht hat daraus ein bekanntes Gedicht gemacht.
+
+::: {.mehr titel="Was die Forschung sagt"}
+Viele halten Laozi für eine erfundene Figur. Die ältesten Funde von Teilen des Textes sind Bambusstreifen aus einem Grab in Guodian, etwa aus der Zeit um 300 v. Chr. Im religiösen Daoismus wird Laozi als Gottheit verehrt.
+:::
+
+## Grundgedanken
+
+### Der Weg ohne Namen
+
+> Der SINN, den man ersinnen kann, ist nicht der ewige SINN. Der Name, den man nennen kann, ist nicht der ewige Name.
+>
+> *Daodejing* 1, übersetzt von Richard Wilhelm, der *Dao* mit „SINN“ wiedergibt
+
+Sobald ich etwas benenne, grenze ich es ab. Das Dao ist aber gerade das, was allem vorausgeht. Darum redet das Buch in Bildern und Widersprüchen.
+
+### Handeln, ohne zu drängen
+
+Wer an einer Pflanze zieht, damit sie schneller wächst, reißt sie aus. *Wuwei* heißt wörtlich „nicht tun“. Gemeint ist, nichts zu erzwingen.
+
+> Auf der ganzen Welt gibt es nichts Weicheres als das Wasser. Und doch in der Art, wie es dem Harten zusetzt, kommt nichts ihm gleich.
+>
+> *Daodejing* 78, übersetzt von Richard Wilhelm
+
+::: {.mehr titel="Genauer: Die Leere im Krug"}
+Ein Rad hat dreißig Speichen, doch gebraucht wird das Loch in der Mitte. Ein Krug ist aus Ton, doch gebraucht wird der Hohlraum (Kapitel 11). Wir achten auf das, was da ist. Laozi lenkt den Blick auf das, was fehlt: Pausen, Stille, freie Zeit.
+:::
+
+### Wenig regieren
+
+Je mehr Verbote es gibt, desto ärmer wird das Volk (Kapitel 57). Der beste Herrscher fällt kaum auf.
+
+::: {.mehr titel="Kritik"}
+Das Buch wünscht sich auch ein Volk mit leerem Kopf und vollem Bauch (Kapitel 3). Ist das Weisheit oder Bevormundung? Und wer nicht eingreift, lässt auch Unrecht geschehen. **Dagegen:** Wasser bleibt nicht stehen. Nachgeben kann eine Art sein, etwas zu verändern.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Viele Übersetzungen, viele Laozis:** Die knappe alte Sprache lässt oft mehrere Deutungen zu. Manche Kalendersprüche stehen gar nicht im Text.
+- **Wirkung:** Malerei, Medizin und Kampfkünste in China, der Zen-Buddhismus, im Westen Brecht, Hesse und die Umweltbewegung. Mehr unter [Daoismus](../../denkrichtungen/asien.qmd#daoismus).
+
+## Lückentext
+
+::: {.lueckentext extra="Feuer|Gesetz|Kaiser"}
+Der Name Laozi heißt „Alter [Meister]{.luecke}“. Das *Dao* bedeutet [Weg]{.luecke}. Handeln, ohne etwas zu erzwingen, heißt [Wuwei]{.luecke}. Weich und doch stark ist das [Wasser]{.luecke}. Ein Krug ist brauchbar durch seine [Leere]{.luecke}. Das Buch hat [81]{.luecke} Kapitel.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Laozi"}
+:::
+
+## Zum Weiterlesen
+
+[Laozi](https://plato.stanford.edu/entries/laozi/) in der Stanford Encyclopedia of Philosophy

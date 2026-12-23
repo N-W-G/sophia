@@ -26,6 +26,8 @@ Kant fasst die Philosophie in vier Fragen zusammen. Sie passen gut zu den Diszip
 | Was darf ich hoffen? | Religionsphilosophie | [Theologie und Religionskritik](theologie.qmd), [Gottesbeweise](../gottesbeweise/index.qmd) |
 | Was ist der Mensch? | Anthropologie | [Anthropologie](anthropologie.qmd) |
 
+Kants Fragen stellen sich überall. Wie man sie in China und Indien beantwortet hat, steht unter [Asiatisches Denken](asien.qmd).
+
 ## Theoretisch und praktisch
 
 Seit [Aristoteles](../personen/philosophie/aristoteles.qmd) unterscheidet man zwei große Bereiche. **Theoretische Philosophie** fragt, was ist und was wir wissen können. Dazu gehören Metaphysik, Erkenntnistheorie, Logik, Sprach- und Wissenschaftsphilosophie. **Praktische Philosophie** fragt, was wir tun sollen. Dazu gehören Ethik, politische Philosophie und Rechtsphilosophie.
@@ -47,7 +49,10 @@ Seit [Aristoteles](../personen/philosophie/aristoteles.qmd) unterscheidet man zw
 - [Aristotelismus](metaphysik.qmd#aristotelismus)
 - [Aufklärung](staat.qmd#aufklärung)
 - [Befreiungs- und feministische Theologie](theologie.qmd#befreiungs--und-feministische-theologie)
+- [Buddhismus](asien.qmd#buddhismus)
+- [Daoismus](asien.qmd#daoismus)
 - [Deontologische Ethik](ethik.qmd#deontologische-ethik)
+- [Dialogphilosophie](anthropologie.qmd#dialogphilosophie)
 - [Empirismus](erkenntnistheorie.qmd#empirismus)
 - [Existenzphilosophie](anthropologie.qmd#existenzphilosophie)
 - [Freiheit und Determinismus](anthropologie.qmd#freiheit-und-determinismus)
@@ -55,9 +60,12 @@ Seit [Aristoteles](../personen/philosophie/aristoteles.qmd) unterscheidet man zw
 - [Hedonismus und Stoa](ethik.qmd#hedonismus-und-stoa)
 - [Hermeneutik und Diskurs](erkenntnistheorie.qmd#hermeneutik-und-diskurs)
 - [Idealismus](metaphysik.qmd#idealismus)
+- [Islamische Philosophie](metaphysik.qmd#islamische-philosophie)
+- [Konfuzianismus](asien.qmd#konfuzianismus)
 - [Kritische Theorie](staat.qmd#kritische-theorie)
 - [Lebensphilosophie](anthropologie.qmd#lebensphilosophie)
 - [Liberalismus](staat.qmd#liberalismus)
+- [Machtkritik](staat.qmd#machtkritik)
 - [Marxismus](staat.qmd#marxismus)
 - [Materialismus](metaphysik.qmd#materialismus)
 - [Metaethik](ethik.qmd#metaethik)
@@ -82,6 +90,7 @@ Seit [Aristoteles](../personen/philosophie/aristoteles.qmd) unterscheidet man zw
 - [Transzendentalphilosophie](erkenntnistheorie.qmd#transzendentalphilosophie)
 - [Tugendethik](ethik.qmd#tugendethik)
 - [Universalienstreit](metaphysik.qmd#universalienstreit)
+- [Urchristentum](theologie.qmd#urchristentum)
 - [Utilitarismus](ethik.qmd#utilitarismus)
 - [Verantwortungs- und Diskursethik](ethik.qmd#verantwortungs--und-diskursethik)
 - [Vertragstheorien](staat.qmd#vertragstheorien)

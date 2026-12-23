@@ -1,0 +1,91 @@
+---
+title: "Nagarjuna"
+person:
+  id: nagarjuna
+  bekanntheit: 3
+  geboren: 150
+  gestorben: 250
+  lebensdaten: "um 150–250"
+  orte: "Indien"
+  epoche: antike
+  richtungen: [buddhismus]
+  kurz: "Nichts besteht für sich allein. Alles ist, was es ist, nur durch anderes."
+  abstract: "Nagarjuna gilt als der wichtigste buddhistische Philosoph nach dem Buddha. Sein Grundwort ist *Leerheit* (*shunyata*). Damit meint er nicht, dass es nichts gibt. Die Dinge haben nur keinen festen Kern, weil sie von Ursachen, Teilen und Begriffen abhängen. Mit scharfer Logik zeigt er, dass gegenteilige Ansichten sich selbst widersprechen. Seine Schule heißt *Madhyamaka*, Mittlerer Weg."
+  werke:
+    - titel: "Die mittlere Lehre (Mulamadhyamakakarika)"
+      jahr: "um 200"
+      inhalt: "27 kurze Kapitel in Versen. Untersucht werden Ursache, Bewegung, Zeit, das Selbst und zuletzt das Nirwana. Sehr dicht und ohne Kommentar kaum zu verstehen."
+      extern: {name: "Übersetzung von Max Walleser bei Zeno.org", url: "http://www.zeno.org/Philosophie/M/N%C4%81g%C4%81rjuna/Die+mittlere+Lehre+des+Nagarjuna"}
+  verwandt:
+    - {name: "Buddha", art: aehnlich, text: "Von ihm stammt der Gedanke, dass alles in Abhängigkeit entsteht."}
+    - {name: "David Hume", art: aehnlich, text: "Zeigt ebenfalls, dass wir Ursachen nicht einfach in den Dingen vorfinden."}
+    - {name: "Ludwig Wittgenstein", art: aehnlich, text: "Auch er will Probleme auflösen, statt eine neue Theorie aufzustellen."}
+    - {name: "Aristoteles", art: kritik, text: "Hinter den Eigenschaften steht eine Substanz, die für sich besteht. Genau das bestreitet Nagarjuna."}
+karten:
+  naga-leer: ["Was bedeutet *Leerheit* bei Nagarjuna?", "Kein Ding hat einen festen, unabhängigen Kern. Es heißt nicht, dass es nichts gibt."]
+  naga-abhaengig: ["Warum sind alle Dinge leer?", "Weil sie nur in Abhängigkeit von anderem entstehen."]
+  naga-mitte: ["Zwischen welchen Extremen liegt sein Mittlerer Weg?", "Zwischen „alles besteht fest und ewig“ und „es gibt gar nichts“."]
+karten2:
+  naga-wahrheiten: ["Was sind die zwei Wahrheiten?", "Die alltägliche Wahrheit, nach der es Tische und Personen gibt, und die höchste, nach der alles leer ist."]
+  naga-selbst: ["Ist auch die Leerheit leer?", "Ja. Sie ist kein geheimer Urgrund hinter den Dingen."]
+  naga-schlange: ["Warum vergleicht er die Leerheit mit einer Schlange?", "Falsch angefasst ist sie gefährlich: Wer sie als „alles egal“ versteht, schadet sich."]
+---
+
+## Leben
+
+Über ihn ist fast nichts gesichert. Er lebte wohl im 2. und 3. Jahrhundert in Indien und war Mönch. Legenden erzählen, er habe heilige Schriften aus dem Reich der Schlangenwesen (*Naga*) geholt. Daher zeigen ihn Bilder oft mit Schlangen über dem Kopf. In Tibet, China und Japan wird er bis heute studiert.
+
+## Grundgedanken
+
+### Leer heißt abhängig
+
+Nimm einen Tisch. Er hängt ab vom Holz, vom Baum, von der Tischlerin und davon, dass jemand ihn „Tisch“ nennt. Nimmt man das alles weg, bleibt kein Tisch *an sich*.
+
+> Es ist niemals ein *dharma*, der nicht durch Bedingungen entstanden wäre. Deshalb sind alle *dharmas* nicht ohne Leeres.
+>
+> *Die mittlere Lehre* XXIV, 19, übersetzt von Max Walleser (*dharma* heißt hier: Ding, Gegebenheit)
+
+::: {.mehr titel="Genauer: Warum ist das wichtig?"}
+Hätten die Dinge einen festen Kern, könnte sich nichts ändern. Ein Samen bliebe ein Samen, und ein leidender Mensch müsste immer leiden. Gerade *weil* alles leer ist, ist Befreiung möglich. Die Leerheit ist für Nagarjuna also eine gute Nachricht.
+
+**Heute** nennen manche Ökologen ihn gern: Auch ein Wald besteht nur aus Beziehungen. Er selbst dachte dabei nicht an Naturschutz.
+:::
+
+### Zwei Wahrheiten
+
+Im Alltag gibt es dich, mich und den Bus um acht. Diese Wahrheit gilt, und ohne sie kann man die andere gar nicht lehren. Genau untersucht, findet man aber nirgends etwas, das ganz für sich besteht.
+
+### Auch die Leerheit ist leer
+
+Wer daraus eine neue große Theorie macht, hat ihn missverstanden. Leerheit ist wie eine Medizin: Sie soll das Festhalten heilen und dann selbst verschwinden.
+
+::: {.mehr titel="Kritik: Ist das Nihilismus?"}
+Das warf man ihm schon in Indien vor. Wenn alles leer ist, gibt es auch kein Gut und Böse und keine Lehre des [Buddha](buddha.qmd). Nagarjuna antwortet: Umgekehrt. Nur wenn die Dinge voneinander abhängen, haben Taten überhaupt Folgen.
+
+**Bleibende Frage:** Wenn alles von anderem abhängt, muss dann nicht irgendwo etwas sein, das trägt? Über diese Frage streitet auch die heutige Metaphysik.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Schwer greifbar:** Er gibt an, selbst keine These zu vertreten. Manche halten das für einen Trick.
+- **Wirkung:** Grundlage des tibetischen Buddhismus und wichtig für Zen. In Japan knüpfte die Kyoto-Schule an und verband ihn mit Heidegger.
+
+## Lückentext
+
+::: {.lueckentext extra="Gott|Atome|ewig"}
+Nagarjunas Grundwort ist die [Leerheit]{.luecke}. Alle Dinge entstehen in [Abhängigkeit]{.luecke}. Seine Schule heißt [Mittlerer]{.luecke} Weg. Er unterscheidet [zwei]{.luecke} Wahrheiten. Falsch verstanden ist die Leerheit gefährlich wie eine [Schlange]{.luecke}. Er knüpft an den [Buddha]{.luecke} an.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Nagarjuna"}
+:::
+
+## Zum Weiterlesen
+
+[Nāgārjuna](https://plato.stanford.edu/entries/nagarjuna/) in der Stanford Encyclopedia of Philosophy

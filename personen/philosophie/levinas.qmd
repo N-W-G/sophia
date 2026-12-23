@@ -1,0 +1,101 @@
+---
+title: "Emmanuel Levinas"
+person:
+  id: levinas
+  bekanntheit: 3
+  nachname: Levinas
+  geboren: 1906
+  gestorben: 1995
+  lebensdaten: "1906–1995"
+  orte: "Kaunas, Straßburg, Paris"
+  epoche: moderne
+  richtungen: [phaenomenologie, dialogphilosophie]
+  kurz: "Das Gesicht des anderen sagt mir: Töte mich nicht. Damit fängt Ethik an."
+  abstract: "Levinas stammte aus einer jüdischen Familie in Litauen und lebte in Frankreich. Seine Eltern und Brüder wurden im Holocaust ermordet. Er fragte, was in der Philosophie falsch läuft, dass sie so etwas nicht verhindert hat. Seine Antwort: Sie will alles begreifen und einordnen, auch den Menschen. Doch der andere ist mehr als mein Bild von ihm. Sein *Antlitz* nimmt mich in die Verantwortung, noch bevor ich mich entscheide."
+  werke:
+    - titel: "Totalität und Unendlichkeit"
+      jahr: "1961"
+      inhalt: "Sein erstes Hauptwerk. Gegen ein Denken, das alles zu einem Ganzen macht, setzt er den anderen Menschen. Schwer zu lesen."
+    - titel: "Schwierige Freiheit"
+      jahr: "1963"
+      inhalt: "Kürzere Aufsätze über das Judentum. Ein guter Einstieg."
+    - titel: "Jenseits des Seins oder anders als Sein geschieht"
+      jahr: "1974"
+      inhalt: "Radikaler als das erste Hauptwerk: Ich bin für den anderen verantwortlich, sogar an seiner Stelle."
+    - titel: "Ethik und Unendliches"
+      jahr: "1982"
+      inhalt: "Gespräche mit Philippe Nemo. Hier erklärt er seine Gedanken am einfachsten."
+  verwandt:
+    - {name: "Martin Buber", art: aehnlich, text: "Auch bei ihm wird der Mensch durch den anderen. Levinas widerspricht der Gegenseitigkeit."}
+    - {name: "Hans Jonas", art: aehnlich, text: "Verantwortung beginnt auch bei ihm vor jedem Vertrag, etwa beim Säugling."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Der Mensch darf nie bloß Mittel sein. Kant begründet das aber mit der Vernunft."}
+    - {name: "Martin Heidegger", art: kritik, text: "Sein früheres Vorbild. Ihm geht es um das Sein, Levinas zuerst um den Mitmenschen."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Ein Ich, das sich ganz für andere hergibt, hielte er für schwach und lebensfeindlich."}
+karten:
+  lev-antlitz: ["Was meint Levinas mit dem *Antlitz*?", "Nicht Augenfarbe und Nase. Gemeint ist, dass mich ein verletzlicher Mensch ansieht und mir damit etwas abverlangt."]
+  lev-gebot: ["Was sagt das Antlitz?", "Sinngemäß: Töte mich nicht, lass mich nicht allein."]
+  lev-erste: ["Was ist für Levinas die erste Philosophie?", "Die Ethik. Die Verantwortung kommt vor der Frage, was es gibt und was ich wissen kann."]
+  lev-totalitaet: ["Was kritisiert er als *Totalität*?", "Ein Denken, das alles in ein System einordnet. Auch Menschen werden dann nur noch Fälle."]
+karten2:
+  lev-asymmetrie: ["Was bedeutet Asymmetrie bei Levinas?", "Ich bin für den anderen verantwortlich, ohne zu fragen, ob er es auch für mich ist."]
+  lev-dritte: ["Welche Rolle spielt der Dritte?", "Es gibt nie nur einen anderen. Darum muss ich vergleichen, und es braucht Recht, Staat und Gerechtigkeit."]
+  lev-kritik: ["Was wird gegen Levinas eingewandt?", "Er überfordert. Grenzenlose Verantwortung kann Menschen ausbeutbar machen."]
+---
+
+## Leben
+
+Levinas wurde in Kaunas geboren. Er studierte in Straßburg und hörte 1928 in Freiburg Husserl und [Heidegger](heidegger.qmd), der ihn begeisterte. Umso mehr traf es ihn, dass Heidegger sich 1933 den Nationalsozialisten anschloss. Als französischer Soldat geriet er 1940 in deutsche Gefangenschaft und überlebte im Lager bei Fallingbostel. Seine Eltern und Brüder wurden in Litauen ermordet. Er schwor, nie wieder deutschen Boden zu betreten. Lange leitete er in Paris eine jüdische Schule, bevor er Professor wurde.
+
+## Grundgedanken
+
+### Das Antlitz
+
+Du gehst an einem Menschen vorbei, der auf dem Boden sitzt. Solange du geradeaus schaust, geht es. Dann treffen sich eure Blicke, und du *musst* dich verhalten. Auch Weitergehen ist jetzt eine Antwort.
+
+Genau diesen Moment meint Levinas. Das *Antlitz* ist nackt und verletzlich. Es sagt ohne Worte: Töte mich nicht.
+
+::: {.mehr titel="Genauer: Warum kein Aussehen?"}
+Wer die Farbe der Augen bemerkt, betrachtet schon. Antlitz heißt für Levinas gerade das, was sich nicht betrachten und einordnen lässt. Der andere ist immer mehr, als ich von ihm weiß. Dieses *Mehr* nennt er *das Unendliche*. Darin hinterlässt auch Gott eine Spur.
+
+**Einwand:** Man *kann* ja töten, und Menschen tun es. Levinas weiß das. Das Antlitz hat keine Gewalt, es hat nur Autorität.
+:::
+
+### Zuerst Ethik
+
+Die Philosophie fragt meist zuerst, was es gibt, und erst danach, was man tun soll. Levinas dreht das um. Bevor ich denke, bin ich schon angesprochen. Verantwortung habe ich mir nicht ausgesucht.
+
+### Nicht auf Augenhöhe
+
+Bei [Buber](buber.qmd) begegnen sich zwei als gleich. Levinas widerspricht: *Ich* bin verantwortlich. Ob du es auch bist, ist deine Sache. Mit dem Gegenrechnen hört die Ethik für ihn auf.
+
+::: {.mehr titel="Genauer: Und die anderen anderen?"}
+Wären nur wir zwei auf der Welt, müsste ich dir alles geben. Es gibt aber immer *den Dritten*. Wem helfe ich zuerst? Nun muss ich abwägen. So entstehen Gesetze, Gerichte und Staaten. Sie sind nötig, sollen aber nicht vergessen, wofür es sie gibt: für einzelne Gesichter.
+
+**Kritik:** Eine Verantwortung ohne Grenze macht krank. Muss auch ein Opfer sich für den Täter verantwortlich fühlen? Und was ist mit Tieren? Haben sie ein Antlitz? Levinas blieb da unsicher.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Dunkle Sprache:** Er beschreibt und beschwört mehr, als dass er beweist. Der Philosoph Jacques Derrida fragte, ob man so überhaupt noch *über* den anderen sprechen kann.
+- **Bild der Frau:** Simone de Beauvoir warf ihm vor, die Frau nur aus der Sicht des Mannes als *das Andere* zu beschreiben.
+- **Wirkung:** Pflege- und Medizinethik, Theologie und die Debatte über Flucht. Mehr unter [Dialogphilosophie](../../denkrichtungen/anthropologie.qmd#dialogphilosophie).
+
+## Lückentext
+
+::: {.lueckentext extra="Vertrag|Vernunft|Freundschaft"}
+Das Gesicht des anderen nennt Levinas [Antlitz]{.luecke}. Es fordert mich auf, ihn nicht zu [töten]{.luecke}. Die erste Philosophie ist für ihn die [Ethik]{.luecke}. Anders als bei [Buber]{.luecke} ist die Beziehung nicht gegenseitig. Weil es auch den [Dritten]{.luecke} gibt, brauchen wir Gerechtigkeit und Gesetze. Ein Denken, das alles einordnet, nennt er [Totalität]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Emmanuel Levinas"}
+:::
+
+## Zum Weiterlesen
+
+[Emmanuel Levinas](https://plato.stanford.edu/entries/levinas/) in der Stanford Encyclopedia of Philosophy
