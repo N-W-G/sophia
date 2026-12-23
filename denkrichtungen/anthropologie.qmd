@@ -86,7 +86,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 **Standpunkt:** Der Mensch hat kein festes Wesen. Er muss wählen, wer er sein will.
 
-**Vertreter:** [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd), Martin Heidegger, Karl Jaspers, [Jean-Paul Sartre](../personen/philosophie/sartre.qmd), [Simone de Beauvoir](../personen/philosophie/beauvoir.qmd), [Albert Camus](../personen/philosophie/camus.qmd)
+**Vertreter:** [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd), [Martin Heidegger](../personen/philosophie/heidegger.qmd), Karl Jaspers, [Jean-Paul Sartre](../personen/philosophie/sartre.qmd), [Simone de Beauvoir](../personen/philosophie/beauvoir.qmd), [Albert Camus](../personen/philosophie/camus.qmd)
 
 **In den Büchern:** Sartre verteidigt in *Der Existentialismus ist ein Humanismus* (1946) seine Lehre in einem leicht lesbaren Vortrag. Ein Brieföffner wird nach einem Plan gemacht, der Mensch nicht. Der Text gehört zum [NRW-Abitur 2029](../quellen.qmd). De Beauvoir überträgt den Gedanken in *Das andere Geschlecht* (1949) auf Frauen: Man kommt nicht als Frau zur Welt, man wird es.
 

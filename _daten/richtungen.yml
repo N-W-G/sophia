@@ -38,3 +38,6 @@ moderne-theologie: {name: "Moderne Theologie", seite: "denkrichtungen/theologie.
 hermeneutik: {name: "Hermeneutik", seite: "denkrichtungen/erkenntnistheorie.html#hermeneutik-und-diskurs"}
 politische-theologie: {name: "Politische Theologie", seite: "denkrichtungen/theologie.html#befreiungs--und-feministische-theologie"}
 angewandte-ethik: {name: "Angewandte Ethik", seite: "denkrichtungen/ethik.html#angewandte-ethik"}
+phaenomenologie: {name: "Phänomenologie", seite: "denkrichtungen/erkenntnistheorie.html#phänomenologie"}
+sprachphilosophie: {name: "Sprachphilosophie", seite: "denkrichtungen/erkenntnistheorie.html#sprachphilosophie"}
+mystik: {name: "Mystik", seite: "denkrichtungen/theologie.html#mystik"}

@@ -1,0 +1,111 @@
+---
+title: "Max Weber"
+person:
+  id: weber
+  bekanntheit: 2
+  nachname: Weber
+  geboren: 1864
+  gestorben: 1920
+  lebensdaten: "1864–1920"
+  orte: "Erfurt, Heidelberg, München"
+  epoche: moderne
+  richtungen: [politische-theorie, verantwortungsethik]
+  kurz: "Wer Politik macht, muss für die Folgen einstehen. Eine gute Absicht allein genügt nicht."
+  abstract: "Weber war Jurist, Ökonom und Mitbegründer der Soziologie. Er wollte verstehen, warum gerade im Westen alles berechnet und geplant wird, und nannte das die *Entzauberung der Welt*. Den Geist des Kapitalismus führte er auch auf den Glauben der Calvinisten zurück. In *Politik als Beruf* unterscheidet er *Gesinnungsethik* und *Verantwortungsethik*. Wissenschaft kann nach ihm sagen, was ist, aber nicht, was sein soll."
+  werke:
+    - titel: "Die protestantische Ethik und der Geist des Kapitalismus"
+      jahr: "1904/05"
+      inhalt: "Wie die strenge Lebensführung vor allem calvinistischer Gruppen dazu beitrug, dass Arbeit und Gewinn zum Lebenszweck wurden."
+    - titel: "Wissenschaft als Beruf"
+      jahr: "Vortrag 1917, gedruckt 1919"
+      inhalt: "Was Wissenschaft leisten kann und was nicht. Hier steht der Satz über die Entzauberung der Welt."
+    - titel: "Politik als Beruf"
+      jahr: "1919"
+      inhalt: "Vortrag vor Studierenden mitten in der Revolution. Definiert den Staat, nennt drei Arten von Herrschaft und endet mit den beiden Ethiken."
+      extern: {name: "Volltext bei Wikisource", url: "https://de.wikisource.org/wiki/Politik_als_Beruf"}
+  verwandt:
+    - {name: "Hans Jonas", art: aehnlich, text: "Weitet die Verantwortung auf künftige Generationen und die Natur aus."}
+    - {name: "Niccolò Machiavelli", art: aehnlich, text: "Auch er weiß, dass Politik mit Gewalt zu tun hat und niemanden unschuldig lässt."}
+    - {name: "Friedrich Nietzsche", art: aehnlich, text: "Teilt die Diagnose, dass gemeinsame Werte ihren festen Grund verloren haben."}
+    - {name: "Karl Marx", art: kritik, text: "Erklärt Ideen aus der Wirtschaft. Weber zeigt, dass auch Ideen die Wirtschaft verändern."}
+    - {name: "Immanuel Kant", art: kritik, text: "Gilt oft als Gesinnungsethiker, weil für ihn der gute Wille zählt und nicht der Erfolg."}
+    - {name: "Jürgen Habermas", art: kritik, text: "Weber sehe nur die berechnende Vernunft. Über Werte könne man sehr wohl vernünftig reden."}
+karten:
+  weber-gesinnung: ["Was ist Gesinnungsethik?", "Man tut, was man für richtig hält, und macht sich für die Folgen nicht verantwortlich."]
+  weber-verantwortung: ["Was ist Verantwortungsethik?", "Man steht für die voraussehbaren Folgen seines Handelns ein."]
+  weber-entzauberung: ["Was meint *Entzauberung der Welt*?", "Man glaubt, alles im Prinzip durch Berechnen beherrschen zu können. Geheimnisvolle Mächte spielen keine Rolle mehr."]
+  weber-staat: ["Wie definiert Weber den Staat?", "Als Gemeinschaft, die in einem Gebiet das Monopol legitimer physischer Gewaltsamkeit mit Erfolg beansprucht."]
+karten2:
+  weber-herrschaft: ["Welche drei Arten legitimer Herrschaft nennt Weber?", "Traditionale (Gewohnheit), charismatische (außergewöhnliche Person) und legale (gesetztes Recht)."]
+  weber-qualitaeten: ["Welche drei Eigenschaften braucht ein Politiker?", "Leidenschaft, Verantwortungsgefühl und Augenmaß."]
+  weber-calvin: ["Wie verbindet Weber Calvinismus und Kapitalismus?", "Wer nicht wusste, ob er erwählt ist, suchte Gewissheit in rastloser, disziplinierter Arbeit. Den Gewinn legte man wieder an, statt ihn zu genießen."]
+  weber-wertfrei: ["Was heißt Werturteilsfreiheit?", "Wissenschaft soll Tatsachen feststellen und klar von eigenen Wertungen trennen. Werte darf man haben, aber nicht als Forschungsergebnis ausgeben."]
+---
+
+## Leben
+
+Weber wurde mit 30 Jahren Professor. 1897 warf er seinen Vater nach einem heftigen Streit aus dem Haus. Der Vater starb kurz darauf, und Weber erkrankte seelisch so schwer, dass er jahrelang nicht lehren konnte. Seine wichtigsten Schriften entstanden trotzdem danach. Seine Frau Marianne war eine bekannte Frauenrechtlerin und gab nach seinem Tod vieles heraus. 1919 beriet er bei der Weimarer Verfassung. Er starb ein Jahr später an einer Lungenentzündung.
+
+::: {.mehr titel="Kritisch gesehen"}
+Weber war lange ein überzeugter Nationalist. In den 1890er Jahren sprach er abwertend über polnische Landarbeiter und forderte, die Grenze zu schließen. 1914 begrüßte er den Krieg, später kritisierte er die deutsche Kriegsführung. Außerdem setzte er sich für einen starken, vom Volk gewählten Reichspräsidenten ein. Welche Gefahr darin lag, zeigte sich erst nach seinem Tod.
+:::
+
+## Grundgedanken
+
+### Gesinnung und Verantwortung
+
+**Beispiel:** Ein Land wird angegriffen und bittet um Waffen.
+
+- **Gesinnungsethisch:** „Ich liefere niemals Waffen, denn Töten ist falsch.“ Was daraus wird, liegt an den anderen oder bei Gott.
+- **Verantwortungsethisch:** „Was geschieht, wenn ich liefere, und was, wenn nicht?“ Für beides muss ich einstehen.
+
+Zu welchem Ergebnis man kommt, ist damit noch nicht gesagt. Auch wer verantwortungsethisch denkt, kann ablehnen.
+
+> Die Politik bedeutet ein starkes langsames Bohren von harten Brettern mit Leidenschaft und Augenmaß zugleich.
+>
+> *Politik als Beruf* (1919)
+
+::: {.mehr titel="Genauer: Ein häufiges Missverständnis"}
+Weber sagt ausdrücklich, Gesinnungsethik sei *nicht* dasselbe wie Verantwortungslosigkeit und Verantwortungsethik nicht dasselbe wie Gesinnungslosigkeit. Am Ende nennt er beide sogar Ergänzungen: Wer Folgen abwägt, kann an einen Punkt kommen, an dem er sagt „Ich kann nicht anders“.
+
+**Einwand:** Welche Folgen sind *gut*? Dafür braucht auch die Verantwortungsethik Werte. Und wie weit reicht, was ich voraussehen kann? Mehr unter [Verantwortungs- und Diskursethik](../../denkrichtungen/ethik.qmd#verantwortungs--und-diskursethik).
+:::
+
+### Entzauberung und stahlhartes Gehäuse
+
+Früher bat man Geister um Regen, heute liest man den Wetterbericht. Man weiß nicht mehr über alles Bescheid, aber man *könnte* es nachschlagen. Damit verliert die Welt ihr Geheimnis und auch einen Sinn, der für alle gilt. Jeder muss selbst wählen, welchen Werten er folgt.
+
+::: {.mehr titel="Genauer: Vom Glauben zum Kapitalismus"}
+Nach [Calvin](../christentum/calvin.qmd) steht von Ewigkeit fest, wer gerettet wird. Das macht Angst: Gehöre *ich* dazu? Spätere Seelsorger rieten zu fleißiger Arbeit als Zeichen der Erwählung. Vergnügen war verpönt, also wurde der Gewinn neu investiert. Die Sorge um Güter sollte wie ein dünner Mantel sein, den man abwerfen kann. Daraus sei, so Weber, ein „stahlhartes Gehäuse“ geworden. Der Glaube ist verschwunden, der Zwang zur Arbeit ist geblieben.
+
+**Kritik:** Kapitalismus gab es schon in katholischen Städten wie Florenz. Und vielleicht waren protestantische Gebiete reicher, weil dort mehr Menschen lesen lernten. Weber selbst wollte auch nur *eine* Ursache unter mehreren zeigen.
+:::
+
+### Herrschaft
+
+Warum gehorchen Menschen? Weil es immer so war (*traditional*), weil sie an eine besondere Person glauben (*charismatisch*) oder weil es Regeln gibt (*legal*). In Wirklichkeit mischen sich diese Formen.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Leo Strauss:** Wer Werte für reine Wahl hält, kann am Ende nichts mehr verurteilen.
+- **Wirkung:** Grundlagen der Soziologie und bis heute fast jede Debatte über Moral in der Politik. Für die Schule ist er der passende Partner zu [Jonas](jonas.qmd).
+
+## Lückentext
+
+::: {.lueckentext extra="Marx|Pflicht|Kirche"}
+Wer nur auf die gute Absicht sieht, folgt der [Gesinnungsethik]{.luecke}. Wer für die Folgen einsteht, folgt der [Verantwortungsethik]{.luecke}. Politik braucht Leidenschaft, Verantwortungsgefühl und [Augenmaß]{.luecke}. Dass alles berechenbar scheint, nennt Weber [Entzauberung]{.luecke} der Welt. Der Staat beansprucht das Monopol legitimer [Gewaltsamkeit]{.luecke auch="Gewalt"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Max Weber"}
+:::
+
+## Zum Weiterlesen
+
+[Max Weber](https://plato.stanford.edu/entries/weber/) in der Stanford Encyclopedia of Philosophy

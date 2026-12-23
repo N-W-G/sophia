@@ -1,0 +1,101 @@
+---
+title: "Meister Eckhart"
+person:
+  id: eckhart
+  bekanntheit: 3
+  geboren: 1260
+  gestorben: 1328
+  lebensdaten: "um 1260–1328"
+  orte: "Erfurt, Paris, Köln"
+  epoche: mittelalter
+  richtungen: [mystik, scholastik]
+  kurz: "Lass alles los, auch dein Bild von Gott. Dann wird Gott in deiner Seele geboren."
+  abstract: "Eckhart war Dominikaner, Professor in Paris und ein berühmter Prediger. Er sprach als einer der Ersten auf Deutsch über schwierige Theologie und prägte dafür neue Wörter. Im Grund der Seele ist der Mensch Gott näher als sich selbst. Um das zu erfahren, muss er *gelassen* werden, also Besitz, Wünsche und Vorstellungen loslassen. Der Papst verurteilte nach seinem Tod mehrere seiner Sätze."
+  werke:
+    - titel: "Deutsche Predigten"
+      jahr: "um 1300–1326"
+      inhalt: "Meist Mitschriften von Zuhörerinnen und Zuhörern. Bekannt sind die Predigten über die Armut im Geist und über Maria und Marta."
+    - titel: "Reden der Unterweisung"
+      jahr: "um 1295"
+      inhalt: "Gespräche mit jungen Mönchen in Erfurt über Gehorsam, Gebet und das Loslassen. Guter Einstieg."
+    - titel: "Buch der göttlichen Tröstung"
+      jahr: "um 1315"
+      inhalt: "Trostschrift, vermutlich für Königin Agnes von Ungarn. Wer nicht am Vergänglichen hängt, den kann sein Verlust nicht zerstören."
+  verwandt:
+    - {name: "Thomas von Aquin", art: aehnlich, text: "Ordensbruder der Generation davor. Eckhart lehrte auf demselben Pariser Lehrstuhl."}
+    - {name: "Augustinus", art: aehnlich, text: "Auch er sucht Gott im Innersten der Seele."}
+    - {name: "Dorothee Sölle", art: aehnlich, text: "Übernimmt sein *ohne Warum* und verbindet Mystik mit Politik."}
+    - {name: "Martin Heidegger", art: aehnlich, text: "Greift sein Wort *Gelassenheit* auf, wenn er über Technik spricht."}
+    - {name: "Karl Barth", art: kritik, text: "Zwischen Gott und Mensch liegt ein unendlicher Abstand. In uns selbst finden wir Gott nicht."}
+karten:
+  eckh-gelassen: ["Was bedeutet Gelassenheit bei Eckhart?", "Sich selbst, seine Wünsche und seine Bilder von Gott loslassen."]
+  eckh-geburt: ["Was meint er mit der Geburt Gottes in der Seele?", "Weihnachten ist nicht nur damals geschehen. Gott will in jedem Menschen zur Welt kommen."]
+  eckh-warum: ["Was heißt *ohne Warum* leben?", "Das Gute um seiner selbst willen tun, nicht für Lohn oder aus Angst."]
+karten2:
+  eckh-grund: ["Was ist der Seelengrund?", "Das Innerste der Seele, in dem Gott immer gegenwärtig ist. Eckhart nennt es auch Fünklein."]
+  eckh-marta: ["Warum stellt Eckhart Marta über Maria?", "Maria lauscht noch. Marta ist schon so reif, dass sie mitten in der Arbeit bei Gott ist."]
+  eckh-gottheit: ["Was unterscheidet Eckhart mit Gott und Gottheit?", "*Gott* ist, wie er den Geschöpfen begegnet. Die *Gottheit* ist das Eine jenseits aller Namen und Bilder."]
+  eckh-prozess: ["Wie ging der Prozess gegen ihn aus?", "Er starb vor dem Urteil. 1329 verurteilte Papst Johannes XXII. eine Reihe seiner Sätze."]
+---
+
+## Leben
+
+Eckhart stammte aus Thüringen und trat jung in Erfurt bei den Dominikanern ein. 1302 wurde er in Paris Magister, daher der Titel *Meister*. Er leitete eine Ordensprovinz mit Dutzenden Klöstern und predigte viel vor Nonnen und einfachen Leuten. Um 1326 zeigte man ihn in Köln als Ketzer an. Er widersprach: Irren könne er sich, ein Ketzer sei er nicht, denn das sei eine Sache des Willens. Er reiste zum Papst nach Avignon und starb dort wohl vor dem Urteil. Wie er aussah, wissen wir nicht. Deshalb steht hier kein Bild.
+
+## Grundgedanken
+
+### Loslassen
+
+Wer die Hände voll hat, kann nichts empfangen. So ist es auch mit der Seele. Eckhart meint nicht nur Geld. Man kann auch an Frömmigkeit hängen, am guten Ruf oder an einem Bild von Gott. Wer Gott nur braucht, damit er hilft, liebt ihn wie eine Kuh: wegen der Milch.
+
+::: {.mehr titel="Genauer: Ist das Gleichgültigkeit?"}
+*Gelassen* heißt heute „ruhig und entspannt“. Bei Eckhart ist es ein Tun: Ich *lasse*. Es ist auch keine Flucht. Wäre jemand verzückt wie Paulus und wüsste von einem Kranken, der eine Suppe braucht, so sei es besser, die Suppe zu bringen (*Reden der Unterweisung*, Kapitel 10).
+
+Die Nähe zum Buddhismus fällt vielen auf. Man sollte die Unterschiede aber nicht verwischen: Für Eckhart bleibt es *Gott*, der sich schenkt.
+:::
+
+### Gott im Grund der Seele
+
+> Das Auge, in dem ich Gott sehe, das ist dasselbe Auge, darin mich Gott sieht; mein Auge und Gottes Auge, das ist ein Auge und ein Sehen und ein Erkennen und ein Lieben.
+>
+> Predigt *Qui audit me*, übersetzt von Josef Quint
+
+Gott ist nicht ein Gegenüber wie ein Mensch am anderen Tischende. Im Innersten gibt es keinen Abstand. Diese Gottesgeburt kann überall geschehen, im Stall so gut wie in der Kirche.
+
+::: {.mehr titel="Warum das gefährlich klang"}
+Sind Gott und Mensch dann dasselbe? Eckhart sagte: Nicht von uns aus, nur durch Gnade. In Predigten klang es kühner. Die Ankläger fürchteten außerdem, einfache Leute könnten meinen, sie bräuchten weder Priester noch Sakramente.
+:::
+
+### Ohne Warum
+
+Fragt man das Leben, warum es lebt, würde es antworten: Ich lebe, um zu leben. So soll man auch das Gute tun, ohne Rechnung. Wichtiger als einzelne Werke ist, *wer* man ist.
+
+> Nicht gedenke man Heiligkeit zu gründen auf ein Tun; man soll Heiligkeit gründen auf ein Sein, denn die Werke heiligen nicht uns, sondern wir sollen die Werke heiligen.
+>
+> *Reden der Unterweisung*, 4
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Nicht prüfbar:** Wer sich auf innere Erfahrung beruft, dem kann niemand widersprechen.
+- **Missbraucht:** Der NS-Ideologe Alfred Rosenberg machte aus ihm den Verkünder einer „germanischen“ Religion. Das hat mit den Texten nichts zu tun.
+- **Wirkung:** Seine Schüler Tauler und Seuse, über Tauler auch der junge [Luther](luther.qmd), später Erich Fromm in *Haben oder Sein*. Mehr unter [Mystik](../../denkrichtungen/theologie.qmd#mystik).
+
+## Lückentext
+
+::: {.lueckentext extra="Franziskaner|Latein|Pferd"}
+Eckhart war [Dominikaner]{.luecke}. Er gehört zur christlichen [Mystik]{.luecke}. Wer alles loslässt, ist [gelassen]{.luecke}. Gott will in der [Seele]{.luecke} geboren werden. Das Gute soll man ohne [Warum]{.luecke} tun. Wer Gott nur um etwas bittet, liebt ihn wie eine [Kuh]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Meister Eckhart"}
+:::
+
+## Zum Weiterlesen
+
+[Meister Eckhart](https://plato.stanford.edu/entries/meister-eckhart/) in der Stanford Encyclopedia of Philosophy

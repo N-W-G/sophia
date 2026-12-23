@@ -45,3 +45,8 @@ singer: {text: "Foto: Ula Zarosa (Ausschnitt), 2017", url: "https://commons.wiki
 kueng: {text: "Foto: Muesse (Ausschnitt)", url: "https://commons.wikimedia.org/wiki/File:K%C3%BCng3.JPG", lizenz: "CC BY 3.0", lizenz_url: "https://creativecommons.org/licenses/by/3.0/deed.de"}
 rahner: {text: "Foto: Jesromtel (Ausschnitt), 1974", url: "https://commons.wikimedia.org/wiki/File:Cabada1.jpg", lizenz: "CC BY 3.0", lizenz_url: "https://creativecommons.org/licenses/by/3.0/deed.de"}
 moltmann: {text: "Foto: Maeterlinck (Ausschnitt), 2016", url: "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Moltmann_im_Hospitalhof_Stuttgart._M%C3%A4rz_2016.jpg", lizenz: "CC BY-SA 4.0", lizenz_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.de"}
+wittgenstein: {text: "Foto: Moritz Nähr (Ausschnitt), 1930", url: "https://commons.wikimedia.org/wiki/File:Wittgenstein_by_Moritz_N%C3%A4hr.jpg", rechte: "Nähr † 1945"}
+weber: {text: "Foto: Aura Hertwig (Ausschnitt), 1907", url: "https://commons.wikimedia.org/wiki/File:Max_Weber_1907.jpg", rechte: "Hertwig † 1944"}
+calvin: {text: "Jacob Gole, *Johannes Calvin* (Ausschnitt), Schabkunstblatt, um 1700", url: "https://commons.wikimedia.org/wiki/File:K%C3%A1lvin_J%C3%A1nos.jpg", rechte: "Gole † 1724"}
+morus: {text: "Hans Holbein der Jüngere, *Sir Thomas More* (Ausschnitt), 1527", url: "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg", rechte: "Holbein † 1543"}
+heidegger: {text: "Foto: Willy Pragher (Ausschnitt), 1960, Landesarchiv Baden-Württemberg", url: "https://commons.wikimedia.org/wiki/File:Heidegger_2_(1960).jpg", lizenz: "CC BY-SA 3.0", lizenz_url: "https://creativecommons.org/licenses/by-sa/3.0/deed.de"}

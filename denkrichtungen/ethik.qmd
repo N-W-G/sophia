@@ -140,7 +140,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Habermas** ersetzt Kants einsames Nachdenken durch ein Gespräch. Ich soll nicht allein prüfen, ob alle zustimmen *könnten*. Alle sollen es selbst sagen. *Kritik:* Kinder, Tiere und künftige Generationen können nicht mitreden.
 
-**Max Weber** (*Politik als Beruf*, 1919) unterscheidet zwei Haltungen: *Gesinnungsethik* tut, was sie für richtig hält, und stellt den Erfolg Gott anheim. *Verantwortungsethik* steht für die absehbaren Folgen ein. Wer Politik macht, braucht nach Weber beides.
+**[Max Weber](../personen/philosophie/weber.qmd)** (*Politik als Beruf*, 1919) unterscheidet zwei Haltungen: *Gesinnungsethik* tut, was sie für richtig hält, und stellt den Erfolg Gott anheim. *Verantwortungsethik* steht für die absehbaren Folgen ein. Wer Politik macht, braucht nach Weber beides.
 :::
 
 ## Angewandte Ethik

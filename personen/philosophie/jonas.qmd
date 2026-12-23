@@ -48,7 +48,7 @@ karten2:
 
 ## Leben
 
-Jonas wuchs in einer jüdischen Familie in Mönchengladbach auf. Er studierte bei Martin Heidegger und [Rudolf Bultmann](../christentum/bultmann.qmd). 1933 verließ er Deutschland und schwor sich, nur als Soldat einer siegreichen Armee zurückzukommen. So geschah es: 1945 kam er mit der Jüdischen Brigade der britischen Armee. Da erfuhr er, dass seine Mutter in Auschwitz ermordet worden war. Ab 1955 lehrte er in New York. Sein Hauptwerk schrieb er mit über siebzig wieder auf Deutsch.
+Jonas wuchs in einer jüdischen Familie in Mönchengladbach auf. Er studierte bei [Martin Heidegger](heidegger.qmd) und [Rudolf Bultmann](../christentum/bultmann.qmd). 1933 verließ er Deutschland und schwor sich, nur als Soldat einer siegreichen Armee zurückzukommen. So geschah es: 1945 kam er mit der Jüdischen Brigade der britischen Armee. Da erfuhr er, dass seine Mutter in Auschwitz ermordet worden war. Ab 1955 lehrte er in New York. Sein Hauptwerk schrieb er mit über siebzig wieder auf Deutsch.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 In seinen jungen Jahren erforschte Jonas die *Gnosis*, eine religiöse Strömung der Spätantike, für die die Welt ein fremder, böser Ort ist. Im Krieg hatte er keine Bücher und dachte über das nach, was er vor Augen hatte: das verletzliche Leben. Daraus wurde seine Philosophie der Biologie. *Das Prinzip Verantwortung* erschien 1979, als in Deutschland über Atomkraft gestritten wurde und die Grünen entstanden. 1987 bekam er den Friedenspreis des Deutschen Buchhandels. An seinem Elternhaus erinnert ein Stolperstein an die Mutter.

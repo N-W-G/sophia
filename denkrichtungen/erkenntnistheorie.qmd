@@ -86,7 +86,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 **Standpunkt:** Zurück zu den Sachen selbst: Man soll genau beschreiben, *wie* uns etwas gegeben ist, bevor man es erklärt.
 
-**Vertreter:** Edmund Husserl, Martin Heidegger, Edith Stein, Maurice Merleau-Ponty
+**Vertreter:** Edmund Husserl, [Martin Heidegger](../personen/philosophie/heidegger.qmd), Edith Stein, Maurice Merleau-Ponty
 
 **In den Büchern:** Husserl beginnt mit den *Logischen Untersuchungen* (1900/01). Heidegger fragt in *Sein und Zeit* (1927) nicht mehr nach dem Bewusstsein, sondern nach dem Menschen, der immer schon in einer Welt lebt.
 
@@ -116,7 +116,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 **Standpunkt:** Viele philosophische Probleme entstehen, weil wir unsere Sprache missverstehen. Also muss man zuerst die Sprache klären.
 
-**Vertreter:** Gottlob Frege, Bertrand Russell, Ludwig Wittgenstein, John L. Austin
+**Vertreter:** Gottlob Frege, Bertrand Russell, [Ludwig Wittgenstein](../personen/philosophie/wittgenstein.qmd), John L. Austin
 
 **In den Büchern:** Wittgenstein vertritt nacheinander zwei Ansichten. Im *Tractatus* (1921) bildet die Sprache die Welt ab wie ein Modell. In den *Philosophischen Untersuchungen* (postum 1953) ist sie eine Sammlung von *Sprachspielen*: Was ein Wort bedeutet, zeigt sein Gebrauch.
 

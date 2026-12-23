@@ -1,0 +1,110 @@
+---
+title: "Martin Heidegger"
+person:
+  id: heidegger
+  bekanntheit: 2
+  nachname: Heidegger
+  geboren: 1889
+  gestorben: 1976
+  lebensdaten: "1889–1976"
+  orte: "Meßkirch, Marburg, Freiburg"
+  epoche: moderne
+  richtungen: [existenzphilosophie, phaenomenologie]
+  kurz: "Fragt, was *Sein* überhaupt bedeutet, und beginnt bei uns: bei Wesen, die wissen, dass sie sterben."
+  abstract: "Heidegger gehört zu den einflussreichsten und umstrittensten Philosophen des 20. Jahrhunderts. In *Sein und Zeit* beschreibt er den Menschen als *Dasein*: Wir sind in eine Welt geworfen, gehen mit Dingen um und leben meist so, wie *man* eben lebt. Angst und der Gedanke an den eigenen Tod können uns zu uns selbst bringen. Später kritisiert er die Technik. 1933 trat er in die NSDAP ein. In seinen Notizheften stehen antisemitische Sätze."
+  werke:
+    - titel: "Sein und Zeit"
+      jahr: "1927"
+      inhalt: "Hauptwerk, unvollendet und schwer zu lesen. Teil 1 beschreibt den Alltag: Welt, Werkzeug, das *Man*, Angst und Sorge. Teil 2 handelt von Tod, Gewissen und Zeit."
+    - titel: "Brief über den Humanismus"
+      jahr: "1947"
+      inhalt: "Antwort an Jean Beaufret und Abgrenzung von Sartre. Hier steht der Satz, die Sprache sei das Haus des Seins."
+    - titel: "Die Frage nach der Technik"
+      jahr: "Vortrag 1953"
+      inhalt: "Technik ist mehr als ein Werkzeug. Sie ist eine Art, die Welt zu sehen: alles als Vorrat."
+  verwandt:
+    - {name: "Søren Kierkegaard", art: aehnlich, text: "Von ihm kommen Angst und Eigentlichkeit. Heidegger lässt den Glauben weg."}
+    - {name: "Jean-Paul Sartre", art: aehnlich, text: "Macht daraus eine Philosophie der Freiheit. Heidegger fühlte sich missverstanden."}
+    - {name: "Rudolf Bultmann", art: aehnlich, text: "Freund in Marburg. Er legt mit Heideggers Begriffen das Neue Testament aus."}
+    - {name: "Hannah Arendt", art: kritik, text: "Seine Studentin. Gegen den Blick auf den Tod setzt sie die Geburt, also den Neuanfang."}
+    - {name: "Theodor W. Adorno", art: kritik, text: "Spricht vom *Jargon der Eigentlichkeit*: große Worte, die nichts mehr begründen."}
+    - {name: "Hans Jonas", art: kritik, text: "Ebenfalls Schüler. Fragt, warum diese Philosophie ihren Lehrer nicht vor 1933 bewahrt hat."}
+karten:
+  heid-dasein: ["Was meint Heidegger mit *Dasein*?", "Den Menschen, dem es um sein eigenes Sein geht und der sich dazu verhalten muss."]
+  heid-man: ["Was ist das *Man*?", "Die namenlose Allgemeinheit, nach der wir uns richten: Wir tun, was *man* tut."]
+  heid-tod: ["Was bewirkt der Gedanke an den eigenen Tod?", "Er zeigt, dass niemand mein Leben für mich führen kann. So kann ich *eigentlich* leben."]
+  heid-ns: ["Wie verhielt sich Heidegger im Nationalsozialismus?", "Er trat 1933 in die NSDAP ein und war bis 1934 Rektor in Freiburg. Später äußerte er sich kaum dazu."]
+karten2:
+  heid-geworfen: ["Was heißt *Geworfenheit*?", "Wir finden uns in einer Zeit, Familie und Lage vor, die wir nicht gewählt haben."]
+  heid-hammer: ["Was zeigt das Beispiel vom Hammer?", "Dinge begegnen uns zuerst als brauchbar (*zuhanden*). Zum bloßen Gegenstand (*vorhanden*) werden sie oft erst, wenn sie versagen."]
+  heid-angst: ["Was unterscheidet Angst von Furcht bei Heidegger?", "Furcht gilt etwas Bestimmtem. In der Angst wird alles bedeutungslos, und ich stehe vor meinem Dasein selbst."]
+  heid-gestell: ["Was meint er mit dem *Gestell*?", "Das Wesen der modernen Technik: Alles erscheint als Vorrat, der verfügbar sein soll, am Ende auch der Mensch."]
+---
+
+## Leben
+
+Heidegger kam aus Meßkirch in Baden, der Vater war Küfer und Mesner. Er studierte zuerst katholische Theologie, dann Philosophie, und wurde Assistent von Edmund Husserl. In Marburg hörten ihn Hannah Arendt und Hans Jonas. Mit Arendt hatte der verheiratete Professor eine heimliche Beziehung. 1928 wurde er Husserls Nachfolger in Freiburg. Viel schrieb er in einer Hütte in Todtnauberg im Schwarzwald.
+
+::: {.mehr titel="Heidegger und der Nationalsozialismus"}
+Im April 1933 wurde er Rektor der Universität Freiburg, am 1. Mai trat er in die NSDAP ein. In Reden feierte er den Aufbruch. 1934 gab er das Amt ab, blieb aber bis 1945 Parteimitglied. Danach durfte er bis 1951 nicht lehren.
+
+Einen klaren Satz des Bedauerns hat er nie veröffentlicht. Seit 2014 erscheinen seine *Schwarzen Hefte*. Darin stehen antisemitische Bemerkungen, die nicht nur nebenbei fallen: Er verbindet sie mit seiner Kritik an der Moderne.
+
+**Die Streitfrage:** Ist das Werk davon zu trennen? Die einen sagen, *Sein und Zeit* bleibe trotzdem lesenswert. Andere finden schon dort Gedanken, die nach rechts offen sind, etwa die Rede von Schicksal und Volk (§ 74). Für beides solltest du Gründe nennen können.
+:::
+
+## Grundgedanken
+
+### In der Welt sein
+
+Philosophen dachten sich oft einen Geist, der Dinge betrachtet. Heidegger beginnt anders. Wer hämmert, betrachtet den Hammer nicht, er *benutzt* ihn. Erst wenn der Stiel bricht, liegt da ein Gegenstand. Wir sind also immer schon mitten in einer Welt, die uns etwas bedeutet. Ausgesucht haben wir sie nicht: Wir sind *geworfen*.
+
+### Das Man
+
+Wie lebe ich? Meistens so, wie *man* lebt. Man trägt das, man regt sich über jenes auf. Niemand hat es beschlossen, und niemand ist verantwortlich.
+
+> Jeder ist der Andere und Keiner er selbst.
+>
+> *Sein und Zeit*, § 27
+
+::: {.mehr titel="Heute"}
+Trends und Likes sind ein gutes Beispiel. Wer entscheidet, was „man“ gerade gut findet? **Einwand:** Ohne gemeinsame Gewohnheiten könnten wir gar nicht leben. Klingt in der Abwertung des *Man* nicht auch Verachtung für gewöhnliche Menschen mit?
+:::
+
+### Sein zum Tode
+
+Fast alles kann ein anderer für mich tun, nur nicht sterben. Der Tod ist *mein* Tod. Wer das nicht verdrängt, merkt: Meine Zeit ist begrenzt, also kommt es darauf an, was ich mit ihr anfange. Das nennt Heidegger *eigentlich* leben.
+
+::: {.mehr titel="Genauer und Kritik"}
+Gemeint ist nicht, ständig ans Sterben zu denken. **Einwände:** Heidegger sagt nicht, *wofür* man sich entscheiden soll. Entschlossen kann auch ein Fanatiker sein. Emmanuel Levinas hält dagegen: Wichtiger als mein Tod ist der des anderen, denn er fordert mich.
+:::
+
+### Technik
+
+Der Rhein ist für das Kraftwerk ein Lieferant von Wasserdruck, der Wald ein Holzvorrat. Die Gefahr sind nicht einzelne Maschinen. Gefährlich ist, dass wir die Welt nur noch so sehen können.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Sprache:** Rudolf Carnap zeigte an seinen Sätzen über das *Nichts*, was er für sinnlose Metaphysik hielt.
+- **Ethik fehlt:** Heidegger lehnte es ab, eine zu schreiben.
+- **Wirkung:** Sartre, Gadamer, Derrida, Theologie und Psychotherapie. Einordnung unter [Existenzphilosophie](../../denkrichtungen/anthropologie.qmd#existenzphilosophie).
+
+## Lückentext
+
+::: {.lueckentext extra="Geist|Freiheit|Leben"}
+Heideggers Hauptwerk heißt *Sein und* [Zeit]{.luecke}. Den Menschen nennt er [Dasein]{.luecke}. Meist leben wir so, wie das [Man]{.luecke} es vorgibt. Der Gedanke an den eigenen [Tod]{.luecke} kann uns zu uns selbst bringen. 1933 trat er in die [NSDAP]{.luecke} ein. Seine Notizhefte heißen [Schwarze]{.luecke} *Hefte*.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Martin Heidegger"}
+:::
+
+## Zum Weiterlesen
+
+[Martin Heidegger](https://plato.stanford.edu/entries/heidegger/) in der Stanford Encyclopedia of Philosophy

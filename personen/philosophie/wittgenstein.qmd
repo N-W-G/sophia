@@ -1,0 +1,111 @@
+---
+title: "Ludwig Wittgenstein"
+person:
+  id: wittgenstein
+  bekanntheit: 2
+  nachname: Wittgenstein
+  geboren: 1889
+  gestorben: 1951
+  lebensdaten: "1889–1951"
+  orte: "Wien, Cambridge"
+  epoche: moderne
+  richtungen: [sprachphilosophie]
+  kurz: "Viele Rätsel der Philosophie entstehen, weil wir unsere eigene Sprache falsch verstehen."
+  abstract: "Wittgenstein hat gleich zwei Philosophien entworfen. Im *Tractatus* bildet Sprache die Welt ab. Was sich nicht abbilden lässt, etwa Ethik und Religion, kann man nicht sagen, es zeigt sich nur. Später verwarf er das. In den *Philosophischen Untersuchungen* ist Sprache ein Werkzeugkasten: Wörter bekommen ihre Bedeutung durch ihren Gebrauch in *Sprachspielen*."
+  werke:
+    - titel: "Tractatus logico-philosophicus"
+      jahr: "1921"
+      inhalt: "Sieben Hauptsätze mit nummerierten Unterpunkten, zum großen Teil im Ersten Weltkrieg geschrieben. Beginnt mit der Welt und endet mit dem Schweigen."
+      extern: {name: "Zweisprachige Ausgabe bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/5740"}
+    - titel: "Philosophische Untersuchungen"
+      jahr: "1953, nach seinem Tod"
+      inhalt: "Kurze nummerierte Bemerkungen voller Beispiele: Bauarbeiter, Spiele, der Käfer in der Schachtel. Leichter zu lesen, aber schwer zu fassen."
+    - titel: "Über Gewissheit"
+      jahr: "1969, nach seinem Tod"
+      inhalt: "Letzte Notizen. Wer zweifelt, muss dabei etwas voraussetzen, das er nicht bezweifelt."
+  verwandt:
+    - {name: "Immanuel Kant", art: aehnlich, text: "Kant zieht eine Grenze für die Erkenntnis, Wittgenstein eine für das, was sich sagen lässt."}
+    - {name: "Paul Feyerabend", art: aehnlich, text: "Wollte bei ihm studieren und lernte viel vom Gedanken der Sprachspiele."}
+    - {name: "Bertrand Russell", art: aehnlich, text: "Lehrer und Förderer. Mit dem Spätwerk konnte er nichts anfangen."}
+    - {name: "René Descartes", art: kritik, text: "Will an allem zweifeln. Schon das Zweifeln braucht aber eine gemeinsame Sprache."}
+    - {name: "Karl Popper", art: kritik, text: "Es gibt echte philosophische Probleme, nicht nur Missverständnisse der Sprache."}
+karten:
+  witt-schweigen: ["Wie lautet der letzte Satz des *Tractatus*?", "„Wovon man nicht sprechen kann, darüber muß man schweigen.“"]
+  witt-bild: ["Wie hängen Sprache und Welt im *Tractatus* zusammen?", "Ein sinnvoller Satz ist ein Bild einer möglichen Tatsache."]
+  witt-gebrauch: ["Was bestimmt nach dem späten Wittgenstein die Bedeutung eines Wortes?", "In der Regel sein Gebrauch in der Sprache."]
+  witt-sprachspiel: ["Was ist ein Sprachspiel?", "Sprechen, das mit einer Tätigkeit verbunden ist und Regeln folgt: befehlen, grüßen, beten, rechnen."]
+karten2:
+  witt-familie: ["Was sind Familienähnlichkeiten?", "Dinge mit demselben Namen müssen kein gemeinsames Merkmal haben. Sie ähneln sich wie Mitglieder einer Familie, zum Beispiel Spiele."]
+  witt-kaefer: ["Was zeigt der Käfer in der Schachtel?", "Auch Wörter für Empfindungen wie *Schmerz* bekommen ihre Bedeutung durch den gemeinsamen Gebrauch, nicht durch etwas rein Privates."]
+  witt-therapie: ["Wozu dient Philosophie beim späten Wittgenstein?", "Sie löst Verwirrungen auf, die durch die Sprache entstehen. Er vergleicht sie mit einer Behandlung."]
+  witt-religion: ["Was folgt aus Sprachspielen für die Religion?", "Ein Glaubenssatz ist keine naturwissenschaftliche Behauptung. Man versteht ihn nur in der Lebensform, zu der er gehört."]
+---
+
+## Leben
+
+Wittgenstein war das jüngste Kind einer der reichsten Familien Österreichs. Drei seiner Brüder nahmen sich das Leben. Er studierte Technik, kam über die Mathematik zur Logik und ging zu Bertrand Russell nach Cambridge. Nach dem Ersten Weltkrieg verschenkte er sein Erbe an die Geschwister, hielt alle philosophischen Probleme für gelöst und wurde Dorfschullehrer. 1929 kehrte er nach Cambridge zurück, weil ihm Zweifel gekommen waren.
+
+::: {.mehr titel="Der Lehrer Wittgenstein"}
+Er war begeistert und hoch gebildet, aber jähzornig. 1926 schlug er einen elfjährigen Schüler so auf den Kopf, dass dieser bewusstlos wurde. Danach gab er den Beruf auf. Später arbeitete er als Gärtnergehilfe in einem Kloster und entwarf mit Paul Engelmann in Wien ein Haus für seine Schwester.
+:::
+
+## Grundgedanken
+
+### Früh: Die Grenze des Sagbaren
+
+> Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.
+>
+> *Tractatus*, 5.6
+
+Ein Satz ist wie ein Modell. „Das Buch liegt auf dem Tisch“ zeigt, wie es sein könnte, und wir können nachsehen. Sätze wie „Das Leben hat einen Sinn“ bilden keine Tatsache ab. Sie sind deshalb nicht *falsch*, sie sagen im strengen Sinn nichts. Für Wittgenstein war das keine Abwertung: Gerade das Wichtigste lässt sich nicht aussprechen.
+
+::: {.mehr titel="Genauer: Die Leiter"}
+Nach dieser Regel wären auch die Sätze des *Tractatus* unsinnig. Das weiß er. Man müsse sie benutzen wie eine Leiter und diese wegwerfen, wenn man oben ist (6.54). Der Wiener Kreis las das Buch als Angriff auf Metaphysik und Religion. Wittgenstein fühlte sich missverstanden.
+:::
+
+### Spät: Sprachspiele
+
+> Die Bedeutung eines Wortes ist sein Gebrauch in der Sprache.
+>
+> *Philosophische Untersuchungen*, § 43 (Wittgenstein schränkt dort ein: für eine *große* Klasse von Fällen)
+
+„Wasser!“ kann eine Bitte sein, eine Warnung oder eine Antwort im Chemieunterricht. Was gemeint ist, hängt davon ab, was wir gerade zusammen tun.
+
+::: {.mehr titel="Genauer: Der Käfer in der Schachtel"}
+Jeder hat eine Schachtel und nennt ihren Inhalt „Käfer“. Niemand kann in die Schachtel des anderen schauen. Dann ist es für das Wort egal, was darin ist. Mit *Schmerz* ist es ähnlich: Wir lernen das Wort nicht durch Blick nach innen, sondern durch Weinen, Trösten, Verbinden. Eine ganz private Sprache kann es nicht geben, denn niemand könnte prüfen, ob ich sie richtig benutze.
+
+**Einwand:** Ist es nicht gerade wichtig, *wie* sich mein Schmerz anfühlt?
+:::
+
+### Glauben als Sprachspiel
+
+Wer sagt „Gott wird mir helfen“, stellt keine Wettervorhersage auf. Er drückt eine Haltung zum Leben aus. Religionslehrkräfte nutzen das gern: Man versteht Beten nur, wenn man weiß, was Betende tun.
+
+::: {.mehr titel="Kritik"}
+Entkommt Religion damit jeder Prüfung? Viele Gläubige *meinen* mit „Gott existiert“ sehr wohl eine Tatsache. Siehe [Religionskritik](../../denkrichtungen/theologie.qmd#religionskritik).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Relativismus?** Wenn jedes Sprachspiel eigene Regeln hat, kann man dann noch von außen kritisieren?
+- **Wirkung:** Der *Tractatus* prägte den Wiener Kreis, das Spätwerk die [Sprachphilosophie](../../denkrichtungen/erkenntnistheorie.qmd#sprachphilosophie), die Lehre vom Lernen und die Theologie.
+
+## Lückentext
+
+::: {.lueckentext extra="Klang|Bücher|Logik"}
+Wovon man nicht sprechen kann, darüber muss man [schweigen]{.luecke}. Mit diesem Satz endet der [Tractatus]{.luecke}. Später sagt Wittgenstein: Die Bedeutung eines Wortes ist sein [Gebrauch]{.luecke}. Sprechen und Handeln gehören in [Sprachspielen]{.luecke} zusammen. Spiele haben kein gemeinsames Merkmal, nur [Familienähnlichkeiten]{.luecke auch="Familienähnlichkeit"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Ludwig Wittgenstein"}
+:::
+
+## Zum Weiterlesen
+
+[Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/) in der Stanford Encyclopedia of Philosophy

@@ -1,0 +1,105 @@
+---
+title: "Johannes Calvin"
+person:
+  id: calvin
+  bekanntheit: 2
+  nachname: Calvin
+  geboren: 1509
+  gestorben: 1564
+  lebensdaten: "1509–1564"
+  orte: "Noyon, Straßburg, Genf"
+  epoche: fruehe-neuzeit
+  richtungen: [reformation]
+  kurz: "Gott allein gebührt die Ehre. Er entscheidet auch, wer gerettet wird, und der Mensch antwortet mit seinem ganzen Leben."
+  abstract: "Calvin gehört zur zweiten Generation der Reformatoren und machte Genf zu einem Zentrum des Protestantismus. Sein Hauptwerk, die *Institutio*, fasst den evangelischen Glauben geordnet zusammen. Bekannt ist seine Lehre von der doppelten *Prädestination*: Gott hat von Ewigkeit bestimmt, wer erwählt und wer verworfen ist. Auf ihn gehen die reformierten Kirchen zurück."
+  werke:
+    - titel: "Institutio Christianae Religionis (Unterricht in der christlichen Religion)"
+      jahr: "1536, letzte Fassung 1559"
+      inhalt: "**Buch 1:** Gott der Schöpfer. **Buch 2:** Christus der Erlöser. **Buch 3:** wie wir an der Gnade teilhaben, mit der Lehre von der Erwählung (Kapitel 21–24). **Buch 4:** Kirche, Sakramente und Staat."
+      extern: {name: "Englische Übersetzung, Band 1, bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/45001"}
+    - titel: "Genfer Katechismus"
+      jahr: "1542/45"
+      inhalt: "Fragen und Antworten für Kinder. Vorläufer des Heidelberger Katechismus."
+  verwandt:
+    - {name: "Martin Luther", art: aehnlich, text: "Teilt mit ihm Gnade, Glaube und Schrift. Im Abendmahl und beim Bilderverbot denkt Calvin anders."}
+    - {name: "Augustinus", art: aehnlich, text: "Wichtigste Quelle für Gnade und Erwählung."}
+    - {name: "Karl Barth", art: kritik, text: "Reformiert wie er, baut die Erwählungslehre aber um: In Christus sind alle erwählt."}
+    - {name: "Max Weber", art: kritik, text: "Sieht im Calvinismus eine Wurzel des kapitalistischen Geistes."}
+    - {name: "Sebastian Castellio", art: kritik, text: "Einen Menschen töten heiße nicht, eine Lehre zu verteidigen, sondern einen Menschen zu töten."}
+karten:
+  calvin-praedest: ["Was ist doppelte Prädestination?", "Gott hat von Ewigkeit bestimmt, wer zum ewigen Leben und wer zur Verdammnis kommt."]
+  calvin-institutio: ["Wie heißt Calvins Hauptwerk?", "*Institutio Christianae Religionis*, Unterricht in der christlichen Religion."]
+  calvin-weisheit: ["Aus welchen zwei Teilen besteht wahre Weisheit nach Calvin?", "Aus der Erkenntnis Gottes und der Erkenntnis unserer selbst. Beide hängen zusammen."]
+  calvin-genf: ["Welche Ämter ordnete Calvin für die Kirche?", "Pastoren, Lehrer, Älteste und Diakone. Leiten soll nicht ein Bischof allein."]
+karten2:
+  calvin-abendmahl: ["Wie versteht Calvin das Abendmahl?", "Christus ist wirklich gegenwärtig, aber durch den Heiligen Geist und nicht leiblich in Brot und Wein."]
+  calvin-servet: ["Was geschah mit Michael Servet?", "Er leugnete die Dreieinigkeit und wurde 1553 in Genf verbrannt. Calvin befürwortete das Todesurteil."]
+  calvin-gesetz: ["Wozu dient den Christen das Gesetz nach Calvin noch?", "Als Richtschnur für ein dankbares Leben. Man nennt das den dritten Gebrauch des Gesetzes."]
+  calvin-widerstand: ["Darf man einem Tyrannen widerstehen?", "Einzelne nicht. Von unten eingesetzte Ämter wie Ständevertreter sollen es aber tun."]
+---
+
+## Leben
+
+Calvin studierte in Frankreich Jura. Um 1533 schloss er sich der Reformation an und musste fliehen. 1536 wollte er in Genf nur übernachten. Der Reformator Guillaume Farel drohte ihm mit Gottes Zorn, wenn er nicht bleibe. Zwei Jahre später warf ihn die Stadt hinaus. Er ging nach Straßburg, heiratete die Witwe Idelette de Bure und kam 1541 zurück. Ihr gemeinsamer Sohn starb nach wenigen Tagen. Calvin war oft krank und wünschte sich ein Grab ohne Stein. Wo es liegt, weiß niemand genau.
+
+## Grundgedanken
+
+### Gott und sich selbst erkennen
+
+> Wahre Weisheit besteht im Grunde aus zwei Teilen: aus der Erkenntnis Gottes und aus der Erkenntnis unserer selbst.
+>
+> *Institutio* I, 1, 1 (eigene Übersetzung nach der englischen Fassung)
+
+Wer auf sich schaut, merkt, was ihm fehlt, und fragt nach Gott. Wer auf Gott schaut, sieht sich selbst erst richtig. Das Herz des Menschen aber macht sich ständig falsche Götter. Deshalb haben reformierte Kirchen keine Bilder.
+
+### Erwählung
+
+Warum glauben die einen und die anderen nicht? Calvin antwortet: weil Gott es so bestimmt hat. Niemand kann sich die Rettung verdienen, also liegt sie ganz bei Gott.
+
+> Vorherbestimmung nennen wir Gottes ewigen Beschluss, durch den er bei sich festgelegt hat, was aus jedem einzelnen Menschen werden soll.
+>
+> *Institutio* III, 21, 5 (eigene Übersetzung nach der englischen Fassung)
+
+::: {.mehr titel="Genauer: Trost oder Schrecken?"}
+**Als Trost gemeint:** Mein Heil hängt nicht an meiner schwankenden Kraft. Für verfolgte Gemeinden war das ein Halt.
+
+**Als Schrecken erlebt:** Bin ich dabei? Calvin riet, nicht zu grübeln, sondern auf Christus zu sehen. Er selbst nannte den Beschluss erschreckend.
+
+**Einwände**
+
+- Ist ein Gott gerecht, der Menschen zur Verdammnis schafft? Calvin sagt, der Mensch dürfe Gott nicht vor Gericht stellen.
+- Die Bibel sagt auch, Gott wolle, dass *alle* gerettet werden (1 Tim 2,4).
+- [Barth](barth.qmd) deutet neu: Verworfen wird am Kreuz Christus selbst, erwählt sind in ihm die Menschen.
+:::
+
+### Ein geordnetes Leben
+
+Gute Werke retten nicht, sie sind aber die Antwort auf die Rettung. Deshalb ist der ganze Alltag Gottesdienst, auch die Arbeit. In Genf wachten Pfarrer und Älteste gemeinsam über Ehe, Streit, Tanz und Glücksspiel.
+
+::: {.mehr titel="Der Fall Servet"}
+Der Arzt Michael Servet bestritt die Dreieinigkeit. Er war schon in Frankreich von der Inquisition verurteilt und floh über Genf. Dort wurde er verhaftet und 1553 lebendig verbrannt. Verurteilt hat ihn der Rat der Stadt. Calvin hatte ihn anzeigen lassen, war Gutachter und verteidigte das Urteil. Er hatte nur um eine mildere Todesart gebeten.
+
+Sebastian Castellio widersprach ihm öffentlich. Seine Schrift gilt als früher Text für die Toleranz. Reformierte Christen errichteten Servet 1903 in Genf einen Sühnestein.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Gottesstaat?** Calvin hatte lange nicht einmal das Bürgerrecht. Trotzdem griff die Kirchenzucht tief ins Private ein.
+- **Kirche von unten:** Gewählte Älteste und Synoden übten Mitbestimmung ein. Manche sehen darin eine Wurzel der Demokratie.
+- **Wirkung:** Reformierte in der Schweiz, den Niederlanden, Schottland, den USA und Teilen Deutschlands, auch am Niederrhein. Mehr unter [Reformatorische Theologie](../../denkrichtungen/theologie.qmd#reformatorische-theologie).
+
+## Lückentext
+
+::: {.lueckentext extra="Wittenberg|Beichte|Werke"}
+Calvin wirkte vor allem in [Genf]{.luecke}. Sein Hauptwerk heißt [Institutio]{.luecke}. Dass Gott im Voraus bestimmt, wer gerettet wird, heißt [Prädestination]{.luecke}. Weisheit besteht aus der Erkenntnis [Gottes]{.luecke} und unserer selbst. Beim Tod von Michael [Servet]{.luecke} trug er Mitschuld. Die Kirchen in seiner Tradition heißen [reformiert]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Johannes Calvin"}
+:::

@@ -1,0 +1,100 @@
+---
+title: "Thomas Morus"
+person:
+  id: morus
+  bekanntheit: 3
+  nachname: Morus
+  geboren: 1478
+  gestorben: 1535
+  lebensdaten: "1478–1535"
+  orte: "London"
+  epoche: fruehe-neuzeit
+  richtungen: [politische-theorie]
+  kurz: "Erfindet eine Insel ohne Privateigentum und hält damit seiner eigenen Zeit den Spiegel vor."
+  abstract: "Morus (englisch Thomas More) war Jurist, Humanist und Lordkanzler von England. In *Utopia* beschreibt ein Reisender einen Staat, in dem allen alles gehört und jeder nur sechs Stunden arbeitet. Das Wort *Utopie* kommt von diesem Buch. Ob Morus das ernst meinte, ist umstritten. Weil er den König nicht als Oberhaupt der Kirche anerkennen wollte, wurde er hingerichtet. Die katholische Kirche verehrt ihn als Heiligen."
+  werke:
+    - titel: "Utopia"
+      jahr: "1516"
+      inhalt: "**Buch 1:** ein Gespräch über Armut, Diebstahl und Todesstrafe in England. **Buch 2:** Bericht über die Insel Utopia, ihre Städte, Arbeit, Familien, Kriege und Religionen."
+      extern: {name: "Englische Übersetzung bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/2130"}
+  verwandt:
+    - {name: "Platon", art: aehnlich, text: "Vorbild: Auch im *Staat* besitzen die Wächter nichts Eigenes."}
+    - {name: "Karl Marx", art: aehnlich, text: "Lobte die Schilderung der Armut. Von ausgedachten Idealstaaten hielt er wenig."}
+    - {name: "Niccolò Machiavelli", art: kritik, text: "Schrieb kurz zuvor den *Fürsten* und wollte gerade keine Staaten beschreiben, die es nie gab."}
+    - {name: "Martin Luther", art: kritik, text: "Morus bekämpfte die Reformation in groben Streitschriften und auch als Richter."}
+    - {name: "John Locke", art: kritik, text: "Eigentum entsteht durch Arbeit und ist ein natürliches Recht."}
+    - {name: "Karl Popper", art: kritik, text: "Wer eine vollkommene Gesellschaft plant, endet leicht bei Zwang. Besser sind kleine Verbesserungen."}
+karten:
+  morus-wort: ["Was bedeutet *Utopia*?", "Nicht-Ort (griechisch *ou* und *topos*). Es klingt auch wie *Eutopia*, guter Ort."]
+  morus-eigentum: ["Was ist in Utopia anders als in England?", "Es gibt kein Privateigentum und kein Geld. Alle arbeiten sechs Stunden und bekommen, was sie brauchen."]
+  morus-schafe: ["Was meint Morus mit den Schafen, die Menschen fressen?", "Adlige und Äbte machten Äcker zu Weiden, weil Wolle mehr einbrachte. Bauern verloren Land und Arbeit."]
+  morus-tod: ["Warum wurde Morus hingerichtet?", "Er verweigerte den Eid, der den König zum Oberhaupt der Kirche in England machte."]
+karten2:
+  morus-religion: ["Wie geht Utopia mit Religion um?", "Niemand soll wegen seiner Religion bestraft werden. Wer Seele und Vorsehung leugnet, darf aber kein Amt haben."]
+  morus-schatten: ["Nenne Schattenseiten von Utopia.", "Sklaven, Reisen nur mit Erlaubnis, strenge Aufsicht und Unterordnung der Frauen."]
+  morus-ernst: ["Meinte Morus Utopia ernst?", "Umstritten. Der Erzähler heißt *Hythlodeus*, etwa „Schwätzer“, und die Figur Morus widerspricht ihm am Ende."]
+---
+
+## Leben
+
+Morus lebte als junger Mann eine Zeit lang bei Kartäusermönchen, wurde dann aber Anwalt. Seine Töchter ließ er genauso gut ausbilden wie Jungen, was damals auffiel. Erasmus von Rotterdam war sein Freund und widmete ihm das *Lob der Torheit*. 1529 machte ihn Heinrich VIII. zum Lordkanzler. Als der König sich von Rom trennte, um neu heiraten zu können, trat Morus zurück. Er schwieg, statt zuzustimmen, saß über ein Jahr im Tower und wurde 1535 enthauptet.
+
+::: {.mehr titel="Der Heilige und die Ketzer"}
+1935 sprach ihn der Papst heilig. Seit 2000 ist er Patron der Politiker, weil er seinem Gewissen folgte. Als Lordkanzler ließ er allerdings selbst Anhänger der Reformation verfolgen. In seiner Amtszeit wurden sechs Menschen als Ketzer verbrannt. Die Gewissensfreiheit, auf die er sich berief, gestand er ihnen nicht zu.
+:::
+
+## Grundgedanken
+
+### Warum Menschen stehlen
+
+England hängt Diebe, und trotzdem wird gestohlen. Raphael, der Reisende im Buch, fragt nach den Ursachen:
+
+> Eure Schafe, von Natur aus sanft und leicht zu hüten, verschlingen jetzt, so sagt man, die Menschen.
+>
+> *Utopia*, Buch 1 (eigene Übersetzung nach der englischen Fassung)
+
+Wer den Leuten das Land nimmt und sie dann fürs Stehlen bestraft, macht sie erst zu Dieben. Strafe hilft nicht, wo Not die Ursache ist.
+
+### Die Insel ohne Eigentum
+
+- Alle arbeiten sechs Stunden. Das reicht, weil niemand untätig ist und niemand Luxus herstellt.
+- Jeder holt sich aus Lagern, was er braucht. Geld gibt es nicht.
+- Aus Gold macht man Nachttöpfe und Ketten für Sklaven, damit niemand es begehrt.
+- Mehrere Religionen leben nebeneinander.
+
+::: {.mehr titel="Genauer: Würdest du dort leben wollen?"}
+**Dafür:** keine Armut, viel freie Zeit, Bildung für alle.
+
+**Dagegen:** Alle tragen das Gleiche, essen gemeinsam und werden ständig gesehen. Wer ohne Erlaubnis reist, wird bestraft. Es gibt Sklaven, meist Verbrecher und Gekaufte aus dem Ausland. Und warum sollte jemand arbeiten, wenn er alles umsonst bekommt? Diesen Einwand bringt im Buch die Figur Morus selbst vor.
+
+Schwer Kranken raten Priester und Beamte in Utopia zu einem freiwilligen Tod. Für einen gläubigen Katholiken ist das eine erstaunliche Stelle und ein Hinweis, dass man das Buch nicht einfach als sein Programm lesen darf.
+:::
+
+### Wozu Utopien?
+
+Eine Utopie muss kein Bauplan sein. Sie zeigt, dass es auch anders ginge, und macht das Gewohnte fragwürdig. Spätere Autoren drehten das um: *Dystopien* wie *1984* oder *Schöne neue Welt* zeigen, wohin Pläne für eine perfekte Welt führen können.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Ernst Bloch** verteidigte die Utopie als *konkrete Hoffnung*. Daran knüpft [Moltmann](../christentum/moltmann.qmd) an.
+- **Wirkung:** eine ganze Gattung von Büchern, von [Bacons](bacon.qmd) *Neu-Atlantis* bis zur Science-Fiction.
+
+## Lückentext
+
+::: {.lueckentext extra="Gott|Wölfe|Frankreich"}
+Morus schrieb 1516 das Buch [Utopia]{.luecke}. Der Titel heißt wörtlich Nicht-[Ort]{.luecke}. Auf der Insel gibt es kein [Privateigentum]{.luecke auch="Eigentum|Geld"}, und man arbeitet nur [sechs]{.luecke} Stunden. In England dagegen verschlingen die [Schafe]{.luecke} die Menschen. Morus starb, weil er dem König [Heinrich]{.luecke auch="Heinrich VIII."} den Eid verweigerte.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Thomas Morus"}
+:::
+
+## Zum Weiterlesen
+
+[Thomas More](https://plato.stanford.edu/entries/thomas-more/) in der Stanford Encyclopedia of Philosophy
