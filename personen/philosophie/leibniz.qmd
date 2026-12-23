@@ -28,8 +28,8 @@ person:
     - {name: "Anselm von Canterbury", art: aehnlich, text: "Leibniz ergänzt dessen Gottesbeweis: Erst muss man zeigen, dass der Begriff Gottes widerspruchsfrei ist."}
     - {name: "John Locke", art: kritik, text: "Hält den Verstand für ein leeres Blatt. Leibniz vergleicht ihn mit Marmor, in dem schon Adern liegen."}
     - {name: "Voltaire", art: kritik, text: "Verspottet nach dem Erdbeben von Lissabon in *Candide* die beste aller Welten."}
-    - {name: "Arthur Schopenhauer", art: kritik, text: "Hält unsere Welt für die schlechteste aller möglichen."}
-    - {name: "Immanuel Kant", art: kritik, text: "Alle Versuche einer Theodizee seien gescheitert, weil unsere Vernunft dafür nicht reicht."}
+    - {name: "Arthur Schopenhauer", art: kritik, text: "Hält unsere Welt für die schlechteste aller möglichen.", beleg: "*Die Welt als Wille und Vorstellung* II, Kapitel 46"}
+    - {name: "Immanuel Kant", art: kritik, text: "Alle Versuche einer Theodizee seien gescheitert, weil unsere Vernunft dafür nicht reicht.", beleg: "*Über das Mißlingen aller philosophischen Versuche in der Theodizee*, 1791"}
 karten:
   leib-theodizee: ["Was bedeutet Theodizee?", "Rechtfertigung Gottes angesichts des Übels in der Welt. Das Wort prägte Leibniz."]
   leib-beste: ["Warum ist diese Welt nach Leibniz die beste mögliche?", "Gott kennt alle möglichen Welten, will das Beste und kann es schaffen. Also hat er die beste gewählt."]
@@ -73,6 +73,8 @@ Und das Übel? Eine Welt ganz ohne Mangel wäre selbst Gott. Und manches Gute, e
 
 Was sich teilen lässt, besteht aus Teilen. Am Ende muss es Unteilbares geben. Atome sind das nicht, denn alles Ausgedehnte ist teilbar. Also ist das Letzte etwas Unausgedehntes, eher wie eine Seele. Jede *Monade* ist einmalig und nimmt das Universum aus ihrem Blickwinkel wahr, manche dunkel wie im Schlaf, manche bewusst.
 
+Monaden haben „keine Fenster“: Keine wirkt auf eine andere. Warum hebt sich dann mein Arm, wenn ich es will? Leibniz vergleicht Seele und Körper mit zwei Uhren, die von Anfang an so gut gebaut sind, dass sie immer gleich gehen. Gott hat alle Monaden im Voraus aufeinander abgestimmt. Das nennt er *prästabilierte Harmonie*.
+
 ::: {.mehr titel="Genauer: Die Mühle und die KI"}
 Stell dir eine Maschine vor, die denkt, so groß, dass man hineingehen kann. Man sähe Räder und Hebel, aber nirgends eine Empfindung (*Monadologie*, § 17). Heute fragt man dasselbe bei Gehirnen und Computern, siehe [Gehirn und Künstliche Intelligenz](../../denkrichtungen/anthropologie.qmd#gehirn-und-künstliche-intelligenz). **Einwand:** Vielleicht entsteht Denken erst aus dem Zusammenspiel. An einem Wassertropfen findet man auch keine Welle.
 :::
@@ -100,4 +102,5 @@ Nach Leibniz hat alles einen zureichenden [Grund]{.luecke}. Die Rechtfertigung G
 
 ## Zum Weiterlesen
 
-[Gottfried Wilhelm Leibniz](https://plato.stanford.edu/entries/leibniz/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Michael-Thomas Liske, *Gottfried Wilhelm Leibniz*, München: C.H. Beck 2022
+- **Online:** [Gottfried Wilhelm Leibniz](https://plato.stanford.edu/entries/leibniz/) in der Stanford Encyclopedia of Philosophy (englisch)

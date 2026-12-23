@@ -1,28 +1,30 @@
 /*-- scss:defaults --*/
-$body-bg: #261f18;
-$body-color: #f0e6d3;
+$body-bg: #1e1c1a;
+$body-color: #efe9df;
 $primary: #93d3c7;
 $link-color: #93d3c7;
-$navbar-bg: #261f18;
-$navbar-fg: #f0e6d3;
+$navbar-bg: #1e1c1a;
+$navbar-fg: #efe9df;
 $navbar-hl: #93d3c7;
-$footer-bg: #261f18;
-$footer-fg: #c9b99f;
-$sidebar-bg: #261f18;
-$form-select-indicator-color: #c9b99f;
+$footer-bg: #1e1c1a;
+$footer-fg: #c6beb1;
+$sidebar-bg: #1e1c1a;
+$form-select-indicator-color: #c6beb1;
 
 /*-- scss:rules --*/
 :root {
   color-scheme: dark;
-  --so-grund: #332a20;
-  --so-flaeche: #3e3428;
-  --so-flaeche2: #4a3e30;
-  --so-linie: #5d4f3d;
-  --so-leise: #c9b99f;
+  --so-grund: #36322d;
+  --so-flaeche: #433e38;
+  --so-flaeche2: #524b44;
+  --so-linie: #6c6358;
+  --so-leise: #c6beb1;
   --so-akzent: #93d3c7;
   --so-auf-akzent: #14201d;
   --so-philosophie: #93d3c7;
   --so-christentum: #f2abc2;
+  --so-judentum: #a9bff5;
+  --so-islam: #b9d58b;
   --so-buddhismus: #f0c36a;
   --so-fokus: #edc47a;
   --so-gut: #a0d6a5;

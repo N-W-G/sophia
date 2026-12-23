@@ -36,7 +36,7 @@ person:
     - {name: "Adam Smith", art: aehnlich, text: "Gründet die Moral ebenfalls auf Gefühle und Mitgefühl. Anders als Hume achtet er mehr auf das Motiv einer Handlung als auf ihre Folgen."}
     - {name: "Karl Popper", art: aehnlich, text: "Gibt Hume recht: Induktion lässt sich nicht rechtfertigen. Er folgert daraus, dass Wissenschaft anders arbeitet, nämlich durch Vermutung und Widerlegung."}
     - {name: "Immanuel Kant", art: kritik, text: "Stimmt zu, dass Kausalität nicht aus der Erfahrung zu gewinnen ist. Er erklärt sie aber nicht durch Gewohnheit, sondern als Begriff des Verstandes, ohne den es keine Erfahrung gäbe."}
-    - {name: "Thomas Reid", art: kritik, text: "Greift schon den Ausgangspunkt an: Wir nehmen Dinge wahr, nicht Vorstellungen von Dingen. Wer mit Vorstellungen beginnt, lande zwangsläufig beim Zweifel."}
+    - {name: "Thomas Reid", art: kritik, text: "Greift schon den Ausgangspunkt an: Wir nehmen Dinge wahr, nicht Vorstellungen von Dingen. Wer mit Vorstellungen beginnt, lande zwangsläufig beim Zweifel.", beleg: "*An Inquiry into the Human Mind*, 1764"}
     - {name: "René Descartes", art: kritik, text: "Will mit dem Zweifel beginnen, bis etwas Unbezweifelbares übrig bleibt. Hume hält das für undurchführbar: Ein solcher Zweifel wäre nicht mehr zu heilen."}
 karten:
   hume-eindruck-vorstellung: ["Unterschied zwischen Eindruck und Vorstellung bei Hume?", "Eindrücke sind lebhaft: hören, sehen, fühlen, lieben, wollen. Vorstellungen sind schwächer: Wir erinnern uns an Eindrücke oder denken an sie."]
@@ -255,4 +255,6 @@ Lebhafte Bewusstseinsinhalte nennt Hume [Eindrücke]{.luecke}, die schwächeren 
 
 ## Zum Weiterlesen
 
-[David Hume](https://plato.stanford.edu/entries/hume/) und [The Problem of Induction](https://plato.stanford.edu/entries/induction-problem/) in der Stanford Encyclopedia of Philosophy (englisch), [Humes Texte im Original](https://davidhume.org/) bei Hume Texts Online
+- **Einführung:** Heiner F. Klemme, *David Hume zur Einführung*, Hamburg: Junius 2007
+- **Ausgabe:** *Eine Untersuchung über den menschlichen Verstand*, übersetzt von Raoul Richter, hrsg. von Manfred Kühn, Hamburg: Meiner 2015
+- **Online:** [David Hume](https://plato.stanford.edu/entries/hume/) und [The Problem of Induction](https://plato.stanford.edu/entries/induction-problem/) in der Stanford Encyclopedia of Philosophy (englisch), [Humes Texte im Original](https://davidhume.org/) bei Hume Texts Online

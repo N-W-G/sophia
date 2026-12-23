@@ -25,8 +25,8 @@ person:
     - {name: "Antisthenes", art: aehnlich, text: "Schüler des Sokrates. Er übernimmt die Lehre, dass Tugend zum Glück genügt, und lebt bewusst einfach."}
     - {name: "Hannah Arendt", art: aehnlich, text: "Sieht in Sokrates das Vorbild für ein Denken, das im Gespräch mit sich selbst vor bösem Tun bewahren kann."}
     - {name: "Protagoras", art: kritik, text: "Der Sophist hält den Menschen für das Maß aller Dinge. Sokrates sucht dagegen nach Begriffen, die für alle gelten."}
-    - {name: "Aristoteles", art: kritik, text: "Bestreitet, dass Wissen für gutes Handeln reicht. Man kann das Gute kennen und trotzdem aus Willensschwäche anders handeln."}
-    - {name: "Friedrich Nietzsche", art: kritik, text: "Wirft ihm vor, mit seinem Vertrauen in die Vernunft die tragische Kultur der Griechen zerstört zu haben."}
+    - {name: "Aristoteles", art: kritik, text: "Bestreitet, dass Wissen für gutes Handeln reicht. Man kann das Gute kennen und trotzdem aus Willensschwäche anders handeln.", beleg: "*Nikomachische Ethik* VII"}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Wirft ihm vor, mit seinem Vertrauen in die Vernunft die tragische Kultur der Griechen zerstört zu haben.", beleg: "*Die Geburt der Tragödie*, 1872"}
 karten:
   sokrates-schriften: ["Welche Schriften hat Sokrates verfasst?", "Keine. Wir kennen ihn vor allem durch Platon und Xenophon."]
   sokrates-maieutik: ["Was ist Maieutik?", "Hebammenkunst: Durch Fragen hilft Sokrates dem anderen, eine Einsicht selbst hervorzubringen. Er liefert keine fertigen Lehren."]
@@ -101,4 +101,6 @@ Sokrates lebte in [Athen]{.luecke} und hinterließ keine Schriften. Was wir übe
 
 ## Zum Weiterlesen
 
-[Socrates](https://plato.stanford.edu/entries/socrates/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Günter Figal, *Sokrates*, München: C.H. Beck 2006
+- **Ausgabe:** Platon, *Apologie des Sokrates*, übersetzt und kommentiert von Rafael Ferber, München: C.H. Beck 2023
+- **Online:** [Socrates](https://plato.stanford.edu/entries/socrates/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -28,7 +28,7 @@ person:
     - {name: "Augustinus", art: aehnlich, text: "Entwickelt aus dem Römerbrief seine Lehre von Sünde und Gnade."}
     - {name: "Martin Luther", art: aehnlich, text: "Findet bei ihm die Rechtfertigung allein aus Glauben."}
     - {name: "Karl Barth", art: aehnlich, text: "Beginnt mit seiner Auslegung des Römerbriefs eine neue Theologie."}
-    - {name: "Friedrich Nietzsche", art: kritik, text: "Wirft ihm vor, aus dem Leben Jesu eine Lehre von Schuld und Jenseits gemacht zu haben."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Wirft ihm vor, aus dem Leben Jesu eine Lehre von Schuld und Jenseits gemacht zu haben.", beleg: "*Der Antichrist*, § 42"}
 karten:
   paul-wer: ["Wer war Paulus?", "Ein jüdischer Pharisäer aus Tarsus. Er verfolgte erst die Christen und wurde dann ihr wichtigster Missionar unter Nichtjuden."]
   paul-briefe: ["Warum sind die Briefe des Paulus so wichtig?", "Sie sind die ältesten Schriften des Neuen Testaments, entstanden etwa 50 bis 60 n. Chr. Sieben gelten sicher als echt."]
@@ -62,9 +62,13 @@ Die Szene mit Licht und Stimme vor Damaskus erzählt die Apostelgeschichte (Kapi
 Vor Gott hat niemand etwas vorzuweisen, alle sind schuldig geworden (Röm 3,23f.). Trotzdem nimmt Gott sie an, und zwar umsonst. *Glaube* heißt hier vor allem Vertrauen.
 
 ::: {.mehr titel="Genauer: Was sind „Werke des Gesetzes“?"}
-Luther las es so: Kein Mensch kann sich den Himmel mit guten Taten verdienen. Seit den 1970er Jahren widersprechen viele Forscher. Das Judentum lehrte nämlich gar nicht, dass man sich Gottes Liebe erarbeiten muss.
+Luther las es so: Kein Mensch kann sich den Himmel mit guten Taten verdienen. Seit den 1970er Jahren widerspricht eine Forschungsrichtung, die *New Perspective on Paul* (Krister Stendahl, E. P. Sanders, James D. G. Dunn). Nach Sanders lehrte das antike Judentum gar nicht, dass man sich Gottes Liebe erarbeiten muss: Zuerst steht Gottes Bund, das Gesetz ist die Antwort darauf.
 
-Paulus ging es demnach um eine praktische Frage: Müssen Nichtjuden sich beschneiden lassen und koscher essen, um dazuzugehören? Beides kann zusammenpassen. Wer angenommen ist, muss vorher nichts erfüllen.
+Paulus ging es demnach um eine praktische Frage: Müssen Nichtjuden sich beschneiden lassen und koscher essen, um dazuzugehören?
+
+**Einspruch:** Entschieden ist der Streit nicht. Stephen Westerholm etwa verteidigt die lutherische Lesart in ihrem Kern (*Perspectives Old and New on Paul*, 2004): Paulus spreche in Röm 3–4 vom Tun überhaupt und nicht nur von Erkennungszeichen.
+
+Beides kann zusammenpassen. Wer angenommen ist, muss vorher nichts erfüllen.
 :::
 
 ### Eine Gemeinschaft ohne Rangordnung
@@ -112,3 +116,9 @@ Paulus war zuerst ein [Verfolger]{.luecke} der Christen. Seine [Briefe]{.luecke}
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Paulus"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** E. P. Sanders, *Paulus. Eine Einführung*, Stuttgart: Reclam 2009; ausführlich Michael Wolter, *Paulus. Ein Grundriss seiner Theologie*, Göttingen: Vandenhoeck & Ruprecht 2021; Udo Schnelle, *Paulus. Leben und Denken*, Berlin: de Gruyter 2014
+- **Ausgabe:** seine Briefe in einer wissenschaftlich brauchbaren Bibelübersetzung, etwa der Lutherbibel 2017, der Einheitsübersetzung 2016 oder der Zürcher Bibel
+- **Online:** Bibeltexte und das Lexikon WiBiLex bei [die-bibel.de](https://www.die-bibel.de/)

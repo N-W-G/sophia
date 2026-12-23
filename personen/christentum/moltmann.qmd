@@ -24,10 +24,10 @@ person:
       inhalt: "Ökologische Schöpfungslehre: Gott wohnt durch seinen Geist in der Welt, sie ist nicht unser Material."
   verwandt:
     - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Von ihm stammt der Gedanke, dass nur der leidende Gott helfen kann."}
-    - {name: "Dorothee Sölle", art: kritik, text: "Weggefährtin in der politischen Theologie. Sie warf ihm vor, Gott wirke bei ihm wie einer, der seinen Sohn opfert."}
+    - {name: "Dorothee Sölle", art: kritik, text: "Weggefährtin in der politischen Theologie. Sie warf ihm vor, Gott wirke bei ihm wie einer, der seinen Sohn opfert.", beleg: "*Leiden*, 1973"}
     - {name: "Hans Jonas", art: aehnlich, text: "Auch er denkt an einen Gott, der sich zurücknimmt, damit die Welt sein kann."}
     - {name: "Karl Marx", art: aehnlich, text: "Teilt dessen Ziel, Elend zu beseitigen, aber nicht den Glauben an eine Lösung ohne Gott."}
-    - {name: "Karl Rahner", art: kritik, text: "Was hilft es mir, wenn es Gott genauso dreckig geht wie mir?"}
+    - {name: "Karl Rahner", art: kritik, text: "Um aus der eigenen Verzweiflung herauszukommen, nütze es nichts, wenn es Gott „genauso dreckig geht“.", beleg: "*Karl Rahner im Gespräch*, Bd. 1, München 1982, S. 245"}
 karten:
   moltm-hoffnung: ["Was bewirkt christliche Hoffnung nach Moltmann?", "Sie vertröstet nicht. Wer Gottes Zukunft erwartet, wird mit Unrecht unzufrieden und handelt."]
   moltm-kreuz: ["Was geschieht nach Moltmann am Kreuz mit Gott?", "Gott leidet selbst mit: Der Sohn erleidet das Sterben, der Vater den Tod des Sohnes."]
@@ -88,3 +88,9 @@ Moltmanns bekanntestes Buch heißt *Theologie der* [Hoffnung]{.luecke}. Angeregt
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Jürgen Moltmann"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Jürgen Moltmann, *Weiter Raum. Eine Lebensgeschichte*, Gütersloh: Gütersloher Verlagshaus 2006 (Autobiografie)
+- **Ausgabe:** *Der gekreuzigte Gott. Das Kreuz Christi als Grund und Kritik christlicher Theologie*, Gütersloh: Gütersloher Verlagshaus 2016
+- **Online:** [Theodizee](https://www.die-bibel.de/ressourcen/wirelex/6-inhalte-iii-systematisch-theologische-didaktik/theodizee) im religionspädagogischen Lexikon WiReLex

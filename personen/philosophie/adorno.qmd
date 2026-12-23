@@ -29,7 +29,7 @@ person:
     - {name: "Karl Marx", art: aehnlich, text: "Von ihm stammt die Kritik am Kapitalismus. An die Revolution der Arbeiter glaubt Adorno nicht mehr."}
     - {name: "Georg Wilhelm Friedrich Hegel", art: aehnlich, text: "Übernimmt die Dialektik, aber ohne versöhnlichen Schluss. Das Ganze ist für ihn das Unwahre."}
     - {name: "Sigmund Freud", art: aehnlich, text: "Hilft ihm zu erklären, warum Menschen sich Autoritäten unterwerfen."}
-    - {name: "Jürgen Habermas", art: kritik, text: "Sein Schüler. Wer die Vernunft ganz verdächtigt, sägt den Ast ab, auf dem er sitzt."}
+    - {name: "Jürgen Habermas", art: kritik, text: "Sein Schüler. Wer die Vernunft ganz verdächtigt, sägt den Ast ab, auf dem er sitzt.", beleg: "*Der philosophische Diskurs der Moderne*, 1985"}
     - {name: "Karl Popper", art: kritik, text: "Gegner im Positivismusstreit: Kritik brauche prüfbare Sätze und klare Sprache."}
     - {name: "Martin Heidegger", art: kritik, text: "Adorno nennt dessen Sprache *Jargon der Eigentlichkeit*."}
 karten:
@@ -100,4 +100,6 @@ Adorno gehört zur [Frankfurter]{.luecke} Schule. Mit Max [Horkheimer]{.luecke} 
 
 ## Zum Weiterlesen
 
-[Theodor W. Adorno](https://plato.stanford.edu/entries/adorno/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Gerhard Schweppenhäuser, *Theodor W. Adorno zur Einführung*, Hamburg: Junius 2009
+- **Ausgabe:** *Minima Moralia. Reflexionen aus dem beschädigten Leben*, Berlin: Suhrkamp 2021
+- **Online:** [Theodor W. Adorno](https://plato.stanford.edu/entries/adorno/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -24,8 +24,8 @@ person:
     - {name: "Martin Luther", art: aehnlich, text: "Teilt mit ihm Gnade, Glaube und Schrift. Im Abendmahl und beim Bilderverbot denkt Calvin anders."}
     - {name: "Augustinus", art: aehnlich, text: "Wichtigste Quelle für Gnade und Erwählung."}
     - {name: "Karl Barth", art: kritik, text: "Reformiert wie er, baut die Erwählungslehre aber um: In Christus sind alle erwählt."}
-    - {name: "Max Weber", art: kritik, text: "Sieht im Calvinismus eine Wurzel des kapitalistischen Geistes."}
-    - {name: "Sebastian Castellio", art: kritik, text: "Einen Menschen töten heiße nicht, eine Lehre zu verteidigen, sondern einen Menschen zu töten."}
+    - {name: "Max Weber", art: kritik, text: "Sieht im Calvinismus eine Wurzel des kapitalistischen Geistes.", beleg: "*Die protestantische Ethik und der „Geist“ des Kapitalismus*, 1904/05"}
+    - {name: "Sebastian Castellio", art: kritik, text: "Einen Menschen töten heiße nicht, eine Lehre zu verteidigen, sondern einen Menschen zu töten.", beleg: "*Contra libellum Calvini*, 1554 verfasst, 1612 gedruckt"}
 karten:
   calvin-praedest: ["Was ist doppelte Prädestination?", "Gott hat von Ewigkeit bestimmt, wer zum ewigen Leben und wer zur Verdammnis kommt."]
   calvin-institutio: ["Wie heißt Calvins Hauptwerk?", "*Institutio Christianae Religionis*, Unterricht in der christlichen Religion."]
@@ -103,3 +103,9 @@ Calvin wirkte vor allem in [Genf]{.luecke}. Sein Hauptwerk heißt [Institutio]{.
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Johannes Calvin"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Christoph Strohm, *Johannes Calvin. Leben und Werk des Reformators*, München: C.H. Beck 2009
+- **Ausgabe:** *Unterricht in der christlichen Religion. Institutio Christianae religionis*, übersetzt von Otto Weber, Göttingen: Vandenhoeck & Ruprecht 2022
+- **Online:** [John Calvin](https://iep.utm.edu/john-calvin/) in der Internet Encyclopedia of Philosophy (englisch)

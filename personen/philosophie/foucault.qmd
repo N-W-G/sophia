@@ -29,7 +29,7 @@ person:
     - {name: "Friedrich Nietzsche", art: aehnlich, text: "Von ihm lernt er die Genealogie: fragen, wie Werte entstanden sind."}
     - {name: "Jeremy Bentham", art: aehnlich, text: "Entwarf das Panopticon. Für Bentham war es ein Fortschritt, für Foucault ein Bild moderner Macht."}
     - {name: "Theodor W. Adorno", art: aehnlich, text: "Auch er sieht in der Vernunft der Aufklärung ein Mittel der Herrschaft."}
-    - {name: "Jürgen Habermas", art: kritik, text: "Wenn alles Macht ist, womit begründet Foucault dann seine Kritik?"}
+    - {name: "Jürgen Habermas", art: kritik, text: "Wenn alles Macht ist, womit begründet Foucault dann seine Kritik?", beleg: "*Der philosophische Diskurs der Moderne*, 1985"}
     - {name: "Karl Marx", art: kritik, text: "Macht hängt an Eigentum und Klasse. Foucault findet sie überall, auch dort, wo es nicht um Geld geht."}
 karten:
   fouc-macht: ["Was ist neu an Foucaults Begriff der Macht?", "Macht ist kein Besitz der Mächtigen. Sie steckt in Beziehungen überall, und sie bringt etwas hervor, statt nur zu verbieten."]
@@ -115,4 +115,6 @@ Foucault nutzt Benthams [Panopticon]{.luecke} als Bild moderner Macht. Wer sich 
 
 ## Zum Weiterlesen
 
-[Michel Foucault](https://plato.stanford.edu/entries/foucault/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Philipp Sarasin, *Michel Foucault zur Einführung*, Hamburg: Junius 2016
+- **Ausgabe:** *Überwachen und Strafen. Die Geburt des Gefängnisses*, übersetzt von Walter Seitter, Frankfurt am Main: Suhrkamp 1995
+- **Online:** [Michel Foucault](https://plato.stanford.edu/entries/foucault/) in der Stanford Encyclopedia of Philosophy (englisch)

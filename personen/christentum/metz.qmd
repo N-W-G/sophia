@@ -100,3 +100,9 @@ Die kürzeste Definition von Religion lautet [Unterbrechung]{.luecke}. Christen 
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Johann Baptist Metz"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Tiemo Rainer Peters, *Johann Baptist Metz. Theologie des vermißten Gottes*, Mainz: Matthias-Grünewald-Verlag 1998
+- **Ausgabe:** *Memoria passionis. Ein provozierendes Gedächtnis in pluralistischer Gesellschaft*, Freiburg: Herder 2017
+- **Online:** [Theodizee](https://www.die-bibel.de/ressourcen/wirelex/6-inhalte-iii-systematisch-theologische-didaktik/theodizee) im religionspädagogischen Lexikon WiReLex

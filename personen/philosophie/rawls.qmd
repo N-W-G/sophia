@@ -29,9 +29,9 @@ person:
     - {name: "Immanuel Kant", art: aehnlich, text: "Von ihm stammt der Gedanke, dass freie Wesen sich ihre Gesetze unparteiisch selbst geben."}
     - {name: "Jean-Jacques Rousseau", art: aehnlich, text: "Auch bei ihm ist gerecht, was alle für alle beschließen."}
     - {name: "Jürgen Habermas", art: aehnlich, text: "Sucht ebenfalls faire Verfahren. Statt eines Gedankenexperiments will er ein wirkliches Gespräch."}
-    - {name: "Robert Nozick", art: kritik, text: "Eigentum, das rechtmäßig erworben wurde, darf der Staat nicht umverteilen."}
-    - {name: "Martha Nussbaum", art: kritik, text: "Ein Vertrag unter etwa Gleichen vergisst Menschen mit Behinderung, andere Länder und die Tiere."}
-    - {name: "Michael Sandel", art: kritik, text: "Ein Ich ohne Herkunft und Bindungen gibt es nicht. So kann niemand wählen."}
+    - {name: "Robert Nozick", art: kritik, text: "Eigentum, das rechtmäßig erworben wurde, darf der Staat nicht umverteilen.", beleg: "*Anarchie, Staat, Utopia*, 1974"}
+    - {name: "Martha Nussbaum", art: kritik, text: "Ein Vertrag unter etwa Gleichen vergisst Menschen mit Behinderung, andere Länder und die Tiere.", beleg: "*Die Grenzen der Gerechtigkeit*, 2006"}
+    - {name: "Michael Sandel", art: kritik, text: "Ein Ich ohne Herkunft und Bindungen gibt es nicht. So kann niemand wählen.", beleg: "*Liberalism and the Limits of Justice*, 1982"}
     - {name: "John Stuart Mill", art: kritik, text: "Sein Utilitarismus ist Rawls’ Hauptgegner, weil er das Glück der Einzelnen zusammenrechnet."}
 karten:
   rawls-schleier: ["Was weiß man hinter dem Schleier des Nichtwissens nicht?", "Den eigenen Platz in der Gesellschaft: Herkunft, Geschlecht, Talente, Gesundheit, Glaube und Lebensziele. Allgemeines Wissen über Menschen und Gesellschaft hat man."]
@@ -71,6 +71,8 @@ Wie findet man faire Regeln? Rawls schlägt ein Gedankenexperiment vor. Wir setz
 
 ::: {.mehr titel="Genauer: Was soll das leisten?"}
 Der Schleier ist kein Vorschlag, wirklich zu vergessen. Er ist eine Prüfung: Würdest du diese Regel auch wollen, wenn du auf der anderen Seite stündest? Er übersetzt damit [Kants](kant.qmd) Unparteilichkeit in ein Bild. Die Menschen im Urzustand sind bei Rawls nicht besonders gut. Sie denken an sich. Aber weil sie nicht wissen, wer „sie“ sind, müssen sie an alle denken.
+
+**Woher weiß Rawls, dass der Urzustand richtig gebaut ist?** Er prüft in beide Richtungen. Passen die Grundsätze nicht zu unseren festen Urteilen, etwa dass Sklaverei Unrecht ist, muss man am Urzustand etwas ändern. Manchmal gibt aber auch ein Urteil nach. Das geht hin und her, bis beides zusammenpasst. Rawls nennt das *Überlegungsgleichgewicht*. Kritiker fragen, ob so nicht nur herauskommt, was wir ohnehin glauben.
 :::
 
 ### Die zwei Grundsätze
@@ -122,4 +124,5 @@ Rawls denkt sich einen fairen [Urzustand]{.luecke}. Dort liegt über allen der [
 
 ## Zum Weiterlesen
 
-[John Rawls](https://plato.stanford.edu/entries/rawls/) und [Original Position](https://plato.stanford.edu/entries/original-position/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Wolfgang Kersting, *John Rawls zur Einführung*, Hamburg: Junius 2001; Otfried Höffe (Hrsg.), *John Rawls, Eine Theorie der Gerechtigkeit*, Berlin: Akademie Verlag 2013 (Kommentar)
+- **Online:** [John Rawls](https://plato.stanford.edu/entries/rawls/) und [Original Position](https://plato.stanford.edu/entries/original-position/) in der Stanford Encyclopedia of Philosophy (englisch)

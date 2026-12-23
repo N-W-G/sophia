@@ -32,9 +32,9 @@ person:
     - {name: "Ludwig Feuerbach", art: aehnlich, text: "Religion als Wunschbild. Freud nennt ihn als Vorgänger und ergänzt die psychologische Erklärung."}
     - {name: "Friedrich Nietzsche", art: aehnlich, text: "Führt das schlechte Gewissen ebenfalls auf nach innen gewendete Triebe zurück."}
     - {name: "Arthur Schopenhauer", art: aehnlich, text: "Schon bei ihm lenkt ein blinder Wille den Verstand."}
-    - {name: "Karl Popper", art: kritik, text: "Die Psychoanalyse kann jeden Fall nachträglich erklären. Deshalb sei sie keine Wissenschaft."}
+    - {name: "Karl Popper", art: kritik, text: "Die Psychoanalyse kann jeden Fall nachträglich erklären. Deshalb sei sie keine Wissenschaft.", beleg: "*Vermutungen und Widerlegungen*, 1963"}
     - {name: "Carl Gustav Jung", art: kritik, text: "Früherer Schüler. Er hält Religion für eine gesunde Kraft der Seele, nicht für eine Krankheit."}
-    - {name: "Jean-Paul Sartre", art: kritik, text: "Bestreitet das Unbewusste. Wer sich darauf beruft, belügt sich selbst und drückt sich vor der Verantwortung."}
+    - {name: "Jean-Paul Sartre", art: kritik, text: "Bestreitet das Unbewusste. Wer sich darauf beruft, belügt sich selbst und drückt sich vor der Verantwortung.", beleg: "*Das Sein und das Nichts*, 1943"}
     - {name: "Immanuel Kant", art: kritik, text: "Das Gewissen ist für ihn die Stimme der Vernunft, nicht die der Eltern."}
 karten:
   freud-instanzen: ["Was sind Es, Ich und Über-Ich?", "Es: Triebe und Wünsche. Über-Ich: verinnerlichte Gebote und Ideale. Ich: vermittelt zwischen beiden und der Wirklichkeit."]
@@ -73,6 +73,14 @@ Vieles davon läuft *unbewusst* ab. Es zeigt sich in Träumen, in Versprechern u
 ### Das Gewissen
 
 Ein kleines Kind kennt kein Gewissen, nur Angst vor Strafe und davor, die Liebe der Eltern zu verlieren. Nach und nach nimmt es deren Stimme in sich auf. Jetzt genügt es, etwas *zu wollen*, um sich schuldig zu fühlen.
+
+::: {.mehr titel="Hintergrund: Der Ödipuskomplex"}
+Wie kommt die Stimme der Eltern ins Kind? Freud antwortet mit einer griechischen Sage: Ödipus tötet, ohne es zu wissen, seinen Vater und heiratet seine Mutter. Jeder kleine Junge begehre die Mutter und sehe im Vater einen Rivalen, den er zugleich liebt und fürchtet. Um den Konflikt zu lösen, macht er sich die Verbote des Vaters zu eigen. So entstehe das Über-Ich.
+
+Auch die Religion deutet Freud von hier aus: Gott ist der überhöhte Vater, geliebt und gefürchtet.
+
+**Kritik:** Belegt ist nicht, dass alle Kinder das durchmachen. Freud ging vom Jungen in der bürgerlichen Wiener Familie aus und erklärte Mädchen nur als Abweichung davon. Das kritisierte unter anderem [Beauvoir](beauvoir.qmd).
+:::
 
 ::: {.mehr titel="Genauer und Kritik"}
 Freud erklärt damit, warum das Gewissen übertrieben streng sein kann und warum Menschen verschiedener Herkunft bei Verschiedenem Schuld empfinden. **Im Vergleich:** Für [Kant](kant.qmd) ist das Gewissen ein innerer Gerichtshof der Vernunft, christlich ist es ein Ort der Begegnung mit Gott, siehe [Gewissen](../../religion/mensch.qmd#gewissen).
@@ -129,3 +137,9 @@ Freud begründete die [Psychoanalyse]{.luecke}. Triebe gehören zum [Es]{.luecke
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Sigmund Freud"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Hans-Martin Lohmann, *Sigmund Freud zur Einführung*, Hamburg: Junius 2002
+- **Ausgabe:** [*Die Zukunft einer Illusion*](https://projekt-gutenberg.org/authors/sigmund-freud/books/die-zukunft-einer-illusion/) im Volltext beim Projekt Gutenberg-DE
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/sigmund-freud) bei LeMO, [Sigmund Freud](https://iep.utm.edu/freud/) in der Internet Encyclopedia of Philosophy (englisch)

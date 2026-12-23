@@ -120,4 +120,6 @@ Epikur lehrte in Athen in einem [Garten]{.luecke}. Höchstes Gut ist für ihn di
 
 ## Zum Weiterlesen
 
-[Epicurus](https://plato.stanford.edu/entries/epicurus/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Carl-Friedrich Geyer, *Epikur zur Einführung*, Hamburg: Junius 2015
+- **Ausgabe:** *Briefe, Sprüche, Werkfragmente. Griechisch/Deutsch*, übersetzt von Hans-Wolfgang Krautz, Stuttgart: Reclam 2014
+- **Online:** [Epicurus](https://plato.stanford.edu/entries/epicurus/) in der Stanford Encyclopedia of Philosophy (englisch)

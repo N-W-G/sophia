@@ -26,7 +26,7 @@ person:
     - {name: "Martin Heidegger", art: aehnlich, text: "Freund und Kollege in Marburg. Von ihm stammen die Begriffe, mit denen Bultmann das Menschsein beschreibt."}
     - {name: "Søren Kierkegaard", art: aehnlich, text: "Glaube ist Entscheidung, nicht das Fürwahrhalten von Tatsachen."}
     - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Fand ihn mutig, aber nicht radikal genug: Nicht nur die Mythen, die ganze *religiöse* Sprache sei fremd geworden."}
-    - {name: "Karl Barth", art: kritik, text: "Gott müsse sagen dürfen, was er will, auch wenn es nicht in unser Selbstverständnis passt."}
+    - {name: "Karl Barth", art: kritik, text: "Gott müsse sagen dürfen, was er will, auch wenn es nicht in unser Selbstverständnis passt.", beleg: "*Rudolf Bultmann. Ein Versuch, ihn zu verstehen*, 1952"}
     - {name: "Dorothee Sölle", art: kritik, text: "Übernimmt seine Frage, will aber nicht nur den Einzelnen, sondern auch die Gesellschaft befreien."}
 karten:
   bultm-entmyth: ["Was ist Entmythologisierung?", "Mythische Aussagen der Bibel nicht streichen, sondern auslegen: Was sagen sie über das Leben des Menschen vor Gott?"]
@@ -67,6 +67,14 @@ Ein **Mythos** redet vom Unweltlichen in weltlichen Bildern. Seine Absicht ist w
 Wer Wunder als Beweise braucht, sucht Sicherheit und nicht Gott. Bultmann sieht sich darin als Schüler Luthers: So wie gute Werke niemanden retten, so auch kein gesichertes Wissen. Glauben heißt, sich selbst loszulassen und offen für die Zukunft zu werden.
 :::
 
+### Das bloße „Dass“
+
+Was muss man über den Menschen Jesus wissen, um zu glauben? Erstaunlich wenig, sagt Bultmann. Für die Verkündigung genügt, *dass* Jesus gekommen ist und gekreuzigt wurde. *Was* er im Einzelnen tat und *wie* er war, kann die Forschung untersuchen, der Glaube hängt nicht daran. Ganz ohne Geschichte geht es also nicht: Ohne dieses *Dass* wäre das Kerygma nur eine Idee.
+
+::: {.mehr titel="Kritik"}
+Sein Schüler Ernst Käsemann widersprach 1953: Wenn nichts über Jesus feststeht, kann man ihm alles in den Mund legen. Damit begann die *neue Frage nach dem historischen Jesus*.
+:::
+
 ## Hauptwerke
 
 ::: {.werke}
@@ -88,3 +96,8 @@ Bultmann forderte die [Entmythologisierung]{.luecke} des Neuen Testaments. Mythe
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Rudolf Bultmann"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Konrad Hammann, *Rudolf Bultmann. Eine Biographie*, Tübingen: Mohr Siebeck 2012
+- **Ausgabe:** *Neues Testament und Mythologie*, München: Kaiser 1985

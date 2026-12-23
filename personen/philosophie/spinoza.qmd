@@ -48,6 +48,8 @@ Spinozas Familie stammte von Juden ab, die aus Portugal geflohen waren. 1656 sch
 
 Eine Substanz ist etwas, das zum Dasein nichts anderes braucht. Nimmt man das ernst, kann es nur *eine* geben, denn alles Einzelne hängt von anderem ab. Diese eine nennt Spinoza *Gott oder die Natur*. Du bist, wie jeder Baum, so etwas wie eine Welle im Meer.
 
+Spinoza nennt die einzelnen Dinge *Modi*, also Weisen, in denen die eine Substanz da ist. Wir kennen sie von zwei Seiten, als *Denken* und als *Ausdehnung*. Das sind zwei ihrer *Attribute*. Geist und Körper sind deshalb nicht zwei Dinge wie bei [Descartes](descartes.qmd), sondern dasselbe, zweimal betrachtet.
+
 ::: {.mehr titel="Genauer: Was das für die Religion heißt"}
 - Gott hat keinen Willen und verfolgt keine Zwecke. Menschen glauben das, weil sie selbst immer Zwecke haben und von sich auf Gott schließen. Fragen sie lange genug nach dem Warum, flüchten sie zum *Willen Gottes*, für Spinoza ein „Asyl der Unwissenheit“ (Anhang zu Teil 1).
 - Wunder gibt es nicht, denn die Naturgesetze *sind* Gottes Wirken.
@@ -66,7 +68,7 @@ Das Bild vom Stein steht in einem Brief von 1674. Wenn alles notwendig ist, darf
 
 ### Gefühle verstehen
 
-Zorn und Angst machen uns zu Getriebenen. Bekämpfen hilft wenig. Ein Gefühl wird nur durch ein stärkeres Gefühl überwunden. Und es verliert an Macht, wenn ich verstehe, woher es kommt. Die höchste Freude ist, sich selbst als Teil des Ganzen zu begreifen.
+Zorn und Angst machen uns zu Getriebenen. Bekämpfen hilft wenig. Spinoza erklärt sie aus einem Grundstreben: Jedes Ding will sich in seinem Sein erhalten (*Conatus*, *Ethik* III, Lehrsatz 6). Freude spüren wir, wenn unsere Kraft wächst, Trauer, wenn sie abnimmt. Ein Gefühl wird nur durch ein stärkeres Gefühl überwunden. Und es verliert an Macht, wenn ich verstehe, woher es kommt. Die höchste Freude ist, sich selbst als Teil des Ganzen zu begreifen.
 
 > Aber alles Vortreffliche ist ebenso schwierig wie selten.
 >
@@ -96,4 +98,6 @@ Spinoza wurde aus der jüdischen Gemeinde von [Amsterdam]{.luecke} ausgeschlosse
 
 ## Zum Weiterlesen
 
-[Baruch Spinoza](https://plato.stanford.edu/entries/spinoza/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Helmut Seidel, *Baruch de Spinoza zur Einführung*, Hamburg: Junius 2007
+- **Ausgabe:** *Ethik in geometrischer Ordnung dargestellt. Lateinisch-Deutsch*, übersetzt von Wolfgang Bartuschat, Hamburg: Meiner 2015
+- **Online:** [Baruch Spinoza](https://plato.stanford.edu/entries/spinoza/) in der Stanford Encyclopedia of Philosophy (englisch)

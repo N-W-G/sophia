@@ -1,5 +1,6 @@
 ---
 title: "Emmanuel Levinas"
+aliases: [/personen/philosophie/levinas.html]   # frühere Adresse
 person:
   id: levinas
   bekanntheit: 3
@@ -44,7 +45,7 @@ karten2:
 
 ## Leben
 
-Levinas wurde in Kaunas geboren. Er studierte in Straßburg und hörte 1928 in Freiburg Husserl und [Heidegger](heidegger.qmd), der ihn begeisterte. Umso mehr traf es ihn, dass Heidegger sich 1933 den Nationalsozialisten anschloss. Als französischer Soldat geriet er 1940 in deutsche Gefangenschaft und überlebte im Lager bei Fallingbostel. Seine Eltern und Brüder wurden in Litauen ermordet. Er schwor, nie wieder deutschen Boden zu betreten. Lange leitete er in Paris eine jüdische Schule, bevor er Professor wurde.
+Levinas wurde in Kaunas geboren. Er studierte in Straßburg und hörte 1928 in Freiburg Husserl und [Heidegger](../philosophie/heidegger.qmd), der ihn begeisterte. Umso mehr traf es ihn, dass Heidegger sich 1933 den Nationalsozialisten anschloss. Als französischer Soldat geriet er 1940 in deutsche Gefangenschaft und überlebte im Lager bei Fallingbostel. Seine Eltern und Brüder wurden in Litauen ermordet. Er schwor, nie wieder deutschen Boden zu betreten. Lange leitete er in Paris eine jüdische Schule, bevor er Professor wurde.
 
 ## Grundgedanken
 
@@ -98,4 +99,6 @@ Das Gesicht des anderen nennt Levinas [Antlitz]{.luecke}. Es fordert mich auf, i
 
 ## Zum Weiterlesen
 
-[Emmanuel Levinas](https://plato.stanford.edu/entries/levinas/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Bernhard H. F. Taureck, *Emmanuel Lévinas zur Einführung*, Hamburg: Junius 2006
+- **Ausgabe:** *Ethik und Unendliches. Gespräche mit Philippe Nemo*, übersetzt von Dorothea Schmidt, Wien: Passagen 2022 (guter Einstieg)
+- **Online:** [Emmanuel Levinas](https://plato.stanford.edu/entries/levinas/) in der Stanford Encyclopedia of Philosophy (englisch)

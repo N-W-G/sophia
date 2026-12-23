@@ -33,7 +33,7 @@ person:
     - {name: "Hannah Arendt", art: aehnlich, text: "Seine Doktorandin und lebenslange Freundin."}
     - {name: "Martin Buber", art: aehnlich, text: "Auch er sieht Wahrheit zwischen Menschen entstehen."}
     - {name: "Martin Heidegger", art: kritik, text: "Einst ein Freund. Die Freundschaft zerbrach an Heideggers Einsatz für den Nationalsozialismus."}
-    - {name: "Rudolf Bultmann", art: kritik, text: "Stritt mit ihm über die Entmythologisierung. Jaspers wollte den Mythos als Chiffre behalten."}
+    - {name: "Rudolf Bultmann", art: kritik, text: "Stritt mit ihm über die Entmythologisierung. Jaspers wollte den Mythos als Chiffre behalten.", beleg: "*Die Frage der Entmythologisierung*, 1954"}
 karten:
   jasp-grenz: ["Was sind Grenzsituationen?", "Lagen, denen niemand ausweichen kann: Tod, Leiden, Kampf und Schuld. In ihnen kann man zu sich selbst finden."]
   jasp-kommunikation: ["Welche Rolle spielt das Gespräch bei Jaspers?", "Ich werde nur ich selbst zusammen mit anderen. Wahrheit entsteht in offener Kommunikation."]
@@ -88,6 +88,10 @@ Allein kann ich mir alles einreden. Erst wenn jemand ehrlich widerspricht, prüf
 
 [Konfuzius](konfuzius.qmd), [Laozi](laozi.qmd), der [Buddha](../buddhismus/buddha.qmd), die Propheten Israels und die griechischen Philosophen lebten in wenigen Jahrhunderten, ohne voneinander zu wissen. Jaspers sieht darin eine *Achse* der Geschichte. Philosophie hat also nicht nur in Griechenland begonnen.
 
+### Chiffren der Transzendenz
+
+Gibt es etwas, das größer ist als die Welt? Beweisen lässt es sich nicht. Aber manches kann dafür durchsichtig werden: ein Sternenhimmel, ein Musikstück, ein alter Mythos. Jaspers nennt so etwas eine *Chiffre*, eine Schrift, die man nie ganz entziffert. Deshalb stritt er mit [Bultmann](../christentum/bultmann.qmd): Wer Mythen in klare Begriffe übersetzt, nimmt ihnen gerade das, was sie sagen können. Sich auf eine Offenbarung festzulegen, lehnte er ab. Er spricht vom *philosophischen Glauben*.
+
 ## Hauptwerke
 
 ::: {.werke}
@@ -112,4 +116,6 @@ Tod, Leiden, Kampf und Schuld sind [Grenzsituationen]{.luecke}. Zu sich selbst f
 
 ## Zum Weiterlesen
 
-[Karl Jaspers](https://plato.stanford.edu/entries/jaspers/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Werner Schüßler, *Jaspers zur Einführung*, Hamburg: Junius 1995
+- **Ausgabe:** *Einführung in die Philosophie. Zwölf Radiovorträge*, München: Piper 2004
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/karl-jaspers) bei LeMO, [Karl Jaspers](https://plato.stanford.edu/entries/jaspers/) in der Stanford Encyclopedia of Philosophy (englisch)

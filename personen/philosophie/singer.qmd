@@ -90,3 +90,9 @@ Singer ist [Utilitarist]{.luecke}. Entscheidend ist, ob ein Wesen [leiden]{.luec
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Peter Singer"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Peter Singer, *Praktische Ethik*, Stuttgart: Reclam 2013 (das Buch ist selbst als Einführung geschrieben)
+- **Ausgabe:** *Animal Liberation. Die Befreiung der Tiere*, Erlangen: Harald Fischer 2015
+- **Online:** [The Moral Status of Animals](https://plato.stanford.edu/entries/moral-animal/) in der Stanford Encyclopedia of Philosophy (englisch), [Peter Singers Website](https://www.petersinger.info/) (englisch)

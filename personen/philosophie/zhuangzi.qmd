@@ -70,7 +70,7 @@ Hui hat die bessere Logik. Trotzdem behandeln wir andere ständig so, als wüsst
 
 - **Alles egal?** Wenn jeder Standpunkt gleich gut ist, kann man auch Unrecht nicht mehr verurteilen. Zhuangzi zieht sich lieber zurück.
 - **Widerspruch:** Auch der Satz, alles hänge vom Standpunkt ab, kommt von einem Standpunkt. Das Buch weiß das und beendet viele Gespräche mit einer Frage.
-- **Wirkung:** Chinesische Dichtung und Malerei, der Zen-Buddhismus, im deutschen Sprachraum [Buber](buber.qmd), der 1910 eine Auswahl herausgab.
+- **Wirkung:** Chinesische Dichtung und Malerei, der Zen-Buddhismus, im deutschen Sprachraum [Buber](../judentum/buber.qmd), der 1910 eine Auswahl herausgab.
 
 ## Lückentext
 
@@ -85,4 +85,5 @@ Zhuangzi träumte, er sei ein [Schmetterling]{.luecke}. Der [Koch]{.luecke} muss
 
 ## Zum Weiterlesen
 
-[Zhuangzi](https://plato.stanford.edu/entries/zhuangzi/) in der Stanford Encyclopedia of Philosophy
+- **Ausgabe:** *Zhuangzi. Das Buch der daoistischen Weisheit*, übersetzt von Viktor Kalinke, Ditzingen: Reclam 2021
+- **Online:** [Zhuangzi](https://plato.stanford.edu/entries/zhuangzi/) in der Stanford Encyclopedia of Philosophy (englisch)

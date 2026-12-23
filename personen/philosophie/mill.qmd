@@ -32,8 +32,8 @@ person:
     - {name: "Epikur", art: aehnlich, text: "Lust als höchstes Gut lehrte schon er. Mill nennt ihn ausdrücklich als Vorgänger."}
     - {name: "Peter Singer", art: aehnlich, text: "Führt den Utilitarismus heute weiter, vor allem für Tiere und für Menschen in Armut."}
     - {name: "Immanuel Kant", art: kritik, text: "Für ihn entscheidet der Wille, nicht die Folge. Ein Mensch darf nie bloß Mittel zum Glück anderer sein."}
-    - {name: "John Rawls", art: kritik, text: "Der Utilitarismus nehme die Verschiedenheit der Menschen nicht ernst: Das Leid des einen werde mit der Freude des anderen verrechnet."}
-    - {name: "Friedrich Nietzsche", art: kritik, text: "Spottet, nur der Engländer strebe nach Glück."}
+    - {name: "John Rawls", art: kritik, text: "Der Utilitarismus nehme die Verschiedenheit der Menschen nicht ernst: Das Leid des einen werde mit der Freude des anderen verrechnet.", beleg: "*Eine Theorie der Gerechtigkeit*, Abschnitt 5"}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Spottet, nur der Engländer strebe nach Glück.", beleg: "*Götzen-Dämmerung*, „Sprüche und Pfeile“, 12"}
 karten:
   mill-prinzip: ["Wie lautet das Prinzip des größten Glücks bei Mill?", "Handlungen sind richtig, soweit sie Glück fördern, und falsch, soweit sie das Gegenteil bewirken. Glück heißt Freude und Freisein von Schmerz."]
   mill-qualitaet: ["Was ändert Mill an Benthams Utilitarismus?", "Er unterscheidet Freuden auch nach *Qualität*. Geistige Freuden sind mehr wert als bloß körperliche."]
@@ -130,4 +130,6 @@ Mill gehört zum [Utilitarismus]{.luecke}. Richtig ist, was das [Glück]{.luecke
 
 ## Zum Weiterlesen
 
-[Mill’s Moral and Political Philosophy](https://plato.stanford.edu/entries/mill-moral-political/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Otfried Höffe (Hrsg.), *Einführung in die utilitaristische Ethik. Klassische und zeitgenössische Texte*, Tübingen: Francke 2013
+- **Ausgabe:** *Der Utilitarismus*, übersetzt von Dieter Birnbacher, Stuttgart: Reclam 1994; *Über die Freiheit*, übersetzt von Bruno Lemke, Ditzingen: Reclam 2023
+- **Online:** [Mill’s Moral and Political Philosophy](https://plato.stanford.edu/entries/mill-moral-political/) in der Stanford Encyclopedia of Philosophy (englisch)

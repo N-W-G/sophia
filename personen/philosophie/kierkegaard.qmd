@@ -11,7 +11,7 @@ person:
   epoche: 19-jahrhundert
   richtungen: [existenzphilosophie]
   kurz: "Es kommt nicht darauf an, ein System zu kennen, sondern selbst zu existieren: sich zu entscheiden, mit Angst und ohne Garantie."
-  abstract: "Kierkegaard gilt als Vater der Existenzphilosophie. Gegen Hegels großes System stellt er den einzelnen Menschen. Er beschreibt drei Arten zu leben: ästhetisch, ethisch und religiös. Von einer zur nächsten führt kein Beweis, sondern ein *Sprung*. Angst zeigt uns unsere Freiheit. Glaube ist ein Wagnis und nichts, was man als Mitglied der Kirche einfach hat."
+  abstract: "Kierkegaard gilt als Vater der Existenzphilosophie. Gegen Hegels großes System stellt er den einzelnen Menschen. Er beschreibt drei Arten zu leben: ästhetisch, ethisch und religiös. Von einer zur nächsten führt kein Beweis, sondern nur eine Entscheidung, ein *Sprung*. Angst zeigt uns unsere Freiheit. Glaube ist ein Wagnis und nichts, was man als Mitglied der Kirche einfach hat."
   werke:
     - titel: "Entweder – Oder"
       jahr: "1843"
@@ -31,11 +31,11 @@ person:
     - {name: "Jean-Paul Sartre", art: aehnlich, text: "Übernimmt Angst, Wahl und Verantwortung, aber ohne Gott."}
     - {name: "Karl Barth", art: aehnlich, text: "Lernte von ihm den unendlichen Unterschied zwischen Gott und Mensch."}
     - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Erklärt die ganze Welt und vergisst dabei, dass er selbst leben muss."}
-    - {name: "Theodor W. Adorno", art: kritik, text: "Schrieb seine Habilitation über ihn: Der Rückzug nach innen übersehe die Gesellschaft."}
+    - {name: "Theodor W. Adorno", art: kritik, text: "Schrieb seine Habilitation über ihn: Der Rückzug nach innen übersehe die Gesellschaft.", beleg: "*Kierkegaard. Konstruktion des Ästhetischen*, 1933"}
 karten:
   kierk-stadien: ["Welche drei Stadien unterscheidet Kierkegaard?", "Ästhetisch (Genuss), ethisch (Pflicht und Bindung), religiös (Glaube)."]
   kierk-angst: ["Was unterscheidet Angst von Furcht?", "Furcht hat einen Gegenstand. Angst hat keinen: Sie ist der Schwindel vor den eigenen Möglichkeiten."]
-  kierk-sprung: ["Was ist der *Sprung*?", "Der Übergang zu einer anderen Art zu leben, vor allem zum Glauben. Man kann ihn nicht beweisen, nur wagen."]
+  kierk-sprung: ["Was ist der *Sprung*?", "Der Übergang zu einer anderen Art zu leben, vor allem zum Glauben. Man kann ihn nicht beweisen, nur wagen. Die Formel „Sprung in den Glauben“ stammt so nicht von ihm."]
   kierk-einzelne: ["Was setzt er Hegel entgegen?", "Den einzelnen Menschen. Ein System kann mir nicht abnehmen, wie ich leben soll."]
 karten2:
   kierk-abraham: ["Was zeigt das Beispiel Abrahams?", "Eine *Suspension des Ethischen*: Im Glauben steht der Einzelne unmittelbar vor Gott, auch gegen das allgemeine Gebot."]
@@ -70,12 +70,20 @@ Wer in einen Abgrund schaut, dem wird schwindlig. Er fürchtet nicht nur zu fall
 >
 > *Tagebücher* (1843), übersetzt von Theodor Haecker, Schreibung angepasst
 
-### Der Sprung in den Glauben
+### Glaube als Wagnis
 
 Dass Gott in Jesus Mensch wurde, ist für den Verstand ein Paradox. Beweise helfen nicht, sie verschieben nur die Entscheidung. Glauben heißt, etwas festzuhalten, obwohl es unsicher bleibt.
 
+::: {.mehr titel="Genauer: Stammt der „Sprung in den Glauben“ von ihm?"}
+Die berühmte Formel steht so nicht in seinen veröffentlichten Schriften. Das hat der Kierkegaard-Forscher Alastair McKinnon [am Wortbestand gezeigt](https://tidsskrift.dk/kierkegaardiana/article/download/31284/28763/71620) (englisch). Kierkegaard spricht vom *Sprung* oder vom *qualitativen Sprung*: Etwas wirklich Neues entsteht nicht Schritt für Schritt aus dem Alten. In *Der Begriff Angst* erklärt er so, wie die Sünde in die Welt kommt. In der *Unwissenschaftlichen Nachschrift* geht es um den Übergang zum Glauben.
+
+Die Formel klingt außerdem, als solle man blind springen und das Denken abschalten. Gemeint ist eher: Das Denken führt bis an eine Grenze, und dort muss ich mich selbst entscheiden.
+:::
+
 ::: {.mehr titel="Genauer: Abraham"}
-Gott verlangt von Abraham, seinen Sohn zu opfern. Ethisch wäre das Mord. Trotzdem gilt Abraham als Vater des Glaubens. Kierkegaard will diese Härte nicht wegerklären.
+Gott verlangt von Abraham, seinen Sohn zu opfern. Ethisch wäre das Mord. Trotzdem gilt Abraham als Vater des Glaubens. *Furcht und Zittern* nennt das die *teleologische Suspension des Ethischen*: Das allgemeine Gebot wird um eines höheren Zieles (*Telos*) willen ausgesetzt. Diese Härte soll nicht wegerklärt werden.
+
+**Wer spricht hier?** Nicht einfach Kierkegaard. Als Verfasser nennt das Buch *Johannes de Silentio*, der von sich sagt, dass er Abraham bewundert, aber selbst nicht glauben kann. Auch andere Hauptwerke tragen erfundene Namen. Kierkegaard bat darum, diese Namen zu zitieren und nicht ihn. Schreib in einer Klausur also besser: „In *Furcht und Zittern* heißt es …“
 
 **Kritik:** Damit könnte jeder Fanatiker sich auf Gott berufen. [Kant](kant.qmd) meinte, Abraham hätte antworten müssen: Dass ich meinen Sohn nicht töten soll, ist gewiss. Dass du Gott bist, nicht. Bedenke auch, dass die Bibel erzählt, wie das Opfer *verhindert* wird.
 :::
@@ -103,4 +111,6 @@ Kierkegaard gilt als Vater der [Existenzphilosophie]{.luecke}. Er unterscheidet 
 
 ## Zum Weiterlesen
 
-[Søren Kierkegaard](https://plato.stanford.edu/entries/kierkegaard/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Konrad Paul Liessmann, *Sören Kierkegaard zur Einführung*, Hamburg: Junius 2006
+- **Ausgabe:** *Furcht und Zittern*, Hamburg: CEP Europäische Verlagsanstalt 2016
+- **Online:** [Søren Kierkegaard](https://plato.stanford.edu/entries/kierkegaard/) in der Stanford Encyclopedia of Philosophy (englisch)

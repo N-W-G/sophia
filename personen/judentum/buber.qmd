@@ -1,5 +1,6 @@
 ---
 title: "Martin Buber"
+aliases: [/personen/philosophie/buber.html]   # frühere Adresse
 person:
   id: buber
   bekanntheit: 2
@@ -77,7 +78,7 @@ Ein Baby ist nicht erst ein fertiges Ich und sucht dann Anschluss. Es wird anges
 ::: {.mehr titel="Genauer: Gottesfinsternis"}
 Nietzsche sagt, Gott sei tot. Buber antwortet mit einem anderen Bild. Bei einer Sonnenfinsternis ist die Sonne nicht weg, es steht nur etwas davor. Heute steht das *Ich-Es* davor: Wir berechnen und verwalten alles, auch Gott.
 
-**Kritik:** Hilft das Bild nach der Schoah? Oder nimmt es Gott zu schnell in Schutz? Vergleiche [Jonas](jonas.qmd).
+**Kritik:** Hilft das Bild nach der Schoah? Oder nimmt es Gott zu schnell in Schutz? Vergleiche [Jonas](../philosophie/jonas.qmd).
 :::
 
 ## Hauptwerke
@@ -104,4 +105,5 @@ Wenn ich etwas benutze oder beobachte, spreche ich das Grundwort Ich-[Es]{.lueck
 
 ## Zum Weiterlesen
 
-[Martin Buber](https://plato.stanford.edu/entries/buber/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Siegbert Wolf, *Martin Buber zur Einführung*, Hamburg: Junius 1992
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/martin-buber) bei LeMO, [Martin Buber](https://plato.stanford.edu/entries/buber/) in der Stanford Encyclopedia of Philosophy (englisch)

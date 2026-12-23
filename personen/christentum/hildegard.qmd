@@ -2,7 +2,7 @@
 title: "Hildegard von Bingen"
 person:
   id: hildegard
-  bekanntheit: 2
+  bekanntheit: 1
   geboren: 1098
   gestorben: 1179
   lebensdaten: "1098–1179"
@@ -100,3 +100,9 @@ Hildegard gründete ein Kloster auf dem [Rupertsberg]{.luecke}. Ihr erstes Buch 
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Hildegard von Bingen"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Michaela Diers, *Hildegard von Bingen*, München: dtv 2012
+- **Ausgabe:** *Scivias. Wisse die Wege*, übersetzt und hrsg. von Walburga Storch, Augsburg: Pattloch 1997
+- **Online:** [Hildegard von Bingen](https://www.deutsche-biographie.de/sfz32286.html) in der Deutschen Biographie

@@ -82,3 +82,8 @@ Gehlen nennt den Menschen ein [Mängelwesen]{.luecke}. Weil ihm sichere [Instink
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Arnold Gehlen"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Christian Thies, *Arnold Gehlen zur Einführung*, Hamburg: Junius 2017
+- **Ausgabe:** *Der Mensch. Seine Natur und seine Stellung in der Welt*, Frankfurt am Main: Klostermann 2016

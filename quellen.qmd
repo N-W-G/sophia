@@ -23,16 +23,34 @@ Die Porträts sind gemeinfrei oder frei lizenziert. Von den antiken Personen gib
 
 ## Vorgaben für Nordrhein-Westfalen
 
-- [Vorgaben für das Zentralabitur 2029, Philosophie](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/philosophie_2029_gg.pdf) (Gymnasium und Gesamtschule)
+Vorgaben für das Zentralabitur an Gymnasien und Gesamtschulen (PDF), nach Abiturjahr:
+
+- Philosophie: [2027](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/philosophie_2027_gg.pdf), [2028](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/philosophie_2028_gg.pdf), [2029](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/philosophie_2029_gg.pdf)
+- Evangelische Religionslehre: [2027](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/evangelische_religionslehre_2027_gg.pdf), [2028](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/evangelische_religionslehre_2028_gg.pdf), [2029](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/evangelische_religionslehre_2029_gg.pdf)
+- Katholische Religionslehre: [2027](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/katholische_religionslehre_2027_gg.pdf), [2028](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/katholische_religionslehre_2028_gg.pdf), [2029](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/katholische_religionslehre_2029_gg.pdf)
 - [Lehrpläne im Lehrplannavigator NRW](https://lehrplannavigator.nrw.de/)
 
 ## Zum Nachlesen
 
+Auf jeder Personenseite stehen unter „Zum Weiterlesen“ eine Einführung und eine Ausgabe, aus der du zitieren kannst. Die Buchtitel wurden mit dem Katalog der [Deutschen Nationalbibliothek](https://www.dnb.de/) abgeglichen. Oft gibt es neuere Auflagen.
+
+**Theologie und Religion**
+
+- [WiBiLex](https://www.die-bibel.de/ressourcen/wibilex), das wissenschaftliche Bibellexikon, und [WiReLex](https://www.die-bibel.de/ressourcen/wirelex), das religionspädagogische Lexikon (beide frei zugänglich)
+- *Theologische Realenzyklopädie* (TRE), *Religion in Geschichte und Gegenwart* (RGG, 4. Auflage) und *Lexikon für Theologie und Kirche* (LThK, 3. Auflage): die großen Nachschlagewerke, in jeder Universitätsbibliothek
+- [Bibliothek der Kirchenväter](https://bkv.unifr.ch/) der Universität Freiburg/Schweiz
+
+**Philosophie**
+
 - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) (englisch, von Fachleuten geschrieben)
 - Zu den Gedankenexperimenten dort: [Thought Experiments](https://plato.stanford.edu/entries/thought-experiment/)
-- [Bibliothek der Kirchenväter](https://bkv.unifr.ch/) der Universität Freiburg/Schweiz
+- [Internet Encyclopedia of Philosophy](https://iep.utm.edu/) (englisch, etwas leichter zu lesen)
 - [Nietzsche Source](http://www.nietzschesource.org/) (digitale kritische Ausgabe)
 - [Kants Schriften im Bonner Kant-Korpus](https://korpora.org/kant/)
+
+**Lebensläufe**
+
+- [Deutsche Biographie](https://www.deutsche-biographie.de/) und [LeMO](https://www.dhm.de/lemo/), das Lebendige Museum Online
 
 Schrift: [Figtree](https://github.com/erikdkennedy/figtree) von Erik Kennedy, [SIL Open Font License 1.1](theme/schrift/LICENSE.txt).
 

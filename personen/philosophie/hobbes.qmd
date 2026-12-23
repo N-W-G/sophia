@@ -28,8 +28,8 @@ person:
     - {name: "John Rawls", art: aehnlich, text: "Nutzt wieder den gedachten Vertrag, aber unter fairen Bedingungen und für gerechte Regeln."}
     - {name: "Aristoteles", art: kritik, text: "Der Mensch lebt von Natur in Gemeinschaft. Der Staat ist nichts Künstliches."}
     - {name: "John Locke", art: kritik, text: "Auch ohne Staat gelten Rechte. Und wer schützt die Bürger vor einem Souverän mit unbegrenzter Macht?"}
-    - {name: "Jean-Jacques Rousseau", art: kritik, text: "Hobbes beschreibe nicht den Naturmenschen, sondern den Menschen, den die Gesellschaft verdorben hat."}
-    - {name: "Immanuel Kant", art: kritik, text: "Bürger behalten auch gegenüber dem Herrscher Rechte. Hobbes’ Gegenthese nennt er erschreckend."}
+    - {name: "Jean-Jacques Rousseau", art: kritik, text: "Hobbes beschreibe nicht den Naturmenschen, sondern den Menschen, den die Gesellschaft verdorben hat.", beleg: "*Diskurs über die Ungleichheit*, 1755"}
+    - {name: "Immanuel Kant", art: kritik, text: "Bürger behalten auch gegenüber dem Herrscher Rechte. Hobbes’ Gegenthese nennt er erschreckend.", beleg: "*Über den Gemeinspruch*, 1793"}
 karten:
   hobbes-natur: ["Wie beschreibt Hobbes den Naturzustand?", "Als Krieg aller gegen alle. Das Leben ist „einsam, armselig, scheußlich, tierisch und kurz“."]
   hobbes-gruende: ["Welche drei Gründe für Streit nennt Hobbes?", "Konkurrenz (um Gewinn), Misstrauen (um Sicherheit) und Ruhmsucht (um Ansehen)."]
@@ -118,4 +118,6 @@ Hobbes erlebte in England den [Bürgerkrieg]{.luecke}. Ohne Staat herrscht der [
 
 ## Zum Weiterlesen
 
-[Hobbes’s Moral and Political Philosophy](https://plato.stanford.edu/entries/hobbes-moral/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Herfried Münkler, *Thomas Hobbes. Eine Einführung*, Frankfurt am Main: Campus 2014
+- **Ausgabe:** *Leviathan. Erster und zweiter Teil*, übersetzt von Jacob Peter Mayer, Ditzingen: Reclam 2025
+- **Online:** [Hobbes’s Moral and Political Philosophy](https://plato.stanford.edu/entries/hobbes-moral/) in der Stanford Encyclopedia of Philosophy (englisch)

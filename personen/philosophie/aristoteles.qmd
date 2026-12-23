@@ -27,9 +27,9 @@ person:
     - {name: "Thomas von Aquin", art: aehnlich, text: "Macht seine Begriffe zur Grundlage der christlichen Theologie des Mittelalters."}
     - {name: "Martha Nussbaum", art: aehnlich, text: "Knüpft an seine Frage nach dem guten Leben an und entwickelt daraus eine Liste menschlicher Fähigkeiten."}
     - {name: "Alasdair MacIntyre", art: aehnlich, text: "Will die Tugendethik erneuern, weil die moderne Moral ihren Zusammenhang verloren habe."}
-    - {name: "Platon", art: kritik, text: "Sein Lehrer. Aristoteles widerspricht ihm bei den Ideen und beim Idealstaat."}
+    - {name: "Platon", art: kritik, text: "Sein Lehrer. Aristoteles widerspricht ihm bei den Ideen und beim Idealstaat.", beleg: "*Nikomachische Ethik* I 4; *Politik* II"}
     - {name: "Immanuel Kant", art: kritik, text: "Hält Glück für keine sichere Grundlage der Moral, weil jeder etwas anderes darunter versteht."}
-    - {name: "Thomas Hobbes", art: kritik, text: "Bestreitet, dass der Mensch von Natur aus für die Gemeinschaft gemacht ist. Der Staat ist künstlich."}
+    - {name: "Thomas Hobbes", art: kritik, text: "Bestreitet, dass der Mensch von Natur aus für die Gemeinschaft gemacht ist. Der Staat ist künstlich.", beleg: "*De cive* I,2"}
 karten:
   aristoteles-eudaimonia: ["Was meint Aristoteles mit *Eudaimonia*?", "Das gelingende Leben, oft mit „Glückseligkeit“ übersetzt. Kein Gefühl, sondern eine Tätigkeit über das ganze Leben. Sie ist das höchste Gut, weil wir sie nie um etwas anderen willen wollen."]
   aristoteles-mesotes: ["Was besagt die Mesotes-Lehre?", "Eine Charaktertugend ist die Mitte zwischen Übermaß und Mangel, bezogen auf uns und bestimmt durch Vernunft. Beispiel: Tapferkeit zwischen Tollkühnheit und Feigheit."]
@@ -116,4 +116,6 @@ Das höchste Gut nennt Aristoteles [Eudaimonia]{.luecke auch="Glückseligkeit|Gl
 
 ## Zum Weiterlesen
 
-[Aristotle’s Ethics](https://plato.stanford.edu/entries/aristotle-ethics/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Otfried Höffe, *Aristoteles*, München: C.H. Beck 2014
+- **Ausgabe:** *Nikomachische Ethik*, übersetzt von Eugen Rolfes, München: Anaconda 2021; dazu Otfried Höffe (Hrsg.), *Aristoteles: Nikomachische Ethik*, Berlin: De Gruyter 2019 (Kommentar)
+- **Online:** [Aristotle’s Ethics](https://plato.stanford.edu/entries/aristotle-ethics/) in der Stanford Encyclopedia of Philosophy (englisch)

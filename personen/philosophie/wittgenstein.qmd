@@ -81,6 +81,10 @@ Jeder hat eine Schachtel und nennt ihren Inhalt „Käfer“. Niemand kann in di
 
 Wer sagt „Gott wird mir helfen“, stellt keine Wettervorhersage auf. Er drückt eine Haltung zum Leben aus. Religionslehrkräfte nutzen das gern: Man versteht Beten nur, wenn man weiß, was Betende tun.
 
+::: {.mehr titel="Genauer: Was sagt Wittgenstein selbst?"}
+Eine ausgearbeitete Religionsphilosophie gibt es von ihm nicht. In den *Philosophischen Untersuchungen* (§ 23) steht „Beten“ nur in einer Liste von Beispielen für Sprachspiele. Mehr findet sich in Mitschriften seiner *Vorlesungen über den religiösen Glauben* (um 1938). Dass *die Religion* ein eigenes Sprachspiel mit eigenen Maßstäben sei, haben vor allem Nachfolger wie Dewi Z. Phillips ausgebaut. Der Kritiker Kai Nielsen nannte das 1967 „Wittgensteinschen Fideismus“.
+:::
+
 ::: {.mehr titel="Kritik"}
 Entkommt Religion damit jeder Prüfung? Viele Gläubige *meinen* mit „Gott existiert“ sehr wohl eine Tatsache. Siehe [Religionskritik](../../denkrichtungen/theologie.qmd#religionskritik).
 :::
@@ -108,4 +112,5 @@ Wovon man nicht sprechen kann, darüber muss man [schweigen]{.luecke}. Mit diese
 
 ## Zum Weiterlesen
 
-[Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Chris Bezzel, *Wittgenstein zur Einführung*, Hamburg: Junius 2000; Eike von Savigny, *Wittgensteins „Philosophische Untersuchungen“. Ein Kommentar für Leser*, Frankfurt am Main: Klostermann 2019
+- **Online:** [Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -38,7 +38,7 @@ karten2:
 
 ## Leben
 
-Mit 16 Jahren schrieb Pascal eine Arbeit über Kegelschnitte. Für seinen Vater, der Steuern berechnete, baute er eine der ersten Rechenmaschinen. Er erforschte den Luftdruck und begründete mit Fermat die Wahrscheinlichkeitsrechnung. In der Nacht des 23. November 1654 hatte er ein religiöses Erlebnis. Den Zettel darüber, das *Mémorial*, trug er eingenäht in seiner Kleidung. Er war oft krank und starb mit 39 Jahren.
+Mit 16 Jahren schrieb Pascal eine Arbeit über Kegelschnitte. Für seinen Vater, der Steuern berechnete, baute er eine der ersten Rechenmaschinen. Er erforschte den Luftdruck und begründete mit Fermat die Wahrscheinlichkeitsrechnung. In der Nacht des 23. November 1654 hatte er ein religiöses Erlebnis. Den Zettel darüber, das *Mémorial*, trug er eingenäht in seiner Kleidung. Danach zog er sich immer wieder nach *Port-Royal* zurück, dem Kloster, in dem seine Schwester Jacqueline Nonne war. Er war oft krank und starb mit 39 Jahren.
 
 ## Grundgedanken
 
@@ -49,6 +49,12 @@ Mit 16 Jahren schrieb Pascal eine Arbeit über Kegelschnitte. Für seinen Vater,
 > *Pensées*, Fragment 347 (Brunschvicg)
 
 Zwischen dem unendlich Großen des Weltalls und dem unendlich Kleinen ist der Mensch fast nichts. Und doch umfasst er mit seinem Denken das All. Er ist weder Engel noch Tier.
+
+::: {.mehr titel="Hintergrund: Port-Royal und der Jansenismus"}
+Port-Royal war das Zentrum der *Jansenisten*. Sie beriefen sich auf den Bischof Cornelius Jansen und sein Buch über [Augustinus](../christentum/augustinus.qmd) (1640). Der Mensch ist nach ihnen durch die Sünde so verdorben, dass ihn allein Gottes Gnade retten kann. Die Jesuiten hielten das für zu düster und fast calvinistisch. Der Papst verurteilte 1653 fünf Sätze, die man Jansen zuschrieb. Pascal verteidigte seine Freunde in den *Briefen in die Provinz*.
+
+Daher kommt sein doppelter Blick: *Elend* ist der Mensch seit dem Sündenfall, *groß*, weil er noch weiß, was er verloren hat.
+:::
 
 ### Zerstreuung
 
@@ -93,4 +99,6 @@ Pascal nennt den Menschen ein denkendes [Schilfrohr]{.luecke}. Statt über sich 
 
 ## Zum Weiterlesen
 
-[Blaise Pascal](https://plato.stanford.edu/entries/pascal/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Eduard Zwierlein, *Blaise Pascal zur Einführung*, Hamburg: Junius 1996
+- **Ausgabe:** *Gedanken*, übersetzt von Heinrich Hesse, Hamburg: Nikol 2024
+- **Online:** [Blaise Pascal](https://plato.stanford.edu/entries/pascal/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -14,7 +14,7 @@ person:
   werke:
     - titel: "Politeia (Der Staat)"
       jahr: "um 375 v. Chr."
-      inhalt: "Ausgangsfrage: Was ist Gerechtigkeit, und lohnt sie sich? Sokrates entwirft dazu einen idealen Staat mit drei Ständen (Lehrstand, Wehrstand, Nährstand), der dem Aufbau der Seele entspricht. In den Büchern VI und VII stehen das Sonnen-, das Linien- und das Höhlengleichnis."
+      inhalt: "Ausgangsfrage: Was ist Gerechtigkeit, und lohnt sie sich? Sokrates entwirft dazu einen idealen Staat mit drei Ständen: Philosophen, die herrschen, Wächter, die schützen, sowie Bauern und Handwerker, die alle versorgen. Das entspricht dem Aufbau der Seele. („Lehrstand, Wehrstand, Nährstand“ ist eine viel spätere Formel.) In den Büchern VI und VII stehen das Sonnen-, das Linien- und das Höhlengleichnis."
       extern: {name: "Schleiermachers Übersetzung von 1828 beim Internet Archive", url: "https://archive.org/details/bub_gb_DXU3AAAAMAAJ"}
     - titel: "Symposion (Das Gastmahl)"
       jahr: "um 380 v. Chr."
@@ -32,8 +32,8 @@ person:
     - {name: "Sokrates", art: aehnlich, text: "Sein Lehrer. Von ihm stammt die Frage, was Gerechtigkeit oder Tapferkeit wirklich ist."}
     - {name: "Plotin", art: aehnlich, text: "Begründer des Neuplatonismus. Er leitet alles Wirkliche aus dem Einen her."}
     - {name: "Augustinus", art: aehnlich, text: "Verbindet die unveränderlichen Ideen mit dem christlichen Gott."}
-    - {name: "Aristoteles", art: kritik, text: "Sein Schüler. Er lehnt getrennt bestehende Ideen ab: Die Form steckt in den Dingen."}
-    - {name: "Karl Popper", art: kritik, text: "Liest den *Staat* als Entwurf einer geschlossenen, totalitären Gesellschaft."}
+    - {name: "Aristoteles", art: kritik, text: "Sein Schüler. Er lehnt getrennt bestehende Ideen ab: Die Form steckt in den Dingen.", beleg: "*Metaphysik* I 9"}
+    - {name: "Karl Popper", art: kritik, text: "Liest den *Staat* als Entwurf einer geschlossenen, totalitären Gesellschaft.", beleg: "*Die offene Gesellschaft und ihre Feinde*, Bd. 1, 1945"}
     - {name: "Friedrich Nietzsche", art: kritik, text: "Sieht in der Lehre von einer wahren Welt hinter der sichtbaren eine Abwertung des Lebens."}
 karten:
   platon-ideen: ["Was sind Platons Ideen?", "Ewige, unveränderliche Urbilder, die nur das Denken erfasst. Die sichtbaren Dinge sind ihre Abbilder und haben an ihnen teil (*Methexis*)."]
@@ -125,4 +125,6 @@ Platon war Schüler des [Sokrates]{.luecke} und gründete in Athen die [Akademie
 
 ## Zum Weiterlesen
 
-[Plato](https://plato.stanford.edu/entries/plato/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Barbara Zehnpfennig, *Platon zur Einführung*, Hamburg: Junius 2001
+- **Ausgabe:** *Politeia. Der Staat*, griechisch und deutsch, übersetzt von Friedrich Schleiermacher, bearbeitet von Dietrich Kurz, 2025
+- **Online:** [Plato](https://plato.stanford.edu/entries/plato/) in der Stanford Encyclopedia of Philosophy (englisch)

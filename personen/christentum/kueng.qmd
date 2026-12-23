@@ -95,3 +95,9 @@ Küng bezweifelte die [Unfehlbarkeit]{.luecke} des Papstes und verlor 1979 die [
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Hans Küng"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Hermann Häring, *Hans Küng. Grenzen durchbrechen*, Mainz: Matthias-Grünewald-Verlag 1998
+- **Ausgabe:** *Existiert Gott?*, Freiburg: Herder 2017
+- **Online:** [Stiftung Weltethos](https://www.weltethos.org/)

@@ -118,3 +118,9 @@ Bonhoeffer unterscheidet [billige]{.luecke} und teure Gnade. Teure Gnade ruft in
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Dietrich Bonhoeffer"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Christiane Tietz, *Dietrich Bonhoeffer. Theologe im Widerstand*, München: C.H. Beck 2013
+- **Ausgabe:** *Widerstand und Ergebung. Briefe und Aufzeichnungen aus der Haft*, hrsg. von Christian Gremmels, Eberhard Bethge und Renate Bethge, Gütersloh: Gütersloher Verlagshaus 2015
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/dietrich-bonhoeffer) bei LeMO, [Dietrich Bonhoeffer: Das Portal](https://www.dietrich-bonhoeffer.net/)

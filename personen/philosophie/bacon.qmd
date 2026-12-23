@@ -97,4 +97,6 @@ Bacon will die Wissenschaft auf [Beobachtung]{.luecke auch="Erfahrung"} gründen
 
 ## Zum Weiterlesen
 
-[Francis Bacon](https://plato.stanford.edu/entries/francis-bacon/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Wolfgang Krohn, *Francis Bacon*, München: C.H. Beck 2006
+- **Ausgabe:** *Neues Organon. Zweisprachige Ausgabe*, Hamburg: Meiner 1990
+- **Online:** [Francis Bacon](https://plato.stanford.edu/entries/francis-bacon/) in der Stanford Encyclopedia of Philosophy (englisch)

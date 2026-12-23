@@ -37,7 +37,7 @@ person:
     - {name: "Immanuel Kant", art: aehnlich, text: "Seine Lehre vom Urteilen, das sich in andere hineinversetzt, liest sie politisch."}
     - {name: "Martin Heidegger", art: kritik, text: "Ihr früher Lehrer. Gegen sein Denken vom Tod her betont sie die Geburt als Neuanfang."}
     - {name: "Karl Marx", art: kritik, text: "Sie wirft ihm vor, Arbeit und politisches Handeln zu vermischen."}
-    - {name: "Gershom Scholem", art: kritik, text: "Kritisierte Ton und Urteil ihres Berichts über den Eichmann-Prozess scharf."}
+    - {name: "Gershom Scholem", art: kritik, text: "Kritisierte Ton und Urteil ihres Berichts über den Eichmann-Prozess scharf.", beleg: "offener Brief, 1963"}
 karten:
   arendt-taetigkeiten: ["Welche drei Grundtätigkeiten unterscheidet Arendt?", "Arbeiten (erhält das Leben), Herstellen (schafft eine dauerhafte Welt aus Dingen) und Handeln (geschieht zwischen Menschen, durch Worte und Taten)."]
   arendt-natalitaet: ["Was bedeutet Natalität (Gebürtlichkeit)?", "Mit jeder Geburt kommt jemand Neues in die Welt. Deshalb können Menschen selbst etwas Neues anfangen. Darin liegt ihre Freiheit."]
@@ -168,4 +168,6 @@ Arendt floh 1933 nach [Paris]{.luecke} und lebte ab 1941 in New York. Von den dr
 
 ## Zum Weiterlesen
 
-[Hannah Arendt](https://plato.stanford.edu/entries/arendt/) in der Stanford Encyclopedia of Philosophy (englisch), [Lebenslauf](https://www.dhm.de/lemo/biografie/hannah-arendt) bei LeMO, [Auszüge aus dem Gespräch mit Günter Gaus](https://germanhistory-intersections.org/de/wissen-und-bildung/ghis:document-105.pdf) (PDF) und Arendts [Vorrede zur deutschen Ausgabe von *Eichmann in Jerusalem*](https://www.bpb.de/shop/zeitschriften/apuz/archiv/527061/vorrede-zur-deutschen-ausgabe/) bei der bpb
+- **Einführung:** Karl-Heinz Breier, *Hannah Arendt zur Einführung*, Hamburg: Junius 2001
+- **Ausgabe:** *Vita activa oder Vom tätigen Leben*, hrsg. von Thomas Meyer, München: Piper 2020
+- **Online:** [Hannah Arendt](https://plato.stanford.edu/entries/arendt/) in der Stanford Encyclopedia of Philosophy (englisch), [Lebenslauf](https://www.dhm.de/lemo/biografie/hannah-arendt) bei LeMO, [Auszüge aus dem Gespräch mit Günter Gaus](https://germanhistory-intersections.org/de/wissen-und-bildung/ghis:document-105.pdf) (PDF) und Arendts [Vorrede zur deutschen Ausgabe von *Eichmann in Jerusalem*](https://www.bpb.de/shop/zeitschriften/apuz/archiv/527061/vorrede-zur-deutschen-ausgabe/) bei der bpb

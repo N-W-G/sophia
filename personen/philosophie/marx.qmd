@@ -32,9 +32,9 @@ person:
     - {name: "Ludwig Feuerbach", art: aehnlich, text: "Religion ist Menschenwerk, darin gibt er ihm recht. Feuerbach frage aber nicht, *warum* Menschen sie brauchen."}
     - {name: "Friedrich Engels", art: aehnlich, text: "Freund, Mitautor und Geldgeber."}
     - {name: "Theodor W. Adorno", art: aehnlich, text: "Führt mit Max Horkheimer die Kritik am Kapitalismus weiter, ohne an die Revolution zu glauben."}
-    - {name: "Karl Popper", art: kritik, text: "Marx behaupte, Gesetze der Geschichte zu kennen. Solche Vorhersagen seien unwissenschaftlich und politisch gefährlich."}
-    - {name: "Hannah Arendt", art: kritik, text: "Er sehe im Menschen vor allem den Arbeitenden und übersehe das politische Handeln."}
-    - {name: "Hans Jonas", art: kritik, text: "Hält die Utopie für gefährlich. Die Natur habe Grenzen, und Vorsicht sei wichtiger als Hoffnung."}
+    - {name: "Karl Popper", art: kritik, text: "Marx behaupte, Gesetze der Geschichte zu kennen. Solche Vorhersagen seien unwissenschaftlich und politisch gefährlich.", beleg: "*Die offene Gesellschaft und ihre Feinde*, Bd. 2, 1945"}
+    - {name: "Hannah Arendt", art: kritik, text: "Er sehe im Menschen vor allem den Arbeitenden und übersehe das politische Handeln.", beleg: "*Vita activa*, 1958"}
+    - {name: "Hans Jonas", art: kritik, text: "Hält die Utopie für gefährlich. Die Natur habe Grenzen, und Vorsicht sei wichtiger als Hoffnung.", beleg: "*Das Prinzip Verantwortung*, 1979"}
 karten:
   marx-opium: ["Was meint Marx mit „Opium des Volks“?", "Religion lindert den Schmerz über elende Verhältnisse, ändert aber die Ursache nicht. Sie ist zugleich Ausdruck des Elends und Protest dagegen."]
   marx-entfremdung: ["Was ist entfremdete Arbeit?", "Das Produkt gehört dem Arbeiter nicht, die Tätigkeit ist fremdbestimmt, er kann sich darin nicht verwirklichen, und andere werden zu Konkurrenten."]
@@ -125,4 +125,6 @@ Nach Marx ist die Geschichte eine Geschichte von [Klassenkämpfen]{.luecke auch=
 
 ## Zum Weiterlesen
 
-[Karl Marx](https://plato.stanford.edu/entries/marx/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Michael Quante und David P. Schweikard (Hrsg.), *Marx-Handbuch. Leben – Werk – Wirkung*, Stuttgart: J.B. Metzler 2016
+- **Ausgabe:** *Ökonomisch-philosophische Manuskripte*, hrsg. von Barbara Zehnpfennig, Hamburg: Meiner 2008
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/karl-marx) bei LeMO, [Karl Marx](https://plato.stanford.edu/entries/marx/) in der Stanford Encyclopedia of Philosophy (englisch)

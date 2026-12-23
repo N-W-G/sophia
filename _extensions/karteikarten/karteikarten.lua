@@ -83,7 +83,7 @@ function Pandoc(doc)
   })
   -- Auf jeder Seite laden: die Navigationsleiste zeigt überall, wie viele Karten fällig sind
   quarto.doc.add_html_dependency({
-    name = "karteikarten", version = "0.3.0",
+    name = "karteikarten", version = "0.4.0",
     stylesheets = { "karteikarten.css" },
     scripts = { { path = "karteikarten.js", afterBody = true } },
   })

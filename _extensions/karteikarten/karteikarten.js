@@ -180,6 +180,7 @@
         el('option', { value: 0 }, 'Pausieren'));
     }
 
+    let suchwort = '';   // bleibt stehen, wenn die Übersicht nach „Aufnehmen“ neu gezeichnet wird
     function uebersicht() {
       const teile = [];
       const an = themen.filter(stufe), aus = themen.filter((m) => !stufe(m));
@@ -208,16 +209,28 @@
       }
       if (aus.length) {
         teile.push(el('h2', {}, an.length ? 'Weitere Themen' : 'Themen'));
+        const gruppen = [], leer = el('p', { class: 'kk-klein', role: 'status', hidden: true }, 'Kein Thema gefunden.');
+        const filtere = () => {
+          for (const g of gruppen) {
+            const felder = [...g.querySelectorAll('.kk-thema')];
+            felder.forEach((x) => { x.hidden = !`${x.firstChild.textContent} ${g.dataset.gruppe}`.toLowerCase().includes(suchwort); });
+            g.hidden = felder.every((x) => x.hidden);
+          }
+          leer.hidden = gruppen.some((g) => !g.hidden);
+        };
+        if (aus.length > 12) teile.push(el('input', { type: 'search', class: 'form-control kk-suche', placeholder: 'Person oder Thema suchen', 'aria-label': 'Themen durchsuchen', value: suchwort, oninput: (e) => { suchwort = e.target.value.trim().toLowerCase(); filtere(); } }), leer);
+        else suchwort = '';
         for (const g of [...new Set(aus.map((m) => m[0].gruppe || ''))]) {
-          if (g) teile.push(el('h3', {}, g));
-          teile.push(el('div', { class: 'kk-auswahl' }, ...aus.filter((m) => (m[0].gruppe || '') === g).map((m) => {
+          gruppen.push(el('section', { class: 'kk-gruppe', 'data-gruppe': g }, g ? el('h3', {}, g) : null, el('div', { class: 'kk-auswahl' }, ...aus.filter((m) => (m[0].gruppe || '') === g).map((m) => {
             const pausiert = stand.themen?.[thema(m[0])]?.s === 0;
             return el('div', { class: 'kk-thema' },
               m[0].seite ? el('a', { href: EINST.wurzel + m[0].seite }, m[0].stapel) : el('strong', {}, m[0].stapel),
               el('span', { class: 'kk-klein' }, pausiert ? 'pausiert' : umfang(m)),
               knopf(pausiert ? 'Fortsetzen' : 'Aufnehmen', () => waehle(m, Math.max(1, ...m.filter((k) => !istNeu(k)).map(stufeVon))), 'btn-sm btn-outline-secondary', { 'aria-label': `${m[0].stapel} ${pausiert ? 'fortsetzen' : 'aufnehmen'}` }));
-          })));
+          }))));
         }
+        teile.push(...gruppen);
+        filtere();
       }
       teile.push(verwaltung());
       buehne.replaceChildren(...teile);

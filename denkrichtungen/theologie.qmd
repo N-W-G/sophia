@@ -106,8 +106,8 @@ Man muss die Gegenseite also erst so stark wie möglich machen. Als Übung für 
 
 | Person | Standpunkt | Werk |
 |---|---|---|
-| [Friedrich Schleiermacher](../personen/christentum/schleiermacher.qmd) | Religion ist Gefühl, nicht Wissen oder Moral: das Gefühl schlechthinniger Abhängigkeit. | *Über die Religion* (1799), *Der christliche Glaube* (1821/22) |
-| [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd) | Glaube ist ein Sprung, kein Beweis. | *Furcht und Zittern* (1843) |
+| [Friedrich Schleiermacher](../personen/christentum/schleiermacher.qmd) | Religion ist weder Wissen noch Moral. Früh: Anschauung und Gefühl des Universums. Später: das Gefühl schlechthinniger Abhängigkeit von Gott. | *Über die Religion* (1799), *Der christliche Glaube* (1821/22) |
+| [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd) | Glaube ist ein Wagnis des Einzelnen, kein Ergebnis eines Beweises. | *Furcht und Zittern* (1843) |
 | [Karl Barth](../personen/christentum/barth.qmd) | Gott ist der ganz Andere und wird nur durch Offenbarung erkannt. | *Der Römerbrief* (1919, neu 1922) |
 | [Rudolf Bultmann](../personen/christentum/bultmann.qmd) | Das Neue Testament muss entmythologisiert werden. | *Neues Testament und Mythologie* (1941) |
 | [Paul Tillich](../personen/christentum/tillich.qmd) | Gott ist das, was uns unbedingt angeht. | *Systematische Theologie* (1951–1963) |

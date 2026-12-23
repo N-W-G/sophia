@@ -22,8 +22,8 @@ person:
   verwandt:
     - {name: "Paul Feyerabend", art: aehnlich, text: "Kollege in Berkeley. Zeigt ebenfalls an der Geschichte, dass Forschung nicht nach festen Regeln läuft, und geht noch weiter."}
     - {name: "Immanuel Kant", art: aehnlich, text: "Wir sehen die Welt durch Begriffe. Bei Kuhn können diese sich aber ändern."}
-    - {name: "Karl Popper", art: kritik, text: "Forscher, die ihr Paradigma nicht in Frage stellen, seien schlecht ausgebildet."}
-    - {name: "Imre Lakatos", art: kritik, text: "Bei Kuhn klinge der Wechsel wie Massenpsychologie. Er sucht vernünftige Maßstäbe dafür."}
+    - {name: "Karl Popper", art: kritik, text: "Forscher, die ihr Paradigma nicht in Frage stellen, seien schlecht ausgebildet.", beleg: "in *Kritik und Erkenntnisfortschritt*, 1970"}
+    - {name: "Imre Lakatos", art: kritik, text: "Bei Kuhn klinge der Wechsel wie Massenpsychologie. Er sucht vernünftige Maßstäbe dafür.", beleg: "in *Kritik und Erkenntnisfortschritt*, 1970"}
 karten:
   kuhn-paradigma: ["Was ist ein Paradigma?", "Was eine Gruppe von Forschenden teilt: Grundannahmen, Methoden und vorbildliche Lösungen."]
   kuhn-ablauf: ["In welchen Schritten verläuft Wissenschaft nach Kuhn?", "Normale Wissenschaft, Anomalien, Krise, Revolution, neue normale Wissenschaft."]
@@ -86,4 +86,6 @@ Gemeinsame Grundannahmen einer Wissenschaft nennt Kuhn [Paradigma]{.luecke}. In 
 
 ## Zum Weiterlesen
 
-[Thomas Kuhn](https://plato.stanford.edu/entries/thomas-kuhn/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Paul Hoyningen-Huene, *Die Wissenschaftsphilosophie Thomas S. Kuhns*, Braunschweig: Vieweg 1989
+- **Ausgabe:** *Die Struktur wissenschaftlicher Revolutionen*, Frankfurt am Main: Suhrkamp 2003
+- **Online:** [Thomas Kuhn](https://plato.stanford.edu/entries/thomas-kuhn/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -2,6 +2,8 @@
 /* Kopf der Personenseite: Text links, Porträt rechts, bis neben den Seitentitel hochgezogen */
 .pe-kopf { display: grid; grid-template-columns: minmax(0, 1fr) 215px; gap: 2.2rem; margin: 0 0 1rem; --farbe: var(--so-philosophie, #1f4e79); }
 .pe-kopf.pe-christentum { --farbe: var(--so-christentum, #8c2f1b); }
+.pe-kopf.pe-judentum { --farbe: var(--so-judentum, #2f4a86); }
+.pe-kopf.pe-islam { --farbe: var(--so-islam, #3f5a1c); }
 .pe-kopf.pe-buddhismus { --farbe: var(--so-buddhismus, #6b4a0b); }
 .pe-kopf .pe-daten { font-size: 1rem; margin-bottom: 1rem; }
 .pe-kopf .pe-kurz { font-size: 1.35rem; line-height: 1.45; font-weight: 500; margin-bottom: 1.1rem; text-wrap: pretty; }
@@ -74,6 +76,8 @@ details.mehr > :last-child { margin-bottom: .3rem; }
 .pe-tick span { position: absolute; bottom: .25rem; left: .3rem; font-size: .74rem; white-space: nowrap; color: var(--so-leise, #655f55); }
 .pe-person { position: absolute; height: 42px; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; --farbe: var(--so-philosophie, #1f4e79); }
 .pe-christentum { --farbe: var(--so-christentum, #8c2f1b); }
+.pe-judentum { --farbe: var(--so-judentum, #2f4a86); }
+.pe-islam { --farbe: var(--so-islam, #3f5a1c); }
 .pe-buddhismus { --farbe: var(--so-buddhismus, #6b4a0b); }
 .pe-name { position: relative; z-index: 1; display: inline-block; padding: .1rem .3rem; margin-left: -.1rem; font-weight: 600; font-size: .93rem; white-space: nowrap; color: var(--farbe); border-radius: 3px; }
 .pe-leben { display: block; height: 11px; width: var(--leben); border-radius: 99px; background: var(--farbe); margin-top: .1rem; }
@@ -82,6 +86,8 @@ details.mehr > :last-child { margin-bottom: .3rem; }
 .pe-alsliste h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; }
 .pe-zeile { display: grid; grid-template-columns: 11rem 11rem 1fr; gap: .1rem 1rem; width: 100%; padding: .65rem .8rem; border: 0; border-top: 1px solid var(--so-linie, #ddd6c8); border-radius: 0; background: none; text-align: left; color: inherit; --farbe: var(--so-philosophie, #1f4e79); }
 .pe-zeile.pe-christentum { --farbe: var(--so-christentum, #8c2f1b); }
+.pe-zeile.pe-judentum { --farbe: var(--so-judentum, #2f4a86); }
+.pe-zeile.pe-islam { --farbe: var(--so-islam, #3f5a1c); }
 .pe-zeile.pe-buddhismus { --farbe: var(--so-buddhismus, #6b4a0b); }
 .pe-zeile strong { color: var(--farbe); }
 .pe-zeile:hover { background: var(--so-flaeche, #f4f1ea); }
@@ -143,4 +149,31 @@ details.mehr > :last-child { margin-bottom: .3rem; }
 @media (prefers-reduced-motion: no-preference) {
   .pe-neu { animation: pe-auftauchen .45s ease-out; }
   @keyframes pe-auftauchen { from { opacity: 0; transform: scale(.7); } }
+}
+
+/* Zeitstrahl in der Stufe „Alle“: Name liegt im halbdurchsichtigen Balken, dadurch passt viel mehr auf den Schirm */
+.pe-dicht .pe-person { height: 24px; }
+.pe-dicht .pe-leben { position: absolute; inset: 0 auto 0 0; height: auto; margin: 0; border-radius: 6px; background: color-mix(in srgb, var(--farbe) 24%, transparent); border-left: 3px solid var(--farbe); }
+.pe-dicht .pe-name { display: block; font-size: .84rem; line-height: 24px; padding: 0 .3rem 0 .5rem; margin: 0; }
+.pe-dicht .pe-stufe1 .pe-name { font-size: .95rem; font-weight: 700; }
+
+/* Alle Vertiefungen auf einmal */
+.pe-alleszeile { margin: .8rem 0 0; text-align: right; }
+
+/* Fundstelle bei „Streit und Kritik“ */
+.pe-beleg { font-size: .86rem; color: var(--so-leise, #655f55); }
+
+/* Abitur: mehrere Fassungen desselben Schwerpunkts */
+.ab-fassung { padding-top: .6rem; }
+.ab-fassung + .ab-fassung { border-top: 1px solid var(--so-linie, #ddd6c8); margin-top: .5rem; }
+
+/* Personenliste: Suche; am Handy schmale Zeilen statt großer Karten */
+.pe-suche { width: 15rem; }
+@media (max-width: 600px) {
+  .pe-suche { width: 100%; }
+  .pe-liste { gap: .45rem; }
+  .pe-karte { padding: .4rem .6rem; gap: .7rem; align-items: center; }
+  .pe-mini { width: 40px; border-radius: 6px; }
+  .pe-kartentext { padding: 0; gap: 0; }
+  .pe-kurztext { display: none; }
 }

@@ -82,3 +82,8 @@ Plessner vergleicht Pflanze, [Tier]{.luecke} und Mensch. Der Mensch kann sich vo
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Helmuth Plessner"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Kai Haucke, *Plessner zur Einführung*, Hamburg: Junius 2000
+- **Ausgabe:** *Die Stufen des Organischen und der Mensch* (Gesammelte Schriften, Bd. 4), Frankfurt am Main: Suhrkamp 2003

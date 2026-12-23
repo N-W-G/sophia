@@ -21,6 +21,10 @@ person:
       jahr: "413–426"
       inhalt: "Antwort auf den Vorwurf, das Christentum sei schuld an der Plünderung Roms im Jahr 410. Zwei Gemeinschaften durchziehen die Geschichte: der Gottesstaat, gegründet auf Gottesliebe, und der irdische Staat, gegründet auf Selbstliebe. Erst am Ende der Zeit werden sie getrennt."
       extern: {name: "Volltext in der Bibliothek der Kirchenväter", url: "https://bkv.unifr.ch/works/cpl-313/versions/zweiundzwanzig-bucher-uber-den-gottesstaat-bkv"}
+    - titel: "De trinitate (Über die Dreieinigkeit)"
+      jahr: "um 400–420"
+      inhalt: "Wie kann Gott einer und zugleich drei sein? Augustinus sucht ein Abbild im Menschen: Gedächtnis, Einsicht und Wille sind drei und doch *ein* Geist. Er betont selbst, dass jeder Vergleich zu kurz greift."
+      extern: {name: "Volltext in der Bibliothek der Kirchenväter", url: "https://bkv.unifr.ch/de/works/cpl-329"}
     - titel: "De libero arbitrio (Vom freien Willen)"
       jahr: "388–395"
       inhalt: "Woher kommt das Böse, wenn Gott gut ist? Augustinus antwortet: aus dem freien Willen der Geschöpfe. Buch II enthält einen Gottesbeweis, der von ewigen Wahrheiten auf Gott schließt."
@@ -79,6 +83,18 @@ Durch Adams Fall ist der Wille beschädigt. Der Mensch kann das Gute nicht mehr 
 In den *Confessiones* bittet Augustinus Gott, er möge geben, was er befiehlt, und dann befehlen, was er will (X,29). Pelagius ärgerte sich in Rom heftig über diesen Satz, berichtet Augustinus später (*De dono perseverantiae* 20,53). Der Streit zeigt den Kern: Schenkt Gott auch das Wollen des Guten? Ein Prüffall ist Röm 9: Gott wählt Jakob und nicht Esau, noch vor ihrer Geburt. Früher erklärte Augustinus das damit, dass Gott Jakobs Glauben vorhersah. In *Ad Simplicianum* I,2 (um 396) verwirft er diese Lösung. Dann wäre die Wahl ja doch ein Lohn. Ein Missverständnis ist, Pelagius habe die Gnade geleugnet. Er hielt sie für wichtig, sah den Menschen aber von Natur aus fähig, nicht zu sündigen.
 :::
 
+### Was ist Zeit?
+
+Solange niemand fragt, meinen wir zu wissen, was Zeit ist. Sollen wir es erklären, wissen wir es nicht (*Confessiones* XI,14). Die Vergangenheit ist nicht mehr, die Zukunft noch nicht, und die Gegenwart hat keine Dauer. Trotzdem messen wir Zeit. Wo? Im Geist, antwortet Augustinus: Er *erinnert* sich, *schaut* und *erwartet*. Zeit ist eine Ausdehnung der Seele (*distentio animi*).
+
+::: {.mehr titel="Genauer"}
+**Beispiel:** Du singst ein Lied, das du auswendig kennst (XI,28). Vor dem ersten Ton richtet sich die Erwartung auf das Ganze. Mit jedem Ton wandert etwas aus der Erwartung in die Erinnerung. So ist es mit einem ganzen Leben.
+
+**Anlass** ist eine Spottfrage: Was tat Gott, bevor er die Welt schuf? Augustinus antwortet: Es gab kein Vorher, denn Gott schuf die Zeit mit der Welt. Er selbst ist ewig, ohne Vorher und Nachher.
+
+**Einwand:** Gäbe es ohne Menschen keine Zeit? [Kant](../philosophie/kant.qmd) gibt eine verwandte Antwort, die Physik widerspricht. Husserl und [Heidegger](../philosophie/heidegger.qmd) knüpfen an Augustinus an.
+:::
+
 ### Zwei Gemeinschaften
 
 Die Menschheit teilt sich nach dem, was sie liebt. Kein irdischer Staat ist der Gottesstaat. Ohne Gerechtigkeit seien Reiche nichts anderes als große Räuberbanden.
@@ -113,4 +129,6 @@ Augustinus wurde in Nordafrika geboren und später Bischof von [Hippo]{.luecke a
 
 ## Zum Weiterlesen
 
-[Augustine of Hippo](https://plato.stanford.edu/entries/augustine/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Kurt Flasch, *Augustin. Einführung in sein Denken*, Stuttgart: Reclam 2013; Therese Fuhrer, *Augustinus*, Darmstadt: wbg Academic 2023
+- **Ausgabe:** *Bekenntnisse*, übersetzt von Kurt Flasch und Burkhard Mojsisch, Ditzingen: Reclam 2023
+- **Online:** [Augustine of Hippo](https://plato.stanford.edu/entries/augustine/) in der Stanford Encyclopedia of Philosophy (englisch)

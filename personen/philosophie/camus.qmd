@@ -51,6 +51,10 @@ Camus wurde in Algerien geboren, damals eine französische Kolonie. Der Vater fi
 
 Aufstehen, Bahn, Arbeit, Essen, Schlafen, jeden Tag. Plötzlich fragt man: *Warum?* Der Mensch will verstehen, die Welt antwortet nicht. Weder er noch sie ist absurd, sondern das Verhältnis zwischen beiden.
 
+::: {.mehr titel="Genauer: War Camus Existenzialist?"}
+Man zählt ihn oft dazu, er selbst hat das 1945 in einem Interview abgelehnt. *Der Mythos des Sisyphos* richtet sich sogar gegen Philosophen der Existenz: Kierkegaard und Jaspers sähen das Absurde und sprängen dann doch zu Gott. Von Sartre trennt ihn, dass er an eine gemeinsame menschliche Natur glaubt, auf die sich die Revolte berufen kann. In einer Klausur schreibst du besser: „Camus steht der Existenzphilosophie nahe.“
+:::
+
 ### Aushalten statt ausweichen
 
 Wer keinen Sinn findet, könnte aufgeben. Camus sagt Nein. Der Selbstmord löst die Frage nicht, er schafft den Fragenden ab. Auch die Hoffnung auf ein Jenseits hält er für ein Ausweichen. Man soll leben, *obwohl* es keine Antwort gibt, und zwar bewusst und so reich wie möglich.
@@ -93,4 +97,6 @@ Das Missverhältnis zwischen Sinnsuche und schweigender Welt nennt Camus das [Ab
 
 ## Zum Weiterlesen
 
-[Albert Camus](https://plato.stanford.edu/entries/camus/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Asa A. Schillinger-Kind, *Albert Camus zur Einführung*, Hamburg: Junius 1999
+- **Ausgabe:** *Der Mythos von Sisyphos. Ein Versuch über das Absurde*, übersetzt von Hans Georg Brenner und Wolfdietrich Rasch, Reinbek: Rowohlt (neuere Ausgaben heißen *Der Mythos des Sisyphos*)
+- **Online:** [Albert Camus](https://plato.stanford.edu/entries/camus/) in der Stanford Encyclopedia of Philosophy (englisch)

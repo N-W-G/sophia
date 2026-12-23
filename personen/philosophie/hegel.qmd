@@ -16,6 +16,9 @@ person:
     - titel: "Phänomenologie des Geistes"
       jahr: "1807"
       inhalt: "Der Weg des Bewusstseins von der einfachen Sinneswahrnehmung bis zum absoluten Wissen. Berühmt ist das Kapitel über *Herrschaft und Knechtschaft*. Sehr schwer zu lesen."
+    - titel: "Wissenschaft der Logik"
+      jahr: "1812–1816"
+      inhalt: "Keine Regeln für richtiges Schließen, sondern eine Lehre von den Grundbegriffen des Denkens und der Wirklichkeit. Sie beginnt mit dem reinen *Sein*. Es ist so leer, dass es sich vom *Nichts* nicht unterscheiden lässt. Die Wahrheit beider ist das *Werden*."
     - titel: "Grundlinien der Philosophie des Rechts"
       jahr: "1820"
       inhalt: "Hegels Staatslehre in drei Schritten: abstraktes Recht, Moralität, Sittlichkeit. Zur Sittlichkeit gehören Familie, bürgerliche Gesellschaft und Staat."
@@ -28,7 +31,7 @@ person:
     - {name: "Karl Marx", art: kritik, text: "Übernimmt die Dialektik, stellt sie aber vom Kopf auf die Füße: Die Arbeit treibt die Geschichte an, nicht der Geist."}
     - {name: "Søren Kierkegaard", art: kritik, text: "Im großen System kommt der einzelne Mensch, der sich entscheiden muss, nicht vor."}
     - {name: "Arthur Schopenhauer", art: kritik, text: "Hielt ihn für einen Scharlatan, der Unsinn in dunkle Worte kleidet."}
-    - {name: "Karl Popper", art: kritik, text: "Wirft ihm vor, den Staat zu vergöttern und Gesetze der Geschichte zu erfinden."}
+    - {name: "Karl Popper", art: kritik, text: "Wirft ihm vor, den Staat zu vergöttern und Gesetze der Geschichte zu erfinden.", beleg: "*Die offene Gesellschaft und ihre Feinde*, Bd. 2, 1945"}
 karten:
   hegel-dialektik: ["Was ist Dialektik bei Hegel?", "Eine Bewegung: Eine Position zeigt sich als einseitig, schlägt in ihr Gegenteil um, und beide werden in etwas Umfassenderem aufgehoben."]
   hegel-aufheben: ["Welche drei Bedeutungen hat *aufheben*?", "Beenden, bewahren und auf eine höhere Stufe heben."]
@@ -83,6 +86,18 @@ Im alten Orient wusste sich nur einer als frei, in Griechenland und Rom einige. 
 - **Staat:** Preußen vergöttlicht habe er nicht, sagen seine Verteidiger. Er wollte Verfassung, Gerichte und Mitsprache der Stände.
 :::
 
+### Religion und absoluter Geist
+
+Auf drei Wegen begreift der Geist, was er im Tiefsten ist: Die *Kunst* zeigt es in Anschauungen, die *Religion* erzählt es in Vorstellungen, die *Philosophie* denkt es in Begriffen. Der Inhalt ist derselbe, nur die Form ist verschieden. Das Christentum nennt Hegel die *vollendete Religion*: Gott bleibt nicht jenseits, er wird Mensch, stirbt und lebt als Geist in der Gemeinde.
+
+::: {.mehr titel="Genauer und Kritik"}
+Die Menschwerdung ist für Hegel kein bloßer Mythos, sondern die Wahrheit über Gott in der Form einer Erzählung: Gott geht in sein Gegenteil ein, in Endlichkeit und Tod, und kehrt daraus zurück. Dahinter steckt wieder die Dialektik.
+
+- **Von rechts:** Wird der Glaube überflüssig, wenn die Philosophie dasselbe besser sagt?
+- **Von links:** [Feuerbach](feuerbach.qmd) dreht den Gedanken um. Nicht Gott kommt im Menschen zu sich, sondern der Mensch in Gott.
+- **[Kierkegaard](kierkegaard.qmd):** Dass Gott Mensch wurde, ist ein Paradox und keine Stufe in einem System.
+:::
+
 ## Hauptwerke
 
 ::: {.werke}
@@ -107,4 +122,6 @@ Hegel gehört zum Deutschen [Idealismus]{.luecke}. Seine Methode ist die [Dialek
 
 ## Zum Weiterlesen
 
-[Georg Wilhelm Friedrich Hegel](https://plato.stanford.edu/entries/hegel/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Herbert Schnädelbach, *G. W. F. Hegel zur Einführung*, Hamburg: Junius 2007
+- **Ausgabe:** *Phänomenologie des Geistes*, hrsg. von Heinrich Clairmont und Hans Friedrich Wessels, Hamburg: Meiner 2025
+- **Online:** [Georg Wilhelm Friedrich Hegel](https://plato.stanford.edu/entries/hegel/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -7,10 +7,10 @@ person:
   geboren: 1904
   gestorben: 1984
   lebensdaten: "1904–1984"
-  orte: "Freiburg, Innsbruck, München"
+  orte: "Freiburg, Innsbruck, München, Münster"
   epoche: moderne
   richtungen: [moderne-theologie]
-  kurz: "Jeder Mensch ist von sich aus auf Gott hin offen, auch wenn er es nicht weiß."
+  kurz: "Jeder Mensch ist auf Gott hin offen, auch wenn er es nicht weiß. Schon diese Offenheit ist von Gnade geprägt."
   abstract: "Rahner war Jesuit und einer der einflussreichsten katholischen Theologen des 20. Jahrhunderts. Er beginnt beim Menschen: Wer fragt und hofft, geht immer schon über alles Endliche hinaus. Dieses Woraufhin nennt er das *heilige Geheimnis*. Weil Gottes Gnade allen angeboten ist, können auch Nichtchristen gerettet werden. Er sprach von *anonymen Christen*. Am Zweiten Vatikanischen Konzil wirkte er als Berater mit."
   werke:
     - titel: "Hörer des Wortes"
@@ -25,9 +25,9 @@ person:
   verwandt:
     - {name: "Thomas von Aquin", art: aehnlich, text: "Rahner liest ihn neu, mit den Fragen Kants und Heideggers."}
     - {name: "Immanuel Kant", art: aehnlich, text: "Übernimmt dessen Frage: Welche Bedingungen im Menschen machen Erkenntnis möglich, hier die Erkenntnis Gottes?"}
-    - {name: "Karl Barth", art: kritik, text: "Im Menschen gebe es keinen Anknüpfungspunkt für Gott."}
-    - {name: "Hans Küng", art: kritik, text: "Der Ausdruck *anonyme Christen* vereinnahme Menschen, die das gar nicht sein wollen."}
-    - {name: "Johann Baptist Metz", art: kritik, text: "Sein Schüler. Er vermisst die Geschichte und die Leidenden."}
+    - {name: "Karl Barth", art: kritik, text: "Im Menschen gebe es keinen Anknüpfungspunkt für Gott.", beleg: "*Nein! Antwort an Emil Brunner*, 1934"}
+    - {name: "Hans Küng", art: kritik, text: "Der Ausdruck *anonyme Christen* vereinnahme Menschen, die das gar nicht sein wollen.", beleg: "*Christ sein*, 1974"}
+    - {name: "Johann Baptist Metz", art: kritik, text: "Sein Schüler. Er vermisst die Geschichte und die Leidenden.", beleg: "*Glaube in Geschichte und Gesellschaft*, 1977"}
 karten:
   rahner-transzendenz: ["Was meint Rahner mit der Transzendenz des Menschen?", "Beim Fragen, Lieben und Hoffen greift der Mensch immer über das Endliche hinaus, letztlich auf Gott hin."]
   rahner-anonym: ["Was ist ein *anonymer Christ*?", "Jemand, der Gottes Gnade annimmt, indem er seinem Gewissen folgt und liebt, ohne sich Christ zu nennen."]
@@ -41,13 +41,15 @@ karten2:
 
 ## Leben
 
-Rahner trat mit 18 Jahren in den Jesuitenorden ein, wie schon sein Bruder Hugo. In Freiburg besuchte er Seminare bei [Heidegger](../philosophie/heidegger.qmd). 1962 stellte ihn Rom unter Vorzensur. Im selben Jahr berief ihn Papst Johannes XXIII. zum Berater des Konzils. Er schrieb rund 4000 Veröffentlichungen. Seine Sätze sind berüchtigt. Sein Bruder soll gescherzt haben, er werde Karls Werke im Alter einmal ins Deutsche übersetzen.
+Rahner trat mit 18 Jahren in den Jesuitenorden ein, wie schon sein Bruder Hugo. In Freiburg besuchte er Seminare bei [Heidegger](../philosophie/heidegger.qmd). 1962 stellte ihn Rom unter Vorzensur. Im selben Jahr berief ihn Papst Johannes XXIII. zum Berater des Konzils. Er lehrte in Innsbruck, München und Münster und schrieb rund 4000 Veröffentlichungen. Seine Sätze sind berüchtigt. Sein Bruder soll gescherzt haben, er werde Karls Werke im Alter einmal ins Deutsche übersetzen.
 
 ## Grundgedanken
 
 ### Der Mensch als Frage
 
 Warum fragen wir immer weiter? Kein Erfolg, kein Wissen und keine Liebe genügt ganz. Wer eine Grenze bemerkt, ist mit seinem Denken schon darüber hinaus. Dieses *Mehr* ist kein Gegenstand. Es gleicht dem Horizont: Wir sehen alles vor ihm, ihn selbst bekommen wir nie zu fassen. Rahner nennt es Gott.
+
+Bleibt der Mensch dabei unter sich? Nein, sagt Rahner. Eine „reine Natur“ ohne Gott hat es nie gegeben. Gott bietet sich jedem Menschen von Anfang an selbst an. Dieses Angebot prägt das Dasein schon, bevor jemand Ja oder Nein sagt. Rahner nennt es das *übernatürliche Existenzial*: *Existenzial*, weil es zu jedem Leben gehört, *übernatürlich*, weil es Geschenk bleibt und kein Anspruch ist.
 
 ::: {.mehr titel="Genauer: Ist das ein Gottesbeweis?"}
 Nicht im üblichen Sinn. Rahner will zeigen, dass jeder Gott im Grunde schon *mitweiß*, auch wer ihn leugnet. **Einwand:** Aus der Sehnsucht nach mehr folgt nicht, dass es das Ersehnte gibt. Das sagt schon [Feuerbach](../philosophie/feuerbach.qmd). Rahner würde antworten: Woher käme die Sehnsucht, wenn wir ganz ins Endliche passten?
@@ -91,3 +93,9 @@ Rahner gehörte dem Orden der [Jesuiten]{.luecke} an. Er beriet das Zweite [Vati
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Karl Rahner"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Herbert Vorgrimler, *Karl Rahner. Gotteserfahrung in Leben und Denken*, Darmstadt: Wissenschaftliche Buchgesellschaft 2004
+- **Ausgabe:** *Grundkurs des Glaubens. Einführung in den Begriff des Christentums*, Freiburg: Herder 2008
+- **Online:** [Karl-Rahner-Archiv München](https://www.karl-rahner-archiv.de/), [Karl Rahner](https://iep.utm.edu/rahner/) in der Internet Encyclopedia of Philosophy (englisch)

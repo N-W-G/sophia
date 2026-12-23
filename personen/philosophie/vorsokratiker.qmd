@@ -85,7 +85,7 @@ Anaximander fragte: Wenn die Erde auf Wasser ruht, worauf ruht das Wasser? Er li
 ::: {.mehr titel="Genauer: Achilles und die Schildkröte"}
 Zenon verteidigt seinen Lehrer Parmenides mit einem Rätsel. Achilles gibt der Schildkröte einen Vorsprung. Bis er dort ist, wo sie war, ist sie ein Stück weiter. Bis er dieses Stück gelaufen ist, wieder ein kleines. Er müsste unendlich viele Strecken zurücklegen und holt sie scheinbar nie ein. Natürlich überholt er sie. Aber *warum* der Gedankengang falsch ist, war lange unklar. Die Mathematik zeigt heute, dass unendlich viele immer kleinere Strecken zusammen eine endliche Länge ergeben können. Ob das Zenons Frage ganz erledigt, wird weiter diskutiert.
 
-**Warum der Streit wichtig ist:** Hier trennen sich zum ersten Mal *Denken* und *Wahrnehmen*. Parmenides folgt dem Denken auch dann, wenn der Augenschein dagegenspricht. Das ist der Anfang des [Rationalismus](../../denkrichtungen/erkenntnistheorie.qmd#rationalismus).
+**Warum der Streit wichtig ist:** Hier trennen sich zum ersten Mal *Denken* und *Wahrnehmen*. Parmenides folgt dem Denken auch dann, wenn der Augenschein dagegenspricht. Im Rückblick kann man darin eine Vorform des neuzeitlichen [Rationalismus](../../denkrichtungen/erkenntnistheorie.qmd#rationalismus) sehen.
 :::
 
 ### Atome und leerer Raum
@@ -127,4 +127,6 @@ Die Vorsokratiker suchen nach dem Urgrund, griechisch [Archē]{.luecke auch="Arc
 
 ## Zum Weiterlesen
 
-[Presocratic Philosophy](https://plato.stanford.edu/entries/presocratics/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Christof Rapp, *Vorsokratiker*, München: C.H. Beck 2024
+- **Ausgabe:** *Die Vorsokratiker. Griechisch/Deutsch*, übersetzt von Jaap Mansfeld und Oliver Primavesi, Ditzingen: Reclam 2025
+- **Online:** [Presocratic Philosophy](https://plato.stanford.edu/entries/presocratics/) in der Stanford Encyclopedia of Philosophy (englisch)

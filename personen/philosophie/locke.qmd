@@ -32,7 +32,7 @@ person:
     - {name: "John Stuart Mill", art: aehnlich, text: "Verteidigt wie er die Freiheit des Einzelnen, begründet sie aber mit dem Nutzen und nicht mit Naturrechten."}
     - {name: "René Descartes", art: kritik, text: "Nimmt angeborene Ideen an, etwa die Idee Gottes. Locke widerspricht."}
     - {name: "Thomas Hobbes", art: kritik, text: "Will einen Souverän ohne Schranken. Locke hält das für gefährlicher als den Naturzustand."}
-    - {name: "Gottfried Wilhelm Leibniz", art: kritik, text: "Antwortet Kapitel für Kapitel: Nichts ist im Verstand, was nicht in den Sinnen war, außer dem Verstand selbst."}
+    - {name: "Gottfried Wilhelm Leibniz", art: kritik, text: "Antwortet Kapitel für Kapitel: Nichts ist im Verstand, was nicht in den Sinnen war, außer dem Verstand selbst.", beleg: "*Neue Abhandlungen über den menschlichen Verstand*, gedruckt 1765"}
     - {name: "Karl Marx", art: kritik, text: "Hinter dem Recht auf Eigentum sieht er das Interesse der Besitzenden."}
 karten:
   locke-blatt: ["Was meint Locke mit dem leeren Blatt?", "Der Verstand hat bei der Geburt keine Inhalte. Alle Vorstellungen kommen aus der Erfahrung."]
@@ -122,4 +122,6 @@ Nach Locke ist der Verstand am Anfang ein leeres [Blatt]{.luecke auch="Papier"}.
 
 ## Zum Weiterlesen
 
-[Locke’s Political Philosophy](https://plato.stanford.edu/entries/locke-political/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Walter Euchner, *John Locke zur Einführung*, Hamburg: Junius 2004
+- **Ausgabe:** *Zwei Abhandlungen über die Regierung*, übersetzt von Hans Jörn Hoffmann, hrsg. von Walter Euchner, Frankfurt am Main: Suhrkamp 1995; *Versuch über den menschlichen Verstand*, Hamburg: Meiner 2023
+- **Online:** [Locke’s Political Philosophy](https://plato.stanford.edu/entries/locke-political/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -30,7 +30,7 @@ person:
     - {name: "Sokrates", art: aehnlich, text: "Vorbild für Popper: Man soll wissen, wie wenig man weiß, und andere fragen."}
     - {name: "Immanuel Kant", art: aehnlich, text: "Wir gehen mit eigenen Entwürfen an die Natur heran. Anders als Kant meint Popper, dass sie scheitern können."}
     - {name: "Paul Feyerabend", art: kritik, text: "Erst Anhänger, dann Gegner. Große Forscher hätten Widerlegungen oft einfach missachtet, zum Glück."}
-    - {name: "Thomas S. Kuhn", art: kritik, text: "Im Alltag prüfen Forscher ihre Grundannahmen nicht. Sie geben sie erst in einer Krise auf."}
+    - {name: "Thomas S. Kuhn", art: kritik, text: "Im Alltag prüfen Forscher ihre Grundannahmen nicht. Sie geben sie erst in einer Krise auf.", beleg: "*Die Struktur wissenschaftlicher Revolutionen*, 1962"}
     - {name: "Jürgen Habermas", art: kritik, text: "Im Positivismusstreit: Gesellschaft könne man nicht erforschen wie Natur, die Frage nach dem guten Leben gehöre dazu."}
     - {name: "Karl Marx", art: kritik, text: "Popper achtet seinen Einsatz für die Armen, hält seine Geschichtsgesetze aber für Aberglauben."}
     - {name: "Platon", art: kritik, text: "Popper liest dessen *Staat* als Plan für eine geschlossene Gesellschaft. Viele finden das ungerecht."}
@@ -120,4 +120,6 @@ Popper sagt: Eine wissenschaftliche Theorie muss [falsifizierbar]{.luecke auch="
 
 ## Zum Weiterlesen
 
-[Karl Popper](https://plato.stanford.edu/entries/popper/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Herbert Keuth, *Die Philosophie Karl Poppers*, Tübingen: Mohr Siebeck 2011
+- **Ausgabe:** *Logik der Forschung*, hrsg. von Herbert Keuth, Tübingen: Mohr Siebeck 2005
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/karl-raimund-popper) bei LeMO, [Karl Popper](https://plato.stanford.edu/entries/popper/) in der Stanford Encyclopedia of Philosophy (englisch)

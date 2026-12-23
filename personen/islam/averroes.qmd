@@ -1,5 +1,6 @@
 ---
 title: "Averroes"
+aliases: [/personen/philosophie/averroes.html]   # frühere Adresse
 person:
   id: averroes
   bekanntheit: 2
@@ -25,7 +26,7 @@ person:
     - {name: "Aristoteles", art: aehnlich, text: "Für Averroes der Mensch, der am weitesten gekommen ist."}
     - {name: "Thomas von Aquin", art: aehnlich, text: "Lernt aus seinen Kommentaren und bekämpft zugleich seine Lehre vom gemeinsamen Geist."}
     - {name: "Platon", art: aehnlich, text: "Über dessen *Staat* schrieb er einen Kommentar, auch zur Rolle der Frauen."}
-    - {name: "al-Ghazali", art: kritik, text: "Die Philosophen beweisen weniger, als sie behaupten, und widersprechen in drei Punkten dem Islam."}
+    - {name: "al-Ghazali", art: kritik, text: "Die Philosophen beweisen weniger, als sie behaupten, und widersprechen in drei Punkten dem Islam.", beleg: "*Die Inkohärenz der Philosophen*, 1095"}
 karten:
   aver-wer: ["Wer war Averroes?", "Ibn Ruschd, Richter, Arzt und Philosoph aus Córdoba. In Europa hieß er „der Kommentator“, weil er Aristoteles erklärte."]
   aver-wahrheit: ["Wie verhalten sich Philosophie und Koran bei Averroes?", "Wahrheit kann Wahrheit nicht widersprechen. Passt ein Vers nicht zu einem Beweis, ist er bildlich gemeint."]
@@ -59,6 +60,10 @@ Bildliche Deutungen soll man deshalb nicht überall verbreiten. Wer sie nicht ve
 **Vergleiche:** Im Christentum stellt sich die Frage genauso, etwa bei [Bultmann](../christentum/bultmann.qmd).
 :::
 
+::: {.mehr titel="Missverständnis: Die „doppelte Wahrheit“"}
+Im 13. Jahrhundert warf man seinen lateinischen Anhängern in Paris vor, sie lehrten zwei Wahrheiten: Etwas könne in der Philosophie wahr und im Glauben falsch sein. Ob das dort jemand so vertrat, ist umstritten. Averroes selbst sagt das Gegenteil: Es gibt nur *eine* Wahrheit, aber mehrere Wege zu ihr.
+:::
+
 ### Darf man philosophieren?
 
 Averroes fragt das als Richter. Der Koran ruft dazu auf, über Himmel und Erde nachzudenken. Dafür braucht man gutes Werkzeug, also Logik. Ob es von Griechen stammt, ist egal. Auch beim Messer fragt niemand, welche Religion der Schmied hatte.
@@ -68,7 +73,7 @@ Averroes fragt das als Richter. Der Koran ruft dazu auf, über Himmel und Erde n
 Der Theologe al-Ghazali hatte die Philosophen hundert Jahre zuvor angegriffen. Brennt Baumwolle *wegen* des Feuers? Wir sehen doch nur, dass eins auf das andere folgt. Vielleicht lässt Gott sie jedes Mal brennen.
 
 ::: {.mehr titel="Genauer: Die Antwort"}
-Wer Ursachen leugnet, schafft das Wissen ab, sagt Averroes. Dann wäre alles bloße Gewohnheit. Auch ein Handwerker verlässt sich darauf, dass Dinge eine Natur haben. Rund 600 Jahre später stellt [Hume](hume.qmd) die Frage nach der Ursache neu, diesmal ohne Gott.
+Wer Ursachen leugnet, schafft das Wissen ab, sagt Averroes. Dann wäre alles bloße Gewohnheit. Auch ein Handwerker verlässt sich darauf, dass Dinge eine Natur haben. Rund 600 Jahre später stellt [Hume](../philosophie/hume.qmd) die Frage nach der Ursache neu, diesmal ohne Gott.
 
 Umstritten blieb auch, ob die Welt einen Anfang hat. Averroes hält sie mit Aristoteles für ewig und zugleich für von Gott abhängig.
 :::
@@ -105,4 +110,6 @@ Averroes heißt auf Arabisch Ibn [Ruschd]{.luecke auch="Rushd"}. In Europa nannt
 
 ## Zum Weiterlesen
 
-[Ibn Ruschd](https://plato.stanford.edu/entries/ibn-rushd/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Geert Hendrich, *Arabisch-islamische Philosophie. Geschichte und Gegenwart*, Frankfurt am Main: Campus 2011
+- **Ausgabe:** *Die entscheidende Abhandlung und die Urteilsfällung über das Verhältnis von Gesetz und Philosophie. Arabisch-deutsch*, Hamburg: Meiner 2009
+- **Online:** [Ibn Ruschd](https://plato.stanford.edu/entries/ibn-rushd/) in der Stanford Encyclopedia of Philosophy (englisch)

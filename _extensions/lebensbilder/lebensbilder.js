@@ -107,13 +107,27 @@
           flaeche.append(el('div', { class: 'pe-tick', style: `left:${x(j)}px` }, el('span', {}, j === 0 ? '1' : jahr(j))));
         }
       }
-      // Zeilen belegen: erste Zeile, in der Balken und Beschriftung Platz haben
-      const zeilen = [], hoehe = stufe() > 1 ? 45 : 58;   // viele Namen: enger setzen
-      for (const p of liste) {
-        const links = x(p.geboren), rechts = Math.max(x(p.ende), links + p.name.length * [9.2, 8.2, 7.6][p.bekanntheit - 1] + 26);
-        let z = zeilen.findIndex((ende) => ende + 8 <= links);
-        if (z < 0) z = zeilen.push(0) - 1;
-        zeilen[z] = rechts;
+      // Zeilen belegen. Der erste Durchgang zählt, wie viele nötig sind. Der zweite verteilt sie über die ganze Höhe.
+      const dicht = stufe() === 3, hoehe = [58, 45, 27][stufe() - 1];   // viele Namen: enger setzen, Name im Balken
+      const lagen = liste.map((p) => {
+        const links = x(p.geboren);
+        return [p, links, Math.max(x(p.ende), links + p.name.length * [9.2, 8.2, 7.6][p.bekanntheit - 1] + 26)];
+      }).sort((a, b) => a[1] - b[1]);
+      const belege = (zeilen, links, rechts, ab) => {
+        for (let i = 0; i < zeilen.length; i++) {
+          const z = (ab + i) % zeilen.length;
+          if (zeilen[z] + 8 <= links) { zeilen[z] = rechts; return z; }
+        }
+        return zeilen.push(rechts) - 1;
+      };
+      const probe = [];
+      lagen.forEach(([, links, rechts]) => belege(probe, links, rechts, 0));
+      const zeilen = probe.map(() => -Infinity);
+      const sprung = Math.max(1, Math.round(zeilen.length * .38));   // Nachbarn weit auseinander, sonst entsteht eine Treppe
+      let z = -sprung;
+      flaeche.classList.toggle('pe-dicht', dicht);
+      for (const [p, links, rechts] of lagen) {
+        z = belege(zeilen, links, rechts, z + sprung);
         flaeche.append(el('button', {
           type: 'button', class: `pe-person pe-${p.bereich} pe-stufe${p.bekanntheit}${zeichne.schon && !gezeigt.has(p.id) ? ' pe-neu' : ''}`, title: `${p.name}, ${p.lebensdaten}`,
           style: `left:${links}px;top:${z * hoehe + 74}px;width:${rechts - links}px;--leben:${Math.max(4, x(p.ende) - links)}px`,
@@ -184,19 +198,35 @@
     const feld = el('div', { class: 'pe-sortieren', role: 'group', 'aria-label': 'Sortieren nach' }, 'Sortieren nach', ...knoepfe,
       listen.some((l) => l.querySelector('[data-abitur]')) ? schalter('Nur Abitur', (an) => { nurAbi = an; filtere(); }) : null);
     // „Nur Abitur“ geht vor: Prüfungspersonen sollen nie an der Bekanntheit scheitern
-    let nurAbi = false, stufe = 3;
+    let nurAbi = false, stufe = 3, wort = '';
     const stufen = stufenwahl((s) => { stufe = s; filtere(); });
     const filtere = () => {
       for (const l of listen) {
         const karten = [...l.querySelectorAll('.pe-karte')];
-        karten.forEach((k) => { k.hidden = nurAbi ? !('abitur' in k.dataset) : k.dataset.bekanntheit > stufe; });
+        karten.forEach((k) => { k.hidden = (nurAbi && !('abitur' in k.dataset)) || (wort ? !k.textContent.toLowerCase().includes(wort) && !k.dataset.name.toLowerCase().includes(wort) : !nurAbi && k.dataset.bekanntheit > stufe); });
         (l.closest('section') || l).hidden = karten.every((k) => k.hidden);
       }
-      stufen.zeige(stufe, nurAbi);
+      stufen.zeige(stufe, nurAbi || Boolean(wort));
+      nichts.hidden = listen.some((l) => l.querySelector('.pe-karte:not([hidden])'));
     };
     stufen.zeige(stufe, false);
-    (listen[0].closest('section') || listen[0]).before(el('div', { class: 'pe-listenkopf' }, feld, stufen));
+    const nichts = el('p', { class: 'pe-leer', role: 'status', hidden: true }, 'Keine Person gefunden.');
+    const sucheFeld = el('input', { type: 'search', class: 'form-control form-control-sm pe-suche', placeholder: 'Name oder Stichwort', 'aria-label': 'Personen durchsuchen', oninput: (e) => { wort = e.target.value.trim().toLowerCase(); filtere(); } });
+    (listen[0].closest('section') || listen[0]).before(el('div', { class: 'pe-listenkopf' }, sucheFeld, feld, stufen), nichts);
     ordne(true);
+  }
+
+  /* ---------- Vertiefungen einer Seite gemeinsam öffnen und schließen ---------- */
+  function allesAufklappen() {
+    const alle = [...document.querySelectorAll('main details.mehr')];
+    if (alle.length < 2) return;
+    const offen = () => alle.every((d) => d.open);
+    const knopf = el('button', { type: 'button', class: 'pe-schalter pe-alles', onclick: () => { const auf = !offen(); alle.forEach((d) => { d.open = auf; }); } });
+    const beschrifte = () => { knopf.textContent = offen() ? 'Alle Vertiefungen zuklappen' : `Alle ${alle.length} Vertiefungen aufklappen`; };
+    alle.forEach((d) => d.addEventListener('toggle', beschrifte));
+    beschrifte();
+    const ziel = alle[0].closest('section.level2') || alle[0];
+    ziel.before(el('p', { class: 'pe-alleszeile' }, knopf));
   }
 
   /* ---------- Abitur-Suche: Fach, Jahr, Kurs und Stichwort ---------- */
@@ -217,14 +247,18 @@
         const teile = felder.filter((f) => f.fach === fach.id).flatMap((f) => {
           const treffer = f.eintraege.filter((e) => (!wahl.jahr || e.jahre.includes(+wahl.jahr)) && (!wahl.kurs || e.kurse.includes(wahl.kurs))
             && (!wort || text(`${f.name} ${e.punkt} ${e.fokus} ${e.personen.map((p) => p.name).join(' ')} ${(e.links || []).map((l) => l.name).join(' ')}`).toLowerCase().includes(wort)));
-          n += treffer.length;
-          return treffer.length ? [el('h3', { class: 'ab-feld' }, `Inhaltsfeld ${f.nr}: ${text(f.name)}`), ...treffer.map((e) => el('article', { class: 'ab-eintrag' },
+          // Derselbe Schwerpunkt mit verschiedenen Texten je Jahr oder Kurs wird eine Karte
+          const punkte = [...new Set(treffer.map((e) => e.punkt))].map((p) => treffer.filter((e) => e.punkt === p));
+          n += punkte.length;
+          const fassung = (e) => [
             el('p', { class: 'pe-daten' }, `${spanne(e.jahre)} · ${e.kurse.length > 1 ? 'Grund- und Leistungskurs' : e.kurse[0] === 'LK' ? 'nur Leistungskurs' : 'Grundkurs'}`),
-            el('h4', { html: e.punkt }),
             e.fokus ? el('p', { class: 'ab-fokus', html: e.fokus }) : null,
             el('p', { class: 'ab-links' }, ...e.personen.map((p) => el('a', { class: 'ab-person', href: pfad + p.seite },
               p.bild ? el('img', { src: `${pfad}bilder/${p.id}.webp`, alt: '', width: 28, height: 35 }) : null, p.name)),
-            ...(e.links || []).map((l) => el('a', { class: 'pe-chip', href: pfad + l.seite }, l.name)))))] : [];
+            ...(e.links || []).map((l) => el('a', { class: 'pe-chip', href: pfad + l.seite }, l.name)))];
+          return punkte.length ? [el('h3', { class: 'ab-feld' }, `Inhaltsfeld ${f.nr}: ${text(f.name)}`), ...punkte.map((g) => el('article', { class: 'ab-eintrag' },
+            el('h4', { html: g[0].punkt }),
+            ...(g.length === 1 ? fassung(g[0]) : g.map((e) => el('div', { class: 'ab-fassung' }, ...fassung(e))))))] : [];
         });
         if (!teile.length) return [];
         return [el('section', { class: 'ab-fach' }, el('h2', {}, fach.name), ...teile,
@@ -253,6 +287,7 @@
     document.querySelectorAll('.pe-zeitstrahl').forEach(zeitstrahl);
     const listen = [...document.querySelectorAll('.pe-liste[data-sortierbar]')];
     if (listen.length) sortierung(listen);
+    allesAufklappen();
   };
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', start) : start();
 })();

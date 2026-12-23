@@ -70,7 +70,7 @@ Gibt es Gott so, wie es Tische gibt? Nein, sagt Tillich. Dann wäre er nur ein b
 ::: {.mehr titel="Genauer: „Nur“ ein Symbol?"}
 Wer so redet, hat Tillich missverstanden. Ein Straßenschild ist ein Zeichen, man kann es austauschen. Eine Fahne ist ein Symbol: Wer sie verbrennt, trifft Menschen. Symbole haben teil an dem, was sie zeigen. Sie können auch sterben, wenn sie niemandem mehr etwas sagen.
 
-**Kritik:** Kann man zum *Grund des Seins* beten? Viele vermissen einen Gott, der ein Du ist. Vergleiche [Buber](../philosophie/buber.qmd).
+**Kritik:** Kann man zum *Grund des Seins* beten? Viele vermissen einen Gott, der ein Du ist. Vergleiche [Buber](../judentum/buber.qmd).
 :::
 
 ### Mut trotz Angst
@@ -98,3 +98,9 @@ Gott ist für Tillich das, was uns [unbedingt]{.luecke} angeht. Setzt man etwas 
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Paul Tillich"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Christian Danz und Werner Schüßler (Hrsg.), *Paul Tillich im Exil*, Berlin: De Gruyter 2017 (Aufsätze)
+- **Ausgabe:** *Der Mut zum Sein*, mit einem Vorwort von Christian Danz, Berlin: De Gruyter 2015
+- **Online:** [Gott](https://www.die-bibel.de/ressourcen/wirelex/6-inhalte-iii-systematisch-theologische-didaktik/gott) im religionspädagogischen Lexikon WiReLex

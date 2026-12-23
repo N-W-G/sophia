@@ -10,7 +10,7 @@ person:
   epoche: antike
   richtungen: [stoa]
   kurz: "Unterscheide, was du ändern kannst und was nicht. Glücklich macht allein ein vernünftiger, guter Charakter."
-  abstract: "Die Stoa ist eine Philosophenschule, die Zenon von Kition um 300 v. Chr. in Athen gründete. Bekannt sind vor allem drei Römer: der Politiker Seneca, der ehemalige Sklave Epiktet und der Kaiser Mark Aurel. Nur die Tugend ist gut, alles andere ist gleichgültig. Die Welt wird von einer Vernunft gelenkt, dem *Logos*. Weil alle Menschen an ihr teilhaben, sind alle Bürger einer gemeinsamen Welt."
+  abstract: "Die Stoa ist eine Philosophenschule, die Zenon von Kition um 300 v. Chr. in Athen gründete. Ausgebaut hat sie vor allem Chrysipp. Bekannt sind heute drei Stoiker der römischen Kaiserzeit: der Politiker Seneca, der ehemalige Sklave Epiktet und der Kaiser Mark Aurel. Nur die Tugend ist gut, alles andere ist gleichgültig. Die Welt wird von einer Vernunft gelenkt, dem *Logos*. Weil alle Menschen an ihr teilhaben, sind alle Bürger einer gemeinsamen Welt."
   werke:
     - titel: "Epiktet: Handbüchlein der Moral"
       jahr: "um 125"
@@ -33,7 +33,7 @@ karten:
   stoa-macht: ["Was unterscheidet Epiktet als Erstes?", "Was in unserer Macht steht (Urteile, Wünsche, Handeln) und was nicht (Körper, Besitz, Ruf, Tod)."]
   stoa-urteil: ["Was beunruhigt nach Epiktet die Menschen?", "Nicht die Dinge selbst, sondern ihre Urteile über die Dinge."]
   stoa-gut: ["Was ist für die Stoiker allein gut?", "Die Tugend. Gesundheit und Reichtum darf man vorziehen, zum Glück braucht man sie nicht."]
-  stoa-drei: ["Welche drei römischen Stoiker sollte man kennen?", "Seneca (Politiker), Epiktet (ehemaliger Sklave), Mark Aurel (Kaiser)."]
+  stoa-drei: ["Welche drei Stoiker der römischen Kaiserzeit sollte man kennen?", "Seneca (Politiker), Epiktet (ehemaliger Sklave), Mark Aurel (Kaiser)."]
 karten2:
   stoa-apatheia: ["Was heißt *Apatheia* in der Stoa?", "Freiheit von Leidenschaften, die auf falschen Urteilen beruhen. Nicht Gefühllosigkeit."]
   stoa-kosmos: ["Was bedeutet Kosmopolitismus bei den Stoikern?", "Alle Menschen haben Anteil an der Vernunft und sind deshalb Bürger *einer* Welt."]
@@ -43,13 +43,15 @@ karten2:
 
 ## Wer sie waren
 
-Der Name kommt von einer bemalten Säulenhalle in Athen, der *Stoa poikile*. Dort lehrte Zenon. Von den ersten Stoikern sind nur Bruchstücke erhalten. Ganze Bücher haben wir von den drei Römern:
+Der Name kommt von einer bemalten Säulenhalle in Athen, der *Stoa poikile*. Dort lehrte Zenon. Zum System wurde die Lehre durch **Chrysipp** (um 280–206 v. Chr.), der auch die Logik stark weiterentwickelte. „Ohne Chrysipp gäbe es keine Stoa“, hieß es schon in der Antike. Von diesen ersten Stoikern sind nur Bruchstücke erhalten. Ganze Bücher haben wir erst aus der römischen Kaiserzeit:
 
 | Wer | Leben |
 |---|---|
 | **Seneca** († 65) | Erzieher und Berater Kaiser Neros. Reich und mächtig. Nero zwang ihn zur Selbsttötung. |
-| **Epiktet** (um 50–138) | Kam als Sklave nach Rom, wurde freigelassen und gründete später in Nikopolis eine Schule. |
+| **Epiktet** (um 50–138) | Stammte aus Phrygien in der heutigen Türkei, kam als Sklave nach Rom, wurde freigelassen und gründete später in Nikopolis eine Schule. |
 | **Mark Aurel** (121–180) | Römischer Kaiser, führte lange Kriege an der Donau. |
+
+Nur Seneca schrieb Latein. Epiktets Unterricht und die Notizen Mark Aurels sind auf Griechisch überliefert, der Sprache der Philosophie.
 
 Ein Sklave und ein Kaiser mit derselben Philosophie: Das passt zu ihrer Lehre, dass die äußere Lage nicht entscheidet.
 
@@ -106,4 +108,6 @@ Gegründet wurde die Stoa von [Zenon]{.luecke}. Nicht die Dinge beunruhigen uns,
 
 ## Zum Weiterlesen
 
-[Stoicism](https://plato.stanford.edu/entries/stoicism/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Maximilian Forschner, *Die Philosophie der Stoa. Logik, Physik und Ethik*, Darmstadt: Theiss 2018
+- **Ausgabe:** *Die Philosophie der Stoa. Ausgewählte Texte*, übersetzt und hrsg. von Wolfgang Weinkauf, Ditzingen: Reclam 2024
+- **Online:** [Stoicism](https://plato.stanford.edu/entries/stoicism/) in der Stanford Encyclopedia of Philosophy (englisch)

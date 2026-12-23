@@ -32,3 +32,5 @@
 .kk-thema { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; background: var(--so-grund, #fff); box-shadow: var(--so-schatten, none); border-radius: var(--so-rund, 16px); padding: 1rem 1.2rem 1.1rem; }
 .kk-thema a, .kk-thema strong { font-weight: 600; font-size: 1.05rem; } .kk-thema .btn { margin-top: auto; } .kk-thema .kk-klein { margin-bottom: .6rem; }
 .kk-felder .kk-haken { flex-basis: 100%; } .kk-haken input { margin-right: .5rem; }
+.kk-suche { max-width: 26rem; margin: .4rem 0 .8rem; }
+.kk-thema[hidden], .kk-gruppe[hidden] { display: none; }

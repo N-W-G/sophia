@@ -29,7 +29,7 @@ person:
     - {name: "Friedrich Nietzsche", art: aehnlich, text: "Teilt die Diagnose, dass gemeinsame Werte ihren festen Grund verloren haben."}
     - {name: "Karl Marx", art: kritik, text: "Erklärt Ideen aus der Wirtschaft. Weber zeigt, dass auch Ideen die Wirtschaft verändern."}
     - {name: "Immanuel Kant", art: kritik, text: "Gilt oft als Gesinnungsethiker, weil für ihn der gute Wille zählt und nicht der Erfolg."}
-    - {name: "Jürgen Habermas", art: kritik, text: "Weber sehe nur die berechnende Vernunft. Über Werte könne man sehr wohl vernünftig reden."}
+    - {name: "Jürgen Habermas", art: kritik, text: "Weber sehe nur die berechnende Vernunft. Über Werte könne man sehr wohl vernünftig reden.", beleg: "*Theorie des kommunikativen Handelns*, 1981"}
 karten:
   weber-gesinnung: ["Was ist Gesinnungsethik?", "Man tut, was man für richtig hält, und macht sich für die Folgen nicht verantwortlich."]
   weber-verantwortung: ["Was ist Verantwortungsethik?", "Man steht für die voraussehbaren Folgen seines Handelns ein."]
@@ -108,4 +108,6 @@ Wer nur auf die gute Absicht sieht, folgt der [Gesinnungsethik]{.luecke}. Wer f�
 
 ## Zum Weiterlesen
 
-[Max Weber](https://plato.stanford.edu/entries/weber/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Volker Heins, *Max Weber zur Einführung*, Hamburg: Junius 2004
+- **Ausgabe:** *Politik als Beruf*, mit einem Nachwort von Stefan Breuer, Ditzingen: Reclam 2026
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/max-weber) bei LeMO, [Max Weber](https://plato.stanford.edu/entries/weber/) in der Stanford Encyclopedia of Philosophy (englisch)

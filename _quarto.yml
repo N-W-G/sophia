@@ -4,7 +4,10 @@ project:
   # Erzeugt _daten/personen.json und _daten/karten.json aus den Personenseiten
   pre-render: scripts/build_daten.py
   # Entfernt ein Quarto-Skript, das ungefragt im Browser speichert
-  post-render: scripts/ohne_speicher.py
+  # und schreibt die Personen in der Seitenleiste als „Nachname, Vorname“
+  post-render:
+    - scripts/ohne_speicher.py
+    - scripts/seitenleiste.py
   resources:
     - texte/*.pdf
     - theme/schrift/*
@@ -67,6 +70,10 @@ website:
             contents: "personen/philosophie/*.qmd"
           - section: "Christliche Theologie"
             contents: "personen/christentum/*.qmd"
+          - section: "Judentum"
+            contents: "personen/judentum/*.qmd"
+          - section: "Islam"
+            contents: "personen/islam/*.qmd"
           - section: "Buddhismus"
             contents: "personen/buddhismus/*.qmd"
       - section: "Denkrichtungen"

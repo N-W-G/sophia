@@ -6,7 +6,7 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 
 | Pfad | Inhalt |
 |---|---|
-| `personen/<bereich>/<id>.qmd` | eine Seite pro Person; Bereiche bisher `philosophie`, `christentum`, `buddhismus`. Weitere Religionen = neuer Ordner, Eintrag in `_quarto.yml` und `personen/index.qmd`, Farbe `--so-<bereich>` in `hell.scss`, `dunkel.scss` und `lebensbilder.css` |
+| `personen/<bereich>/<id>.qmd` | eine Seite pro Person; Bereiche: `philosophie`, `christentum`, `judentum`, `islam`, `buddhismus`. Weitere Religionen = neuer Ordner, Eintrag in `_quarto.yml`, `personen/index.qmd`, `BEREICHE` in `scripts/build_daten.py` und `BEREICH` in `lebensbilder.js`, Farbe `--so-<bereich>` in `hell.scss`, `dunkel.scss` und `lebensbilder.css` |
 | `denkrichtungen/`, `gottesbeweise/`, `quiz/` | Themenseiten |
 | `gedankenexperimente/` | neun Entscheidungsfragen mit Gegenargument zu jeder Antwort |
 | `religion/` | sechs Themenseiten zum Religionsabitur, geordnet nach den Inhaltsfeldern |
@@ -14,7 +14,8 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 | `_daten/epochen.yml`, `richtungen.yml`, `texte.yml` | Epochen, Denkrichtungen (mit Zielanker), Volltexte mit Herkunft und Rechten |
 | `_daten/personen.json`, `karten.json` | **erzeugt** von `scripts/build_daten.py` (pre-render), nicht im Git |
 | `texte/*.pdf` | Volltexte; neu gesetzte und geschnittene PDFs baut `tools/texte_bauen.py` aus heruntergeladenen Vorlagen |
-| `_extensions/lebensbilder/` | Zeitstrahl, Pop-up, Personenliste (sortierbar nach Name oder Lebenszeit), Kopf der Personenseite mit Porträt, Werke, PDF-Leser, Vertiefungen zum Ausklappen (`::: {.mehr titel="…"}`). Heißt nicht `personen`, weil Quarto sonst den gleichnamigen Ordner als Filter ausführen will |
+| `_extensions/lebensbilder/` | Zeitstrahl, Pop-up, Personenliste (sortierbar nach Name oder Lebenszeit), Kopf der Personenseite mit Porträt, Werke, PDF-Leser, Vertiefungen zum Ausklappen (`::: {.mehr titel="…"}`), ab zweien mit Knopf „Alle aufklappen“. Heißt nicht `personen`, weil Quarto sonst den gleichnamigen Ordner als Filter ausführen will |
+| `scripts/seitenleiste.py` | post-render: Personen in der Seitenleiste als „Nachname, Vorname“ |
 | `_extensions/rahmen/` | Rahmen ohne Kopfbalken: Werkzeugfeld (Sonne/Mond, Suche, ☰), einklappbare Leisten, Schublade am Handy |
 | `_extensions/karteikarten/` | Karteikarten nach Leitner, unabhängig von dieser Seite nutzbar (Doku im Kopf der `.lua`) |
 | `_extensions/gedankenexperiment/` | `::: {.entscheidung frage="…"}` mit `::: {.wahl titel="…"}`, speichert nichts |
@@ -25,10 +26,11 @@ Quarto-**Website** (GitHub Pages), Sprache Deutsch. Zielgruppe: angehende Lehrkr
 1. `personen/<bereich>/<id>.qmd` nach dem Muster von `kant.qmd` anlegen (Front Matter `person:`, `karten:` = Stufe 1 Grundlagen, `karten2:` = Stufe 2 Vertiefung). `nachname:` nur angeben, wenn danach sortiert werden soll (bei „Thomas von Aquin“ nicht). Der Dateiname bestimmt die Reihenfolge in der Seitenleiste. Optional Porträt `bilder/<id>.webp` mit Eintrag in `_daten/bilder.yml`. Zeitstrahl, Listen, Pop-up und Karteikarten entstehen daraus von selbst.
 2. Neue Denkrichtung: Eintrag in `richtungen.yml` **und** Überschrift mit passendem Anker in `denkrichtungen/`.
 3. Neuer Volltext: Eintrag in `texte.yml`, PDF nach `texte/`.
-4. `verwandt:` unter `person:` mit `art: aehnlich` oder `kritik` ergibt den Abschnitt „Ähnliche Denker und Kritiker“. Hat die genannte Person eine Seite, wird sie verlinkt (gleicher Name wie im Titel). Bei lebenden Personen `gestorben:` weglassen.
-5. Name in den Tabellen unter `denkrichtungen/` und `gottesbeweise/` verlinken.
+4. `verwandt:` unter `person:` mit `art: aehnlich` oder `kritik` ergibt den Abschnitt „Ähnliche Denker und Kritiker“. Hat die genannte Person eine Seite, wird sie verlinkt (gleicher Name wie im Titel). Bei lebenden Personen `gestorben:` weglassen. Bei `kritik` möglichst `beleg:` mit der Fundstelle angeben.
+5. Am Seitenende `## Zum Weiterlesen` mit Einführung, zitierfähiger Ausgabe und Online-Link. Buchtitel im DNB-Katalog prüfen, englische Quellen kennzeichnen.
+6. Name in den Tabellen unter `denkrichtungen/` und `gottesbeweise/` verlinken.
 
-Karten-IDs nie umbenennen: An ihnen hängt der Lernstand (`localStorage`, Schlüssel `karteikarten:sophia:v1`). Dasselbe gilt für Dateinamen von Seiten mit Karten, denn daraus entsteht der Themenschlüssel. Karten dürfen die Stufe wechseln.
+Karten-IDs nie umbenennen: An ihnen hängt der Lernstand (`localStorage`, Schlüssel `karteikarten:sophia:v1`). Dasselbe gilt für Dateinamen von Seiten mit Karten, denn daraus entsteht der Themenschlüssel. In einen anderen Ordner verschieben ist erlaubt, dann `aliases:` für die alte Adresse setzen. Karten dürfen die Stufe wechseln.
 
 Abgefragt wird nur, was jemand aufnimmt (Wunsch des Nutzers, damit es nicht zu viele werden). Aufbau des Lernstands: Kopf von `karteikarten.js`.
 

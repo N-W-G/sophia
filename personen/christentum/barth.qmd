@@ -116,3 +116,9 @@ Für Barth ist Gott der ganz [Andere]{.luecke}. Der Mensch erkennt ihn nur durch
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Karl Barth"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Christiane Tietz, *Karl Barth. Ein Leben im Widerspruch*, München: C.H. Beck 2018
+- **Ausgabe:** *Einführung in die evangelische Theologie*, Zürich: TVZ 2021 (kurze Vorlesung, guter Einstieg); *Der Römerbrief (Zweite Fassung) 1922*, Zürich: TVZ 2010
+- **Online:** [Karl Barth-Archiv](https://karlbarth.unibas.ch/de/) der Universität Basel

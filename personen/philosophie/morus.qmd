@@ -97,4 +97,6 @@ Morus schrieb 1516 das Buch [Utopia]{.luecke}. Der Titel heißt wörtlich Nicht-
 
 ## Zum Weiterlesen
 
-[Thomas More](https://plato.stanford.edu/entries/thomas-more/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Dietmar Herz, *Thomas Morus zur Einführung*, Hamburg: Junius 1999
+- **Ausgabe:** *Utopia. Lateinisch/Deutsch*, übersetzt von Gerhard Ritter, Ditzingen: Reclam 2025
+- **Online:** [Thomas More](https://plato.stanford.edu/entries/thomas-more/) in der Stanford Encyclopedia of Philosophy (englisch)

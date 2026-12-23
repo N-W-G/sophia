@@ -68,7 +68,7 @@ karten2:
 Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 - **[Epikur](../personen/philosophie/epikur.qmd)** (*Brief an Menoikeus*) setzt auf Lust, versteht darunter aber Schmerzfreiheit und Seelenruhe. Der Tod gehe uns nichts an: Solange wir sind, ist er nicht da.
-- Die **Stoa** ([Seneca](../personen/philosophie/stoiker.qmd), Epiktet, Marc Aurel) rät, nur das wichtig zu nehmen, was in unserer Macht steht.
+- Die **Stoa** ([Seneca](../personen/philosophie/stoiker.qmd), Epiktet, Mark Aurel) rät, nur das wichtig zu nehmen, was in unserer Macht steht.
 
 ::: {.mehr titel="Beispiel und Kritik"}
 **Epikur** teilt die Wünsche ein: natürliche und notwendige (essen), natürliche und nicht notwendige (fein essen), weder noch (Ruhm). Wer sich an die ersten hält, ist leicht zufrieden.

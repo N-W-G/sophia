@@ -41,9 +41,9 @@ person:
     - {name: "John Rawls", art: aehnlich, text: "Übersetzt Kants Unparteilichkeit in ein Gedankenexperiment: Gerechte Regeln wählt man, ohne den eigenen Platz zu kennen."}
     - {name: "Jürgen Habermas", art: aehnlich, text: "Macht aus der einsamen Prüfung der Maxime ein Gespräch aller Betroffenen."}
     - {name: "David Hume", art: kritik, text: "Hält Ursache und Wirkung für Gewohnheit und die Moral für eine Sache des Gefühls. Kant antwortet auf beides."}
-    - {name: "John Stuart Mill", art: kritik, text: "Beurteilt Handlungen nach ihren Folgen für das Glück. Auch Kants Prüfung komme ohne Folgen nicht aus."}
-    - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Nennt den kategorischen Imperativ leer: Aus der bloßen Form folgten keine bestimmten Pflichten."}
-    - {name: "Arthur Schopenhauer", art: kritik, text: "Lehnt eine Moral des Sollens ab und setzt das Mitleid an ihre Stelle."}
+    - {name: "John Stuart Mill", art: kritik, text: "Beurteilt Handlungen nach ihren Folgen für das Glück. Auch Kants Prüfung komme ohne Folgen nicht aus.", beleg: "*Der Utilitarismus*, Kapitel 1"}
+    - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Nennt den kategorischen Imperativ leer: Aus der bloßen Form folgten keine bestimmten Pflichten.", beleg: "*Grundlinien der Philosophie des Rechts*, § 135"}
+    - {name: "Arthur Schopenhauer", art: kritik, text: "Lehnt eine Moral des Sollens ab und setzt das Mitleid an ihre Stelle.", beleg: "*Über die Grundlage der Moral*, 1840"}
 karten:
   kant-vier-fragen: ["In welche vier Fragen fasst Kant die Philosophie?", "Was kann ich wissen? Was soll ich tun? Was darf ich hoffen? Was ist der Mensch?"]
   kant-guter-wille: ["Was ist nach Kant ohne Einschränkung gut?", "Allein ein guter Wille. Begabung, Glück und Erfolg können auch böse gebraucht werden."]
@@ -142,4 +142,6 @@ Kant lebte in [Königsberg]{.luecke}. Moralischen Wert hat eine Handlung nur, we
 
 ## Zum Weiterlesen
 
-[Immanuel Kant](https://plato.stanford.edu/entries/kant/) und [Kant’s Moral Philosophy](https://plato.stanford.edu/entries/kant-moral/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Otfried Höffe, *Immanuel Kant*, München: C.H. Beck 2020
+- **Ausgabe:** *Grundlegung zur Metaphysik der Sitten*, Hamburg: Meiner 2024 (mit einem Kommentar von Klaus Steigleder)
+- **Online:** [Immanuel Kant](https://plato.stanford.edu/entries/kant/) und [Kant’s Moral Philosophy](https://plato.stanford.edu/entries/kant-moral/) in der Stanford Encyclopedia of Philosophy (englisch)

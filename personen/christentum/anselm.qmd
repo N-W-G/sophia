@@ -26,9 +26,9 @@ person:
     - {name: "Augustinus", art: aehnlich, text: "Sein großes Vorbild. Auch bei ihm geht der Glaube dem Verstehen voraus."}
     - {name: "René Descartes", art: aehnlich, text: "Erneuert den Beweis: Zur Vollkommenheit gehört das Dasein."}
     - {name: "Karl Barth", art: aehnlich, text: "Liest den Beweis nicht als Philosophie, sondern als Nachdenken eines Glaubenden über den, an den er glaubt."}
-    - {name: "Gaunilo von Marmoutiers", art: kritik, text: "So könnte man auch eine vollkommene Insel herbeidenken."}
-    - {name: "Thomas von Aquin", art: kritik, text: "Wir kennen Gottes Wesen nicht gut genug, um aus seinem Begriff zu schließen."}
-    - {name: "Immanuel Kant", art: kritik, text: "Dasein ist keine Eigenschaft, die man einem Begriff hinzufügen kann."}
+    - {name: "Gaunilo von Marmoutiers", art: kritik, text: "So könnte man auch eine vollkommene Insel herbeidenken.", beleg: "*Liber pro insipiente*, um 1078"}
+    - {name: "Thomas von Aquin", art: kritik, text: "Wir kennen Gottes Wesen nicht gut genug, um aus seinem Begriff zu schließen.", beleg: "*Summa theologiae* I, Frage 2, Artikel 1"}
+    - {name: "Immanuel Kant", art: kritik, text: "Dasein ist keine Eigenschaft, die man einem Begriff hinzufügen kann.", beleg: "*Kritik der reinen Vernunft*, B 626"}
 karten:
   anselm-fides: ["Was heißt *fides quaerens intellectum*?", "Der Glaube, der nach Einsicht sucht. Anselm glaubt nicht, weil er versteht, sondern will verstehen, was er glaubt."]
   anselm-formel: ["Wie lautet Anselms Begriff von Gott?", "Etwas, worüber hinaus nichts Größeres gedacht werden kann."]
@@ -123,4 +123,5 @@ Anselms Leitsatz ist der Glaube, der nach [Einsicht]{.luecke auch="Verstehen|Ver
 
 ## Zum Weiterlesen
 
-[Anselm of Canterbury](https://plato.stanford.edu/entries/anselm/) in der Stanford Encyclopedia of Philosophy
+- **Ausgabe:** *Proslogion. Lateinisch/Deutsch*, übersetzt von Robert Theis, Stuttgart: Reclam 2013
+- **Online:** [Anselm of Canterbury](https://plato.stanford.edu/entries/anselm/) in der Stanford Encyclopedia of Philosophy (englisch)

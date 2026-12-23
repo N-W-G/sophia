@@ -15,6 +15,10 @@ import yaml
 WURZEL = Path(__file__).resolve().parent.parent
 DATEN = WURZEL / "_daten"
 PFLICHT = ["id", "bekanntheit", "geboren", "lebensdaten", "epoche", "richtungen", "kurz", "abstract", "werke"]
+# Ordner unter personen/ in der Reihenfolge der Karteikarten-Übersicht, dahinter die Themenseiten
+BEREICHE = {"philosophie": "Philosophie", "christentum": "Christliche Theologie", "judentum": "Judentum", "islam": "Islam", "buddhismus": "Buddhismus"}
+THEMEN = {"denkrichtungen": "Denkrichtungen", "religion": "Christliche Religion", "gottesbeweise": "Gottesbeweise und Gedankenexperimente",
+          "gedankenexperimente": "Gottesbeweise und Gedankenexperimente"}
 fehler = []
 
 
@@ -54,6 +58,7 @@ for key, t in texte.items():
         fehler.append(f"texte.yml: texte/{key}.pdf fehlt")
 
 personen, karten, ids = [], [], set()
+fehler += [f"personen/{o.name}: Bereich fehlt in BEREICHE (build_daten.py)" for o in (WURZEL / "personen").iterdir() if o.is_dir() and o.name not in BEREICHE]
 
 
 def pruefungen(pid):
@@ -87,7 +92,7 @@ def sammle_karten(meta, stapel, gruppe, seite, quelle):
                            "stapel": stapel, "gruppe": gruppe, "seite": seite})
 
 
-for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):
+for pfad in [q for b in BEREICHE for q in sorted((WURZEL / "personen" / b).glob("*.qmd"))]:
     quelle = pfad.relative_to(WURZEL).as_posix()
     meta = kopf(pfad)
     p = meta.get("person")
@@ -114,12 +119,12 @@ for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):
     listenname = f"{nach}, {meta['title'].removesuffix(nach).strip()}" if nach else meta["title"]
     personen.append({**p, "name": meta["title"], "listenname": listenname, "bild": bilder.get(p["id"]), "bereich": pfad.parent.name, "seite": seite,
                      "kurz": md(p["kurz"]), "abstract": md(p["abstract"]), "abitur": pruefungen(p["id"]), "verwandt": p.get("verwandt", [])})
-    sammle_karten(meta, meta["title"], "Personen", seite, quelle)
+    sammle_karten(meta, meta["title"], BEREICHE[pfad.parent.name], seite, quelle)
 
-for pfad in sorted([*(WURZEL / "denkrichtungen").glob("*.qmd"), *(WURZEL / "religion").glob("*.qmd"), *(WURZEL / "gottesbeweise").glob("*.qmd"), *(WURZEL / "gedankenexperimente").glob("*.qmd")]):
+for pfad in [q for o in THEMEN for q in sorted((WURZEL / o).glob("*.qmd"))]:
     quelle = pfad.relative_to(WURZEL).as_posix()
     meta = kopf(pfad)
-    sammle_karten(meta, meta.get("kartenstapel", meta.get("title")), "Themen", quelle.replace(".qmd", ".html"), quelle)
+    sammle_karten(meta, meta.get("kartenstapel", meta.get("title")), THEMEN[pfad.parent.name], quelle.replace(".qmd", ".html"), quelle)
 
 # Verwandte und Kritiker mit eigener Seite verlinken; Abitur-Seite zusammenstellen
 nach_name, nach_id = {p["name"]: p for p in personen}, {p["id"]: p for p in personen}
@@ -128,6 +133,8 @@ for p in personen:
         if v.get("art") not in ("aehnlich", "kritik"):
             fehler.append(f"{p['seite']}: verwandt „{v.get('name')}“ braucht art: aehnlich oder kritik")
         v["text"] = md(v["text"])
+        if v.get("beleg"):   # Fundstelle der Kritik
+            v["text"] += f' <span class="pe-beleg">({md(v["beleg"])})</span>'
         if v["name"] in nach_name:
             v["seite"] = nach_name[v["name"]]["seite"]
 for f in abitur["felder"]:

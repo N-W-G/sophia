@@ -26,8 +26,8 @@ person:
     - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Von ihm übernimmt sie den ohnmächtigen Gott und den Glauben mitten in der Welt."}
     - {name: "Hans Jonas", art: aehnlich, text: "Auch bei ihm liegt es nach Auschwitz am Menschen, was aus Gottes Sache wird."}
     - {name: "Rudolf Bultmann", art: kritik, text: "Er fragt nur, was der Glaube für *mich* heißt. Sölle fragt auch, was er für die Gesellschaft heißt."}
-    - {name: "Jürgen Moltmann", art: kritik, text: "Wenn der Vater den Sohn opfert, bleibt Gott auf der Seite der Täter."}
-    - {name: "Helmut Gollwitzer", art: kritik, text: "Antwortete auf *Stellvertretung*: Nicht wir vertreten Gott, er vertritt sich selbst."}
+    - {name: "Jürgen Moltmann", art: kritik, text: "Wenn der Vater den Sohn opfert, bleibt Gott auf der Seite der Täter.", beleg: "gegen *Der gekreuzigte Gott* in *Leiden*, 1973"}
+    - {name: "Helmut Gollwitzer", art: kritik, text: "Antwortete auf *Stellvertretung*: Nicht wir vertreten Gott, er vertritt sich selbst.", beleg: "*Von der Stellvertretung Gottes*, 1967"}
 karten:
   soelle-haende: ["Was meint Sölle mit „Gott hat keine anderen Hände als unsere“?", "Gott greift nicht von oben ein. Er wirkt in der Welt durch Menschen, die lieben und handeln."]
   soelle-allmacht: ["Warum gibt Sölle die Allmacht Gottes auf?", "Ein allmächtiger Gott, der Auschwitz zulässt, wäre ein Sadist. Gott war dort bei den Opfern."]
@@ -87,3 +87,9 @@ Nach [Auschwitz]{.luecke} glaubt Sölle nicht mehr an einen [allmächtigen]{.lue
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Dorothee Sölle"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Renate Wind, *Dorothee Sölle. Rebellin und Mystikerin*, Freiburg: Herder 2012
+- **Ausgabe:** *Leiden*, Hamburg: Kreuz 2018 (mit dem Untertitel *annehmen und widerstehen*)
+- **Online:** [Theodizee](https://www.die-bibel.de/ressourcen/wirelex/6-inhalte-iii-systematisch-theologische-didaktik/theodizee) im religionspädagogischen Lexikon WiReLex

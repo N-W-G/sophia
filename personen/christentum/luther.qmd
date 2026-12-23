@@ -34,7 +34,7 @@ person:
     - {name: "Augustinus", art: aehnlich, text: "Sein wichtigster Gewährsmann neben Paulus, vor allem für Gnade und unfreien Willen."}
     - {name: "Philipp Melanchthon", art: aehnlich, text: "Enger Mitarbeiter. Er ordnet die neue Lehre und verfasst das Augsburger Bekenntnis."}
     - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Lutherischer Theologe, der vor „billiger Gnade“ warnt: Glaube ohne Nachfolge ist keiner."}
-    - {name: "Erasmus von Rotterdam", art: kritik, text: "Verteidigt den freien Willen. Luther antwortet mit *Vom unfreien Willen*."}
+    - {name: "Erasmus von Rotterdam", art: kritik, text: "Verteidigt den freien Willen. Luther antwortet mit *Vom unfreien Willen*.", beleg: "*De libero arbitrio*, 1524"}
     - {name: "Thomas Müntzer", art: kritik, text: "Verlangt, dass die Reformation auch die Herrschaft verändert. Luther stellt sich gegen ihn und die aufständischen Bauern."}
     - {name: "Ulrich Zwingli", art: kritik, text: "Versteht das Abendmahl als Gedächtnis. Luther besteht darauf, dass Christus wirklich gegenwärtig ist."}
 karten:
@@ -121,4 +121,5 @@ Luther malt ein Bild (*Von weltlicher Obrigkeit*, WA 11, 252): Ein Hirte sperrt 
 
 ## Zum Weiterlesen
 
-[Martin Luther](https://plato.stanford.edu/entries/luther/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Thomas Kaufmann, *Martin Luther*, München: C.H. Beck 2016
+- **Online:** [Martin Luther](https://plato.stanford.edu/entries/luther/) in der Stanford Encyclopedia of Philosophy (englisch)

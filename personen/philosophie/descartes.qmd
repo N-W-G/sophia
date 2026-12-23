@@ -16,7 +16,7 @@ person:
     - titel: "Meditationen über die Erste Philosophie"
       jahr: "1641"
       inhalt: "Hauptwerk, erzählt als Nachdenken an sechs Tagen. **1:** Zweifel an allem. **2:** Ich bin, ich existiere; das Stück Wachs. **3:** Gottesbeweis aus der Idee des Unendlichen. **4:** Woher Irrtum kommt. **5:** zweiter Gottesbeweis. **6:** Die Körperwelt existiert, und der Geist ist vom Körper verschieden."
-      extern: {name: "Lateinischer Text bei The Latin Library", url: "https://www.thelatinlibrary.com/descartes/des.med2.shtml"}
+      extern: {name: "Lateinischer Text aller sechs Meditationen bei Wikisource", url: "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia"}
     - titel: "Discours de la méthode (Abhandlung über die Methode)"
       jahr: "1637"
       inhalt: "Auf Französisch geschrieben, damit nicht nur Gelehrte es lesen. Lebensbericht und Programm zugleich, mit vier Regeln für das Denken. Hier steht „Ich denke, also bin ich“ (*je pense, donc je suis*)."
@@ -31,9 +31,9 @@ person:
     - {name: "Platon", art: aehnlich, text: "Traut wie er der Vernunft mehr als den Sinnen und trennt die Seele vom Körper."}
     - {name: "Augustinus", art: aehnlich, text: "Kennt schon ein ähnliches Argument: Selbst wenn ich mich täusche, bin ich."}
     - {name: "Anselm von Canterbury", art: aehnlich, text: "Vorläufer des Beweises aus dem Begriff Gottes, den Descartes in der fünften Meditation führt."}
-    - {name: "John Locke", art: kritik, text: "Bestreitet angeborene Ideen. Ohne Erfahrung ist der Verstand leer."}
-    - {name: "David Hume", art: kritik, text: "Findet in sich nur einzelne Eindrücke, aber kein Ich, das sie hat."}
-    - {name: "Immanuel Kant", art: kritik, text: "Aus „Ich denke“ folgt nicht, dass es eine Seele als eigenes Ding gibt."}
+    - {name: "John Locke", art: kritik, text: "Bestreitet angeborene Ideen. Ohne Erfahrung ist der Verstand leer.", beleg: "*Versuch über den menschlichen Verstand*, Buch I"}
+    - {name: "David Hume", art: kritik, text: "Findet in sich nur einzelne Eindrücke, aber kein Ich, das sie hat.", beleg: "*Traktat über die menschliche Natur* I 4,6"}
+    - {name: "Immanuel Kant", art: kritik, text: "Aus „Ich denke“ folgt nicht, dass es eine Seele als eigenes Ding gibt.", beleg: "*Kritik der reinen Vernunft*, Paralogismen"}
 karten:
   desc-zweifel: ["Wozu zweifelt Descartes?", "Als *Methode*. Er will alles Unsichere wegräumen, um etwas Unbezweifelbares zu finden. Er ist kein Skeptiker."]
   desc-stufen: ["Welche drei Stufen hat der Zweifel?", "1. Die Sinne täuschen manchmal. 2. Vielleicht träume ich. 3. Vielleicht täuscht mich ein mächtiger böser Geist, sogar beim Rechnen."]
@@ -132,4 +132,6 @@ Descartes zweifelt nicht aus Verzweiflung, sondern als [Methode]{.luecke}. Zuers
 
 ## Zum Weiterlesen
 
-[René Descartes](https://plato.stanford.edu/entries/descartes/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Dominik Perler, *René Descartes*, München: C.H. Beck 2022
+- **Ausgabe:** *Meditationes de prima philosophia. Lateinisch/Deutsch*, übersetzt von Gerhart Schmidt, Stuttgart: Reclam 2012
+- **Online:** [René Descartes](https://plato.stanford.edu/entries/descartes/) in der Stanford Encyclopedia of Philosophy (englisch)

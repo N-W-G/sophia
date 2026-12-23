@@ -2,7 +2,7 @@
 title: "Simone de Beauvoir"
 person:
   id: beauvoir
-  bekanntheit: 2
+  bekanntheit: 1
   nachname: Beauvoir
   geboren: 1908
   gestorben: 1986
@@ -27,8 +27,8 @@ person:
     - {name: "Georg Wilhelm Friedrich Hegel", art: aehnlich, text: "Sein Kapitel über Herr und Knecht hilft ihr, das Verhältnis von Mann und Frau zu beschreiben."}
     - {name: "John Stuart Mill", art: aehnlich, text: "Schrieb schon 1869, dass niemand die „Natur der Frau“ kennt, solange man Frauen unterdrückt."}
     - {name: "Aristoteles", art: kritik, text: "Hielt die Frau für einen mangelhaften Mann. Beauvoir zitiert ihn als Beispiel."}
-    - {name: "Sigmund Freud", art: kritik, text: "Miss die Frau am Mann. Beauvoir: Er macht das Männliche zur Norm."}
-    - {name: "Judith Butler", art: kritik, text: "Geht weiter: Auch das biologische Geschlecht verstehen wir nur durch kulturelle Deutung."}
+    - {name: "Sigmund Freud", art: kritik, text: "Er misst die Frau am Mann. Beauvoir hält dagegen: So wird das Männliche zur Norm."}
+    - {name: "Judith Butler", art: kritik, text: "Geht weiter: Auch das biologische Geschlecht verstehen wir nur durch kulturelle Deutung.", beleg: "*Das Unbehagen der Geschlechter*, 1990"}
 karten:
   beauv-satz: ["Was meint „Man kommt nicht als Frau zur Welt, man wird es“?", "Biologie legt nicht fest, was es heißt, eine Frau zu sein. Rollen entstehen durch Erziehung und Gesellschaft."]
   beauv-andere: ["Was heißt: Die Frau ist die *Andere*?", "Der Mann gilt als Normalfall des Menschen, die Frau wird nur im Vergleich zu ihm bestimmt."]
@@ -94,4 +94,6 @@ Beauvoirs Hauptwerk heißt *Das andere* [Geschlecht]{.luecke}. Man kommt nicht a
 
 ## Zum Weiterlesen
 
-[Simone de Beauvoir](https://plato.stanford.edu/entries/beauvoir/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Kate Kirkpatrick, *Simone de Beauvoir. Ein modernes Leben*, München: Piper 2020
+- **Ausgabe:** *Das andere Geschlecht. Sitte und Sexus der Frau*, übersetzt von Uli Aumüller und Grete Osterwald, Reinbek: Rowohlt 2000
+- **Online:** [Simone de Beauvoir](https://plato.stanford.edu/entries/beauvoir/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -34,8 +34,8 @@ person:
     - {name: "Ludwig Feuerbach", art: aehnlich, text: "Erklärt Gott schon vor ihm aus den Bedürfnissen des Menschen, hält aber an einer Moral der Liebe fest."}
     - {name: "Michel Foucault", art: aehnlich, text: "Übernimmt die Methode der Genealogie und untersucht, wie Macht unser Wissen formt."}
     - {name: "Immanuel Kant", art: kritik, text: "Nietzsche verspottet den kategorischen Imperativ. Eine Moral für alle übergehe die Unterschiede zwischen Menschen."}
-    - {name: "Jürgen Habermas", art: kritik, text: "Wirft ihm vor, die Vernunft so gründlich anzugreifen, dass seiner Kritik selbst der Maßstab fehlt."}
-    - {name: "Philippa Foot", art: kritik, text: "Nimmt seine Moralkritik ernst, hält aber dagegen, dass Gerechtigkeit zum guten Leben gehört."}
+    - {name: "Jürgen Habermas", art: kritik, text: "Wirft ihm vor, die Vernunft so gründlich anzugreifen, dass seiner Kritik selbst der Maßstab fehlt.", beleg: "*Der philosophische Diskurs der Moderne*, 1985"}
+    - {name: "Philippa Foot", art: kritik, text: "Nimmt seine Moralkritik ernst, hält aber dagegen, dass Gerechtigkeit zum guten Leben gehört.", beleg: "*Die Natur des Guten*, 2001"}
 karten:
   nietzsche-gott-ist-tot: ["Was meint Nietzsche mit „Gott ist tot“?", "Keine Behauptung über Gottes Existenz, sondern eine Diagnose: Der christliche Glaube ist unglaubwürdig geworden. Damit verliert auch die Moral, die auf ihm ruht, ihren Halt (*Fröhliche Wissenschaft* § 125)."]
   nietzsche-nihilismus: ["Was ist Nihilismus bei Nietzsche?", "Die obersten Werte entwerten sich, es fehlt die Antwort auf das Warum. Er ist die Folge des Todes Gottes und soll überwunden werden."]
@@ -78,6 +78,10 @@ Nietzsche fragt, wie die Moral entstanden ist, um dann zu prüfen, was sie wert 
 
 ::: {.mehr titel="Genauer"}
 Nietzsche beginnt mit der Sprache (*GM* I 4): „Schlecht“ hieß ursprünglich dasselbe wie „schlicht“ und bezeichnete den einfachen Mann. In I 10 beschreibt er den Umschlag. Die Vornehmen sagen zuerst Ja zu sich selbst; „schlecht“ ist nur ein Nebengedanke. Das Ressentiment sagt zuerst Nein zum anderen, und erst daraus entsteht sein „gut“. Dazu passt das Bild in I 13: Lämmer nennen Raubvögel böse und sich selbst gut. Nietzsche findet das verständlich. Falsch sei aber, der Stärke vorzuwerfen, dass sie sich als Stärke zeigt, als könnte sie auch anders. Die Herkunft ist für ihn nur Vorarbeit. Eigentlich will er wissen, was unsere moralischen Werte selbst *wert* sind (Vorrede 6). Alle Wertungen verwirft er dabei nicht: „Jenseits von Gut und Böse“ heiße nicht „Jenseits von Gut und Schlecht“ (I 17).
+
+**Wer dreht die Werte um?** Nicht die Schwachen allein. Eine Schlüsselrolle haben bei Nietzsche die *Priester* (I 6–7). Sie gehören selbst zur Oberschicht, sind aber den Kriegern unterlegen. Aus dieser Ohnmacht wächst ein besonders geistiger Hass, der den anderen Unterlegenen die neuen Werte liefert.
+
+**Vorsicht:** Nietzsche lässt die Umwertung mit dem Judentum beginnen und im Christentum siegen. Er greift damit vor allem das Christentum an und verachtete die Antisemiten seiner Zeit. Die Passage arbeitet trotzdem mit judenfeindlichen Bildern und wurde später so benutzt. Historisch belegt ist seine Erzählung nicht.
 :::
 
 ### Übermensch und ewige Wiederkunft
@@ -113,4 +117,6 @@ In der *Fröhlichen Wissenschaft* verkündet der [tolle]{.luecke} Mensch den Tod
 
 ## Zum Weiterlesen
 
-[Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Werner Stegmaier, *Friedrich Nietzsche zur Einführung*, Hamburg: Junius 2011
+- **Ausgabe:** alle Werke und Briefe in der [Digitalen Kritischen Gesamtausgabe](http://www.nietzschesource.org/)
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/friedrich-nietzsche) bei LeMO, [Friedrich Nietzsche](https://plato.stanford.edu/entries/nietzsche/) in der Stanford Encyclopedia of Philosophy (englisch)

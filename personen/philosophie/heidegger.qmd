@@ -59,6 +59,12 @@ Einen klaren Satz des Bedauerns hat er nie veröffentlicht. Seit 2014 erscheinen
 
 Philosophen dachten sich oft einen Geist, der Dinge betrachtet. Heidegger beginnt anders. Wer hämmert, betrachtet den Hammer nicht, er *benutzt* ihn. Erst wenn der Stiel bricht, liegt da ein Gegenstand. Wir sind also immer schon mitten in einer Welt, die uns etwas bedeutet. Ausgesucht haben wir sie nicht: Wir sind *geworfen*.
 
+::: {.mehr titel="Genauer: Sein und Seiendes"}
+Heideggers eigentliche Frage ist größer. Tische, Tiere, Zahlen und Menschen sind *Seiendes*. Aber was heißt es, *dass* sie sind? Das *Sein* ist selbst kein Ding unter Dingen. Diesen Unterschied nennt er die *ontologische Differenz*. Die Philosophie seit Platon habe ihn vergessen und das Sein wie ein höchstes Seiendes behandelt, etwa als Gott oder Substanz. Beim Menschen fängt er an, weil nur wir nach dem Sein fragen.
+
+**Theologisch** ist das eine Warnung: Wer Gott als oberstes Ding denkt, denkt ihn zu klein. [Bultmann](../christentum/bultmann.qmd), [Tillich](../christentum/tillich.qmd) und [Rahner](../christentum/rahner.qmd) haben damit gearbeitet.
+:::
+
 ### Das Man
 
 Wie lebe ich? Meistens so, wie *man* lebt. Man trägt das, man regt sich über jenes auf. Niemand hat es beschlossen, und niemand ist verantwortlich.
@@ -76,12 +82,16 @@ Trends und Likes sind ein gutes Beispiel. Wer entscheidet, was „man“ gerade 
 Fast alles kann ein anderer für mich tun, nur nicht sterben. Der Tod ist *mein* Tod. Wer das nicht verdrängt, merkt: Meine Zeit ist begrenzt, also kommt es darauf an, was ich mit ihr anfange. Das nennt Heidegger *eigentlich* leben.
 
 ::: {.mehr titel="Genauer und Kritik"}
-Gemeint ist nicht, ständig ans Sterben zu denken. **Einwände:** Heidegger sagt nicht, *wofür* man sich entscheiden soll. Entschlossen kann auch ein Fanatiker sein. [Emmanuel Levinas](levinas.qmd) hält dagegen: Wichtiger als mein Tod ist der des anderen, denn er fordert mich.
+Gemeint ist nicht, ständig ans Sterben zu denken. **Einwände:** Heidegger sagt nicht, *wofür* man sich entscheiden soll. Entschlossen kann auch ein Fanatiker sein. [Emmanuel Levinas](../judentum/levinas.qmd) hält dagegen: Wichtiger als mein Tod ist der des anderen, denn er fordert mich.
 :::
 
 ### Technik
 
 Der Rhein ist für das Kraftwerk ein Lieferant von Wasserdruck, der Wald ein Holzvorrat. Die Gefahr sind nicht einzelne Maschinen. Gefährlich ist, dass wir die Welt nur noch so sehen können.
+
+::: {.mehr titel="Hintergrund: Die Kehre"}
+Der Technikvortrag gehört zum späten Heidegger. Seit den 1930er Jahren verschiebt sich sein Blick, man spricht von der *Kehre*. In *Sein und Zeit* führt der Weg vom Menschen zum Sein. Später denkt er umgekehrt: Das Sein zeigt oder entzieht sich, in jeder Epoche anders, und der Mensch soll darauf hören. Umstritten ist, ob das ein Bruch ist oder derselbe Weg in anderer Richtung.
+:::
 
 ## Hauptwerke
 
@@ -107,4 +117,6 @@ Heideggers Hauptwerk heißt *Sein und* [Zeit]{.luecke}. Den Menschen nennt er [D
 
 ## Zum Weiterlesen
 
-[Martin Heidegger](https://plato.stanford.edu/entries/heidegger/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Günter Figal, *Martin Heidegger zur Einführung*, Hamburg: Junius 2016; Andreas Luckner, *Martin Heidegger: „Sein und Zeit“. Ein einführender Kommentar*, Paderborn: UTB 2025
+- **Ausgabe:** *Sein und Zeit*, Frankfurt am Main: Klostermann 2024
+- **Online:** [Lebenslauf](https://www.dhm.de/lemo/biografie/martin-heidegger) bei LeMO, [Martin Heidegger](https://plato.stanford.edu/entries/heidegger/) in der Stanford Encyclopedia of Philosophy (englisch)

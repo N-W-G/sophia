@@ -25,7 +25,7 @@ person:
     - {name: "Friedrich Nietzsche", art: aehnlich, text: "Schätzte an ihm den Mut, die Wirklichkeit ohne Beschönigung zu sehen."}
     - {name: "Jean-Jacques Rousseau", art: aehnlich, text: "Hielt den *Fürsten* für ein Buch, das in Wahrheit das Volk über die Tricks der Herrscher aufklärt."}
     - {name: "Aristoteles", art: kritik, text: "Politik soll das gute Leben ermöglichen. Ethik und Politik gehören zusammen."}
-    - {name: "Immanuel Kant", art: kritik, text: "Wahre Politik könne keinen Schritt tun, ohne vorher der Moral gehuldigt zu haben."}
+    - {name: "Immanuel Kant", art: kritik, text: "Wahre Politik könne keinen Schritt tun, ohne vorher der Moral gehuldigt zu haben.", beleg: "*Zum ewigen Frieden*, Anhang I"}
     - {name: "Thomas Morus", art: kritik, text: "Schrieb fast gleichzeitig *Utopia*, den Entwurf eines idealen Staates."}
 karten:
   machi-neu: ["Was ist neu an Machiavellis Blick auf die Politik?", "Er beschreibt die wirkliche Politik, nicht einen idealen Staat, und misst Handlungen am Erfolg für den Staat."]
@@ -98,4 +98,5 @@ Machiavelli diente der Republik [Florenz]{.luecke}. Sein bekanntestes Buch heiß
 
 ## Zum Weiterlesen
 
-[Niccolò Machiavelli](https://plato.stanford.edu/entries/machiavelli/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Quentin Skinner, *Machiavelli zur Einführung*, Hamburg: Junius 2008
+- **Online:** [Niccolò Machiavelli](https://plato.stanford.edu/entries/machiavelli/) in der Stanford Encyclopedia of Philosophy (englisch)

@@ -94,4 +94,6 @@ Konfuzius lebte in [China]{.luecke}. Seine Worte stehen in den [Gesprächen]{.lu
 
 ## Zum Weiterlesen
 
-[Confucius](https://plato.stanford.edu/entries/confucius/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Heiner Roetz, *Konfuzius*, München: C.H. Beck 2006
+- **Ausgabe:** *Gespräche. Lun-yü*, übersetzt von Richard Wilhelm, mit einem Nachwort von Hans van Ess, München: C.H. Beck 2026
+- **Online:** [Confucius](https://plato.stanford.edu/entries/confucius/) in der Stanford Encyclopedia of Philosophy (englisch)

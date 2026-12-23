@@ -31,7 +31,7 @@ person:
     - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Spricht ebenfalls von einem ohnmächtigen Gott in der Welt, denkt dabei aber an das Kreuz Christi."}
     - {name: "Martin Heidegger", art: kritik, text: "Sein Lehrer. Jonas wandte sich wegen dessen Einsatz für den Nationalsozialismus von ihm ab."}
     - {name: "Ernst Bloch", art: kritik, text: "Setzt auf Hoffnung und Utopie. Jonas hält Bescheidenheit und Vorsicht für nötiger."}
-    - {name: "Karl-Otto Apel", art: kritik, text: "Überleben allein genügt nicht als Ziel. Auch Gerechtigkeit und Fortschritt müssen weitergehen."}
+    - {name: "Karl-Otto Apel", art: kritik, text: "Überleben allein genügt nicht als Ziel. Auch Gerechtigkeit und Fortschritt müssen weitergehen.", beleg: "*Diskurs und Verantwortung*, 1988"}
 karten:
   jonas-imperativ: ["Wie lautet Jonas’ Imperativ?", "Handle so, dass die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen Lebens auf Erden."]
   jonas-neu: ["Warum braucht es nach Jonas eine neue Ethik?", "Technik wirkt weltweit, auf lange Zeit und oft unumkehrbar. Die alte Ethik kannte nur Folgen in der Nähe."]
@@ -126,3 +126,8 @@ Das Hauptwerk von Jonas heißt *Das Prinzip* [Verantwortung]{.luecke}. Wir solle
 
 ::: {.karteikarten quelle="_daten/karten.json" stapel="Hans Jonas"}
 :::
+
+## Zum Weiterlesen
+
+- **Einführung:** Franz Josef Wetz, *Hans Jonas zur Einführung*, Hamburg: Junius 1994
+- **Ausgabe:** *Das Prinzip Verantwortung*, Berlin: Suhrkamp 2020; *Der Gottesbegriff nach Auschwitz. Eine jüdische Stimme*, Frankfurt am Main: Suhrkamp 1995

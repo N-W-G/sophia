@@ -36,7 +36,7 @@ end
 
 local function abhaengigkeiten()
   quarto.doc.add_html_dependency({
-    name = "lebensbilder", version = "0.5.1",
+    name = "lebensbilder", version = "0.6.0",
     stylesheets = { "lebensbilder.css" },
     scripts = { { path = "lebensbilder.js", afterBody = true } },
   })
@@ -145,7 +145,7 @@ local function liste(attr)
       and (not attr.richtung or hat(p.richtungen, attr.richtung)) then
       s = s .. '<a class="pe-karte" href="' .. wurzel() .. p.seite .. '" data-bekanntheit="' .. p.bekanntheit .. '" data-geboren="' .. p.geboren .. '" data-name="' .. esc(p.name) .. '" data-liste="' .. esc(p.listenname) .. '"' .. (#p.abitur > 0 and " data-abitur" or "") .. '>'
         .. bild(p, "pe-mini") .. '<span class="pe-kartentext"><strong>' .. esc(p.name) .. '</strong><span class="pe-daten">'
-        .. esc(p.lebensdaten) .. (#p.abitur > 0 and ' <span class="pe-marke">Abitur</span>' or "") .. "</span><span>" .. p.kurz .. "</span></span></a>"
+        .. esc(p.lebensdaten) .. (#p.abitur > 0 and ' <span class="pe-marke">Abitur</span>' or "") .. "</span><span class=\"pe-kurztext\">" .. p.kurz .. "</span></span></a>"
     end
   end
   return roh(s .. "</div>")

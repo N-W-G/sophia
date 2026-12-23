@@ -39,8 +39,8 @@ person:
     - {name: "John Rawls", art: aehnlich, text: "Lässt Menschen Grundsätze der Gerechtigkeit wählen, die für alle gelten. Er verstand seine Grundsätze als Ausarbeitung dessen, was der Gemeinwille verlangt."}
     - {name: "Thomas Hobbes", art: kritik, text: "Rousseau wirft ihm vor, dem Naturmenschen Leidenschaften anzudichten, die erst in der Gesellschaft entstehen. Auch darf ein Volk seine Macht nicht an einen Herrscher abgeben."}
     - {name: "Hugo Grotius", art: kritik, text: "Für Grotius kann sich ein Volk einem König schenken. Rousseau hält das für einen Schluss von Tatsachen auf Recht: Auf seine Freiheit kann niemand gültig verzichten."}
-    - {name: "Isaiah Berlin", art: kritik, text: "Hält Rousseaus Freiheitsbegriff für gefährlich. Wer zu wissen glaubt, was andere „eigentlich“ wollen, kann Zwang als Freiheit ausgeben."}
-    - {name: "Mary Wollstonecraft", art: kritik, text: "Zeigt einen Widerspruch auf: Rousseau fordert Freiheit für alle Menschen und nimmt Frauen davon aus. Sie verlangt für Frauen dieselbe Bildung zur Vernunft."}
+    - {name: "Isaiah Berlin", art: kritik, text: "Hält Rousseaus Freiheitsbegriff für gefährlich. Wer zu wissen glaubt, was andere „eigentlich“ wollen, kann Zwang als Freiheit ausgeben.", beleg: "*Zwei Freiheitsbegriffe*, 1958"}
+    - {name: "Mary Wollstonecraft", art: kritik, text: "Zeigt einen Widerspruch auf: Rousseau fordert Freiheit für alle Menschen und nimmt Frauen davon aus. Sie verlangt für Frauen dieselbe Bildung zur Vernunft.", beleg: "*Verteidigung der Rechte der Frau*, 1792"}
 karten:
   rousseau-ketten: ["Womit beginnt das erste Kapitel des *Gesellschaftsvertrags*?", "Mit dem Gegensatz: Der Mensch ist frei geboren und liegt überall in Ketten. Rousseau fragt nicht, wie es dazu kam, sondern was diese Bindung rechtmäßig machen kann."]
   rousseau-staerke: ["Warum gibt es nach Rousseau kein Recht des Stärkeren?", "Stärke zwingt, sie verpflichtet nicht. Ein Recht, das mit der Stärke verschwindet, ist keines. Beispiel: Dem Räuber gebe ich die Börse aus Klugheit, nicht aus Pflicht."]
@@ -238,4 +238,6 @@ Rousseau stammte aus [Genf]{.luecke}. Im Naturzustand lebt der Mensch friedlich,
 
 ## Zum Weiterlesen
 
-[Jean Jacques Rousseau](https://plato.stanford.edu/entries/rousseau/) in der Stanford Encyclopedia of Philosophy und [Jean-Jacques Rousseau](https://iep.utm.edu/rousseau/) in der Internet Encyclopedia of Philosophy (beide englisch), [Zur Relevanz von Rousseau heute](https://www.bpb.de/shop/zeitschriften/apuz/148224/freiheit-verantwortung-direkte-demokratie-zur-relevanz-von-rousseau-heute/) bei der bpb
+- **Einführung:** Günther Mensching, *Rousseau zur Einführung*, Hamburg: Junius 2003
+- **Ausgabe:** *Vom Gesellschaftsvertrag oder Prinzipien des Staatsrechts*, Hamburg: Europäische Verlagsanstalt 2022
+- **Online:** [Jean Jacques Rousseau](https://plato.stanford.edu/entries/rousseau/) in der Stanford Encyclopedia of Philosophy und [Jean-Jacques Rousseau](https://iep.utm.edu/rousseau/) in der Internet Encyclopedia of Philosophy (beide englisch), [Zur Relevanz von Rousseau heute](https://www.bpb.de/shop/zeitschriften/apuz/148224/freiheit-verantwortung-direkte-demokratie-zur-relevanz-von-rousseau-heute/) bei der bpb

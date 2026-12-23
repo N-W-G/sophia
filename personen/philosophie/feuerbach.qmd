@@ -29,7 +29,7 @@ person:
     - {name: "Sigmund Freud", art: aehnlich, text: "Erklärt den Vorgang psychologisch, aus dem Wunsch nach einem schützenden Vater."}
     - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Bei ihm kommt Gott im Menschen zu sich selbst. Feuerbach dreht das um: Der Mensch kommt in Gott zu sich selbst."}
     - {name: "Karl Barth", art: kritik, text: "Gibt ihm bei der *Religion* recht. Der Gott der Offenbarung sei aber gerade kein Wunschbild."}
-    - {name: "Hans Küng", art: kritik, text: "Aus dem Wunsch nach Gott folgt weder, dass es ihn gibt, noch, dass es ihn nicht gibt."}
+    - {name: "Hans Küng", art: kritik, text: "Aus dem Wunsch nach Gott folgt weder, dass es ihn gibt, noch, dass es ihn nicht gibt.", beleg: "*Existiert Gott?*, 1978"}
 karten:
   feuer-projektion: ["Was besagt die Projektionsthese?", "Der Mensch überträgt sein eigenes Wesen und seine Wünsche auf ein Wesen außerhalb und verehrt es als Gott."]
   feuer-satz: ["Welchen Satz der Bibel kehrt Feuerbach um?", "Nicht Gott schuf den Menschen nach seinem Bild, sondern der Mensch schuf Gott nach seinem Bild (vgl. Gen 1,27)."]
@@ -112,7 +112,7 @@ Feuerbach will das Gute an der Religion retten. Nicht weil Gott sie befiehlt, is
 - **Marx:** Feuerbach bleibt beim allgemeinen Menschen stehen. Es kommt auf die Gesellschaft an, in der er lebt.
 - **Barth** empfahl Theologen, Feuerbach gründlich zu lesen. Wer von Gott redet, müsse sich fragen lassen, ob er nicht nur mit lauter Stimme vom Menschen redet.
 - **Erfüllte Vorhersage?** Feuerbach erwartete, dass die Religion abstirbt. Weltweit ist das bisher nicht geschehen.
-- **Wirkung:** Marx, Freud, die moderne Religionskritik und die Philosophie des Dialogs, etwa bei [Martin Buber](buber.qmd).
+- **Wirkung:** Marx, Freud, die moderne Religionskritik und die Philosophie des Dialogs, etwa bei [Martin Buber](../judentum/buber.qmd).
 
 Im Zusammenhang steht er unter [Religionskritik](../../denkrichtungen/theologie.qmd#religionskritik).
 
@@ -129,4 +129,5 @@ Feuerbach war zuerst ein Schüler von [Hegel]{.luecke}. Der Mensch überträgt s
 
 ## Zum Weiterlesen
 
-[Ludwig Andreas Feuerbach](https://plato.stanford.edu/entries/ludwig-feuerbach/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Christine Weckwerth, *Ludwig Feuerbach zur Einführung*, Hamburg: Junius 2002
+- **Online:** [Ludwig Andreas Feuerbach](https://plato.stanford.edu/entries/ludwig-feuerbach/) in der Stanford Encyclopedia of Philosophy (englisch)

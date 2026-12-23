@@ -44,8 +44,8 @@ person:
     - {name: "Theodor W. Adorno", art: aehnlich, text: "Habermas war sein Assistent und übernahm die Kritik an Herrschaft. Die Vernunft beurteilt er aber viel hoffnungsvoller als Adorno."}
     - {name: "John Rawls", art: aehnlich, text: "Beide suchen gerechte Regeln, denen freie und gleiche Menschen zustimmen könnten. Rawls nutzt dafür ein Gedankenexperiment, Habermas das wirkliche Gespräch."}
     - {name: "Niklas Luhmann", art: kritik, text: "Luhmann erklärt Gesellschaft durch Systeme, die sich selbst erhalten. Für ihn hält nicht die vernünftige Einigung die Gesellschaft zusammen."}
-    - {name: "Ernst Tugendhat", art: kritik, text: "Er hält die Begründung der Diskursethik für einen Zirkel: Wer allen gleiche Rechte im Gespräch gibt, setzt die Moral schon voraus."}
-    - {name: "Nancy Fraser", art: kritik, text: "Sie wirft Habermas vor, die bürgerliche Öffentlichkeit zu günstig zu sehen. Frauen und Arbeiter waren ausgeschlossen und bildeten eigene Öffentlichkeiten."}
+    - {name: "Ernst Tugendhat", art: kritik, text: "Er hält die Begründung der Diskursethik für einen Zirkel: Wer allen gleiche Rechte im Gespräch gibt, setzt die Moral schon voraus.", beleg: "*Vorlesungen über Ethik*, 1993"}
+    - {name: "Nancy Fraser", art: kritik, text: "Sie wirft Habermas vor, die bürgerliche Öffentlichkeit zu günstig zu sehen. Frauen und Arbeiter waren ausgeschlossen und bildeten eigene Öffentlichkeiten.", beleg: "*Rethinking the Public Sphere*, 1990"}
 karten:
   habermas-kommunikativ: ["Was ist kommunikatives Handeln?", "Handeln, bei dem sich die Beteiligten verständigen wollen. Die Einigung beruht auf Gründen."]
   habermas-strategisch: ["Was ist strategisches Handeln?", "Handeln, das auf Erfolg zielt. Man beeinflusst andere, zum Beispiel durch Belohnung, Drohung oder Täuschung."]
@@ -289,4 +289,6 @@ Wer sich verständigen will, handelt [kommunikativ]{.luecke}. Wer andere nur fü
 
 ## Zum Weiterlesen
 
-[Jürgen Habermas](https://plato.stanford.edu/entries/habermas/) in der Stanford Encyclopedia of Philosophy (englisch), [Lebenslauf](https://www.dhm.de/lemo/biografie/juergen-habermas) bei LeMO, [Nachruf der Goethe-Universität Frankfurt](https://www.uni-frankfurt.de/en/newsroom/meldungen/pressemitteilungen/2026/die-goethe-universitaet-trauert-um-juergen-habermas) und ein [Auszug aus dem Münchner Vortrag von 2004](https://germanhistory-intersections.org/de/wissen-und-bildung/ghis:document-30.pdf) (PDF). Auf dieser Seite: [Kant](kant.qmd) und [Hannah Arendt](arendt.qmd)
+- **Einführung:** Mattias Iser und David Strecker, *Jürgen Habermas zur Einführung*, Hamburg: Junius 2016
+- **Ausgabe:** *Moralbewußtsein und kommunikatives Handeln*, Frankfurt am Main: Suhrkamp 1996
+- **Online:** [Jürgen Habermas](https://plato.stanford.edu/entries/habermas/) in der Stanford Encyclopedia of Philosophy (englisch), [Lebenslauf](https://www.dhm.de/lemo/biografie/juergen-habermas) bei LeMO, [Nachruf der Goethe-Universität Frankfurt](https://www.uni-frankfurt.de/en/newsroom/meldungen/pressemitteilungen/2026/die-goethe-universitaet-trauert-um-juergen-habermas) und ein [Auszug aus dem Münchner Vortrag von 2004](https://germanhistory-intersections.org/de/wissen-und-bildung/ghis:document-30.pdf) (PDF). Auf dieser Seite: [Kant](kant.qmd) und [Hannah Arendt](arendt.qmd)

@@ -241,4 +241,6 @@ Feyerabend bestreitet, dass es eine feste [Methode]{.luecke} der Wissenschaft gi
 
 ## Zum Weiterlesen
 
-[Paul Feyerabend](https://plato.stanford.edu/entries/feyerabend/) und [Inkommensurabilität](https://plato.stanford.edu/entries/incommensurability/) in der Stanford Encyclopedia of Philosophy (englisch), Feyerabends [Aufsatz „Against Method“ von 1970](https://conservancy.umn.edu/handle/11299/184649) (englisch) und Michael Hagners [Rückblick auf *Wider den Methodenzwang*](https://doks.zeitgeschichte-digital.de/doks/files/975/ZF_2_2017_369_375_Hagner.pdf) (PDF). Auf dieser Seite: [Wissenschaftstheorie](../../denkrichtungen/erkenntnistheorie.qmd#wissenschaftstheorie)
+- **Einführung:** Eberhard Döring, *Paul K. Feyerabend zur Einführung*, Hamburg: Junius 1998
+- **Ausgabe:** *Wider den Methodenzwang*, übersetzt von Hermann Vetter, Frankfurt am Main: Suhrkamp 2003
+- **Online:** [Paul Feyerabend](https://plato.stanford.edu/entries/feyerabend/) und [Inkommensurabilität](https://plato.stanford.edu/entries/incommensurability/) in der Stanford Encyclopedia of Philosophy (englisch), Feyerabends [Aufsatz „Against Method“ von 1970](https://conservancy.umn.edu/handle/11299/184649) (englisch) und Michael Hagners [Rückblick auf *Wider den Methodenzwang*](https://doks.zeitgeschichte-digital.de/doks/files/975/ZF_2_2017_369_375_Hagner.pdf) (PDF). Auf dieser Seite: [Wissenschaftstheorie](../../denkrichtungen/erkenntnistheorie.qmd#wissenschaftstheorie)

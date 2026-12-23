@@ -1,6 +1,6 @@
 /* Pergament: Kacheln und Kanten aus tools/pergament.py */
 body { --pergament: url("bild/pergament-hell.webp"); --bahn: rgba(166, 122, 58, .17); --oben: url("bild/kante-oben-hell.svg"); --unten: url("bild/kante-unten-hell.svg"); background-image: var(--pergament); background-size: 900px; }
-body.quarto-dark { --pergament: url("bild/pergament-dunkel.webp"); --bahn: rgba(255, 208, 140, .075); --oben: url("bild/kante-oben-dunkel.svg"); --unten: url("bild/kante-unten-dunkel.svg"); }
+body.quarto-dark { --pergament: url("bild/pergament-dunkel.webp"); --bahn: rgba(255, 228, 190, .07); --oben: url("bild/kante-oben-dunkel.svg"); --unten: url("bild/kante-unten-dunkel.svg"); }
 html, body { overflow-x: clip; }
 
 /* Jeder zweite Abschnitt liegt auf einer eigenen Bahn mit gerissenem Rand, über die ganze Fensterbreite */
@@ -16,3 +16,7 @@ main.content > section.level2:nth-of-type(even)::after { bottom: -18px; backgrou
 main.content > section.level2:nth-of-type(4n)::before { background-position-x: 430px; } main.content > section.level2:nth-of-type(4n)::after { background-position-x: 790px; }
 main.content > section.level2:nth-of-type(8n+6)::before { background-position-x: 910px; } main.content > section.level2:nth-of-type(8n+6)::after { background-position-x: 240px; }
 body.quarto-dark .callout-icon::before { filter: brightness(2.2) saturate(.6); }
+/* Die Bahnen laufen über die ganze Fensterbreite. Die linke Leiste liegt als eigenes Blatt darüber, damit keine Risse durch die Namen gehen */
+@media (min-width: 992px) {
+  body.docked #quarto-sidebar.sidebar.sidebar-navigation { background: var(--pergament) 0 0 / 900px !important; z-index: 5; box-shadow: 6px 0 16px -10px rgba(40, 25, 5, .45); }
+}

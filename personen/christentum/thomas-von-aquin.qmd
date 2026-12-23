@@ -26,7 +26,7 @@ person:
     - {name: "Averroes", art: aehnlich, text: "Der islamische Gelehrte Ibn Ruschd. Thomas nutzt seine Aristoteles-Kommentare, widerspricht ihm aber bei der Lehre vom Geist."}
     - {name: "Anselm von Canterbury", art: kritik, text: "Will Gott allein aus dem Begriff beweisen. Thomas lässt das nicht gelten und geht von der Erfahrung aus."}
     - {name: "Martin Luther", art: kritik, text: "Wirft der Scholastik vor, Aristoteles über die Bibel zu stellen."}
-    - {name: "Immanuel Kant", art: kritik, text: "Bestreitet, dass man von der Welt auf einen notwendigen Urheber schließen darf."}
+    - {name: "Immanuel Kant", art: kritik, text: "Bestreitet, dass man von der Welt auf einen notwendigen Urheber schließen darf.", beleg: "*Kritik der reinen Vernunft*, B 631–670"}
 karten:
   thomas-fuenf-wege: ["Von welchen fünf Beobachtungen gehen die fünf Wege aus?", "1. Bewegung, 2. Wirkursachen, 3. Möglichkeit und Notwendigkeit, 4. Stufen der Vollkommenheit, 5. Zielgerichtetheit der Natur."]
   thomas-glaube-vernunft: ["Wie verhalten sich Glaube und Vernunft bei Thomas?", "Beide stammen von Gott und können sich nicht widersprechen. Manches erkennt die Vernunft allein (dass Gott ist), anderes nur der Glaube (die Dreifaltigkeit)."]
@@ -112,4 +112,5 @@ Thomas gehörte zum Orden der [Dominikaner]{.luecke} und ist der wichtigste Vert
 
 ## Zum Weiterlesen
 
-[Thomas Aquinas](https://plato.stanford.edu/entries/aquinas/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Maximilian Forschner, *Thomas von Aquin*, München: C.H. Beck 2006
+- **Online:** [Thomas Aquinas](https://plato.stanford.edu/entries/aquinas/) in der Stanford Encyclopedia of Philosophy (englisch)

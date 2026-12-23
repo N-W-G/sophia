@@ -25,7 +25,7 @@ person:
     - {name: "Epikur", art: aehnlich, text: "Auch für ihn sind Lust und Schmerz der Maßstab, aber nur für das eigene Leben."}
     - {name: "Peter Singer", art: aehnlich, text: "Beruft sich bei den Tieren ausdrücklich auf Bentham."}
     - {name: "Immanuel Kant", art: kritik, text: "Wer Menschen in eine Rechnung einsetzt, behandelt sie wie Dinge mit einem Preis."}
-    - {name: "John Rawls", art: kritik, text: "Die größte Summe kann ungerecht verteilt sein."}
+    - {name: "John Rawls", art: kritik, text: "Die größte Summe kann ungerecht verteilt sein.", beleg: "*Eine Theorie der Gerechtigkeit*, 1971"}
 karten:
   benth-prinzip: ["Was besagt Benthams Prinzip der Nützlichkeit?", "Eine Handlung ist gut, wenn sie das Glück der Betroffenen eher vermehrt als vermindert."]
   benth-herren: ["Welche zwei Herren regieren nach Bentham die Menschen?", "Leid und Freude (*pain and pleasure*)."]
@@ -96,4 +96,6 @@ Bentham begründete den [Utilitarismus]{.luecke}. Uns regieren zwei Herren, Freu
 
 ## Zum Weiterlesen
 
-[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) in der Stanford Encyclopedia of Philosophy
+- **Einführung:** Otfried Höffe (Hrsg.), *Einführung in die utilitaristische Ethik. Klassische und zeitgenössische Texte*, Tübingen: Francke 2013
+- **Ausgabe:** *Eine Einführung in die Prinzipien der Moral und Gesetzgebung*, übersetzt von Irmgard Nash und Richard Seidenkranz, Saldenburg 2013
+- **Online:** [Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) in der Stanford Encyclopedia of Philosophy (englisch)

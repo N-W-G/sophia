@@ -104,7 +104,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 **Standpunkt:** Der Mensch wird erst durch andere zum Ich.
 
-**Vertreter:** [Martin Buber](../personen/philosophie/buber.qmd), Franz Rosenzweig, [Emmanuel Levinas](../personen/philosophie/levinas.qmd)
+**Vertreter:** [Martin Buber](../personen/judentum/buber.qmd), Franz Rosenzweig, [Emmanuel Levinas](../personen/judentum/levinas.qmd)
 
 **In den Büchern:** Buber schreibt *Ich und Du* (1923) fast wie ein Gedicht. Levinas beschreibt in *Totalität und Unendlichkeit* (1961), was geschieht, wenn mich jemand ansieht.
 
