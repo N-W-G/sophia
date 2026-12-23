@@ -1,0 +1,96 @@
+---
+title: "Blaise Pascal"
+person:
+  id: pascal
+  bekanntheit: 2
+  nachname: Pascal
+  geboren: 1623
+  gestorben: 1662
+  lebensdaten: "1623–1662"
+  orte: "Clermont-Ferrand, Paris"
+  epoche: fruehe-neuzeit
+  richtungen: [existenzphilosophie]
+  kurz: "Der Mensch ist ein denkendes Schilfrohr: schwach und doch groß, weil er es weiß. Zu Gott führt nicht der Beweis, sondern das Herz."
+  abstract: "Pascal war ein Wunderkind der Mathematik und Physik und ein leidenschaftlicher Christ. In den *Pensées* beschreibt er den Menschen als widersprüchlich: elend und groß zugleich. Er flieht in Zerstreuung, um nicht über sich nachzudenken. Gott lässt sich nicht beweisen, aber man muss sich entscheiden. Seine berühmte *Wette* rät zum Glauben."
+  werke:
+    - titel: "Pensées (Gedanken)"
+      jahr: "1670, nach seinem Tod"
+      inhalt: "Etwa tausend Notizen für eine Verteidigung des Christentums, die er nicht mehr vollendete. Die Nummern unterscheiden sich je nach Ausgabe. Hier gilt die Zählung von Brunschvicg."
+      extern: {name: "Englische Übersetzung bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/18269"}
+    - titel: "Briefe in die Provinz"
+      jahr: "1656/57"
+      inhalt: "Witzige Streitschriften gegen Jesuiten, denen Pascal vorwirft, mit spitzfindigen Ausnahmen jede Sünde zu entschuldigen."
+  verwandt:
+    - {name: "Augustinus", art: aehnlich, text: "Von ihm stammt das Bild vom Menschen, der nur in Gott zur Ruhe kommt."}
+    - {name: "Søren Kierkegaard", art: aehnlich, text: "Auch bei ihm ist Glaube ein Wagnis des Einzelnen."}
+    - {name: "René Descartes", art: kritik, text: "Pascal hielt dessen Vertrauen in die Vernunft für nutzlos und unsicher."}
+    - {name: "Friedrich Nietzsche", art: kritik, text: "Bewunderte Pascal und sah in ihm zugleich ein Opfer des Christentums."}
+karten:
+  pascal-schilf: ["Warum nennt Pascal den Menschen ein *denkendes Schilfrohr*?", "Er ist schwach, ein Tropfen Wasser kann ihn töten. Aber er weiß es, das Weltall nicht. Darin liegt seine Würde."]
+  pascal-herz: ["Was meint Pascal mit dem Herzen, das eigene Gründe hat?", "Eine unmittelbare Einsicht, die nicht auf Beweisen beruht. Nicht bloß ein Gefühl."]
+  pascal-wette: ["Wie argumentiert Pascals Wette?", "Setze auf Gott: Gibt es ihn, gewinnst du alles. Gibt es ihn nicht, verlierst du nichts."]
+  pascal-zerstreuung: ["Warum suchen wir nach Pascal Zerstreuung?", "Um nicht an Tod und Elend denken zu müssen. Ablenkung tröstet uns und hindert uns, uns selbst zu finden."]
+karten2:
+  pascal-gott: ["Welchen Gegensatz nennt Pascals *Mémorial*?", "Den Gott Abrahams, Isaaks und Jakobs, nicht den der Philosophen und Gelehrten."]
+  pascal-wettekritik: ["Nenne zwei Einwände gegen die Wette.", "1. Auf *welchen* Gott soll man setzen? 2. Glaube aus Berechnung ist kein echter Glaube."]
+  pascal-ordnungen: ["Welche drei Ordnungen unterscheidet Pascal?", "Körper (Macht), Geist (Wissen) und Liebe. Jede ist unendlich höher als die vorige."]
+---
+
+## Leben
+
+Mit 16 Jahren schrieb Pascal eine Arbeit über Kegelschnitte. Für seinen Vater, der Steuern berechnete, baute er eine der ersten Rechenmaschinen. Er erforschte den Luftdruck und begründete mit Fermat die Wahrscheinlichkeitsrechnung. In der Nacht des 23. November 1654 hatte er ein religiöses Erlebnis. Den Zettel darüber, das *Mémorial*, trug er eingenäht in seiner Kleidung. Er war oft krank und starb mit 39 Jahren.
+
+## Grundgedanken
+
+### Elend und Größe
+
+> Der Mensch ist nur ein Schilfrohr, das schwächste der Natur; aber er ist ein denkendes Schilfrohr.
+>
+> *Pensées*, Fragment 347 (Brunschvicg)
+
+Zwischen dem unendlich Großen des Weltalls und dem unendlich Kleinen ist der Mensch fast nichts. Und doch umfasst er mit seinem Denken das All. Er ist weder Engel noch Tier.
+
+### Zerstreuung
+
+Alles Unglück der Menschen komme daher, dass sie nicht ruhig in einem Zimmer bleiben können. Selbst ein König wäre unglücklich, wenn ihn niemand ablenkte. Wir jagen dem Hasen nicht nach, weil wir ihn brauchen, sondern weil die Jagd uns von uns selbst ablenkt.
+
+::: {.mehr titel="Heute"}
+Lege dein Handy weg und bleib eine Viertelstunde still sitzen. Viele halten das kaum aus. Pascal würde fragen: Wovor läufst du davon? Man kann aber zurückfragen: Ist jede Unterhaltung eine Flucht? Spiel und Gespräch können auch einfach gut sein.
+:::
+
+### Herz und Wette
+
+> Das Herz hat seine Gründe, die der Verstand nicht kennt.
+>
+> *Pensées*, Fragment 277 (Brunschvicg)
+
+Die Vernunft kann Gott weder beweisen noch widerlegen. Neutral bleiben geht aber nicht, denn wir leben schon, als gäbe es ihn oder eben nicht. Also wette. Die ganze Überlegung mit Einwänden steht unter [Pascals Wette](../../gottesbeweise/index.qmd#pascals-wette).
+
+::: {.mehr titel="Genauer: An wen richtet sich die Wette?"}
+Nicht an Fromme, sondern an Menschen, die gern spielen und die Sache offenlassen. Sie beweist nicht, *dass* es Gott gibt, sondern nur, dass es klug ist, ihn zu suchen. Pascal weiß, dass man sich Glauben nicht befehlen kann. Er rät, so zu leben, als glaube man, dann könne er wachsen. Kritiker nennen das Selbstüberredung.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Voltaire** fand sein Menschenbild zu düster.
+- **Wirkung:** Vorläufer der [Existenzphilosophie](../../denkrichtungen/anthropologie.qmd#existenzphilosophie). Nach ihm heißen die Einheit für den Druck und eine Programmiersprache.
+
+## Lückentext
+
+::: {.lueckentext extra="Eiche|Beweis|Verstand"}
+Pascal nennt den Menschen ein denkendes [Schilfrohr]{.luecke}. Statt über sich nachzudenken, sucht er [Zerstreuung]{.luecke auch="Ablenkung"}. Das [Herz]{.luecke} hat eigene Gründe. Wer auf Gott setzt, sagt die berühmte [Wette]{.luecke}, kann nichts verlieren. Sein Hauptwerk blieb unvollendet und heißt [Pensées]{.luecke auch="Pensees|Gedanken"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Blaise Pascal"}
+:::
+
+## Zum Weiterlesen
+
+[Blaise Pascal](https://plato.stanford.edu/entries/pascal/) in der Stanford Encyclopedia of Philosophy

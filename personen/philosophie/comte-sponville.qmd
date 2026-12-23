@@ -2,6 +2,7 @@
 title: "André Comte-Sponville"
 person:
   id: comte-sponville
+  bekanntheit: 3
   nachname: Comte-Sponville
   geboren: 1952
   lebensdaten: "geb. 1952"
@@ -51,11 +52,11 @@ karten2:
 Comte-Sponville wurde in Paris geboren und katholisch erzogen. Als Jugendlicher glaubte er aus Überzeugung, mit etwa achtzehn Jahren verlor er den Glauben. Er studierte an der École normale supérieure und lehrte bis 1998 an der Universität Paris 1 (Panthéon-Sorbonne). Seitdem ist er freier Autor. Von 2008 bis 2016 gehörte er dem nationalen Ethikrat Frankreichs an.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
-In der Schulzeit prägte ihn ein Seelsorger, der ihm Pascal und Kierkegaard zu lesen gab. Er betete viel und dachte sogar daran, Priester zu werden. Der Mai 1968 weckte sein Interesse an der Politik. Danach war er etwa zehn Jahre in der Kommunistischen Partei. An der Hochschule gehörte Louis Althusser zu seinen Lehrern.
+In der Schulzeit prägte ihn ein Seelsorger, der ihm [Pascal](pascal.qmd) und [Kierkegaard](kierkegaard.qmd) zu lesen gab. Er betete viel und dachte sogar daran, Priester zu werden. Der Mai 1968 weckte sein Interesse an der Politik. Danach war er etwa zehn Jahre in der Kommunistischen Partei. An der Hochschule gehörte Louis Althusser zu seinen Lehrern.
 
 Zunächst unterrichtete er an Gymnasien, ab 1984 an der Universität. 1995 wurde sein Buch über die Tugenden ein großer Erfolg und in 24 Sprachen übersetzt. Drei Jahre später gab er die Stelle an der Universität auf, um zu schreiben und Vorträge zu halten.
 
-Als Vorbilder nennt er Epikur, die Stoiker, Montaigne und Spinoza.
+Als Vorbilder nennt er Epikur, die [Stoiker](stoiker.qmd), Montaigne und [Spinoza](spinoza.qmd).
 :::
 
 ## Grundgedanken

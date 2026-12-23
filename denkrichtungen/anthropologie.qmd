@@ -57,8 +57,8 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 **Standpunkt:** Was den Menschen ausmacht, zeigt der Vergleich mit dem Tier.
 
 - **Max Scheler** (*Die Stellung des Menschen im Kosmos*, 1928): Der Mensch hat Geist und ist deshalb weltoffen.
-- **Helmuth Plessner** (*Die Stufen des Organischen und der Mensch*, 1928): Der Mensch kann neben sich treten.
-- **Arnold Gehlen** (*Der Mensch*, 1940): Das Mängelwesen braucht Kultur und feste Institutionen. Gehlen war Mitglied der NSDAP; sein Lob der Institutionen wird auch deshalb kritisch gelesen.
+- **[Helmuth Plessner](../personen/philosophie/plessner.qmd)** (*Die Stufen des Organischen und der Mensch*, 1928): Der Mensch kann neben sich treten.
+- **[Arnold Gehlen](../personen/philosophie/gehlen.qmd)** (*Der Mensch*, 1940): Das Mängelwesen braucht Kultur und feste Institutionen. Gehlen war Mitglied der NSDAP; sein Lob der Institutionen wird auch deshalb kritisch gelesen.
 
 ::: {.mehr titel="Beispiel und Kritik"}
 **Beispiel:** Ein Fohlen steht kurz nach der Geburt. Ein Menschenkind braucht etwa ein Jahr. Für Gehlen ist das der Schlüssel: Der Mensch kommt unfertig zur Welt und muss sich seine Umwelt erst bauen. Institutionen wie Ehe, Recht und Sitte *entlasten* ihn, weil er nicht alles jedes Mal neu entscheiden muss.
@@ -86,7 +86,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 **Standpunkt:** Der Mensch hat kein festes Wesen. Er muss wählen, wer er sein will.
 
-**Vertreter:** Søren Kierkegaard, Martin Heidegger, Karl Jaspers, [Jean-Paul Sartre](../personen/philosophie/sartre.qmd), Simone de Beauvoir, Albert Camus
+**Vertreter:** [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd), Martin Heidegger, Karl Jaspers, [Jean-Paul Sartre](../personen/philosophie/sartre.qmd), [Simone de Beauvoir](../personen/philosophie/beauvoir.qmd), [Albert Camus](../personen/philosophie/camus.qmd)
 
 **In den Büchern:** Sartre verteidigt in *Der Existentialismus ist ein Humanismus* (1946) seine Lehre in einem leicht lesbaren Vortrag. Ein Brieföffner wird nach einem Plan gemacht, der Mensch nicht. Der Text gehört zum [NRW-Abitur 2029](../quellen.qmd). De Beauvoir überträgt den Gedanken in *Das andere Geschlecht* (1949) auf Frauen: Man kommt nicht als Frau zur Welt, man wird es.
 

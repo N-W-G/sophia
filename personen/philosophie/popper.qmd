@@ -2,6 +2,7 @@
 title: "Karl Popper"
 person:
   id: popper
+  bekanntheit: 2
   nachname: Popper
   geboren: 1902
   gestorben: 1994
@@ -101,9 +102,9 @@ Popper will nicht jede intolerante Meinung verbieten. Solange man ihr mit Argume
 
 ## Kritik und Wirkung
 
-- **Kuhn:** Gute Theorien wirft man wegen einzelner Abweichungen nicht weg. Als der Planet Uranus nicht nach Newtons Gesetzen lief, vermutete man einen weiteren Planeten und fand Neptun.
+- **[Kuhn](kuhn.qmd):** Gute Theorien wirft man wegen einzelner Abweichungen nicht weg. Als der Planet Uranus nicht nach Newtons Gesetzen lief, vermutete man einen weiteren Planeten und fand Neptun.
 - **Feyerabend:** Nach Poppers Regeln hätte man Galilei zurückweisen müssen. Sein Buch gehört zum NRW-Abitur, siehe [Paul Feyerabend](feyerabend.qmd).
-- **Platon und Hegel** habe er zu einseitig gelesen.
+- **Platon und [Hegel](hegel.qmd)** habe er zu einseitig gelesen.
 - **Wirkung:** Viele Naturwissenschaftler beschreiben ihre Arbeit bis heute mit seinen Worten. In der Politik beriefen sich Helmut Schmidt und andere auf ihn.
 
 ## Lückentext

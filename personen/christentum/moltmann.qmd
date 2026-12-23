@@ -1,0 +1,90 @@
+---
+title: "Jürgen Moltmann"
+person:
+  id: moltmann
+  bekanntheit: 3
+  nachname: Moltmann
+  geboren: 1926
+  gestorben: 2024
+  lebensdaten: "1926–2024"
+  orte: "Hamburg, Tübingen"
+  epoche: moderne
+  richtungen: [moderne-theologie, politische-theologie]
+  kurz: "Gott leidet am Kreuz mit. Und wer auf ihn hofft, findet sich mit der Welt nicht ab."
+  abstract: "Moltmann kam als junger Kriegsgefangener zum Glauben. In der *Theologie der Hoffnung* versteht er das Christentum von der Zukunft her: Gottes Versprechen lässt uns die Gegenwart verändern. In *Der gekreuzigte Gott* fragt er, wie man nach Auschwitz von Gott reden kann. Seine Antwort: Gott thront nicht über dem Leid, er geht hinein."
+  werke:
+    - titel: "Theologie der Hoffnung"
+      jahr: "1964"
+      inhalt: "Machte ihn weltbekannt. Angeregt durch Ernst Blochs *Das Prinzip Hoffnung*."
+    - titel: "Der gekreuzigte Gott"
+      jahr: "1972"
+      inhalt: "Das Kreuz als Mitte der Theologie und als Kritik an jeder Religion der Sieger."
+    - titel: "Gott in der Schöpfung"
+      jahr: "1985"
+      inhalt: "Ökologische Schöpfungslehre: Gott wohnt durch seinen Geist in der Welt, sie ist nicht unser Material."
+  verwandt:
+    - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Von ihm stammt der Gedanke, dass nur der leidende Gott helfen kann."}
+    - {name: "Dorothee Sölle", art: kritik, text: "Weggefährtin in der politischen Theologie. Sie warf ihm vor, Gott wirke bei ihm wie einer, der seinen Sohn opfert."}
+    - {name: "Hans Jonas", art: aehnlich, text: "Auch er denkt an einen Gott, der sich zurücknimmt, damit die Welt sein kann."}
+    - {name: "Karl Marx", art: aehnlich, text: "Teilt dessen Ziel, Elend zu beseitigen, aber nicht den Glauben an eine Lösung ohne Gott."}
+    - {name: "Karl Rahner", art: kritik, text: "Was hilft es mir, wenn es Gott genauso dreckig geht wie mir?"}
+karten:
+  moltm-hoffnung: ["Was bewirkt christliche Hoffnung nach Moltmann?", "Sie vertröstet nicht. Wer Gottes Zukunft erwartet, wird mit Unrecht unzufrieden und handelt."]
+  moltm-kreuz: ["Was geschieht nach Moltmann am Kreuz mit Gott?", "Gott leidet selbst mit: Der Sohn erleidet das Sterben, der Vater den Tod des Sohnes."]
+  moltm-apathie: ["Gegen welches Gottesbild wendet er sich?", "Gegen den leidensunfähigen Gott der griechischen Philosophie. Wer nicht leiden kann, kann auch nicht lieben."]
+karten2:
+  moltm-bloch: ["Was verbindet und trennt Moltmann und Ernst Bloch?", "Beide denken von der Zukunft her. Bloch hofft auf den Menschen, Moltmann auf den Gott, der Tote auferweckt."]
+  moltm-wiesel: ["Welche Szene aus Auschwitz nimmt Moltmann auf?", "Elie Wiesel erzählt von einem gehenkten Jungen. Auf die Frage, wo Gott sei, antwortet in ihm eine Stimme: Dort hängt er."]
+  moltm-kritik: ["Was wendet man gegen den mitleidenden Gott ein?", "Mitleid allein rettet niemanden. Und die Opfer von Auschwitz waren Juden, deren Tod man nicht christlich deuten darf."]
+---
+
+## Leben
+
+Im Juli 1943 überlebte Moltmann mit 17 Jahren als Flakhelfer die Bombennächte in Hamburg. Neben ihm starb ein Freund. Er fragte: Mein Gott, wo bist du? Und warum lebe ich? In britischer Gefangenschaft sah er Bilder aus den Konzentrationslagern. Ein Geistlicher schenkte ihm eine Bibel. Im Schrei Jesu am Kreuz fand er einen, der ihn verstand. Von 1967 bis 1994 lehrte er in Tübingen. Seine Frau Elisabeth Moltmann-Wendel war eine bekannte feministische Theologin.
+
+## Grundgedanken
+
+### Hoffnung, die unruhig macht
+
+Christen glauben, dass Gott Jesus auferweckt hat. Damit ist ein Versprechen in der Welt: Tod und Unrecht behalten nicht das letzte Wort. Wer das glaubt, kann sich nicht abfinden. Hoffnung ist deshalb nicht Trost statt Handeln, sondern der Grund zum Handeln.
+
+::: {.mehr titel="Genauer"}
+Die Theologie sprach lange zuletzt von den „letzten Dingen“ (*Eschatologie*). Moltmann stellt sie an den Anfang. Damit antwortet er auch auf Marx: Vertrösten lässt sich nur, wer die Zukunft allein im Jenseits sucht. Zusammenhang und Gegenpositionen findest du unter [Heil ohne Gott](../../religion/hoffnung.qmd#heil-ohne-gott).
+:::
+
+### Der gekreuzigte Gott
+
+Philosophen dachten Gott oft als unberührbar. Moltmann hält dagegen: Ein Gott, der nicht leiden kann, ist ärmer als jeder Mensch, denn er kann nicht lieben. Am Kreuz schreit Jesus: „Mein Gott, warum hast du mich verlassen?“ In diesem Riss leidet Gott selbst. Kein Leid ist mehr gottverlassen.
+
+::: {.mehr titel="Für die Klausur"}
+**Als Antwort auf die [Theodizee](../../denkrichtungen/theologie.qmd#theodizee):** Sie erklärt das Leid nicht. Sie sagt, *wo* Gott dabei ist.
+
+**Einwände**
+
+- **[Rahner](rahner.qmd):** Ein Gott, der nur mitleidet, kann mich nicht herausholen. Moltmann verweist auf die Auferweckung.
+- **[Sölle](soelle.qmd):** Liefert hier ein Vater seinen Sohn aus?
+- **Jüdische Stimmen:** Auschwitz ist kein christliches Kreuz.
+
+Mehr dazu unter [Der solidarische Gott](../../religion/gott.qmd#der-solidarische-gott).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Politisch:** Kritikern wird das Evangelium hier zu sehr zum Programm für diese Welt.
+- **Wirkung:** Er wurde in viele Sprachen übersetzt und beeinflusste die [Befreiungstheologie](../../denkrichtungen/theologie.qmd#befreiungs--und-feministische-theologie). Mit seiner Schöpfungslehre passt er auch zu [Schöpfung und Umwelt](../../religion/ethik.qmd#schöpfung-und-umwelt).
+
+## Lückentext
+
+::: {.lueckentext extra="Angst|Vergangenheit|allmächtige"}
+Moltmanns bekanntestes Buch heißt *Theologie der* [Hoffnung]{.luecke}. Angeregt wurde es von Ernst [Bloch]{.luecke}. Hoffnung [verändert]{.luecke} die Gegenwart, statt zu vertrösten. Nach dem Buch *Der* [gekreuzigte]{.luecke} *Gott* leidet Gott am [Kreuz]{.luecke} selbst mit. Er lehrte in [Tübingen]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Jürgen Moltmann"}
+:::

@@ -2,6 +2,7 @@
 title: "Jürgen Habermas"
 person:
   id: habermas
+  bekanntheit: 2
   nachname: Habermas
   geboren: 1929
   gestorben: 2026
@@ -67,7 +68,7 @@ karten2:
 
 Jürgen Habermas wird 1929 in Düsseldorf geboren und wächst in Gummersbach auf. Bei Kriegsende ist er 15 Jahre alt. Die Nürnberger Prozesse und die Berichte über die Verbrechen der Nationalsozialisten erschüttern ihn. Die Frage, wie Vernunft und Demokratie nach 1945 möglich sind, lässt ihn nicht mehr los.
 
-Er studiert in Göttingen, Zürich und Bonn. Ab 1956 ist er Assistent von Theodor W. Adorno am Institut für Sozialforschung in Frankfurt. 1964 wird er dort Professor. Von 1971 bis 1981 leitet er ein Max-Planck-Institut in Starnberg, danach lehrt er bis 1994 wieder in Frankfurt. Immer wieder greift er in öffentliche Debatten ein. Er stirbt am 14. März 2026 in Starnberg mit 96 Jahren.
+Er studiert in Göttingen, Zürich und Bonn. Ab 1956 ist er Assistent von [Theodor W. Adorno](adorno.qmd) am Institut für Sozialforschung in Frankfurt. 1964 wird er dort Professor. Von 1971 bis 1981 leitet er ein Max-Planck-Institut in Starnberg, danach lehrt er bis 1994 wieder in Frankfurt. Immer wieder greift er in öffentliche Debatten ein. Er stirbt am 14. März 2026 in Starnberg mit 96 Jahren.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 **Kindheit:** Habermas kommt mit einer Gaumenspalte zur Welt und wird mehrmals operiert. Weil andere ihn oft schlecht verstehen, erlebt er früh, wie sehr Menschen auf gelingende Verständigung angewiesen sind.

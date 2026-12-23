@@ -2,6 +2,7 @@
 title: "David Hume"
 person:
   id: hume
+  bekanntheit: 2
   nachname: Hume
   geboren: 1711
   gestorben: 1776

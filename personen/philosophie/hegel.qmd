@@ -1,0 +1,110 @@
+---
+title: "Georg Wilhelm Friedrich Hegel"
+person:
+  id: hegel
+  bekanntheit: 1
+  nachname: Hegel
+  geboren: 1770
+  gestorben: 1831
+  lebensdaten: "1770–1831"
+  orte: "Stuttgart, Jena, Berlin"
+  epoche: 19-jahrhundert
+  richtungen: [idealismus]
+  kurz: "Die Wirklichkeit ist ein vernünftiger Prozess, der sich durch Widersprüche weiterentwickelt."
+  abstract: "Hegel ist der wichtigste Vertreter des Deutschen Idealismus. Wahrheit ist für ihn kein fertiger Satz, sondern ein Weg. Jede einseitige Position führt auf ihren Gegensatz und wird in etwas Umfassenderem *aufgehoben* (Dialektik). So entwickelt sich auch die Geschichte, und zwar zu mehr Freiheit. Freiheit wird erst in Familie, Gesellschaft und Staat wirklich. Seine Schüler und Gegner prägten das ganze 19. Jahrhundert."
+  werke:
+    - titel: "Phänomenologie des Geistes"
+      jahr: "1807"
+      inhalt: "Der Weg des Bewusstseins von der einfachen Sinneswahrnehmung bis zum absoluten Wissen. Berühmt ist das Kapitel über *Herrschaft und Knechtschaft*. Sehr schwer zu lesen."
+    - titel: "Grundlinien der Philosophie des Rechts"
+      jahr: "1820"
+      inhalt: "Hegels Staatslehre in drei Schritten: abstraktes Recht, Moralität, Sittlichkeit. Zur Sittlichkeit gehören Familie, bürgerliche Gesellschaft und Staat."
+    - titel: "Vorlesungen über die Philosophie der Geschichte"
+      jahr: "gehalten ab 1822, gedruckt 1837"
+      inhalt: "Aus Mitschriften zusammengestellt und besser zu lesen als die Hauptwerke. Die Weltgeschichte als Fortschritt der Freiheit."
+  verwandt:
+    - {name: "Immanuel Kant", art: aehnlich, text: "Ausgangspunkt. Hegel will dessen Grenze zwischen Erscheinung und Ding an sich überwinden und nennt seine Ethik leer."}
+    - {name: "Vorsokratiker", art: aehnlich, text: "Bei Heraklit fand er den Gedanken, dass alles im Werden und voller Gegensätze ist."}
+    - {name: "Karl Marx", art: kritik, text: "Übernimmt die Dialektik, stellt sie aber vom Kopf auf die Füße: Die Arbeit treibt die Geschichte an, nicht der Geist."}
+    - {name: "Søren Kierkegaard", art: kritik, text: "Im großen System kommt der einzelne Mensch, der sich entscheiden muss, nicht vor."}
+    - {name: "Arthur Schopenhauer", art: kritik, text: "Hielt ihn für einen Scharlatan, der Unsinn in dunkle Worte kleidet."}
+    - {name: "Karl Popper", art: kritik, text: "Wirft ihm vor, den Staat zu vergöttern und Gesetze der Geschichte zu erfinden."}
+karten:
+  hegel-dialektik: ["Was ist Dialektik bei Hegel?", "Eine Bewegung: Eine Position zeigt sich als einseitig, schlägt in ihr Gegenteil um, und beide werden in etwas Umfassenderem aufgehoben."]
+  hegel-aufheben: ["Welche drei Bedeutungen hat *aufheben*?", "Beenden, bewahren und auf eine höhere Stufe heben."]
+  hegel-geschichte: ["Was ist für Hegel die Weltgeschichte?", "Der Fortschritt im Bewusstsein der Freiheit."]
+  hegel-knecht: ["Was geschieht zwischen Herr und Knecht?", "Der Herr wird vom Knecht abhängig. Der Knecht gewinnt durch seine Arbeit Selbstbewusstsein."]
+karten2:
+  hegel-sittlichkeit: ["Was ist Sittlichkeit im Unterschied zu Moralität?", "Moralität: das eigene Gewissen. Sittlichkeit: gelebte Werte in Familie, Gesellschaft und Staat."]
+  hegel-eule: ["Was meint das Bild von der Eule der Minerva?", "Philosophie versteht eine Zeit erst, wenn diese zu Ende geht. Sie kann keine Zukunft vorschreiben."]
+  hegel-wirklich: ["Heißt „Was wirklich ist, das ist vernünftig“, dass jeder Staat gut ist?", "Nein. *Wirklich* nennt Hegel nicht alles, was es gibt, sondern was seinem Begriff entspricht."]
+  hegel-tas: ["Stammt „These, Antithese, Synthese“ von Hegel?", "Als Merkformel nicht. Er beschreibt seine Methode so kaum. Sie ist eine spätere Vereinfachung."]
+---
+
+## Leben
+
+Hegel studierte in Tübingen Theologie und wohnte mit Hölderlin und Schelling zusammen. Alle drei begeisterten sich für die Französische Revolution. Er war Hauslehrer, Redakteur einer Zeitung und Leiter eines Gymnasiums in Nürnberg. In Jena beendete er 1806 die *Phänomenologie*, als Napoleon die Stadt besetzte. Er schrieb einem Freund, er habe die „Weltseele“ zu Pferd gesehen. Ab 1818 lehrte er in Berlin und war der berühmteste Philosoph Deutschlands.
+
+## Grundgedanken
+
+### Dialektik
+
+> Das Wahre ist das Ganze.
+>
+> *Phänomenologie des Geistes*, Vorrede
+
+Wer nur einen Ausschnitt sieht, sieht falsch. **Beispiel Freiheit:**
+
+1. *Freiheit heißt: Ich tue, was ich will.* Dann stoße ich ständig mit anderen zusammen.
+2. *Also braucht es Gesetze.* Die fühlen sich zunächst wie Zwang an, also wie Unfreiheit.
+3. *Aufgehoben* ist der Gegensatz, wo ich in den Gesetzen meinen eigenen vernünftigen Willen erkenne.
+
+::: {.mehr titel="Genauer"}
+Das Bild aus der Vorrede: Die Knospe verschwindet, wenn die Blüte hervorbricht, die Blüte weicht der Frucht. Sie widersprechen sich, und doch gehören alle zur *einen* Pflanze.
+
+**Vorsicht:** Das Schema „These, Antithese, Synthese“ ist eine Merkhilfe von anderen. Bei Hegel kommt der Gegensatz nicht von außen dazu. Er steckt schon in der ersten Position.
+:::
+
+### Herr und Knecht
+
+Ich weiß erst wirklich, wer ich bin, wenn ein anderer mich *anerkennt*. Zwei Menschen kämpfen darum. Der eine gibt aus Todesangst nach und wird Knecht. Nun geschieht etwas Unerwartetes. Der Herr genießt nur und wird abhängig. Der Knecht arbeitet, formt die Welt und entdeckt in seinem Werk sich selbst. Echte Anerkennung gibt es nur unter Gleichen.
+
+::: {.mehr titel="Wirkung"}
+Marx las hier die Geschichte der Arbeit, [Beauvoir](beauvoir.qmd) das Verhältnis von Mann und Frau, Frantz Fanon den Kolonialismus. Axel Honneth hat daraus eine Theorie der *Anerkennung* gemacht: Hinter vielen Konflikten steckt nicht nur Geld, sondern Missachtung.
+:::
+
+### Freiheit in Geschichte und Staat
+
+Im alten Orient wusste sich nur einer als frei, in Griechenland und Rom einige. Erst im Christentum und in der Neuzeit setzt sich durch, dass *alle* frei sind. Freiheit braucht Einrichtungen, in denen man sie leben kann: Familie, Gesellschaft, Staat.
+
+::: {.mehr titel="Kritik"}
+- **Eurozentrisch:** Hegel sprach Afrika eine eigene Geschichte ab. Solche Urteile sind falsch und haben die Kolonialherrschaft gestützt.
+- **Opfer:** Er nennt die Geschichte selbst eine *Schlachtbank*. Kann ein guter Ausgang rechtfertigen, was den Einzelnen geschah? Nach Auschwitz hielt [Adorno](adorno.qmd) das für unmöglich.
+- **Staat:** Preußen vergöttlicht habe er nicht, sagen seine Verteidiger. Er wollte Verfassung, Gerichte und Mitsprache der Stände.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Nach seinem Tod** spaltete sich die Schule. Die „Rechtshegelianer“ verteidigten Staat und Kirche, die „Linkshegelianer“ wie [Feuerbach](feuerbach.qmd) und [Marx](marx.qmd) kritisierten beides.
+- **Dunkle Sprache:** Selbst Fachleute streiten über einzelne Sätze.
+- **Wirkung:** Fast die ganze Philosophie danach antwortet auf ihn. Mehr unter [Idealismus](../../denkrichtungen/metaphysik.qmd#idealismus).
+
+## Lückentext
+
+::: {.lueckentext extra="Kant|Zufall|Natur"}
+Hegel gehört zum Deutschen [Idealismus]{.luecke}. Seine Methode ist die [Dialektik]{.luecke}. Ein Gegensatz wird nicht nur beendet, sondern [aufgehoben]{.luecke}. Das Wahre ist das [Ganze]{.luecke}. Die Weltgeschichte ist der Fortschritt im Bewusstsein der [Freiheit]{.luecke}. Der [Knecht]{.luecke} gewinnt durch Arbeit Selbstbewusstsein.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Georg Wilhelm Friedrich Hegel"}
+:::
+
+## Zum Weiterlesen
+
+[Georg Wilhelm Friedrich Hegel](https://plato.stanford.edu/entries/hegel/) in der Stanford Encyclopedia of Philosophy

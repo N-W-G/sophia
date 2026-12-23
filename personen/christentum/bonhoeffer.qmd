@@ -2,6 +2,7 @@
 title: "Dietrich Bonhoeffer"
 person:
   id: bonhoeffer
+  bekanntheit: 1
   nachname: Bonhoeffer
   geboren: 1906
   gestorben: 1945

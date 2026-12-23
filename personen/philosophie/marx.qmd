@@ -2,6 +2,7 @@
 title: "Karl Marx"
 person:
   id: marx
+  bekanntheit: 1
   nachname: Marx
   geboren: 1818
   gestorben: 1883
@@ -62,7 +63,7 @@ Von den sieben Kindern wurden nur drei Töchter erwachsen. Marx saß jahrelang i
 
 ### Das Sein bestimmt das Bewusstsein
 
-Hegel meint, in der Geschichte entfalte sich der Geist. Marx kehrt das um. Menschen müssen zuerst essen, wohnen und arbeiten. *Wie* sie das tun, prägt, wie sie denken. Wer in einer Adelsgesellschaft lebt, hält Rang für natürlich. Wer im Kapitalismus lebt, hält Konkurrenz für natürlich.
+[Hegel](hegel.qmd) meint, in der Geschichte entfalte sich der Geist. Marx kehrt das um. Menschen müssen zuerst essen, wohnen und arbeiten. *Wie* sie das tun, prägt, wie sie denken. Wer in einer Adelsgesellschaft lebt, hält Rang für natürlich. Wer im Kapitalismus lebt, hält Konkurrenz für natürlich.
 
 - **Basis:** Werkzeuge, Arbeit und die Frage, wem die Produktionsmittel gehören
 - **Überbau:** Recht, Staat, Moral, Kunst, Religion

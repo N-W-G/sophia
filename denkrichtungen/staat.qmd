@@ -66,7 +66,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 ::: {.mehr titel="Beispiel und Kritik"}
 **Beispiel:** Die Ringparabel in *Nathan der Weise*: Drei Brüder erben drei gleiche Ringe. Jeder glaubt, den echten zu haben. Der Richter rät ihnen, so zu leben, dass die Kraft des echten Rings sichtbar wird. Ob eine Religion wahr ist, zeigt sich am Handeln.
 
-**Kritik:** Max Horkheimer und Theodor W. Adorno fragen in der *Dialektik der Aufklärung* (1947), warum die aufgeklärte Menschheit in Barbarei versinkt. Ihre Antwort: Vernunft wurde zum bloßen Werkzeug. Sie sagt, *wie* man etwas erreicht, und nicht mehr, *ob* man es soll.
+**Kritik:** Max Horkheimer und [Theodor W. Adorno](../personen/philosophie/adorno.qmd) fragen in der *Dialektik der Aufklärung* (1947), warum die aufgeklärte Menschheit in Barbarei versinkt. Ihre Antwort: Vernunft wurde zum bloßen Werkzeug. Sie sagt, *wie* man etwas erreicht, und nicht mehr, *ob* man es soll.
 
 **Blinde Flecken:** „Alle Menschen sind gleich“ schrieben Männer, die Frauen und Kolonisierte oft ausnahmen. Olympe de Gouges antwortete 1791 mit einer *Erklärung der Rechte der Frau und Bürgerin*.
 :::
@@ -109,7 +109,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 **Standpunkt:** Philosophie soll die Gesellschaft nicht nur beschreiben, sondern zeigen, wo sie Menschen unfrei macht.
 
-**Vertreter:** Max Horkheimer, Theodor W. Adorno, Herbert Marcuse, [Jürgen Habermas](../personen/philosophie/habermas.qmd), Axel Honneth
+**Vertreter:** Max Horkheimer, [Theodor W. Adorno](../personen/philosophie/adorno.qmd), Herbert Marcuse, [Jürgen Habermas](../personen/philosophie/habermas.qmd), Axel Honneth
 
 **In den Büchern:** Adornos *Minima Moralia* (1951) besteht aus kurzen Stücken über den Alltag. Habermas entwickelt in der *Theorie des kommunikativen Handelns* (1981) einen Maßstab für die Kritik: das Gespräch, in dem nur das bessere Argument zählt.
 

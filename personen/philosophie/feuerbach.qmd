@@ -2,6 +2,7 @@
 title: "Ludwig Feuerbach"
 person:
   id: feuerbach
+  bekanntheit: 2
   nachname: Feuerbach
   geboren: 1804
   gestorben: 1872
@@ -45,7 +46,7 @@ karten2:
 
 ## Leben
 
-Feuerbach wollte Pfarrer werden und studierte Theologie. In Berlin hörte er Hegel und wechselte zur Philosophie. 1830 veröffentlichte er ohne Namen eine Schrift, die die persönliche Unsterblichkeit bestreitet. Sie wurde verboten, und man fand heraus, wer sie geschrieben hatte. Professor konnte er danach nicht mehr werden. Er lebte in dem Dorf Bruckberg, wo die Familie seiner Frau an einer Porzellanfabrik beteiligt war. Dort entstanden seine wichtigsten Bücher. Als die Fabrik um 1860 bankrottging, verarmte er.
+Feuerbach wollte Pfarrer werden und studierte Theologie. In Berlin hörte er [Hegel](hegel.qmd) und wechselte zur Philosophie. 1830 veröffentlichte er ohne Namen eine Schrift, die die persönliche Unsterblichkeit bestreitet. Sie wurde verboten, und man fand heraus, wer sie geschrieben hatte. Professor konnte er danach nicht mehr werden. Er lebte in dem Dorf Bruckberg, wo die Familie seiner Frau an einer Porzellanfabrik beteiligt war. Dort entstanden seine wichtigsten Bücher. Als die Fabrik um 1860 bankrottging, verarmte er.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 *Das Wesen des Christentums* schlug 1841 ein. Friedrich Engels schrieb rückblickend, die Begeisterung sei allgemein gewesen, alle seien für einen Augenblick Feuerbachianer geworden. 1848, im Jahr der Revolution, luden Studenten ihn nach Heidelberg ein. Die Universität gab ihm keinen Hörsaal, also sprach er im Rathaus. Unter den Zuhörern saß der Dichter Gottfried Keller, der danach seinen Glauben an die Unsterblichkeit aufgab. Bei Feuerbachs Begräbnis in Nürnberg folgten Tausende dem Sarg.

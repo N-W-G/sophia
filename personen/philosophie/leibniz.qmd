@@ -1,0 +1,103 @@
+---
+title: "Gottfried Wilhelm Leibniz"
+person:
+  id: leibniz
+  bekanntheit: 2
+  nachname: Leibniz
+  geboren: 1646
+  gestorben: 1716
+  lebensdaten: "1646–1716"
+  orte: "Leipzig, Paris, Hannover"
+  epoche: fruehe-neuzeit
+  richtungen: [rationalismus]
+  kurz: "Nichts ist ohne Grund. Deshalb muss auch diese Welt einen haben: Gott hat die beste aller möglichen gewählt."
+  abstract: "Leibniz war Philosoph, Mathematiker, Jurist und Diplomat. Die Welt besteht für ihn aus unzähligen einfachen Einheiten, den *Monaden*. Jede spiegelt das Ganze auf ihre Weise. Alles hat einen zureichenden Grund. Mit dem Wort *Theodizee* gab er der Frage einen Namen, wie ein guter Gott das Übel zulassen kann. Seine Antwort: Diese Welt ist die beste, die möglich war."
+  werke:
+    - titel: "Theodizee"
+      jahr: "1710"
+      inhalt: "Das einzige große philosophische Buch, das zu seinen Lebzeiten erschien. Es verteidigt Gottes Güte gegen die Einwände von Pierre Bayle und unterscheidet drei Arten von Übel."
+      extern: {name: "Englische Übersetzung bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/17147"}
+    - titel: "Monadologie"
+      jahr: "1714"
+      inhalt: "Seine ganze Metaphysik in 90 kurzen Abschnitten. Hier steht das Bild von der Mühle (§ 17)."
+    - titel: "Neue Abhandlungen über den menschlichen Verstand"
+      jahr: "1704, gedruckt 1765"
+      inhalt: "Gespräch zwischen einem Anhänger Lockes und Leibniz selbst über angeborene Ideen."
+  verwandt:
+    - {name: "René Descartes", art: aehnlich, text: "Vertraut wie er der Vernunft mehr als den Sinnen."}
+    - {name: "Anselm von Canterbury", art: aehnlich, text: "Leibniz ergänzt dessen Gottesbeweis: Erst muss man zeigen, dass der Begriff Gottes widerspruchsfrei ist."}
+    - {name: "John Locke", art: kritik, text: "Hält den Verstand für ein leeres Blatt. Leibniz vergleicht ihn mit Marmor, in dem schon Adern liegen."}
+    - {name: "Voltaire", art: kritik, text: "Verspottet nach dem Erdbeben von Lissabon in *Candide* die beste aller Welten."}
+    - {name: "Arthur Schopenhauer", art: kritik, text: "Hält unsere Welt für die schlechteste aller möglichen."}
+    - {name: "Immanuel Kant", art: kritik, text: "Alle Versuche einer Theodizee seien gescheitert, weil unsere Vernunft dafür nicht reicht."}
+karten:
+  leib-theodizee: ["Was bedeutet Theodizee?", "Rechtfertigung Gottes angesichts des Übels in der Welt. Das Wort prägte Leibniz."]
+  leib-beste: ["Warum ist diese Welt nach Leibniz die beste mögliche?", "Gott kennt alle möglichen Welten, will das Beste und kann es schaffen. Also hat er die beste gewählt."]
+  leib-grund: ["Wie lautet der Satz vom zureichenden Grund?", "Nichts geschieht ohne einen Grund, warum es so ist und nicht anders."]
+  leib-monade: ["Was ist eine Monade?", "Eine einfache, unteilbare, seelenartige Einheit. Sie hat keine Fenster und spiegelt doch das ganze Universum."]
+karten2:
+  leib-uebel: ["Welche drei Arten von Übel unterscheidet Leibniz?", "Metaphysisches (Endlichkeit), physisches (Leiden) und moralisches Übel (Sünde)."]
+  leib-harmonie: ["Was ist die prästabilierte Harmonie?", "Körper und Geist wirken nicht aufeinander. Gott hat sie von Anfang an abgestimmt, wie zwei Uhren, die gleich gehen."]
+  leib-muehle: ["Was zeigt das Bild von der Mühle?", "Ginge man durch eine denkende Maschine wie durch eine Mühle, sähe man nur Teile, die sich stoßen, nie einen Gedanken."]
+  leib-optimist: ["Heißt „beste aller möglichen Welten“, dass alles gut ist?", "Nein. Es heißt nur, dass jede andere mögliche Welt insgesamt schlechter wäre."]
+---
+
+## Leben
+
+Leibniz gilt als einer der letzten Universalgelehrten. Er erfand unabhängig von Newton die Differentialrechnung, baute eine Rechenmaschine und beschrieb das Rechnen mit 0 und 1. Vierzig Jahre stand er im Dienst der Herzöge von Hannover und sollte deren Familiengeschichte schreiben. Er wollte die Kirchen versöhnen und interessierte sich für China. Er hinterließ viele tausend Briefe. Zu seiner Beerdigung kam vom Hof fast niemand.
+
+## Grundgedanken
+
+### Nichts ohne Grund
+
+Warum gibt es überhaupt etwas und nicht vielmehr nichts? Alles in der Welt könnte auch anders sein. Der Grund für das Ganze muss deshalb außerhalb liegen, in einem notwendigen Wesen. Daraus wird ein [kosmologischer Beweis](../../gottesbeweise/index.qmd#der-kosmologische-beweis).
+
+### Die beste aller möglichen Welten
+
+1. Gott ist allwissend: Er kennt alle möglichen Welten.
+2. Gott ist gut: Er will die beste.
+3. Gott ist allmächtig: Er kann sie schaffen.
+4. Also ist die wirkliche Welt die beste mögliche.
+
+Und das Übel? Eine Welt ganz ohne Mangel wäre selbst Gott. Und manches Gute, etwa Freiheit oder Mut, gibt es nicht ohne die Möglichkeit des Schlechten.
+
+::: {.mehr titel="Genauer: Kritik"}
+- **Zu abstrakt:** Einem leidenden Kind hilft es nicht, dass die Rechnung im Ganzen aufgeht.
+- **Unprüfbar:** Leibniz schließt von Gott auf die Welt. Wer an Gott zweifelt, sieht eher die Welt und schließt daraus zurück.
+- **Lissabon 1755:** Nach dem Erdbeben mit Zehntausenden Toten wirkte die These auf viele wie Hohn.
+
+**Zu seiner Verteidigung:** Er behauptet nicht, dass alles gut *ist*. Er behauptet, dass es nicht besser *ging*. Andere Antworten stehen unter [Theodizee](../../denkrichtungen/theologie.qmd#theodizee).
+:::
+
+### Monaden
+
+Was sich teilen lässt, besteht aus Teilen. Am Ende muss es Unteilbares geben. Atome sind das nicht, denn alles Ausgedehnte ist teilbar. Also ist das Letzte etwas Unausgedehntes, eher wie eine Seele. Jede *Monade* ist einmalig und nimmt das Universum aus ihrem Blickwinkel wahr, manche dunkel wie im Schlaf, manche bewusst.
+
+::: {.mehr titel="Genauer: Die Mühle und die KI"}
+Stell dir eine Maschine vor, die denkt, so groß, dass man hineingehen kann. Man sähe Räder und Hebel, aber nirgends eine Empfindung (*Monadologie*, § 17). Heute fragt man dasselbe bei Gehirnen und Computern, siehe [Gehirn und Künstliche Intelligenz](../../denkrichtungen/anthropologie.qmd#gehirn-und-künstliche-intelligenz). **Einwand:** Vielleicht entsteht Denken erst aus dem Zusammenspiel. An einem Wassertropfen findet man auch keine Welle.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Fensterlos:** Wenn Monaden nicht aufeinander wirken, ist jede Begegnung nur Schein. Das finden viele unglaubwürdig.
+- **Wirkung:** Christian Wolff machte daraus die Schulphilosophie der deutschen Aufklärung. Die moderne Logik spricht wieder von *möglichen Welten*.
+
+## Lückentext
+
+::: {.lueckentext extra="Atome|schlechteste|Newton"}
+Nach Leibniz hat alles einen zureichenden [Grund]{.luecke}. Die Rechtfertigung Gottes angesichts des Übels heißt [Theodizee]{.luecke}. Gott hat die [beste]{.luecke} aller möglichen Welten gewählt. Die einfachen Einheiten der Wirklichkeit nennt er [Monaden]{.luecke}. Über seinen Optimismus spottete [Voltaire]{.luecke} in *Candide*.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Gottfried Wilhelm Leibniz"}
+:::
+
+## Zum Weiterlesen
+
+[Gottfried Wilhelm Leibniz](https://plato.stanford.edu/entries/leibniz/) in der Stanford Encyclopedia of Philosophy

@@ -2,6 +2,7 @@
 title: "John Stuart Mill"
 person:
   id: mill
+  bekanntheit: 2
   nachname: Mill
   geboren: 1806
   gestorben: 1873
@@ -85,7 +86,7 @@ Kritiker nannten den Utilitarismus eine Lehre für Schweine. Mill antwortet: Der
 Und wer entscheidet? Die, die *beide* Arten von Freude kennen.
 
 ::: {.mehr titel="Genauer und Kritik"}
-Bentham hatte Freude nur gemessen: wie stark, wie lange, wie sicher. Dann wäre ein Kinderspiel so gut wie ein Gedicht, wenn beide gleich viel Freude machen. Mill will das nicht. Aber woran misst er dann die *Qualität*? Wenn eine Freude besser ist, obwohl sie weniger Freude macht, gibt es offenbar noch einen anderen Wert als Freude. Damit hätte Mill den Hedonismus verlassen. Außerdem: Viele kennen beides, Buch und Serie, und wählen abends die Serie. Mill antwortet, das sei Schwäche oder Gewöhnung.
+[Bentham](bentham.qmd) hatte Freude nur gemessen: wie stark, wie lange, wie sicher. Dann wäre ein Kinderspiel so gut wie ein Gedicht, wenn beide gleich viel Freude machen. Mill will das nicht. Aber woran misst er dann die *Qualität*? Wenn eine Freude besser ist, obwohl sie weniger Freude macht, gibt es offenbar noch einen anderen Wert als Freude. Damit hätte Mill den Hedonismus verlassen. Außerdem: Viele kennen beides, Buch und Serie, und wählen abends die Serie. Mill antwortet, das sei Schwäche oder Gewöhnung.
 :::
 
 ### Die Grenze der Freiheit

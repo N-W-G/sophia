@@ -2,6 +2,7 @@
 title: "Vorsokratiker"
 person:
   id: vorsokratiker
+  bekanntheit: 2
   geboren: -624
   gestorben: -370
   lebensdaten: "um 600 bis 370 v. Chr."

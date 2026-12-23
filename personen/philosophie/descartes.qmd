@@ -2,6 +2,7 @@
 title: "René Descartes"
 person:
   id: descartes
+  bekanntheit: 1
   nachname: Descartes
   geboren: 1596
   gestorben: 1650

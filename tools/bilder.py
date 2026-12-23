@@ -41,6 +41,23 @@ SCHNITT = {
     "jonas": ("jonas.img", 900, 200, 2600),
     "barth": ("barth.img", 45, 20, 230),
     "bonhoeffer": ("bonhoeffer.img", 60, 0, 330),
+    "stoiker": ("stoa.img", 180, 50, 570),
+    "machiavelli": ("machiavelli.img", 270, 70, 420),
+    "bacon": ("bacon.img", 230, 0, 480),
+    "spinoza": ("spinoza.img", 200, 30, 520),
+    "pascal": ("pascal.img", 75, 25, 240),
+    "leibniz": ("leibniz.img", 240, 40, 540),
+    "bentham": ("bentham.img", 100, 40, 420),
+    "hegel": ("hegel.img", 170, 130, 680),
+    "kierkegaard": ("kierkegaard.img", 30, 15, 250),
+    "schleiermacher": ("schleiermacher.img", 150, 80, 330),
+    "soelle": ("soelle.img", 780, 40, 1700),
+    "adorno": ("adorno.img", 45, 15, 245),
+    "beauvoir": ("beauvoir.img", 10, 40, 480),
+    "singer": ("singer.img", 90, 100, 640),
+    "kueng": ("kueng.img", 90, 20, 470),
+    "rahner": ("rahner.img", 0, 60, 440),
+    "moltmann": ("moltmann.img", 400, 5, 320),
 }
 ZIEL.mkdir(exist_ok=True)
 for name, (datei, x, y, b) in SCHNITT.items():

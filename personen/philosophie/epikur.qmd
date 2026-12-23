@@ -2,6 +2,7 @@
 title: "Epikur"
 person:
   id: epikur
+  bekanntheit: 2
   geboren: -341
   gestorben: -270
   lebensdaten: "um 341 bis 271/270 v. Chr."
@@ -25,7 +26,7 @@ person:
     - {name: "Vorsokratiker", art: aehnlich, text: "Von Demokrit stammt die Lehre von den Atomen. Epikur ergänzt eine kleine zufällige Abweichung ihrer Bahn, damit Freiheit möglich bleibt."}
     - {name: "Jeremy Bentham", art: aehnlich, text: "Auch für ihn zählen nur Lust und Leid. Er fragt aber nach dem Glück aller, nicht nach der eigenen Ruhe."}
     - {name: "John Stuart Mill", art: aehnlich, text: "Verteidigt Epikur gegen den Vorwurf, eine Lehre für Schweine zu vertreten: Der Mensch hat höhere Freuden."}
-    - {name: "Epiktet", art: kritik, text: "Der Stoiker sucht ebenfalls innere Ruhe, aber durch Pflicht und Tugend. Lust hält er für kein Ziel."}
+    - {name: "Stoiker", art: kritik, text: "Epiktet sucht ebenfalls innere Ruhe, aber durch Pflicht und Tugend. Lust hält er für kein Ziel."}
     - {name: "Aristoteles", art: kritik, text: "Glück ist Tätigkeit nach der Vernunft. Lust begleitet sie, ist aber nicht das Ziel."}
     - {name: "Immanuel Kant", art: kritik, text: "Wer das Glück zum Maßstab macht, verfehlt das Moralische. Dieses verlangt Pflicht ohne Rücksicht auf Lust."}
 karten:

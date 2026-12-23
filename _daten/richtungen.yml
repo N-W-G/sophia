@@ -31,3 +31,10 @@ materialismus:     {name: "Materialismus", seite: "denkrichtungen/metaphysik.htm
 marxismus:         {name: "Marxismus", seite: "denkrichtungen/staat.html#marxismus"}
 liberalismus:      {name: "Liberalismus", seite: "denkrichtungen/staat.html#liberalismus"}
 dialektische-theologie: {name: "Dialektische Theologie", seite: "denkrichtungen/theologie.html#theologie-seit-der-aufklärung"}
+idealismus: {name: "Idealismus", seite: "denkrichtungen/metaphysik.html#idealismus"}
+philosophische-anthropologie: {name: "Philosophische Anthropologie", seite: "denkrichtungen/anthropologie.html#philosophische-anthropologie"}
+stoa: {name: "Stoa", seite: "denkrichtungen/ethik.html#hedonismus-und-stoa"}
+moderne-theologie: {name: "Moderne Theologie", seite: "denkrichtungen/theologie.html#theologie-seit-der-aufklärung"}
+hermeneutik: {name: "Hermeneutik", seite: "denkrichtungen/erkenntnistheorie.html#hermeneutik-und-diskurs"}
+politische-theologie: {name: "Politische Theologie", seite: "denkrichtungen/theologie.html#befreiungs--und-feministische-theologie"}
+angewandte-ethik: {name: "Angewandte Ethik", seite: "denkrichtungen/ethik.html#angewandte-ethik"}

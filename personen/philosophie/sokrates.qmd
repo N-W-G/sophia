@@ -2,6 +2,7 @@
 title: "Sokrates"
 person:
   id: sokrates
+  bekanntheit: 1
   geboren: -469
   gestorben: -399
   lebensdaten: "um 469–399 v. Chr."

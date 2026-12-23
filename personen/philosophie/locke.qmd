@@ -2,6 +2,7 @@
 title: "John Locke"
 person:
   id: locke
+  bekanntheit: 2
   nachname: Locke
   geboren: 1632
   gestorben: 1704
@@ -104,7 +105,7 @@ Locke sagt Nein. Menschen ertragen lange viele Fehler. Erst eine ganze Reihe von
 ## Kritik und Wirkung
 
 - **Hume:** Kaum jemand hat der Regierung je zugestimmt. Wer im Land bleibt, stimmt damit nicht zu, so wenig wie ein Matrose, den man schlafend aufs Schiff trug.
-- **Leibniz:** Der Verstand selbst mit seinen Fähigkeiten stammt nicht aus der Erfahrung.
+- **[Leibniz](leibniz.qmd):** Der Verstand selbst mit seinen Fähigkeiten stammt nicht aus der Erfahrung.
 - **Toleranz mit Lücken:** Atheisten traut Locke keinen Eid zu und schließt sie aus.
 - **Wirkung:** Grundrechte, Gewaltenteilung und Regierung auf Zeit. Auch das Widerstandsrecht in Artikel 20 Absatz 4 des Grundgesetzes steht in dieser Denktradition.
 

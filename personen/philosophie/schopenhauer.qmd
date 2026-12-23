@@ -2,6 +2,7 @@
 title: "Arthur Schopenhauer"
 person:
   id: schopenhauer
+  bekanntheit: 2
   nachname: Schopenhauer
   geboren: 1788
   gestorben: 1860
@@ -47,7 +48,7 @@ karten2:
 
 ## Leben
 
-Schopenhauer war der Sohn eines reichen Kaufmanns und sollte selbst einer werden. Als Jugendlicher reiste er durch Europa und sah in Toulon Sträflinge in Ketten. Er verglich das später mit der Erfahrung des jungen Buddha. Nach dem Tod des Vaters konnte er vom Erbe leben und studieren. Mit dreißig Jahren hatte er sein Hauptwerk fertig. Fast niemand kaufte es. In Berlin legte er seine Vorlesung auf dieselbe Stunde wie der berühmte Hegel und blieb nahezu ohne Hörer. Ab 1833 lebte er zurückgezogen in Frankfurt.
+Schopenhauer war der Sohn eines reichen Kaufmanns und sollte selbst einer werden. Als Jugendlicher reiste er durch Europa und sah in Toulon Sträflinge in Ketten. Er verglich das später mit der Erfahrung des jungen Buddha. Nach dem Tod des Vaters konnte er vom Erbe leben und studieren. Mit dreißig Jahren hatte er sein Hauptwerk fertig. Fast niemand kaufte es. In Berlin legte er seine Vorlesung auf dieselbe Stunde wie der berühmte [Hegel](hegel.qmd) und blieb nahezu ohne Hörer. Ab 1833 lebte er zurückgezogen in Frankfurt.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Er hielt sich Pudel, die er *Atman* nannte, nach dem indischen Wort für Seele oder Atem. Mit seiner Mutter Johanna, einer damals bekannten Schriftstellerin, zerstritt er sich endgültig. Als einer der ersten europäischen Philosophen nahm er indische Schriften ernst, die Upanischaden und den Buddhismus. Berühmt wurde er erst mit über sechzig.
@@ -74,7 +75,7 @@ Wer etwas will, dem fehlt etwas. Bekommt er es, freut er sich kurz, und dann kom
 - **Askese:** Der Wille kommt zur Ruhe, wie bei Heiligen und Mönchen.
 
 ::: {.mehr titel="Genauer: Ist das nur schlechte Laune?"}
-Schopenhauer rechnet: Vergleiche das Vergnügen des Tieres, das ein anderes frisst, mit dem Schmerz des Tieres, das gefressen wird. Wer so hinsieht, kann die Welt nicht für die beste aller möglichen halten, wie Leibniz es tat.
+Schopenhauer rechnet: Vergleiche das Vergnügen des Tieres, das ein anderes frisst, mit dem Schmerz des Tieres, das gefressen wird. Wer so hinsieht, kann die Welt nicht für die beste aller möglichen halten, wie [Leibniz](leibniz.qmd) es tat.
 
 Dagegen kann man sagen: Wünschen ist nicht nur Mangel. Vorfreude, Spiel und Anstrengung können selbst schön sein. Und vom Selbstmord rät Schopenhauer ab. Wer sich tötet, verneint nicht den Willen, sondern will nur ein *anderes* Leben. Wenn dich solche Gedanken belasten, sprich mit jemandem, zum Beispiel kostenlos und anonym bei der Telefonseelsorge unter 0800 111 0 111.
 :::

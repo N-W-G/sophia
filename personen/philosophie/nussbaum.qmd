@@ -2,6 +2,7 @@
 title: "Martha Nussbaum"
 person:
   id: nussbaum
+  bekanntheit: 3
   nachname: Nussbaum
   geboren: 1947
   lebensdaten: "geb. 1947"

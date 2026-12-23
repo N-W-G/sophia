@@ -1,0 +1,100 @@
+---
+title: "Francis Bacon"
+person:
+  id: bacon
+  bekanntheit: 3
+  nachname: Bacon
+  geboren: 1561
+  gestorben: 1626
+  lebensdaten: "1561–1626"
+  orte: "London"
+  epoche: fruehe-neuzeit
+  richtungen: [empirismus, wissenschaftstheorie]
+  kurz: "Wissen soll nützen. Dazu muss man erst die eigenen Vorurteile erkennen und dann die Natur geordnet befragen."
+  abstract: "Bacon war Jurist und Lordkanzler von England. Er wollte die Wissenschaft von Grund auf erneuern. Statt alte Bücher auszulegen, soll sie beobachten und Versuche machen. Ihr Ziel ist, das Leben der Menschen zu verbessern. Zuvor muss der Verstand seine Trugbilder loswerden, die vier *Idole*. Bacon gilt als Wegbereiter des Empirismus und der modernen Forschung."
+  werke:
+    - titel: "Novum Organum"
+      jahr: "1620"
+      inhalt: "Das neue Werkzeug des Denkens, ein Gegenentwurf zur Logik des Aristoteles. Buch 1 enthält in kurzen Abschnitten die Lehre von den Idolen (ab § 38), Buch 2 die Methode der Induktion."
+      extern: {name: "Englische Übersetzung bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/45988"}
+    - titel: "Neu-Atlantis"
+      jahr: "1627"
+      inhalt: "Erzählung von einer Insel, auf der ein Haus voller Forscher für den Wohlstand aller arbeitet. Vorbild für spätere Akademien der Wissenschaft."
+  verwandt:
+    - {name: "John Locke", art: aehnlich, text: "Führt den Empirismus als Lehre vom Verstand aus."}
+    - {name: "David Hume", art: aehnlich, text: "Will ebenfalls von Erfahrung ausgehen, zeigt aber, dass Induktion keine Sicherheit gibt."}
+    - {name: "René Descartes", art: kritik, text: "Will dieselbe Erneuerung, setzt aber auf Vernunft und Mathematik statt auf Sammeln und Vergleichen."}
+    - {name: "Karl Popper", art: kritik, text: "Niemand beobachtet ohne Vermutung. Am Anfang steht nicht die Sammlung, sondern das Problem."}
+    - {name: "Hans Jonas", art: kritik, text: "Sieht im Programm, die Natur zu beherrschen, den Ursprung der heutigen Gefahren."}
+karten:
+  bacon-idole: ["Welche vier Idole nennt Bacon?", "Stamm (menschliche Natur), Höhle (persönliche Prägung), Markt (Sprache), Theater (überlieferte Lehren)."]
+  bacon-macht: ["Was meint „Wissen ist Macht“?", "Wer die Ursachen kennt, kann etwas bewirken. Es geht um Können, nicht um Herrschaft über Menschen."]
+  bacon-gehorsam: ["Wie besiegt man nach Bacon die Natur?", "Indem man ihr gehorcht, also ihre Gesetze kennt und nutzt."]
+  bacon-induktion: ["Was ist Induktion?", "Der Schluss von beobachteten Einzelfällen auf eine allgemeine Regel."]
+karten2:
+  bacon-tabellen: ["Wie soll man nach Bacon eine Ursache finden?", "Fälle sammeln, in denen etwas auftritt, in denen es fehlt und in denen es stärker oder schwächer ist, und dann vergleichen."]
+  bacon-biene: ["Was sollen Ameise, Spinne und Biene zeigen?", "Die Ameise sammelt nur, die Spinne spinnt alles aus sich selbst. Die Biene sammelt *und* verarbeitet. So soll Forschung sein."]
+  bacon-kritik: ["Was wendet Popper gegen Bacon ein?", "Beobachtung ist immer von Vermutungen geleitet, und aus Einzelfällen folgt kein sicheres Gesetz."]
+---
+
+## Leben
+
+Bacon stieg am englischen Hof bis zum Lordkanzler auf, dem höchsten Amt im Staat. 1621 wurde er wegen Bestechlichkeit verurteilt und verlor alle Ämter. Die letzten Jahre widmete er der Wissenschaft. Nach einer bekannten Erzählung stopfte er ein totes Huhn mit Schnee aus, um zu prüfen, ob Kälte es haltbar macht. Dabei holte er sich eine Erkältung und starb daran.
+
+## Grundgedanken
+
+### Die vier Trugbilder
+
+Unser Verstand ist kein glatter Spiegel. Er verzerrt. Bacon nennt vier Arten von Trugbildern (*Idola*):
+
+| Idol | Woher es kommt | Beispiel heute |
+|---|---|---|
+| **des Stammes** | aus der menschlichen Natur | Wir merken uns, was unsere Meinung bestätigt. |
+| **der Höhle** | aus der eigenen Prägung | Wer Mathe liebt, sieht überall Formeln. |
+| **des Marktes** | aus der Sprache | Ein Wort wie „Schicksal“ lässt uns glauben, es gäbe da etwas. |
+| **des Theaters** | aus überlieferten Lehren | „Das steht so in einem berühmten Buch.“ |
+
+::: {.mehr titel="Genauer"}
+Die *Höhle* erinnert an Platons Gleichnis. Bei Bacon hat aber jeder seine eigene. Heute spricht die Psychologie von *Bestätigungsfehler* und *Filterblase*. Bacon hoffte, man könne die Idole weitgehend ablegen. [Kant](kant.qmd) wird später sagen: Manche Formen unseres Denkens können wir gar nicht ablegen, sie machen Erkenntnis erst möglich.
+:::
+
+### Wissen soll nützen
+
+> Menschliches Wissen und menschliche Macht fallen zusammen, denn die Unkenntnis der Ursache verhindert die Wirkung. Die Natur wird nur besiegt, indem man ihr gehorcht.
+>
+> *Novum Organum* I, § 3 (eigene Übersetzung nach der englischen Fassung)
+
+In der Antike galt reine Betrachtung als das Höchste. Bacon will Ergebnisse: Medizin, Ernte, Schifffahrt.
+
+### Die Natur befragen
+
+Man soll nicht von zwei Beispielen auf alles springen. Man sammelt geordnet Fälle, *mit* und *ohne* die gesuchte Eigenschaft, und schließt Schritt für Schritt aus. Die Forscherin gleicht der Biene. Sie sammelt und verarbeitet.
+
+::: {.mehr titel="Kritik"}
+Hume zeigt: Auch tausend Fälle beweisen kein Gesetz. Popper ergänzt, dass man ohne Vermutung gar nicht weiß, *was* man sammeln soll. Und Bacon unterschätzte die Mathematik, mit der Galilei zur selben Zeit Erfolg hatte. Siehe [Wissenschaftstheorie](../../denkrichtungen/erkenntnistheorie.qmd#wissenschaftstheorie).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Herrschaft über die Natur:** Horkheimer und [Adorno](adorno.qmd) beginnen ihre *Dialektik der Aufklärung* mit Bacon. Wissen, das nur beherrschen will, richte sich am Ende auch gegen Menschen.
+- **Wirkung:** Die *Royal Society* in London berief sich auf ihn. Kant stellte seiner *Kritik der reinen Vernunft* ein Wort Bacons voran.
+
+## Lückentext
+
+::: {.lueckentext extra="Vernunft|Tempels|Gott"}
+Bacon will die Wissenschaft auf [Beobachtung]{.luecke auch="Erfahrung"} gründen. Vorher muss man die [Idole]{.luecke auch="Trugbilder"} erkennen. Persönliche Vorurteile heißen Idole der [Höhle]{.luecke}, die der Sprache Idole des [Marktes]{.luecke}. Der Schluss von Einzelfällen auf eine Regel heißt [Induktion]{.luecke}. Die Natur besiegt man nur, indem man ihr [gehorcht]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Francis Bacon"}
+:::
+
+## Zum Weiterlesen
+
+[Francis Bacon](https://plato.stanford.edu/entries/francis-bacon/) in der Stanford Encyclopedia of Philosophy

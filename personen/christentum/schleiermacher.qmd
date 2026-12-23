@@ -1,0 +1,90 @@
+---
+title: "Friedrich Schleiermacher"
+person:
+  id: schleiermacher
+  bekanntheit: 3
+  nachname: Schleiermacher
+  geboren: 1768
+  gestorben: 1834
+  lebensdaten: "1768–1834"
+  orte: "Breslau, Halle, Berlin"
+  epoche: 19-jahrhundert
+  richtungen: [moderne-theologie, hermeneutik]
+  kurz: "Religion ist weder Wissen noch Moral, sondern Sinn und Geschmack fürs Unendliche."
+  abstract: "Schleiermacher gilt als Kirchenvater des 19. Jahrhunderts. Nach der Aufklärung schien Religion überflüssig oder nur noch als Moral brauchbar. Er zeigt, dass sie etwas Eigenes ist: ein Gefühl, vom Ganzen abhängig zu sein. Jesus ist der Mensch, in dem das Gottesbewusstsein vollkommen war. Außerdem begründete er die moderne Hermeneutik, die Lehre vom Verstehen."
+  werke:
+    - titel: "Über die Religion. Reden an die Gebildeten unter ihren Verächtern"
+      jahr: "1799"
+      inhalt: "Fünf Reden an seine romantischen Freunde, die mit Religion nichts anfangen konnten. Die zweite handelt vom Wesen der Religion."
+    - titel: "Der christliche Glaube (Glaubenslehre)"
+      jahr: "1821/22, überarbeitet 1830/31"
+      inhalt: "Hauptwerk. Alle Glaubenssätze werden als Ausdruck des frommen Bewusstseins erklärt."
+  verwandt:
+    - {name: "Immanuel Kant", art: aehnlich, text: "Von ihm lernte er, dass man Gott nicht beweisen kann. Religion auf Moral zu gründen, lehnt er ab."}
+    - {name: "Baruch de Spinoza", art: aehnlich, text: "In den *Reden* fordert er, seinem Andenken eine Locke zu opfern: Er sah das Unendliche in allem."}
+    - {name: "Karl Barth", art: kritik, text: "Wer beim Gefühl beginnt, redet vom Menschen und nicht von Gott."}
+    - {name: "Ludwig Feuerbach", art: kritik, text: "Zog die Folgerung: Dann ist Gott nur das Gefühl des Menschen von sich selbst."}
+    - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Spottete: Wäre Religion Abhängigkeitsgefühl, so wäre der Hund der beste Christ."}
+karten:
+  schleier-religion: ["Was ist Religion nach Schleiermacher?", "Weder Wissen noch Moral, sondern Anschauung und Gefühl: „Sinn und Geschmack fürs Unendliche“."]
+  schleier-abhaengig: ["Was heißt *schlechthinnige Abhängigkeit*?", "Das Gefühl, sich nicht selbst gemacht zu haben, sondern ganz von einem anderen her zu sein, das wir Gott nennen."]
+  schleier-hermeneutik: ["Was ist Hermeneutik?", "Die Lehre vom Verstehen und Auslegen von Texten."]
+karten2:
+  schleier-jesus: ["Was ist das Besondere an Jesus?", "Sein stetiges, kräftiges Gottesbewusstsein. Durch ihn gewinnen andere daran Anteil."]
+  schleier-zirkel: ["Was ist der hermeneutische Zirkel?", "Das Einzelne versteht man nur aus dem Ganzen und das Ganze nur aus dem Einzelnen."]
+  schleier-kritik: ["Wie lautet Barths Einwand?", "Von Gott kann man nicht reden, indem man vom Menschen in etwas lauterem Ton redet."]
+---
+
+## Leben
+
+Schleiermacher wurde bei den Herrnhutern erzogen, einer sehr frommen Gemeinschaft. Als Student zweifelte er und brach mit ihr. Fromm blieb er trotzdem, „nur von einer höheren Ordnung“, wie er schrieb. In Berlin war er Prediger an der Charité und verkehrte in den Salons der Romantiker. Er übersetzte Platon, half 1810 bei der Gründung der Berliner Universität und setzte sich für die Vereinigung von Lutheranern und Reformierten ein. Den jungen Bismarck hat er konfirmiert.
+
+## Grundgedanken
+
+### Religion ist etwas Eigenes
+
+> Praxis ist Kunst, Spekulation ist Wissenschaft, Religion ist Sinn und Geschmack fürs Unendliche.
+>
+> *Über die Religion*, 2. Rede (1799)
+
+Die Gebildeten verachten Religion, weil sie sie verwechseln: mit veralteter Naturerklärung oder mit Moral. Beides trifft sie nicht. **Beispiel:** Unter dem Sternenhimmel lernst du nichts Neues und tust auch nichts. Trotzdem geschieht etwas: Du spürst, dass du Teil von etwas Unendlichem bist.
+
+### Schlechthinnige Abhängigkeit
+
+In der Welt sind wir immer teils frei, teils abhängig. Aber dass es mich überhaupt gibt, habe ich in keiner Weise selbst gemacht. Dieses Gefühl nennt er *schlechthinnig*, also ganz und gar. „Gott“ heißt das Woher dieses Gefühls.
+
+::: {.mehr titel="Genauer: Ist das bloß Stimmung?"}
+*Gefühl* meint hier keine Laune wie Freude oder Rührung. Gemeint ist ein unmittelbares Bewusstsein von sich selbst, das allem Denken und Handeln zugrunde liegt.
+
+**Stärke:** Religion gerät nicht mehr mit der Naturwissenschaft in Streit. **Schwäche:** Wenn alles beim Bewusstsein beginnt, woher weiß ich, dass ihm etwas *entspricht*? Hier setzt [Feuerbach](../philosophie/feuerbach.qmd) an.
+:::
+
+### Verstehen als Kunst
+
+Missverstehen ist der Normalfall. Um einen Text zu verstehen, muss man die Sprache seiner Zeit kennen *und* sich in den Autor hineindenken. Das gilt auch für die Bibel. Siehe [Hermeneutik](../../denkrichtungen/erkenntnistheorie.qmd#hermeneutik-und-diskurs).
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Barth** kämpfte sein Leben lang gegen ihn und bewunderte ihn trotzdem.
+- **Altes Testament:** Er wollte ihm nicht denselben Rang geben wie dem Neuen. Das löst das Christentum von seinen jüdischen Wurzeln und gilt heute als schwerer Fehler.
+- **Wirkung:** Liberale Theologie, Religionspädagogik, Geisteswissenschaften.
+
+## Lückentext
+
+::: {.lueckentext extra="Wissen|Verstand|Luther"}
+Für Schleiermacher ist Religion weder Wissen noch [Moral]{.luecke}. Sie ist Sinn und Geschmack fürs [Unendliche]{.luecke}. Später spricht er vom Gefühl der schlechthinnigen [Abhängigkeit]{.luecke}. Die Lehre vom Verstehen heißt [Hermeneutik]{.luecke}. Sein schärfster Kritiker im 20. Jahrhundert war Karl [Barth]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Friedrich Schleiermacher"}
+:::
+
+## Zum Weiterlesen
+
+[Friedrich Schleiermacher](https://plato.stanford.edu/entries/schleiermacher/) in der Stanford Encyclopedia of Philosophy

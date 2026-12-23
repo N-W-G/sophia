@@ -2,6 +2,7 @@
 title: "Jean-Paul Sartre"
 person:
   id: sartre
+  bekanntheit: 1
   nachname: Sartre
   geboren: 1905
   gestorben: 1980
@@ -60,7 +61,7 @@ karten2:
 
 ## Leben
 
-Sartre wurde in Paris geboren. Sein Vater starb, als er ein Kleinkind war, und er wuchs bei den Großeltern zwischen Büchern auf. An der École Normale Supérieure lernte er Simone de Beauvoir kennen, mit der er sein Leben lang verbunden blieb. Er wurde Lehrer in Le Havre und studierte 1933 in Berlin die Philosophie Husserls. 1940 geriet er in deutsche Kriegsgefangenschaft. Nach dem Krieg war er der bekannteste Philosoph Frankreichs. 1964 lehnte er den Nobelpreis für Literatur ab.
+Sartre wurde in Paris geboren. Sein Vater starb, als er ein Kleinkind war, und er wuchs bei den Großeltern zwischen Büchern auf. An der École Normale Supérieure lernte er [Simone de Beauvoir](beauvoir.qmd) kennen, mit der er sein Leben lang verbunden blieb. Er wurde Lehrer in Le Havre und studierte 1933 in Berlin die Philosophie Husserls. 1940 geriet er in deutsche Kriegsgefangenschaft. Nach dem Krieg war er der bekannteste Philosoph Frankreichs. 1964 lehnte er den Nobelpreis für Literatur ab.
 
 ::: {.mehr titel="Mehr aus dem Leben"}
 Beim ersten Versuch fiel Sartre durch die Abschlussprüfung für Philosophielehrer. Ein Jahr später wurde er Bester, Beauvoir Zweite. Eine Stelle an der Universität hatte er nie. Im Kriegsgefangenenlager in Trier freundete er sich mit einem Jesuiten an. Ein Jesuit aus der Gefangenschaft kommt auch im Vortrag vor. Nach knapp einem Jahr kam Sartre frei und gründete in Paris eine kleine Widerstandsgruppe. Später leitete er die Zeitschrift *Les Temps Modernes*. Er stritt gegen den Kolonialismus und gegen Frankreichs Politik in Algerien. Lange stand er den Kommunisten nahe, verurteilte aber die sowjetischen Einmärsche in Ungarn und in der Tschechoslowakei. Zu seinem Trauerzug 1980 kamen mindestens 50.000 Menschen.

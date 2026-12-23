@@ -71,7 +71,7 @@ details.mehr > :last-child { margin-bottom: .3rem; }
 .pe-epoche span { position: sticky; left: .6rem; display: inline-block; padding: .45rem .6rem; font-weight: 600; font-size: .86rem; line-height: 1.2; }
 .pe-tick { position: absolute; bottom: 0; top: 60px; border-left: 1px dotted var(--so-linie, #cfc7b6); pointer-events: none; }
 .pe-tick span { position: absolute; bottom: .25rem; left: .3rem; font-size: .74rem; white-space: nowrap; color: var(--so-leise, #655f55); }
-.pe-person { position: absolute; height: 46px; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; --farbe: var(--so-philosophie, #1f4e79); }
+.pe-person { position: absolute; height: 42px; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; --farbe: var(--so-philosophie, #1f4e79); }
 .pe-christentum { --farbe: var(--so-christentum, #8c2f1b); }
 .pe-name { position: relative; z-index: 1; display: inline-block; padding: .1rem .3rem; margin-left: -.1rem; font-weight: 600; font-size: .93rem; white-space: nowrap; color: var(--farbe); border-radius: 3px; }
 .pe-leben { display: block; height: 11px; width: var(--leben); border-radius: 99px; background: var(--farbe); margin-top: .1rem; }
@@ -129,3 +129,15 @@ details.mehr > :last-child { margin-bottom: .3rem; }
 .pe-gruppe ul { list-style: none; padding: 0; margin: 0; }
 .pe-gruppe li { margin-bottom: .7rem; }
 .pe-gruppe li > a, .pe-gruppe li > strong { display: block; font-weight: 600; }
+
+/* Auswahl nach Bekanntheit */
+.pe-listenkopf { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; }
+.pe-filter .pe-stufen { margin: 0; }
+.pe-stufen button:disabled { opacity: .5; cursor: default; }
+.pe-stufe1 .pe-name { font-size: 1.04rem; }
+.pe-stufe3 .pe-name { font-size: .86rem; }
+.pe-stufe3 .pe-leben { height: 7px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pe-neu { animation: pe-auftauchen .45s ease-out; }
+  @keyframes pe-auftauchen { from { opacity: 0; transform: scale(.7); } }
+}

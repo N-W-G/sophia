@@ -2,6 +2,7 @@
 title: "Immanuel Kant"
 person:
   id: kant
+  bekanntheit: 1
   nachname: Kant
   geboren: 1724
   gestorben: 1804
@@ -122,9 +123,9 @@ In der *Kritik der praktischen Vernunft* unterscheidet Kant zwei Bedeutungen von
 
 ## Kritik und Wirkung
 
-- **Hegel:** Der kategorische Imperativ sei leer. Er prüfe nur auf Widerspruchsfreiheit und sage nicht, was inhaltlich gut ist.
+- **[Hegel](hegel.qmd):** Der kategorische Imperativ sei leer. Er prüfe nur auf Widerspruchsfreiheit und sage nicht, was inhaltlich gut ist.
 - **Rigorismus:** 1797 verteidigt Kant das Lügenverbot sogar gegenüber einem Mörder, der nach dem Versteck eines Freundes fragt. Kritiker halten eine Ethik ohne Blick auf die Folgen deshalb für unmenschlich.
-- **Utilitarismus:** Für Bentham und Mill zählen gerade die Folgen für das Wohl aller.
+- **Utilitarismus:** Für [Bentham](bentham.qmd) und Mill zählen gerade die Folgen für das Wohl aller.
 - **Rassismus:** In Vorlesungen und kleineren Schriften stuft Kant Menschen nach „Racen“ ab. Wie das zu seiner Moralphilosophie steht, wird heute diskutiert.
 - **Wirkung:** Der Begriff der Menschenwürde im Grundgesetz wird oft mit der Selbstzweckformel erläutert. Rawls und Habermas führen Kants Ansatz weiter.
 

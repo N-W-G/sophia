@@ -2,6 +2,7 @@
 title: "Hannah Arendt"
 person:
   id: arendt
+  bekanntheit: 1
   nachname: Arendt
   geboren: 1906
   gestorben: 1975

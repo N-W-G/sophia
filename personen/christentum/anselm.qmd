@@ -2,6 +2,7 @@
 title: "Anselm von Canterbury"
 person:
   id: anselm
+  bekanntheit: 2
   geboren: 1033
   gestorben: 1109
   lebensdaten: "um 1033–1109"

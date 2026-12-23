@@ -1,0 +1,89 @@
+---
+title: "Dorothee Sölle"
+person:
+  id: soelle
+  bekanntheit: 3
+  nachname: Sölle
+  geboren: 1929
+  gestorben: 2003
+  lebensdaten: "1929–2003"
+  orte: "Köln, New York, Hamburg"
+  epoche: moderne
+  richtungen: [politische-theologie, moderne-theologie]
+  kurz: "Gott hat keine anderen Hände als unsere. Beten und politisch handeln gehören zusammen."
+  abstract: "Sölle war evangelische Theologin, Dichterin und Aktivistin. Nach Auschwitz kann sie an keinen Gott mehr glauben, der von oben alles lenkt. Gott ist auf uns angewiesen und leidet mit den Opfern. Glaube wird deshalb politisch: gegen Krieg, Armut und Unterdrückung. Zugleich suchte sie die Mystik. In Deutschland bekam sie nie einen ordentlichen Lehrstuhl."
+  werke:
+    - titel: "Stellvertretung"
+      jahr: "1965"
+      inhalt: "Ein Kapitel Theologie nach dem „Tode Gottes“: Christus vertritt den abwesenden Gott bei uns, und wir sollen es auch tun."
+    - titel: "Leiden"
+      jahr: "1973"
+      inhalt: "Gegen einen Gott, der Leid schickt, und gegen Christen, die es bloß hinnehmen."
+    - titel: "Mystik und Widerstand"
+      jahr: "1997"
+      inhalt: "Spätes Hauptwerk. Wer Gott erfährt, kann sich mit Unrecht nicht abfinden."
+  verwandt:
+    - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Von ihm übernimmt sie den ohnmächtigen Gott und den Glauben mitten in der Welt."}
+    - {name: "Hans Jonas", art: aehnlich, text: "Auch bei ihm liegt es nach Auschwitz am Menschen, was aus Gottes Sache wird."}
+    - {name: "Rudolf Bultmann", art: kritik, text: "Er fragt nur, was der Glaube für *mich* heißt. Sölle fragt auch, was er für die Gesellschaft heißt."}
+    - {name: "Jürgen Moltmann", art: kritik, text: "Wenn der Vater den Sohn opfert, bleibt Gott auf der Seite der Täter."}
+    - {name: "Helmut Gollwitzer", art: kritik, text: "Antwortete auf *Stellvertretung*: Nicht wir vertreten Gott, er vertritt sich selbst."}
+karten:
+  soelle-haende: ["Was meint Sölle mit „Gott hat keine anderen Hände als unsere“?", "Gott greift nicht von oben ein. Er wirkt in der Welt durch Menschen, die lieben und handeln."]
+  soelle-allmacht: ["Warum gibt Sölle die Allmacht Gottes auf?", "Ein allmächtiger Gott, der Auschwitz zulässt, wäre ein Sadist. Gott war dort bei den Opfern."]
+  soelle-nachtgebet: ["Was war das Politische Nachtgebet?", "Gottesdienste in Köln ab 1968 mit Information, Gebet, Diskussion und Aufruf zum Handeln, etwa zum Vietnamkrieg."]
+karten2:
+  soelle-mystik: ["Wie verbindet sie Mystik und Widerstand?", "Wer sich mit Gott und allem Lebendigen eins weiß, kann Unterdrückung nicht hinnehmen."]
+  soelle-gehorsam: ["Warum misstraut sie dem Gehorsam?", "Der Gehorsam, den die Kirche lehrte, half auch den Nationalsozialisten. Gott wolle keine Untertanen."]
+  soelle-einwand: ["Welchen Einwand gibt es gegen Sölles Gottesbild?", "Wenn alles an uns hängt, was bleibt den Toten? Und wozu dann noch von *Gott* reden?"]
+---
+
+## Leben
+
+Sölle wuchs in Köln in einer bürgerlichen Familie auf. Als junge Frau las sie das Tagebuch der Anne Frank, die im selben Jahr geboren war wie sie. Wie konnten die Deutschen das zulassen? Die Frage ließ sie nicht los. Sie wurde Lehrerin, hatte vier Kinder und heiratete in zweiter Ehe den früheren Benediktiner Fulbert Steffensky. Von 1975 bis 1987 war sie Professorin in New York. In den achtziger Jahren saß sie bei Blockaden vor Atomraketen.
+
+## Grundgedanken
+
+### Gott nach Auschwitz
+
+Wie kann man einen Gott loben, „der alles so herrlich regieret“, wenn Kinder ermordet werden? Den allmächtigen Herrscher hält Sölle für einen Götzen, der den Mächtigen gleicht. Gott ist nicht *über* dem Leid, sondern bei denen, die leiden. Er braucht uns so, wie wir ihn brauchen.
+
+::: {.mehr titel="Genauer: Vergleich"}
+| | Was wird aus Gottes Allmacht? | Was folgt daraus? |
+|---|---|---|
+| [Jonas](../philosophie/jonas.qmd) | Gott hat sie bei der Schöpfung abgegeben. | Verantwortung des Menschen |
+| [Moltmann](moltmann.qmd) | Gott leidet mit, weckt aber die Toten auf. | Hoffnung |
+| Sölle | Ein Herrschergott war immer ein falsches Bild. | politisches Handeln |
+
+**Einwand:** Wer nur auf Menschen setzt, überfordert sie. Und wer hilft denen, denen niemand mehr helfen kann? Mehr unter [Theodizee](../../denkrichtungen/theologie.qmd#theodizee).
+:::
+
+### Politisch beten
+
+Beim *Politischen Nachtgebet* in Köln kamen ab 1968 Hunderte. Theologisches Nachdenken ohne politische Folgen, meinte Sölle, komme einer Heuchelei gleich. Wer für Hungernde betet, muss auch fragen, warum sie hungern.
+
+### Mystik und Widerstand
+
+Mystik ist für sie nichts für besondere Fromme. Staunen über einen Baum, Musik, Liebe: Darin sind wir mehr als Käufer und Rädchen. Wer das erlebt hat, sagt Nein zu dem, was Leben zerstört. Siehe [Mystik](../../denkrichtungen/theologie.qmd#mystik).
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Zu politisch:** Vielen war sie eine Aktivistin mit Bibel. Ihr Lob für sozialistische Bewegungen gilt manchen als blind.
+- **Vergleiche mit Auschwitz**, etwa für die Armut im Süden, waren schon damals sehr umstritten.
+- **Wirkung:** [Feministische und Befreiungstheologie](../../denkrichtungen/theologie.qmd#befreiungs--und-feministische-theologie), Friedensbewegung, Kirchentage. Ihre Gedichte werden bis heute in Gottesdiensten gelesen.
+
+## Lückentext
+
+::: {.lueckentext extra="Augen|Gehorsam|Wissenschaft"}
+Nach [Auschwitz]{.luecke} glaubt Sölle nicht mehr an einen [allmächtigen]{.luecke} Gott. Er hat keine anderen [Hände]{.luecke} als unsere. In Köln gründete sie mit anderen das Politische [Nachtgebet]{.luecke}. Ihr spätes Hauptwerk heißt [Mystik]{.luecke} *und Widerstand*.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Dorothee Sölle"}
+:::

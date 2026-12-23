@@ -79,7 +79,7 @@ Auf dem Weg zur Schule siehst du ein kleines Kind in einem flachen Teich ertrink
 
 ::: {.entscheidung frage="Bist du zur Spende genauso verpflichtet wie zum Retten?"}
 ::: {.wahl titel="Ja, es ist dasselbe"}
-So sieht es **Peter Singer**: Wer etwas Schlimmes verhindern kann, ohne etwas von vergleichbarer Bedeutung zu opfern, soll es tun. Wie weit weg jemand ist, ändert daran nichts.
+So sieht es **[Peter Singer](../personen/philosophie/singer.qmd)**: Wer etwas Schlimmes verhindern kann, ohne etwas von vergleichbarer Bedeutung zu opfern, soll es tun. Wie weit weg jemand ist, ändert daran nichts.
 
 **Gegen dich:** Nach der ersten Spende stirbt wieder ein Kind. Wann darfst du aufhören? Für den Kinobesuch bliebe nie Geld übrig.
 :::

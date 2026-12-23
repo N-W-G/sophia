@@ -24,7 +24,7 @@ karten2:
 
 | Beweis | Ausgangspunkt | Fürsprecher | Kritiker |
 |---|---|---|---|
-| **ontologisch** (*a priori*) | der Begriff Gottes | [Anselm](../personen/christentum/anselm.qmd), [Descartes](../personen/philosophie/descartes.qmd), Leibniz, Gödel, Plantinga | Gaunilo, Thomas, Hume, Kant |
+| **ontologisch** (*a priori*) | der Begriff Gottes | [Anselm](../personen/christentum/anselm.qmd), [Descartes](../personen/philosophie/descartes.qmd), [Leibniz](../personen/philosophie/leibniz.qmd), Gödel, Plantinga | Gaunilo, Thomas, Hume, Kant |
 | **kosmologisch** (*a posteriori*) | die Existenz der Welt | Aristoteles, Thomas, Leibniz, Craig | Hume, Kant, Russell |
 | **teleologisch** (*a posteriori*) | die Ordnung der Natur | Thomas, Paley, Swinburne | Hume, Kant, Darwin, Dawkins |
 | **moralisch** (praktisch) | das moralische Bewusstsein | Kant, Newman, Lewis, Adams | Nietzsche, [Freud](../personen/philosophie/freud.qmd), Mackie |
@@ -126,7 +126,7 @@ Kant hat zwei Einwände (B 620 bis 630).
 :::
 
 ::: {.zug .antwort}
-**Hegel:** Der Vergleich mit Talern passt nicht. Bei endlichen Dingen sind Begriff und Sein verschieden, bei Gott gerade nicht.
+**[Hegel](../personen/philosophie/hegel.qmd):** Der Vergleich mit Talern passt nicht. Bei endlichen Dingen sind Begriff und Sein verschieden, bei Gott gerade nicht.
 
 **Norman Malcolm** und **Alvin Plantinga** (*The Nature of Necessity*, 1974) weichen auf *notwendige* Existenz aus: Wenn ein notwendiges Wesen überhaupt möglich ist, dann existiert es. **Kurt Gödel** hat diese Form logisch streng ausgearbeitet.
 
@@ -171,7 +171,7 @@ Plantinga räumt das ein. Sein Beweis zwinge niemanden. Er zeige aber, dass es *
 3. Die Reihe der Ursachen kann nicht ohne Anfang sein, sonst käme sie nicht in Gang.
 4. Also gibt es etwas Erstes, Unverursachtes, Notwendiges. Das nennen alle Gott.
 
-**Leibniz** fragt grundsätzlicher: Warum gibt es überhaupt etwas und nicht vielmehr nichts? Alles braucht einen zureichenden Grund, auch die Welt im Ganzen.
+**[Leibniz](../personen/philosophie/leibniz.qmd)** fragt grundsätzlicher: Warum gibt es überhaupt etwas und nicht vielmehr nichts? Alles braucht einen zureichenden Grund, auch die Welt im Ganzen.
 
 ::: {.mehr titel="Genauer: Die drei Wege und die Frage von Leibniz"}
 **Bewegung.** *Bewegung* meint jede Veränderung: Etwas wird, was es vorher nur werden *konnte*. Holz kann heiß werden, aber nur durch etwas, das schon heiß ist. Nichts bringt sich selbst vom Können zum Sein.
@@ -403,7 +403,7 @@ Man kann auch bei Schritt 2 ansetzen. Vielleicht verlangt die Moral nur, dass wi
 ::: {.mehr titel="Genauer: Kants Antwort und Camus"}
 Kant antwortet Wizenmann in einer Fußnote der *Kritik der praktischen Vernunft*. Bei einer *Neigung* wie der Verliebtheit gibt er ihm recht. Hier liege aber ein Bedürfnis der *Vernunft* vor. Es komme aus einem Gesetz, das für alle gilt, nicht aus persönlichen Wünschen.
 
-Ein Gegenbild bietet **Albert Camus**: In *Die Pest* (1947) kämpft der Arzt Rieux gegen die Seuche, ohne an Gott oder einen Sieg zu glauben. Für ihn genügt es, das Nötige zu tun. Ob man so leben kann, ohne sich zu widersprechen, ist die eigentliche Streitfrage.
+Ein Gegenbild bietet **[Albert Camus](../personen/philosophie/camus.qmd)**: In *Die Pest* (1947) kämpft der Arzt Rieux gegen die Seuche, ohne an Gott oder einen Sieg zu glauben. Für ihn genügt es, das Nötige zu tun. Ob man so leben kann, ohne sich zu widersprechen, ist die eigentliche Streitfrage.
 :::
 :::
 
@@ -428,7 +428,7 @@ Im Dialog *Euthyphron* (10a) fragt Sokrates nach dem *Frommen*: Lieben die Gött
 - **Gut, weil Gott es will.** Dann hätte Gott auch Grausamkeit gebieten können, und sie wäre gut. Außerdem sagt „Gott ist gut“ dann nichts mehr, nur noch: Gott will, was er will.
 - **Gott will es, weil es gut ist.** Dann gibt es einen Maßstab, nach dem Gott sich richtet. Diesen Maßstab könnten wir auch ohne ihn erkennen.
 
-Als biblischer Prüfstein dient oft die Erzählung von Abraham, der seinen Sohn opfern soll (Genesis 22). Kant meint, Abraham hätte zweifeln müssen, ob diese Stimme wirklich von Gott kommt. Kierkegaard sieht in Abraham gerade das Vorbild des Glaubens.
+Als biblischer Prüfstein dient oft die Erzählung von Abraham, der seinen Sohn opfern soll (Genesis 22). Kant meint, Abraham hätte zweifeln müssen, ob diese Stimme wirklich von Gott kommt. [Kierkegaard](../personen/philosophie/kierkegaard.qmd) sieht in Abraham gerade das Vorbild des Glaubens.
 :::
 :::
 
@@ -458,7 +458,7 @@ Adams (*Finite and Infinite Goods*, 1999) trennt zwei Dinge:
 
 ### Pascals Wette
 
-Blaise Pascal (*Pensées*, postum 1670) will nicht beweisen, dass Gott existiert. Er fragt, worauf man setzen soll:
+[Blaise Pascal](../personen/philosophie/pascal.qmd) (*Pensées*, postum 1670) will nicht beweisen, dass Gott existiert. Er fragt, worauf man setzen soll:
 
 | | Gott existiert | Gott existiert nicht |
 |---|---|---|
@@ -472,7 +472,7 @@ Blaise Pascal (*Pensées*, postum 1670) will nicht beweisen, dass Gott existiert
 Zwingend überzeugt hat keiner von ihnen. Trotzdem sind sie nicht wertlos:
 
 - **Theistische Sicht:** Sie zeigen, dass Glaube vernünftig sein kann. [Anselm](../personen/christentum/anselm.qmd) schrieb für Glaubende, die verstehen wollten, was sie glauben (*fides quaerens intellectum*).
-- **Kritik aus der Theologie:** Pascal unterscheidet den Gott der Philosophen vom Gott Abrahams, Isaaks und Jakobs. [Karl Barth](../personen/christentum/barth.qmd) lehnt natürliche Theologie ganz ab. [Bonhoeffer](../personen/christentum/bonhoeffer.qmd) schreibt: „Einen Gott, den ‚es gibt‘, gibt es nicht.“
+- **Kritik aus der Theologie:** [Pascal](../personen/philosophie/pascal.qmd) unterscheidet den Gott der Philosophen vom Gott Abrahams, Isaaks und Jakobs. [Karl Barth](../personen/christentum/barth.qmd) lehnt natürliche Theologie ganz ab. [Bonhoeffer](../personen/christentum/bonhoeffer.qmd) schreibt: „Einen Gott, den ‚es gibt‘, gibt es nicht.“
 - **Umgekehrt:** Dass die Beweise scheitern, beweist nicht, dass es keinen Gott gibt. Das bekannteste Argument *gegen* Gott ist die [Theodizee](../denkrichtungen/theologie.qmd#theodizee).
 
 ## Üben

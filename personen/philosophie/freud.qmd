@@ -2,6 +2,7 @@
 title: "Sigmund Freud"
 person:
   id: freud
+  bekanntheit: 1
   nachname: Freud
   geboren: 1856
   gestorben: 1939
@@ -114,7 +115,7 @@ Freud setzt auf Wissenschaft. Er nennt sie keine Illusion, denn sie lässt sich 
 ## Kritik und Wirkung
 
 - **Wissenschaftlich:** Viele Annahmen, etwa über die Entwicklung der Sexualität, sind nicht belegt. [Popper](popper.qmd) hält die Lehre für nicht prüfbar.
-- **Frauenbild:** Freud beschreibt Mädchen als unvollständige Jungen. Simone de Beauvoir und andere haben das scharf kritisiert.
+- **Frauenbild:** Freud beschreibt Mädchen als unvollständige Jungen. [Simone de Beauvoir](beauvoir.qmd) und andere haben das scharf kritisiert.
 - **Zu optimistisch:** Auch im Namen der Wissenschaft wurde Schreckliches getan. Pfister hielt Freud vor, *seine* Hoffnung sei die Illusion.
 - **Wirkung:** Dass uns nicht alles bewusst ist, was uns lenkt, bestreitet heute kaum jemand. Freud prägte Therapie, Literatur, Film und unsere Alltagssprache.
 

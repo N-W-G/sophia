@@ -1,0 +1,109 @@
+---
+title: "Stoiker"
+person:
+  id: stoiker
+  bekanntheit: 2
+  geboren: -334
+  gestorben: 180
+  lebensdaten: "um 300 v. Chr. bis 180 n. Chr."
+  orte: "Athen, Rom, Nikopolis"
+  epoche: antike
+  richtungen: [stoa]
+  kurz: "Unterscheide, was du ändern kannst und was nicht. Glücklich macht allein ein vernünftiger, guter Charakter."
+  abstract: "Die Stoa ist eine Philosophenschule, die Zenon von Kition um 300 v. Chr. in Athen gründete. Bekannt sind vor allem drei Römer: der Politiker Seneca, der ehemalige Sklave Epiktet und der Kaiser Mark Aurel. Nur die Tugend ist gut, alles andere ist gleichgültig. Die Welt wird von einer Vernunft gelenkt, dem *Logos*. Weil alle Menschen an ihr teilhaben, sind alle Bürger einer gemeinsamen Welt."
+  werke:
+    - titel: "Epiktet: Handbüchlein der Moral"
+      jahr: "um 125"
+      inhalt: "Kurze Regeln für den Alltag, aufgeschrieben von seinem Schüler Arrian. Gleich der erste Satz unterscheidet, was in unserer Macht steht und was nicht. Bester Einstieg."
+      extern: {name: "Englische Übersetzung bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/45109"}
+    - titel: "Seneca: Briefe an Lucilius"
+      jahr: "um 62–65"
+      inhalt: "124 Briefe über Zeit, Freundschaft, Reichtum, Tod und den Umgang mit Sklaven. Schon der erste Brief mahnt, die eigene Zeit nicht zu verschwenden."
+    - titel: "Mark Aurel: Selbstbetrachtungen"
+      jahr: "um 170–180"
+      inhalt: "Notizen eines Kaisers an sich selbst, zum Teil im Feldlager geschrieben und nie zur Veröffentlichung bestimmt."
+  verwandt:
+    - {name: "Sokrates", art: aehnlich, text: "Vorbild der Stoiker: Er blieb auch vor dem Tod ruhig, und Tugend war ihm wichtiger als das Leben."}
+    - {name: "Vorsokratiker", art: aehnlich, text: "Von Heraklit stammt der Gedanke eines *Logos*, der alles ordnet."}
+    - {name: "Baruch de Spinoza", art: aehnlich, text: "Auch bei ihm wird frei, wer die Notwendigkeit versteht."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Auch für ihn ist nur eines ohne Einschränkung gut. Er nennt es den guten Willen."}
+    - {name: "Epikur", art: kritik, text: "Sucht ebenfalls Seelenruhe, aber durch Lust und Rückzug statt durch Pflicht."}
+    - {name: "Augustinus", art: kritik, text: "Niemand macht sich aus eigener Kraft glücklich, dazu braucht es Gnade."}
+karten:
+  stoa-macht: ["Was unterscheidet Epiktet als Erstes?", "Was in unserer Macht steht (Urteile, Wünsche, Handeln) und was nicht (Körper, Besitz, Ruf, Tod)."]
+  stoa-urteil: ["Was beunruhigt nach Epiktet die Menschen?", "Nicht die Dinge selbst, sondern ihre Urteile über die Dinge."]
+  stoa-gut: ["Was ist für die Stoiker allein gut?", "Die Tugend. Gesundheit und Reichtum darf man vorziehen, zum Glück braucht man sie nicht."]
+  stoa-drei: ["Welche drei römischen Stoiker sollte man kennen?", "Seneca (Politiker), Epiktet (ehemaliger Sklave), Mark Aurel (Kaiser)."]
+karten2:
+  stoa-apatheia: ["Was heißt *Apatheia* in der Stoa?", "Freiheit von Leidenschaften, die auf falschen Urteilen beruhen. Nicht Gefühllosigkeit."]
+  stoa-kosmos: ["Was bedeutet Kosmopolitismus bei den Stoikern?", "Alle Menschen haben Anteil an der Vernunft und sind deshalb Bürger *einer* Welt."]
+  stoa-schicksal: ["Glauben die Stoiker an ein Schicksal?", "Ja, alles folgt aus Ursachen. Frei ist, wie wir uns dazu stellen."]
+  stoa-kritik: ["Nenne einen Einwand gegen die Stoa.", "Wer Unrecht innerlich hinnimmt, ändert es vielleicht nicht. Und Trauer um Freunde ist nicht bloß ein Denkfehler."]
+---
+
+## Wer sie waren
+
+Der Name kommt von einer bemalten Säulenhalle in Athen, der *Stoa poikile*. Dort lehrte Zenon. Von den ersten Stoikern sind nur Bruchstücke erhalten. Ganze Bücher haben wir von den drei Römern:
+
+| Wer | Leben |
+|---|---|
+| **Seneca** († 65) | Erzieher und Berater Kaiser Neros. Reich und mächtig. Nero zwang ihn zur Selbsttötung. |
+| **Epiktet** (um 50–138) | Kam als Sklave nach Rom, wurde freigelassen und gründete später in Nikopolis eine Schule. |
+| **Mark Aurel** (121–180) | Römischer Kaiser, führte lange Kriege an der Donau. |
+
+Ein Sklave und ein Kaiser mit derselben Philosophie: Das passt zu ihrer Lehre, dass die äußere Lage nicht entscheidet.
+
+## Grundgedanken
+
+### Was in deiner Macht steht
+
+> Nicht die Dinge selbst beunruhigen die Menschen, sondern die Meinungen und die Urteile über die Dinge.
+>
+> Epiktet, *Handbüchlein der Moral*, 5
+
+Ob dich jemand mag, ob du krank wirst, wie das Wetter ist: Das liegt nicht bei dir. Deine Urteile und Entscheidungen liegen bei dir. Wer sein Glück an das Erste hängt, ist immer abhängig. **Beispiel:** Eine schlechte Note ist geschehen. Ob sie „eine Katastrophe“ ist, ist dein Urteil. Wie du weiterlernst, ist deine Entscheidung.
+
+::: {.mehr titel="Genauer"}
+Die moderne *kognitive Verhaltenstherapie* beruft sich auf diesen Gedanken: Gefühle hängen davon ab, wie wir eine Lage deuten.
+
+**Einwand:** Nicht jedes Leid ist ein falsches Urteil. Wer hungert oder misshandelt wird, hat ein echtes Problem. Die Grenze ist auch oft unscharf: Meine Gesundheit kann ich nicht bestimmen, aber beeinflussen.
+:::
+
+### Nur die Tugend ist gut
+
+Geld kann man gut oder schlecht gebrauchen, also ist es selbst weder gut noch schlecht. Immer gut ist nur der Charakter: Klugheit, Gerechtigkeit, Tapferkeit, Mäßigung. Gesundheit darf man vorziehen, aber sie gehört nicht zum Glück.
+
+### Eine Welt für alle
+
+Die Natur ist von Vernunft durchzogen. „Der Natur gemäß leben“ heißt deshalb vernünftig leben. Weil alle Menschen diese Vernunft haben, gehören alle zusammen, auch über Grenzen und Stände hinweg. Seneca schreibt, man solle Sklaven wie Mitmenschen behandeln.
+
+::: {.mehr titel="Genauer: Naturrecht und Menschenwürde"}
+Aus der Stoa stammt der Gedanke eines *Naturrechts*, das überall gilt, egal was die Gesetze sagen. Über Cicero und das Christentum wirkte er auf die Menschenrechte. Die Sklaverei abschaffen wollten die Stoiker allerdings nicht. Martha Nussbaum lobt ihren Kosmopolitismus und kritisiert, dass sie materielle Not zu leicht nehmen.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Zu hart?** Epiktet rät, beim Kuss an die Sterblichkeit des eigenen Kindes zu denken. Vielen ist das zu kühl.
+- **Zu passiv?** Mark Aurel und Seneca handelten politisch. Trotzdem kann die Lehre dazu dienen, sich mit Unrecht abzufinden.
+- **Glaubwürdigkeit:** Seneca predigte Genügsamkeit und war einer der reichsten Männer Roms.
+- **Wirkung:** Kirchenväter, [Spinoza](spinoza.qmd), Kant und heute viele Ratgeber. Mehr unter [Hedonismus und Stoa](../../denkrichtungen/ethik.qmd#hedonismus-und-stoa).
+
+## Lückentext
+
+::: {.lueckentext extra="Lust|Platon|Reichtum"}
+Gegründet wurde die Stoa von [Zenon]{.luecke}. Nicht die Dinge beunruhigen uns, sondern unsere [Urteile]{.luecke auch="Meinungen"} über sie. Gut ist allein die [Tugend]{.luecke}. Alles lenkt eine Weltvernunft, der [Logos]{.luecke}. Ein Stoiker war Sklave, nämlich [Epiktet]{.luecke}, ein anderer [Kaiser]{.luecke}: Mark Aurel.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Stoiker"}
+:::
+
+## Zum Weiterlesen
+
+[Stoicism](https://plato.stanford.edu/entries/stoicism/) in der Stanford Encyclopedia of Philosophy

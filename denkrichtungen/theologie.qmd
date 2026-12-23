@@ -92,15 +92,15 @@ Man muss die Gegenseite also erst so stark wie möglich machen. Als Übung für 
 
 | Person | Standpunkt | Werk |
 |---|---|---|
-| Friedrich Schleiermacher | Religion ist Gefühl, nicht Wissen oder Moral: das Gefühl schlechthinniger Abhängigkeit. | *Über die Religion* (1799), *Der christliche Glaube* (1821/22) |
-| Søren Kierkegaard | Glaube ist ein Sprung, kein Beweis. | *Furcht und Zittern* (1843) |
+| [Friedrich Schleiermacher](../personen/christentum/schleiermacher.qmd) | Religion ist Gefühl, nicht Wissen oder Moral: das Gefühl schlechthinniger Abhängigkeit. | *Über die Religion* (1799), *Der christliche Glaube* (1821/22) |
+| [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd) | Glaube ist ein Sprung, kein Beweis. | *Furcht und Zittern* (1843) |
 | [Karl Barth](../personen/christentum/barth.qmd) | Gott ist der ganz Andere und wird nur durch Offenbarung erkannt. | *Der Römerbrief* (1919, neu 1922) |
-| Rudolf Bultmann | Das Neue Testament muss entmythologisiert werden. | *Neues Testament und Mythologie* (1941) |
+| [Rudolf Bultmann](../personen/christentum/bultmann.qmd) | Das Neue Testament muss entmythologisiert werden. | *Neues Testament und Mythologie* (1941) |
 | Paul Tillich | Gott ist das, was uns unbedingt angeht. | *Systematische Theologie* (1951–1963) |
 | [Dietrich Bonhoeffer](../personen/christentum/bonhoeffer.qmd) | Christsein heißt Nachfolge in der Welt. | *Nachfolge* (1937), *Widerstand und Ergebung* (postum 1951) |
-| Karl Rahner | Jeder Mensch ist auf Gott hin offen. | *Grundkurs des Glaubens* (1976) |
-| Dorothee Sölle | Gott leidet mit und braucht unser Handeln. | *Leiden* (1973) |
-| Hans Küng | Ohne Frieden zwischen Religionen kein Weltfrieden. | *Projekt Weltethos* (1990) |
+| [Karl Rahner](../personen/christentum/rahner.qmd) | Jeder Mensch ist auf Gott hin offen. | *Grundkurs des Glaubens* (1976) |
+| [Dorothee Sölle](../personen/christentum/soelle.qmd) | Gott leidet mit und braucht unser Handeln. | *Leiden* (1973) |
+| [Hans Küng](../personen/christentum/kueng.qmd) | Ohne Frieden zwischen Religionen kein Weltfrieden. | *Projekt Weltethos* (1990) |
 
 ::: {.mehr titel="Der große Streit: Wo fängt Theologie an?"}
 **Der Grundkonflikt:** Kann man beim Menschen anfangen, um von Gott zu reden?
@@ -142,7 +142,7 @@ Barth übernimmt damit Feuerbachs Kritik und richtet sie gegen die *Religion*. D
 | [Sigmund Freud](../personen/philosophie/freud.qmd) | Religion ist eine Illusion aus kindlichen Wünschen. | *Die Zukunft einer Illusion* (1927) |
 | Richard Dawkins | Religion ist unvernünftig und schädlich. | *Der Gotteswahn* (2006) |
 
-**Einwände:** Dass sich jemand etwas wünscht, beweist nicht, dass es das nicht gibt. Hans Küng erkennt die Kritik an falschen Gottesbildern an, bestreitet aber den Schluss auf den Atheismus.
+**Einwände:** Dass sich jemand etwas wünscht, beweist nicht, dass es das nicht gibt. [Hans Küng](../personen/christentum/kueng.qmd) erkennt die Kritik an falschen Gottesbildern an, bestreitet aber den Schluss auf den Atheismus.
 
 ::: {.mehr titel="Genauer: Von Feuerbach zu Freud"}
 **Feuerbach genauer:** Der Mensch ist schwach, unwissend und sterblich. Also denkt er sich ein Wesen, das allmächtig, allwissend und ewig ist. Je reicher er Gott macht, desto ärmer wird er selbst. Holt er sich diese Eigenschaften zurück, kann er sie *unter Menschen* leben: Aus „Gott ist die Liebe“ wird „Die Liebe ist göttlich“.
@@ -159,10 +159,10 @@ Barth übernimmt damit Feuerbachs Kritik und richtet sie gegen die *Religion*. D
 [Epikur](../personen/philosophie/epikur.qmd) wird die Zuspitzung zugeschrieben: Will Gott das Übel nicht verhindern, ist er nicht gut. Kann er es nicht, ist er nicht allmächtig. Einige Antworten:
 
 - **Freier Wille:** Das Böse kommt von den Geschöpfen (Augustinus, Alvin Plantinga). Offen bleibt das Leid durch Krankheit und Naturgewalt.
-- **Beste mögliche Welt:** Gott konnte keine bessere schaffen (Leibniz). Voltaire verspottet das in *Candide* (1759).
+- **Beste mögliche Welt:** Gott konnte keine bessere schaffen ([Leibniz](../personen/philosophie/leibniz.qmd)). Voltaire verspottet das in *Candide* (1759).
 - **Reifung:** Leid lässt Menschen wachsen (John Hick). Das rechtfertigt sinnloses Leid nicht.
 - **Verzicht auf Allmacht:** Nach Auschwitz kann Gott nicht als allmächtig gedacht werden ([Hans Jonas](../personen/philosophie/jonas.qmd), *Der Gottesbegriff nach Auschwitz*, 1984).
-- **Mitleidender Gott:** Gott leidet am Kreuz mit (Jürgen Moltmann, *Der gekreuzigte Gott*, 1972).
+- **Mitleidender Gott:** Gott leidet am Kreuz mit ([Jürgen Moltmann](../personen/christentum/moltmann.qmd), *Der gekreuzigte Gott*, 1972).
 
 ::: {.mehr titel="Genauer: Logisches Problem, Hiob und Protest"}
 **Zwei Fassungen**

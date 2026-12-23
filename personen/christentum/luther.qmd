@@ -2,6 +2,7 @@
 title: "Martin Luther"
 person:
   id: luther
+  bekanntheit: 1
   nachname: Luther
   geboren: 1483
   gestorben: 1546

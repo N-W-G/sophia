@@ -2,6 +2,7 @@
 title: "Jean-Jacques Rousseau"
 person:
   id: rousseau
+  bekanntheit: 1
   nachname: Rousseau
   geboren: 1712
   gestorben: 1778

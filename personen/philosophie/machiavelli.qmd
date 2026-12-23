@@ -1,0 +1,101 @@
+---
+title: "Niccolò Machiavelli"
+person:
+  id: machiavelli
+  bekanntheit: 2
+  nachname: Machiavelli
+  geboren: 1469
+  gestorben: 1527
+  lebensdaten: "1469–1527"
+  orte: "Florenz"
+  epoche: fruehe-neuzeit
+  richtungen: [politische-theorie]
+  kurz: "Beschreibt, wie Politik wirklich funktioniert, und nicht, wie sie sein sollte."
+  abstract: "Machiavelli war Diplomat der Republik Florenz. In *Der Fürst* fragt er, wie man Macht gewinnt und behält. Ein Herrscher muss notfalls auch Böses tun können. Damit trennt er Politik und Moral, was ihm einen schlechten Ruf einbrachte. In den *Discorsi* zeigt er sich als Freund der Republik. Viele sehen in ihm den Begründer der modernen Politikwissenschaft."
+  werke:
+    - titel: "Der Fürst (Il Principe)"
+      jahr: "1513, gedruckt 1532"
+      inhalt: "26 kurze Kapitel, einem Medici gewidmet. Berühmt sind die Kapitel 15 bis 18: Warum ein Fürst lernen muss, nicht gut zu sein, ob es besser ist, geliebt oder gefürchtet zu werden, und wann er sein Wort brechen darf. Kapitel 25 handelt von Glück und Tüchtigkeit."
+      extern: {name: "Englische Übersetzung bei Project Gutenberg", url: "https://www.gutenberg.org/ebooks/1232"}
+    - titel: "Discorsi"
+      jahr: "um 1513–1519, gedruckt 1531"
+      inhalt: "Gedanken über die Geschichte Roms nach Livius. Machiavelli erklärt, was eine Republik stark macht: gute Gesetze, Bürger mit Gemeinsinn und sogar Streit zwischen Volk und Adel."
+  verwandt:
+    - {name: "Thomas Hobbes", art: aehnlich, text: "Betrachtet den Menschen ebenso nüchtern. Er begründet aber, *warum* wir gehorchen sollen."}
+    - {name: "Friedrich Nietzsche", art: aehnlich, text: "Schätzte an ihm den Mut, die Wirklichkeit ohne Beschönigung zu sehen."}
+    - {name: "Jean-Jacques Rousseau", art: aehnlich, text: "Hielt den *Fürsten* für ein Buch, das in Wahrheit das Volk über die Tricks der Herrscher aufklärt."}
+    - {name: "Aristoteles", art: kritik, text: "Politik soll das gute Leben ermöglichen. Ethik und Politik gehören zusammen."}
+    - {name: "Immanuel Kant", art: kritik, text: "Wahre Politik könne keinen Schritt tun, ohne vorher der Moral gehuldigt zu haben."}
+    - {name: "Thomas Morus", art: kritik, text: "Schrieb fast gleichzeitig *Utopia*, den Entwurf eines idealen Staates."}
+karten:
+  machi-neu: ["Was ist neu an Machiavellis Blick auf die Politik?", "Er beschreibt die wirkliche Politik, nicht einen idealen Staat, und misst Handlungen am Erfolg für den Staat."]
+  machi-furcht: ["Soll ein Fürst geliebt oder gefürchtet werden?", "Am besten beides. Geht das nicht, ist Furcht sicherer. Hass muss er vermeiden."]
+  machi-fuchs: ["Wofür stehen Fuchs und Löwe?", "Für List und Stärke. Der Fuchs erkennt die Fallen, der Löwe schreckt die Wölfe ab."]
+  machi-virtu: ["Was sind *Virtù* und *Fortuna*?", "*Virtù*: Tüchtigkeit und Tatkraft. *Fortuna*: das unberechenbare Glück, dem man vorbauen kann wie einem Fluss mit Dämmen."]
+karten2:
+  machi-republik: ["Was spricht dagegen, in ihm nur einen Lehrer der Tyrannen zu sehen?", "In den *Discorsi* lobt er die Republik. Er diente ihr selbst und wurde dafür gefoltert."]
+  machi-machiav: ["Was meint man heute mit „machiavellistisch“?", "Rücksichtslos auf Macht aus. Das gibt nur einen Teil seines Denkens wieder."]
+  machi-zweck: ["Steht „Der Zweck heiligt die Mittel“ bei Machiavelli?", "Nicht in dieser Form. Er schreibt, dass man bei Fürsten auf den Erfolg sieht (Kapitel 18)."]
+  machi-weber: ["Welches Problem Machiavellis greift Max Weber auf?", "Dass Politik mit Gewalt zu tun hat und wer sie betreibt, mit reiner Gesinnung nicht auskommt."]
+---
+
+## Leben
+
+Machiavelli arbeitete vierzehn Jahre für die Republik Florenz. Er reiste als Gesandter zum französischen König und zu Cesare Borgia, dessen Härte ihn beeindruckte. 1512 kehrten die Medici an die Macht zurück. Er verlor sein Amt, wurde 1513 als angeblicher Verschwörer verhaftet und gefoltert. Danach lebte er auf seinem Landgut und schrieb.
+
+::: {.mehr titel="Ein Brief vom Landgut"}
+Im Dezember 1513 beschreibt er seinem Freund Francesco Vettori seinen Tag. Vormittags ärgert er sich mit Holzfällern, nachmittags spielt er im Wirtshaus. Abends zieht er festliche Kleider an und liest die antiken Autoren. Er befragt sie, und sie antworten ihm. Aus diesen Gesprächen sei ein kleines Buch über Fürstenherrschaft entstanden.
+:::
+
+## Grundgedanken
+
+### Wie es ist, nicht wie es sein soll
+
+Viele haben sich Staaten ausgedacht, die es nie gab. Machiavelli will der *wirklichen Wahrheit der Sache* folgen. Und die ist unbequem: Wer unter vielen Schlechten immer nur gut sein will, geht zugrunde.
+
+> Daher muss ein Fürst, der sich behaupten will, lernen, auch nicht gut zu sein, und dies anwenden oder nicht anwenden, je nach der Notwendigkeit.
+>
+> *Der Fürst*, Kapitel 15 (eigene Übersetzung nach der englischen Fassung)
+
+::: {.mehr titel="Genauer: Ist das unmoralisch?"}
+- **Lesart 1, Lehrer des Bösen:** Er rät zu Betrug und Grausamkeit.
+- **Lesart 2, Realist:** Er nennt das Böse weiterhin böse. Er sagt nur, dass es manchmal nötig ist, damit nicht der ganze Staat zerfällt. Eine schnelle Härte kann weniger Leid bringen als ein langer Bürgerkrieg.
+- **Lesart 3, Aufklärer:** Er verrät dem Volk, wie Herrscher vorgehen.
+
+In der Klausur solltest du mindestens die ersten beiden unterscheiden.
+:::
+
+### Fuchs und Löwe
+
+Ein Fürst braucht die Stärke des Löwen und die List des Fuchses. Er soll gütig, treu und fromm *erscheinen*, aber fähig sein, anders zu handeln. Geliebt zu werden ist schön, doch Liebe hängt von den anderen ab, Furcht vom Fürsten selbst. Nur gehasst werden darf er nicht. Deshalb soll er Besitz und Familien seiner Bürger in Ruhe lassen.
+
+### Glück und Tüchtigkeit
+
+*Fortuna*, das Schicksal, bestimmt ungefähr die Hälfte unseres Handelns. Sie gleicht einem reißenden Fluss. Bei Hochwasser kann man nichts tun, aber vorher kann man Dämme bauen. Diese Tatkraft nennt er *Virtù*.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Gefahr:** Wer Politik nur am Erfolg misst, kann fast alles rechtfertigen.
+- **Menschenbild:** Er hält Menschen für undankbar und wankelmütig. Stimmt das, oder macht erst schlechte Herrschaft sie so?
+- **Verbot:** 1559 kam sein Werk auf den Index der verbotenen Bücher.
+- **Wirkung:** Der Gedanke der *Staatsräson* und die nüchterne Untersuchung von Macht. Im Vergleich dazu [Max Webers](../../denkrichtungen/ethik.qmd#verantwortungs--und-diskursethik) Verantwortungsethik.
+
+## Lückentext
+
+::: {.lueckentext extra="Rom|geliebt|Wolf"}
+Machiavelli diente der Republik [Florenz]{.luecke}. Sein bekanntestes Buch heißt *Der* [Fürst]{.luecke}. Ein Herrscher soll stark sein wie ein [Löwe]{.luecke} und listig wie ein [Fuchs]{.luecke}. Es ist sicherer, [gefürchtet]{.luecke} zu werden. Das Glück nennt er [Fortuna]{.luecke}, die Tatkraft [Virtù]{.luecke auch="Virtu"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Niccolò Machiavelli"}
+:::
+
+## Zum Weiterlesen
+
+[Niccolò Machiavelli](https://plato.stanford.edu/entries/machiavelli/) in der Stanford Encyclopedia of Philosophy

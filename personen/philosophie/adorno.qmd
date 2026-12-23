@@ -1,0 +1,103 @@
+---
+title: "Theodor W. Adorno"
+person:
+  id: adorno
+  bekanntheit: 2
+  nachname: Adorno
+  geboren: 1903
+  gestorben: 1969
+  lebensdaten: "1903–1969"
+  orte: "Frankfurt am Main, New York, Los Angeles"
+  epoche: moderne
+  richtungen: [kritische-theorie]
+  kurz: "Fragt, warum die Aufklärung in Barbarei umschlagen konnte, und misstraut einer Gesellschaft, die alles gleich macht."
+  abstract: "Adorno war mit Max Horkheimer der Kopf der *Frankfurter Schule*. Im Exil schrieben beide die *Dialektik der Aufklärung*: Eine Vernunft, die nur noch beherrschen will, wird selbst zum Mythos. Unterhaltung aus der Fabrik nennt er *Kulturindustrie*. Nach Auschwitz lautet die erste Forderung an die Erziehung, dass es sich nicht wiederholt."
+  werke:
+    - titel: "Dialektik der Aufklärung"
+      jahr: "1944/47, mit Max Horkheimer"
+      inhalt: "Fünf Teile, unter anderem über Odysseus, die Kulturindustrie und den Antisemitismus."
+    - titel: "Minima Moralia"
+      jahr: "1951"
+      inhalt: "153 kurze Texte aus dem Exil über Alltag, Liebe, Wohnen und Schenken. Untertitel: *Reflexionen aus dem beschädigten Leben*."
+    - titel: "Negative Dialektik"
+      jahr: "1966"
+      inhalt: "Philosophisches Hauptwerk. Das Denken soll dem gerecht werden, was in keinen Begriff passt, dem *Nichtidentischen*."
+    - titel: "Erziehung nach Auschwitz"
+      jahr: "1966"
+      inhalt: "Radiovortrag, kurz und verständlich. Gut für den Unterricht."
+  verwandt:
+    - {name: "Karl Marx", art: aehnlich, text: "Von ihm stammt die Kritik am Kapitalismus. An die Revolution der Arbeiter glaubt Adorno nicht mehr."}
+    - {name: "Georg Wilhelm Friedrich Hegel", art: aehnlich, text: "Übernimmt die Dialektik, aber ohne versöhnlichen Schluss. Das Ganze ist für ihn das Unwahre."}
+    - {name: "Sigmund Freud", art: aehnlich, text: "Hilft ihm zu erklären, warum Menschen sich Autoritäten unterwerfen."}
+    - {name: "Jürgen Habermas", art: kritik, text: "Sein Schüler. Wer die Vernunft ganz verdächtigt, sägt den Ast ab, auf dem er sitzt."}
+    - {name: "Karl Popper", art: kritik, text: "Gegner im Positivismusstreit: Kritik brauche prüfbare Sätze und klare Sprache."}
+    - {name: "Martin Heidegger", art: kritik, text: "Adorno nennt dessen Sprache *Jargon der Eigentlichkeit*."}
+karten:
+  adorno-dialektik: ["Was ist die These der *Dialektik der Aufklärung*?", "Aufklärung sollte von Angst und Mythos befreien. Wird Vernunft bloß zum Werkzeug der Herrschaft, schlägt sie selbst in Mythos und Barbarei um."]
+  adorno-kultur: ["Was kritisiert Adorno an der Kulturindustrie?", "Filme und Musik werden wie Waren hergestellt. Sie liefern immer dasselbe und gewöhnen ans Mitmachen."]
+  adorno-auschwitz: ["Was ist nach Adorno die erste Forderung an die Erziehung?", "Dass Auschwitz nicht noch einmal sei."]
+  adorno-falsch: ["Was meint „Es gibt kein richtiges Leben im falschen“?", "In einer ungerechten Gesellschaft kann niemand privat ganz gut leben. Jeder ist verstrickt."]
+karten2:
+  adorno-instrument: ["Was ist instrumentelle Vernunft?", "Vernunft, die nur noch Mittel berechnet und nicht mehr fragt, ob die Zwecke vernünftig sind."]
+  adorno-nichtident: ["Was ist das *Nichtidentische*?", "Das, was an einer Sache oder einem Menschen in keinem Begriff aufgeht."]
+  adorno-imperativ: ["Welchen neuen kategorischen Imperativ nennt Adorno?", "So zu denken und zu handeln, dass Auschwitz sich nicht wiederhole und nichts Ähnliches geschehe."]
+  adorno-odysseus: ["Wofür steht Odysseus am Mast?", "Er hört die Sirenen, kann ihnen aber nicht folgen. Um die Natur zu beherrschen, muss er sich selbst fesseln."]
+---
+
+## Leben
+
+Adorno wuchs in Frankfurt auf, der Vater war Weinhändler jüdischer Herkunft, die Mutter Sängerin. Er wollte Komponist werden und nahm in Wien Unterricht bei Alban Berg. Die Nationalsozialisten entzogen ihm die Lehrerlaubnis. Er ging nach England und 1938 in die USA. 1949 kam er zurück und leitete mit Horkheimer das Institut für Sozialforschung. Den Studenten von 1968 war er zu wenig radikal, sie störten seine Vorlesung. Er starb im Sommer 1969 im Urlaub in der Schweiz.
+
+## Grundgedanken
+
+### Wie Aufklärung umschlägt
+
+Warum versinkt die Menschheit in Barbarei, obwohl sie so viel weiß? Aufklärung wollte den Menschen die Furcht nehmen. Sie lernte, die Natur zu beherrschen. Dabei wurde alles zu Material: die Natur, dann die anderen, zuletzt man selbst. Eine Vernunft, die nur noch fragt *Wie geht das?* und nie *Wozu?*, kann auch Vernichtungslager organisieren.
+
+::: {.mehr titel="Genauer: Odysseus"}
+Odysseus will den Gesang der Sirenen hören und überleben. Er lässt sich an den Mast binden. Seinen Ruderern verstopft er die Ohren. Er siegt durch List und zahlt dafür: Er darf dem Glück nicht folgen, das er hört. Die anderen arbeiten und wissen nichts davon. Darin sehen Adorno und Horkheimer das Muster unserer Zivilisation.
+
+**Einwand von Habermas:** Es gibt nicht nur die berechnende Vernunft, sondern auch die des Gesprächs. Siehe [Jürgen Habermas](habermas.qmd).
+:::
+
+### Kulturindustrie
+
+Filme, Schlager und Serien entstehen nach Rezept. Sie versprechen Abwechslung und liefern immer dasselbe. Wer abends erschöpft zuschaut, erholt sich nur, um morgen wieder zu funktionieren.
+
+::: {.mehr titel="Heute"}
+Ein Algorithmus zeigt dir, was dem ähnelt, was du schon mochtest. Adorno fände sich bestätigt. **Einwand:** Zuschauer sind nicht so passiv, wie er meint. Sein Urteil über den Jazz gilt heute als hochmütig und schlecht informiert.
+:::
+
+### Nach Auschwitz
+
+> Es gibt kein richtiges Leben im falschen.
+>
+> *Minima Moralia*, Nr. 18
+
+Erziehung soll Menschen befähigen, nicht mitzumachen: selbst zu denken und fremdes Leid nicht kalt zu übersehen. Der Satz, nach Auschwitz ein Gedicht zu schreiben sei barbarisch, wurde heftig diskutiert. Später nahm er ihn teilweise zurück: Das Leiden habe ein Recht auf Ausdruck.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Kein Ausweg:** Wenn alles falsch ist, was soll man tun? Georg Lukács spottete, er wohne im „Grand Hotel Abgrund“.
+- **Schwer verständlich:** Adorno hielt glatte Sprache für verdächtig. Popper hielt das für Eitelkeit.
+- **Wirkung:** Politische Bildung, Medienkritik, Musik- und Kunsttheorie. Mehr unter [Kritische Theorie](../../denkrichtungen/staat.qmd#kritische-theorie).
+
+## Lückentext
+
+::: {.lueckentext extra="Popper|richtige|Wien"}
+Adorno gehört zur [Frankfurter]{.luecke} Schule. Mit Max [Horkheimer]{.luecke} schrieb er die *Dialektik der* [Aufklärung]{.luecke}. Unterhaltung als Massenware nennt er [Kulturindustrie]{.luecke}. Es gibt kein richtiges Leben im [falschen]{.luecke}. Erziehung soll dafür sorgen, dass sich [Auschwitz]{.luecke} nicht wiederholt.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Theodor W. Adorno"}
+:::
+
+## Zum Weiterlesen
+
+[Theodor W. Adorno](https://plato.stanford.edu/entries/adorno/) in der Stanford Encyclopedia of Philosophy

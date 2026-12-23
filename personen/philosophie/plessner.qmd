@@ -1,0 +1,84 @@
+---
+title: "Helmuth Plessner"
+person:
+  id: plessner
+  bekanntheit: 3
+  nachname: Plessner
+  geboren: 1892
+  gestorben: 1985
+  lebensdaten: "1892–1985"
+  orte: "Wiesbaden, Köln, Groningen, Göttingen"
+  epoche: moderne
+  richtungen: [philosophische-anthropologie]
+  kurz: "Das Tier lebt aus seiner Mitte, der Mensch kann neben sich stehen und sich selbst zusehen."
+  abstract: "Plessner beschreibt Pflanze, Tier und Mensch danach, wie sie sich zu ihrer Umwelt verhalten. Der Mensch lebt *exzentrisch*: Er ist ein Leib und hat zugleich einen Körper, zu dem er Abstand nimmt. Deshalb ist er nie ganz bei sich zu Hause und muss sein Leben erst führen. Lachen und Weinen zeigen, wo diese Haltung zusammenbricht."
+  werke:
+    - titel: "Die Stufen des Organischen und der Mensch"
+      jahr: "1928"
+      inhalt: "Hauptwerk. Führt von der Pflanze über das Tier zum Menschen und endet mit drei *anthropologischen Grundgesetzen*."
+    - titel: "Grenzen der Gemeinschaft"
+      jahr: "1924"
+      inhalt: "Warnt vor dem Wunsch nach völliger Gemeinschaft. Menschen brauchen auch Abstand, Höflichkeit und Rollen."
+    - titel: "Lachen und Weinen"
+      jahr: "1941"
+      inhalt: "Zwei Reaktionen, bei denen der Körper antwortet, weil wir selbst keine Antwort mehr finden."
+  verwandt:
+    - {name: "Arnold Gehlen", art: aehnlich, text: "Teilt den Vergleich mit dem Tier. Er beginnt aber beim Mangel."}
+    - {name: "Jean-Paul Sartre", art: aehnlich, text: "Auch bei ihm ist der Mensch nie einfach das, was er ist."}
+    - {name: "René Descartes", art: kritik, text: "Trennt Geist und Körper. Plessner beschreibt *ein* Lebewesen mit zwei Blickrichtungen auf sich."}
+karten:
+  pless-exzentrisch: ["Was ist *exzentrische Positionalität*?", "Der Mensch lebt nicht nur aus seiner Mitte, er kann sich auch von außen betrachten."]
+  pless-leib: ["Was ist der Unterschied zwischen Leib sein und Körper haben?", "Leib *sein*: Ich spüre mich von innen. Körper *haben*: Ich benutze und betrachte ihn wie ein Ding."]
+  pless-stufen: ["Wie unterscheiden sich Pflanze, Tier und Mensch?", "Pflanze: offen, ohne Mitte. Tier: lebt aus einer Mitte. Mensch: weiß auch noch, dass er aus ihr lebt."]
+karten2:
+  pless-gesetze: ["Welche drei anthropologischen Grundgesetze nennt Plessner?", "Natürliche Künstlichkeit, vermittelte Unmittelbarkeit und utopischer Standort."]
+  pless-kuenstlich: ["Was bedeutet *natürliche Künstlichkeit*?", "Es gehört zur Natur des Menschen, sich Künstliches zu schaffen: Kleidung, Werkzeug, Regeln."]
+  pless-lachen: ["Was geschieht beim Lachen und Weinen?", "Wir finden keine passende Antwort mehr. Der Körper übernimmt und antwortet für uns."]
+---
+
+## Leben
+
+Plessner studierte Medizin, Zoologie und Philosophie. 1933 verlor er seine Stelle in Köln, weil sein Vater jüdischer Herkunft war. Er ging über Istanbul in die Niederlande nach Groningen. Während der deutschen Besatzung wurde er wieder entlassen und musste sich verstecken. Nach dem Krieg kehrte er zurück und lehrte in Göttingen Soziologie.
+
+## Grundgedanken
+
+### Neben sich stehen
+
+| | Verhältnis zur Umwelt | Beispiel |
+|---|---|---|
+| **Pflanze** | ist in sie eingebettet | wächst zum Licht |
+| **Tier** | lebt aus einer Mitte, reagiert und handelt | die Katze springt nach der Maus |
+| **Mensch** | lebt aus der Mitte *und* weiß darum | „Wie sehe ich beim Springen aus?“ |
+
+Der Mensch kann auf sich blicken wie ein anderer. Das nennt Plessner *exzentrisch*, wörtlich: außerhalb der Mitte.
+
+::: {.mehr titel="Genauer: Leib und Körper"}
+Du *bist* dein Leib, wenn du tanzt und nicht nachdenkst. Du *hast* einen Körper, wenn du ihn trainierst, schminkst oder im Spiegel prüfst. Beides gehört immer zusammen. Damit umgeht Plessner den Streit, ob der Mensch aus einem oder zwei Teilen besteht. Vergleiche [Leib und Seele](../../denkrichtungen/anthropologie.qmd#leib-und-seele). Zum heutigen Umgang damit passt [Selbstoptimierung](../../religion/mensch.qmd#selbstoptimierung).
+:::
+
+### Die drei Grundgesetze
+
+1. **Natürliche Künstlichkeit:** Weil der Mensch nicht einfach lebt, sondern sein Leben führen muss, braucht er von Natur aus Kultur.
+2. **Vermittelte Unmittelbarkeit:** Was mir direkt erscheint, ist durch Sprache und Bewusstsein vermittelt.
+3. **Utopischer Standort:** Der Mensch findet nirgends endgültig Halt. Religion bietet ihn an, der Zweifel bleibt.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Schwere Sprache:** Lange stand er im Schatten von Heideggers *Sein und Zeit*, das ein Jahr früher erschien.
+- **Politisch:** Wer dem Menschen ein festes Wesen zuschreibt, schließt leicht andere aus. Plessner sagt deshalb, der Mensch sei sich verborgen und nie ganz festzulegen. Vergleiche dagegen [Gehlen](gehlen.qmd).
+
+## Lückentext
+
+::: {.lueckentext extra="Mangel|Seele|Instinkt"}
+Plessner vergleicht Pflanze, [Tier]{.luecke} und Mensch. Der Mensch kann sich von außen sehen, er lebt [exzentrisch]{.luecke}. Er *ist* ein [Leib]{.luecke} und *hat* einen [Körper]{.luecke}. Dass er von Natur aus Kultur braucht, heißt natürliche [Künstlichkeit]{.luecke}. Beim [Lachen]{.luecke} und Weinen antwortet der Körper für uns.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Helmuth Plessner"}
+:::

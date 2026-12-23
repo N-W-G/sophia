@@ -1,0 +1,84 @@
+---
+title: "Arnold Gehlen"
+person:
+  id: gehlen
+  bekanntheit: 3
+  nachname: Gehlen
+  geboren: 1904
+  gestorben: 1976
+  lebensdaten: "1904–1976"
+  orte: "Leipzig, Speyer, Aachen"
+  epoche: moderne
+  richtungen: [philosophische-anthropologie]
+  kurz: "Der Mensch ist ein Mängelwesen. Weil ihm die Natur wenig mitgibt, muss er sich Kultur schaffen."
+  abstract: "Gehlen vergleicht den Menschen mit dem Tier. Dem Menschen fehlen Fell, Krallen und sichere Instinkte. Er überlebt nur, weil er handelt und sich eine zweite Natur baut, die Kultur. Feste *Institutionen* wie Familie, Recht und Staat entlasten ihn. Daraus zog Gehlen konservative Schlüsse. Belastet ist er durch seine Karriere im Nationalsozialismus."
+  werke:
+    - titel: "Der Mensch. Seine Natur und seine Stellung in der Welt"
+      jahr: "1940, überarbeitet 1950"
+      inhalt: "Hauptwerk. Der Mensch als handelndes Wesen, das seine Mängel in Chancen verwandelt."
+    - titel: "Urmensch und Spätkultur"
+      jahr: "1956"
+      inhalt: "Lehre von den Institutionen."
+    - titel: "Moral und Hypermoral"
+      jahr: "1969"
+      inhalt: "Streitschrift: Eine Moral, die für alle Menschen gleich fühlt, überfordere und zerstöre den Staat."
+  verwandt:
+    - {name: "Helmuth Plessner", art: aehnlich, text: "Vergleicht ebenfalls Mensch und Tier, sieht aber keinen Mangel, sondern eine besondere Stellung."}
+    - {name: "Friedrich Nietzsche", art: aehnlich, text: "Nannte den Menschen das noch nicht festgestellte Tier."}
+    - {name: "Thomas Hobbes", art: aehnlich, text: "Auch bei ihm schützt eine starke Ordnung den Menschen vor sich selbst."}
+    - {name: "Jürgen Habermas", art: kritik, text: "Aus der Biologie folgt nicht, dass wir uns Autoritäten unterwerfen müssen."}
+    - {name: "Theodor W. Adorno", art: kritik, text: "In einem Radiogespräch: Gehlen halte Menschen klein, statt ihnen Mündigkeit zuzutrauen."}
+karten:
+  gehlen-mangel: ["Was ist ein *Mängelwesen*?", "Ein Wesen ohne spezialisierte Organe und sichere Instinkte. So beschreibt Gehlen den Menschen im Vergleich zum Tier."]
+  gehlen-kultur: ["Warum nennt Gehlen Kultur die *zweite Natur*?", "Der Mensch kann in der rohen Natur nicht überleben und baut sie um: mit Kleidung, Werkzeug, Sprache, Regeln."]
+  gehlen-institution: ["Was leisten Institutionen?", "Sie entlasten: Man muss nicht alles jedes Mal neu entscheiden und kann sich aufeinander verlassen."]
+karten2:
+  gehlen-weltoffen: ["Was heißt *weltoffen*?", "Der Mensch ist nicht an eine bestimmte Umwelt gebunden. Das ist Chance und Belastung zugleich."]
+  gehlen-herder: ["Von wem stammt der Gedanke des Mängelwesens?", "Von Johann Gottfried Herder (1772). Ähnliches erzählt schon der Mythos von Prometheus in Platons *Protagoras*."]
+  gehlen-kritik: ["Was spricht gegen den Begriff Mängelwesen?", "Er misst den Menschen am Tier. Gehirn, Hand und Sprache sind keine Mängel, sondern besonders leistungsfähig."]
+---
+
+## Leben
+
+Gehlen wurde mit 30 Jahren Professor in Leipzig, auf dem Lehrstuhl des entlassenen Hans Driesch. 1933 war er in die NSDAP eingetreten. Nach 1945 lehrte er in Speyer und Aachen und wurde zu einem bekannten konservativen Denker. In der Ausgabe von 1940 lobte er die „obersten Führungssysteme“, später strich er solche Stellen.
+
+## Grundgedanken
+
+### Das Mängelwesen
+
+Ein neugeborenes Fohlen steht nach einer Stunde. Ein Menschenkind braucht Jahre. Der Mensch hat kein Fell, keine Reißzähne, und kein Instinkt sagt ihm sicher, was zu tun ist. In der Wildnis wäre er verloren. Also muss er *handeln*: vorausplanen, Werkzeuge bauen, Feuer machen. So wird aus dem Nachteil ein Vorteil. Er kann überall leben.
+
+### Entlastung durch Institutionen
+
+Stell dir vor, du müsstest jeden Morgen neu aushandeln, auf welcher Straßenseite man fährt. Gewohnheiten und Institutionen nehmen uns das ab. Dadurch wird der Kopf frei für Neues.
+
+::: {.mehr titel="Genauer und Kritik"}
+Gehlen folgert: Wer Institutionen schwächt, liefert den Menschen seinen Trieben aus. Deshalb misstraute er den Protesten von 1968.
+
+**Einwände**
+
+- Institutionen können entlasten *und* unterdrücken. Man muss fragen, welche gut sind.
+- Biologisch stimmt das Bild nur halb. Der Mensch ist ein ausdauernder Läufer, hat ein starkes Gehirn und lebt von Natur aus in Gruppen, die sich helfen.
+- Aus einem *Sein* (wir brauchen Halt) folgt kein bestimmtes *Sollen* (gehorche dieser Ordnung).
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Politisch belastet:** Man sollte fragen, ob sein Bild vom schwachen Menschen, der Führung braucht, zu dieser Karriere passt.
+- **Wirkung:** Soziologie und Technikphilosophie. Im Unterricht ist er der übliche Gegenpart zu [Plessner](plessner.qmd). Beide stehen unter [Philosophische Anthropologie](../../denkrichtungen/anthropologie.qmd#philosophische-anthropologie).
+
+## Lückentext
+
+::: {.lueckentext extra="Vernunft|Tier|Freiheit"}
+Gehlen nennt den Menschen ein [Mängelwesen]{.luecke}. Weil ihm sichere [Instinkte]{.luecke} fehlen, muss er [handeln]{.luecke}. Er schafft sich eine zweite Natur, die [Kultur]{.luecke}. Familie, Recht und Staat sind [Institutionen]{.luecke}. Sie [entlasten]{.luecke} uns von ständigen Entscheidungen.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Arnold Gehlen"}
+:::

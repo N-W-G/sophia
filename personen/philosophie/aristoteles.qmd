@@ -2,6 +2,7 @@
 title: "Aristoteles"
 person:
   id: aristoteles
+  bekanntheit: 1
   geboren: -384
   gestorben: -322
   lebensdaten: "384–322 v. Chr."

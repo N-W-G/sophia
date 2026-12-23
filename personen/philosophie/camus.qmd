@@ -1,0 +1,96 @@
+---
+title: "Albert Camus"
+person:
+  id: camus
+  bekanntheit: 2
+  nachname: Camus
+  geboren: 1913
+  gestorben: 1960
+  lebensdaten: "1913–1960"
+  orte: "Algerien, Paris"
+  epoche: moderne
+  richtungen: [existenzphilosophie]
+  kurz: "Die Welt antwortet nicht auf unsere Frage nach dem Sinn. Trotzdem lohnt es sich, zu leben, aufzubegehren und füreinander da zu sein."
+  abstract: "Camus war Schriftsteller und Philosoph. Der Mensch sucht Sinn, die Welt schweigt: Dieses Missverhältnis nennt er das *Absurde*. Er lehnt den Selbstmord ab, aber auch die Flucht in Religion oder Ideologie. Man soll das Absurde aushalten und dagegen aufbegehren. Aus der Revolte wird Solidarität. 1957 bekam er den Nobelpreis für Literatur."
+  werke:
+    - titel: "Der Mythos des Sisyphos"
+      jahr: "1942"
+      inhalt: "Essay über das Absurde. Er beginnt mit der Frage, ob das Leben sich lohnt, und endet mit Sisyphos."
+    - titel: "Der Fremde"
+      jahr: "1942"
+      inhalt: "Roman. Meursault erschießt am Strand einen Araber und wird auch deshalb verurteilt, weil er bei der Beerdigung seiner Mutter nicht geweint hat."
+    - titel: "Die Pest"
+      jahr: "1947"
+      inhalt: "Roman. In einer abgeriegelten Stadt kämpft der Arzt Rieux gegen die Seuche, ohne an einen Sinn dahinter zu glauben. Wichtig für den Religionsunterricht: der Streit mit Pater Paneloux über das Leid eines Kindes."
+    - titel: "Der Mensch in der Revolte"
+      jahr: "1951"
+      inhalt: "Warum Menschen aufbegehren und warum Revolutionen so oft in Terror enden."
+  verwandt:
+    - {name: "Friedrich Nietzsche", art: aehnlich, text: "Auch Camus sucht nach dem Tod Gottes ein Ja zum Leben."}
+    - {name: "Jean-Paul Sartre", art: kritik, text: "Freund, bis er 1952 *Der Mensch in der Revolte* verriss. Camus lehnte es ab, Gewalt im Namen der Geschichte zu rechtfertigen."}
+    - {name: "Søren Kierkegaard", art: kritik, text: "Erkennt das Absurde und springt dann in den Glauben. Für Camus ist das eine Flucht."}
+    - {name: "Karl Marx", art: kritik, text: "Wer an ein Ziel der Geschichte glaubt, opfert ihm leicht die Lebenden."}
+karten:
+  camus-absurd: ["Was ist das Absurde?", "Das Missverhältnis zwischen dem Menschen, der nach Sinn fragt, und einer Welt, die schweigt."]
+  camus-sisyphos: ["Warum ist Sisyphos glücklich?", "Er kennt sein Schicksal und nimmt es als seine eigene Sache. Der Kampf selbst füllt ihn aus."]
+  camus-auswege: ["Welche zwei Auswege lehnt Camus ab?", "Den Selbstmord und den Sprung in den Glauben oder eine Ideologie. Beide beseitigen das Absurde nur scheinbar."]
+  camus-revolte: ["Was entsteht nach Camus aus der Revolte?", "Solidarität: Wer Nein zu Unrecht sagt, verteidigt etwas, das allen gemeinsam ist."]
+karten2:
+  camus-mass: ["Warum enden Revolutionen oft in Terror?", "Sie vergessen das Maß. Für eine perfekte Zukunft opfern sie wirkliche Menschen."]
+  camus-exist: ["War Camus Existenzialist?", "Er selbst lehnte den Namen ab, weil er bei den Existenzialisten eine Flucht aus dem Absurden sah."]
+  camus-pest: ["Was wendet Rieux gegen die Theodizee ein?", "Eine Schöpfung, in der Kinder gemartert werden, werde er bis in den Tod nicht lieben."]
+---
+
+## Leben
+
+Camus wurde in Algerien geboren, damals eine französische Kolonie. Der Vater fiel im Ersten Weltkrieg. Die Mutter war fast taub, konnte nicht lesen und arbeitete als Putzfrau. Ein Lehrer erkannte seine Begabung. Mit 17 erkrankte Camus an Tuberkulose. Im Krieg leitete er die verbotene Zeitung *Combat*. 1960 starb er bei einem Autounfall. In seiner Tasche steckte ein unfertiger Roman.
+
+## Grundgedanken
+
+### Das Absurde
+
+Aufstehen, Bahn, Arbeit, Essen, Schlafen, jeden Tag. Plötzlich fragt man: *Warum?* Der Mensch will verstehen, die Welt antwortet nicht. Weder er noch sie ist absurd, sondern das Verhältnis zwischen beiden.
+
+### Aushalten statt ausweichen
+
+Wer keinen Sinn findet, könnte aufgeben. Camus sagt Nein. Der Selbstmord löst die Frage nicht, er schafft den Fragenden ab. Auch die Hoffnung auf ein Jenseits hält er für ein Ausweichen. Man soll leben, *obwohl* es keine Antwort gibt, und zwar bewusst und so reich wie möglich.
+
+> Wir müssen uns Sisyphos als einen glücklichen Menschen vorstellen.
+>
+> *Der Mythos des Sisyphos*, Schluss
+
+::: {.mehr titel="Genauer und Hilfe"}
+Sisyphos rollt einen Stein auf einen Berg, immer wieder rollt dieser zurück. Camus interessiert der Augenblick, in dem er hinuntergeht. Da weiß er alles und geht trotzdem. **Einwand:** Warum soll das Glück sein und nicht bloß Trotz? Christlich würde man fragen, ob Hoffnung wirklich Flucht ist oder Kraft zum Handeln gibt, siehe [Hoffnung](../../religion/hoffnung.qmd).
+
+Wenn dich die Frage nach dem Weiterleben persönlich beschäftigt, sprich mit jemandem. Die Telefonseelsorge erreichst du kostenlos und anonym unter 0800 111 0 111.
+:::
+
+### Revolte und Solidarität
+
+Ein Sklave gehorcht lange. Eines Tages sagt er Nein. Damit sagt er auch Ja: Es gibt etwas in mir, das niemand verletzen darf. Und das gilt für alle. In *Die Pest* hilft Rieux nicht wegen eines Lohns im Himmel. Es sei eine Frage des Anstands.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Sartre:** Camus wolle saubere Hände behalten und handle deshalb nicht.
+- **Algerien:** In *Der Fremde* bleibt der Getötete namenlos. Im Algerienkrieg suchte Camus einen Mittelweg und enttäuschte beide Seiten.
+- **Wirkung:** In der Corona-Zeit wurde *Die Pest* wieder viel gelesen.
+
+## Lückentext
+
+::: {.lueckentext extra="Hoffnung|Prometheus|Terror"}
+Das Missverhältnis zwischen Sinnsuche und schweigender Welt nennt Camus das [Absurde]{.luecke}. Den [Selbstmord]{.luecke auch="Suizid"} lehnt er ab. Vorbild ist [Sisyphos]{.luecke}, den wir uns [glücklich]{.luecke} vorstellen müssen. Wer Nein zum Unrecht sagt, lebt in der [Revolte]{.luecke}. Der Roman *Die* [Pest]{.luecke} zeigt, wie daraus Solidarität wird.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Albert Camus"}
+:::
+
+## Zum Weiterlesen
+
+[Albert Camus](https://plato.stanford.edu/entries/camus/) in der Stanford Encyclopedia of Philosophy

@@ -14,7 +14,7 @@ import yaml
 
 WURZEL = Path(__file__).resolve().parent.parent
 DATEN = WURZEL / "_daten"
-PFLICHT = ["id", "geboren", "lebensdaten", "epoche", "richtungen", "kurz", "abstract", "werke"]
+PFLICHT = ["id", "bekanntheit", "geboren", "lebensdaten", "epoche", "richtungen", "kurz", "abstract", "werke"]
 fehler = []
 
 
@@ -97,6 +97,8 @@ for pfad in sorted((WURZEL / "personen").glob("*/*.qmd")):
     if fehlt:
         fehler.append(f"{quelle}: es fehlt {', '.join(fehlt)}")
         continue
+    if p["bekanntheit"] not in (1, 2, 3):
+        fehler.append(f"{quelle}: bekanntheit muss 1, 2 oder 3 sein")
     if p["id"] in bilder and not (WURZEL / "bilder" / f"{p['id']}.webp").exists():
         fehler.append(f"{quelle}: bilder/{p['id']}.webp fehlt")
     if p["epoche"] not in {e["id"] for e in epochen}:

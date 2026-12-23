@@ -1,0 +1,106 @@
+---
+title: "Søren Kierkegaard"
+person:
+  id: kierkegaard
+  bekanntheit: 2
+  nachname: Kierkegaard
+  geboren: 1813
+  gestorben: 1855
+  lebensdaten: "1813–1855"
+  orte: "Kopenhagen"
+  epoche: 19-jahrhundert
+  richtungen: [existenzphilosophie]
+  kurz: "Es kommt nicht darauf an, ein System zu kennen, sondern selbst zu existieren: sich zu entscheiden, mit Angst und ohne Garantie."
+  abstract: "Kierkegaard gilt als Vater der Existenzphilosophie. Gegen Hegels großes System stellt er den einzelnen Menschen. Er beschreibt drei Arten zu leben: ästhetisch, ethisch und religiös. Von einer zur nächsten führt kein Beweis, sondern ein *Sprung*. Angst zeigt uns unsere Freiheit. Glaube ist ein Wagnis und nichts, was man als Mitglied der Kirche einfach hat."
+  werke:
+    - titel: "Entweder – Oder"
+      jahr: "1843"
+      inhalt: "Papiere zweier erfundener Personen: ein Genießer und ein verheirateter Richter. Der Leser muss selbst wählen, wer recht hat. Enthält das *Tagebuch des Verführers*."
+    - titel: "Furcht und Zittern"
+      jahr: "1843"
+      inhalt: "Über Abraham, der seinen Sohn Isaak opfern soll (Gen 22). Kann der Glaube verlangen, was die Ethik verbietet?"
+    - titel: "Der Begriff Angst"
+      jahr: "1844"
+      inhalt: "Unterscheidet Furcht vor etwas Bestimmtem und Angst vor den eigenen Möglichkeiten."
+    - titel: "Die Krankheit zum Tode"
+      jahr: "1849"
+      inhalt: "Über die Verzweiflung: Man will nicht man selbst sein oder will es ganz ohne Gott sein."
+  verwandt:
+    - {name: "Blaise Pascal", art: aehnlich, text: "Auch bei ihm ist Glaube ein Wagnis und nicht das Ergebnis eines Beweises."}
+    - {name: "Sokrates", art: aehnlich, text: "Vorbild: Er belehrt nicht, sondern bringt andere durch Ironie und Fragen dazu, selbst zu denken."}
+    - {name: "Jean-Paul Sartre", art: aehnlich, text: "Übernimmt Angst, Wahl und Verantwortung, aber ohne Gott."}
+    - {name: "Karl Barth", art: aehnlich, text: "Lernte von ihm den unendlichen Unterschied zwischen Gott und Mensch."}
+    - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Erklärt die ganze Welt und vergisst dabei, dass er selbst leben muss."}
+    - {name: "Theodor W. Adorno", art: kritik, text: "Schrieb seine Habilitation über ihn: Der Rückzug nach innen übersehe die Gesellschaft."}
+karten:
+  kierk-stadien: ["Welche drei Stadien unterscheidet Kierkegaard?", "Ästhetisch (Genuss), ethisch (Pflicht und Bindung), religiös (Glaube)."]
+  kierk-angst: ["Was unterscheidet Angst von Furcht?", "Furcht hat einen Gegenstand. Angst hat keinen: Sie ist der Schwindel vor den eigenen Möglichkeiten."]
+  kierk-sprung: ["Was ist der *Sprung*?", "Der Übergang zu einer anderen Art zu leben, vor allem zum Glauben. Man kann ihn nicht beweisen, nur wagen."]
+  kierk-einzelne: ["Was setzt er Hegel entgegen?", "Den einzelnen Menschen. Ein System kann mir nicht abnehmen, wie ich leben soll."]
+karten2:
+  kierk-abraham: ["Was zeigt das Beispiel Abrahams?", "Eine *Suspension des Ethischen*: Im Glauben steht der Einzelne unmittelbar vor Gott, auch gegen das allgemeine Gebot."]
+  kierk-verzweiflung: ["Was ist für Kierkegaard Verzweiflung?", "Ein Missverhältnis zu sich selbst: nicht man selbst sein wollen oder verzweifelt nur aus sich selbst sein wollen."]
+  kierk-wahrheit: ["Was meint „Die Subjektivität ist die Wahrheit“?", "Bei Lebensfragen zählt, ob ich mich etwas ganz aneigne. Nicht: Alles ist wahr, was ich meine."]
+  kierk-pseudonym: ["Warum schrieb er unter erfundenen Namen?", "Damit niemand eine fertige Lehre übernimmt. Die Leser sollen selbst urteilen."]
+---
+
+## Leben
+
+Kierkegaard war das jüngste von sieben Kindern eines reichen und schwermütigen Vaters. Er studierte Theologie. 1840 verlobte er sich mit Regine Olsen und löste die Verlobung ein Jahr später. Er liebte sie wohl bis zuletzt. Ein Satireblatt machte ihn zum Gespött von Kopenhagen. Am Ende griff er die dänische Staatskirche an, weil dort jeder Christ heiße und niemand es sei. Mitten in diesem Streit brach er auf der Straße zusammen und starb mit 42 Jahren.
+
+## Grundgedanken
+
+### Drei Arten zu leben
+
+| Stadium | Was zählt | Woran es scheitert |
+|---|---|---|
+| **ästhetisch** | Genuss, das Interessante | Langeweile, keine Bindung |
+| **ethisch** | Pflicht, Treue, Entscheidung | Ich werde schuldig und genüge nicht. |
+| **religiös** | Vertrauen auf Gott | Es gibt keine Sicherheit. |
+
+::: {.mehr titel="Genauer"}
+Die Stadien sind keine Altersstufen. Man kann ein Leben lang im ersten bleiben. **Beispiel:** Jemand wechselt ständig Hobbys und Beziehungen, sobald es anstrengend wird. Der Ethiker fragt: Wann hast du dich je *gewählt*? Das ethische Leben hebt den Genuss nicht auf, es gibt ihm Verbindlichkeit.
+:::
+
+### Angst und Freiheit
+
+Wer in einen Abgrund schaut, dem wird schwindlig. Er fürchtet nicht nur zu fallen. Er merkt, dass er springen *könnte*. So ist Angst der Schwindel der Freiheit. Tiere kennen sie nicht. Sie gehört zum Menschen, weil er Möglichkeiten hat.
+
+> Es ist ganz wahr, was die Philosophie sagt, dass das Leben rückwärts verstanden werden muss. Aber darüber vergisst man den andern Satz, dass vorwärts gelebt werden muss.
+>
+> *Tagebücher* (1843), übersetzt von Theodor Haecker, Schreibung angepasst
+
+### Der Sprung in den Glauben
+
+Dass Gott in Jesus Mensch wurde, ist für den Verstand ein Paradox. Beweise helfen nicht, sie verschieben nur die Entscheidung. Glauben heißt, etwas festzuhalten, obwohl es unsicher bleibt.
+
+::: {.mehr titel="Genauer: Abraham"}
+Gott verlangt von Abraham, seinen Sohn zu opfern. Ethisch wäre das Mord. Trotzdem gilt Abraham als Vater des Glaubens. Kierkegaard will diese Härte nicht wegerklären.
+
+**Kritik:** Damit könnte jeder Fanatiker sich auf Gott berufen. [Kant](kant.qmd) meinte, Abraham hätte antworten müssen: Dass ich meinen Sohn nicht töten soll, ist gewiss. Dass du Gott bist, nicht. Bedenke auch, dass die Bibel erzählt, wie das Opfer *verhindert* wird.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Zu einsam:** Der Einzelne steht allein vor Gott. Gemeinschaft und Gesellschaft kommen kaum vor.
+- **Wirkung:** Jaspers, Heidegger, Sartre und [Camus](camus.qmd), in der Theologie Barth und [Bultmann](../christentum/bultmann.qmd). Siehe [Existenzphilosophie](../../denkrichtungen/anthropologie.qmd#existenzphilosophie).
+
+## Lückentext
+
+::: {.lueckentext extra="Hegels Schüler|Furcht|politisch"}
+Kierkegaard gilt als Vater der [Existenzphilosophie]{.luecke}. Er unterscheidet das ästhetische, das [ethische]{.luecke} und das religiöse Stadium. Zum Glauben führt kein Beweis, sondern ein [Sprung]{.luecke}. Der Schwindel der Freiheit heißt [Angst]{.luecke}. Gegen das System von [Hegel]{.luecke} stellt er den [Einzelnen]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Søren Kierkegaard"}
+:::
+
+## Zum Weiterlesen
+
+[Søren Kierkegaard](https://plato.stanford.edu/entries/kierkegaard/) in der Stanford Encyclopedia of Philosophy

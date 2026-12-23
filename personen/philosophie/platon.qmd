@@ -2,6 +2,7 @@
 title: "Platon"
 person:
   id: platon
+  bekanntheit: 1
   geboren: -428
   gestorben: -348
   lebensdaten: "428/427–348/347 v. Chr."

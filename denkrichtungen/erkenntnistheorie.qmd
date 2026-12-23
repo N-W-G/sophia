@@ -42,7 +42,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 **Standpunkt:** Verlässliches Wissen stammt aus der Vernunft. Manche Einsichten sind angeboren.
 
-**Vertreter:** [René Descartes](../personen/philosophie/descartes.qmd), Baruch de Spinoza, Gottfried Wilhelm Leibniz
+**Vertreter:** [René Descartes](../personen/philosophie/descartes.qmd), [Baruch de Spinoza](../personen/philosophie/spinoza.qmd), [Gottfried Wilhelm Leibniz](../personen/philosophie/leibniz.qmd)
 
 **In den Büchern:** Descartes erzählt in den *Meditationen* (1641) in der Ich-Form von einem Experiment: Er zweifelt an allem, sogar an Mathematik, weil ein böser Geist ihn täuschen könnte. Übrig bleibt das denkende Ich. Von dort aus baut er das Wissen neu auf.
 
@@ -65,7 +65,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 **Humes Gabel:** Es gibt nur zwei Arten von sinnvollen Sätzen. Entweder verbinden sie Begriffe („Ein Dreieck hat drei Seiten“), oder sie berichten Tatsachen („Es regnet“). Bücher, die weder das eine noch das andere enthalten, könne man verbrennen.
 
-**Kritik:** Leibniz ergänzt den Satz, nichts sei im Verstand, was nicht vorher in den Sinnen war: *außer dem Verstand selbst*. Und gehört Humes Gabel selbst zu einer der beiden Arten?
+**Kritik:** [Leibniz](../personen/philosophie/leibniz.qmd) ergänzt den Satz, nichts sei im Verstand, was nicht vorher in den Sinnen war: *außer dem Verstand selbst*. Und gehört Humes Gabel selbst zu einer der beiden Arten?
 :::
 
 ## Transzendentalphilosophie
@@ -133,7 +133,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 | Person | Standpunkt | Werk |
 |---|---|---|
 | [Karl Popper](../personen/philosophie/popper.qmd) | Theorien lassen sich nur widerlegen, nie beweisen. | *Logik der Forschung* (1934) |
-| Thomas S. Kuhn | Wissenschaft verläuft in Paradigmen und Revolutionen. | *Die Struktur wissenschaftlicher Revolutionen* (1962) |
+| [Thomas S. Kuhn](../personen/philosophie/kuhn.qmd) | Wissenschaft verläuft in Paradigmen und Revolutionen. | *Die Struktur wissenschaftlicher Revolutionen* (1962) |
 | [Paul Feyerabend](../personen/philosophie/feyerabend.qmd) | Keine Methode gilt immer. | *Wider den Methodenzwang* (1975) |
 
 Feyerabend zeigt am Beispiel Galileis, dass die Wissenschaft vorankam, *weil* jemand gegen die Regeln verstieß. Die Kapitel 1, 2, 3 und 5 gehören im Leistungskurs zum NRW-Abitur 2029.

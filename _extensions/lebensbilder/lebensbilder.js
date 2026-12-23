@@ -35,6 +35,19 @@
       el('iframe', { src: a.href, title: a.dataset.pdf }));
   });
 
+  // Auswahl nach Bekanntheit (1 = bekannteste, 3 = weniger bekannt): zeigt alle bis zur gewählten Stufe
+  const STUFEN = ['Bekannteste', 'Mehr', 'Alle'];
+  function stufenwahl(setze) {
+    const feld = el('div', { class: 'pe-sortieren pe-stufen', role: 'group', 'aria-label': 'Auswahl nach Bekanntheit' }, 'Zeigen',
+      ...STUFEN.map((text, i) => el('button', { type: 'button', onclick: () => setze(i + 1) }, text)));
+    // alle = Suche oder Filter zeigt gerade ohnehin jede Stufe
+    feld.zeige = (stufe, alle) => feld.querySelectorAll('button').forEach((b, i) => {
+      b.setAttribute('aria-pressed', !alle && i + 1 === stufe);
+      b.disabled = alle;
+    });
+    return feld;
+  }
+
   // Knopf mit an/aus, z. B. „Nur Abitur“
   const schalter = (text, tun) => el('button', { type: 'button', class: 'pe-schalter', 'aria-pressed': 'false', onclick: (e) => {
     const an = e.currentTarget.getAttribute('aria-pressed') !== 'true';
@@ -50,7 +63,12 @@
     const { epochen, richtungen, personen } = JSON.parse(wurzelEl.querySelector('script').textContent);
     const pfad = wurzelEl.dataset.wurzel;
     personen.forEach((p) => { p.ende = p.gestorben ?? new Date().getFullYear(); });
-    let nurAbi = false, zoom = 1, bereich = '', richtung = '', suche = '', alsListe = innerWidth < 700;
+    let nurAbi = false, zoom = 1, start = 1, schritt = 0, gezeigt = new Set(), bereich = '', richtung = '', suche = '', alsListe = innerWidth < 700;
+
+    // Wie bei einer Landkarte: Jeder Schritt vergrößert und zeigt mehr Namen
+    const ZOOM = [[1, 1], [1.45, 2], [2.4, 3], [3.4, 3], [4.8, 3]];
+    const stufe = () => ZOOM[schritt][1];
+    const jedeStufe = () => Boolean(nurAbi || richtung || suche);
 
     const breite = () => epochen.reduce((s, e) => s + (e.bis - e.von) * e.px * zoom, 0);
     const x = (j) => {
@@ -61,7 +79,7 @@
       }
       return s;
     };
-    const passt = (p) => (!nurAbi || p.abitur.length) && (!bereich || p.bereich === bereich) && (!richtung || p.richtungen.includes(richtung))
+    const passt = (p) => (jedeStufe() || p.bekanntheit <= stufe()) && (!nurAbi || p.abitur.length) && (!bereich || p.bereich === bereich) && (!richtung || p.richtungen.includes(richtung))
       && (!suche || `${p.name} ${p.werke.map((w) => w.titel).join(' ')}`.toLowerCase().includes(suche));
 
     function popup(p) {
@@ -82,27 +100,27 @@
       const flaeche = el('div', { class: 'pe-flaeche', style: `width:${breite()}px` });
       const schritt = (e) => [10, 25, 50, 100, 200].find((s) => s * e.px * zoom >= 62) || 500;
       for (const e of epochen) {
-        flaeche.append(el('div', { class: 'pe-epoche', style: `left:${x(e.von)}px;width:${(e.bis - e.von) * e.px * zoom}px` }, el('span', {}, e.name)));
+        flaeche.append(el('div', { class: 'pe-epoche', style: `left:${x(e.von)}px;${e === epochen.at(-1) ? 'right:0' : `width:${(e.bis - e.von) * e.px * zoom}px`}` }, el('span', {}, e.name)));
         const s = schritt(e);
         for (let j = Math.ceil(e.von / s) * s; j < e.bis; j += s) {
-          if (x(j) > breite() - 30) continue;
+          if (x(e.bis) - x(j) < 34) continue;   // sonst stößt die Zahl an die der nächsten Epoche
           flaeche.append(el('div', { class: 'pe-tick', style: `left:${x(j)}px` }, el('span', {}, j === 0 ? '1' : jahr(j))));
         }
       }
       // Zeilen belegen: erste Zeile, in der Balken und Beschriftung Platz haben
-      const zeilen = [];
+      const zeilen = [], hoehe = stufe() > 1 ? 45 : 58;   // viele Namen: enger setzen
       for (const p of liste) {
-        const links = x(p.geboren), rechts = Math.max(x(p.ende), links + p.name.length * 8.2 + 26);
+        const links = x(p.geboren), rechts = Math.max(x(p.ende), links + p.name.length * [9.2, 8.2, 7.6][p.bekanntheit - 1] + 26);
         let z = zeilen.findIndex((ende) => ende + 8 <= links);
         if (z < 0) z = zeilen.push(0) - 1;
         zeilen[z] = rechts;
         flaeche.append(el('button', {
-          type: 'button', class: `pe-person pe-${p.bereich}`, title: `${p.name}, ${p.lebensdaten}`,
-          style: `left:${links}px;top:${z * 58 + 74}px;width:${rechts - links}px;--leben:${Math.max(4, x(p.ende) - links)}px`,
+          type: 'button', class: `pe-person pe-${p.bereich} pe-stufe${p.bekanntheit}${zeichne.schon && !gezeigt.has(p.id) ? ' pe-neu' : ''}`, title: `${p.name}, ${p.lebensdaten}`,
+          style: `left:${links}px;top:${z * hoehe + 74}px;width:${rechts - links}px;--leben:${Math.max(4, x(p.ende) - links)}px`,
           onclick: () => popup(p),
         }, el('span', { class: 'pe-name' }, p.name), el('span', { class: 'pe-leben' })));
       }
-      flaeche.style.height = `${Math.max(3, zeilen.length) * 58 + 100}px`;
+      flaeche.style.height = `${Math.max(3, zeilen.length) * hoehe + 100}px`;
       return flaeche;
     }
 
@@ -119,18 +137,25 @@
 
     function zeichne() {
       const liste = personen.filter(passt);
+      zoom = start * ZOOM[schritt][0];
       const mitte = (buehne.scrollLeft + buehne.clientWidth / 2) / (buehne.scrollWidth || 1);
-      anzahl.textContent = liste.length === 1 ? '1 Person' : `${liste.length} Personen`;
+      anzahl.textContent = `${liste.length} von ${personen.length} Personen`;
       buehne.replaceChildren(liste.length ? (alsListe ? zeichneListe(liste) : zeichneStrahl(liste)) : el('p', { class: 'pe-leer' }, 'Keine Person passt zu diesen Filtern.'));
       wurzelEl.classList.toggle('pe-listenansicht', alsListe);
       if (!alsListe && zeichne.schon) buehne.scrollLeft = mitte * buehne.scrollWidth - buehne.clientWidth / 2;
+      gezeigt = new Set(liste.map((p) => p.id));
+      stufen.zeige(stufe(), jedeStufe());
+      minus.disabled = schritt === 0;
+      plus.disabled = schritt === ZOOM.length - 1;
       zeichne.schon = true;
     }
 
     const auswahl = (name, alle, paare, setze) => el('select', { class: 'form-select form-select-sm', 'aria-label': name, onchange: (e) => { setze(e.target.value); zeichne(); } },
       el('option', { value: '' }, alle), ...paare.map(([v, t]) => el('option', { value: v }, t)));
     const da = new Set(personen.flatMap((p) => p.richtungen));
-    const lupe = (faktor, zeichen, name) => el('button', { type: 'button', class: 'btn btn-sm btn-outline-secondary pe-zoom', 'aria-label': name, onclick: () => { zoom = Math.min(4, Math.max(0.3, zoom * faktor)); zeichne(); } }, zeichen);
+    const lupe = (richtungsschritt, zeichen, name) => el('button', { type: 'button', class: 'btn btn-sm btn-outline-secondary pe-zoom', 'aria-label': name, title: name, onclick: () => { schritt = Math.min(ZOOM.length - 1, Math.max(0, schritt + richtungsschritt)); zeichne(); } }, zeichen);
+    const minus = lupe(-1, '−', 'Verkleinern, weniger Namen'), plus = lupe(1, '+', 'Vergrößern, mehr Namen');
+    const stufen = stufenwahl((s) => { schritt = s - 1; zeichne(); });
     const ansicht = el('button', { type: 'button', class: 'btn btn-sm btn-outline-secondary', onclick: () => { alsListe = !alsListe; ansicht.textContent = alsListe ? 'Als Zeitstrahl' : 'Als Liste'; zeichne(); } }, alsListe ? 'Als Zeitstrahl' : 'Als Liste');
     wurzelEl.append(
       el('div', { class: 'pe-filter' },
@@ -138,11 +163,11 @@
         auswahl('Bereich', 'Alle Bereiche', [...new Set(personen.map((p) => p.bereich))].map((b) => [b, BEREICH[b] || b]), (v) => { bereich = v; }),
         auswahl('Denkrichtung', 'Alle Denkrichtungen', Object.entries(richtungen).filter(([k]) => da.has(k)).map(([k, r]) => [k, r.name]), (v) => { richtung = v; }),
         schalter('Nur Abitur', (an) => { nurAbi = an; zeichne(); }),
-        lupe(1 / 1.4, '−', 'Verkleinern'), lupe(1.4, '+', 'Vergrößern'), ansicht, anzahl),
+        stufen, minus, plus, ansicht, anzahl),
       buehne,
       el('p', { class: 'pe-legende' }, ...[...new Set(personen.map((p) => p.bereich))].map((b) => el('span', { class: `pe-${b}` }, BEREICH[b] || b))));
     // Zu Beginn so zoomen, dass möglichst alles sichtbar ist, aber lesbar bleibt
-    zoom = Math.max(0.36, Math.min(1.2, (buehne.clientWidth - 4) / breite()));
+    start = Math.max(0.26, Math.min(1.2, (buehne.clientWidth - 115) / breite()));
     zeichne();
   }
 
@@ -157,13 +182,20 @@
     };
     const knoepfe = [['Name', true], ['Lebenszeit', false]].map(([text, wert]) => el('button', { type: 'button', onclick: () => ordne(wert) }, text));
     const feld = el('div', { class: 'pe-sortieren', role: 'group', 'aria-label': 'Sortieren nach' }, 'Sortieren nach', ...knoepfe,
-      listen.some((l) => l.querySelector('[data-abitur]')) ? schalter('Nur Abitur', (an) => {
-        for (const l of listen) {
-          l.querySelectorAll('.pe-karte').forEach((k) => { k.hidden = an && !('abitur' in k.dataset); });
-          (l.closest('section') || l).hidden = an && !l.querySelector('[data-abitur]');
-        }
-      }) : null);
-    (listen[0].closest('section') || listen[0]).before(feld);
+      listen.some((l) => l.querySelector('[data-abitur]')) ? schalter('Nur Abitur', (an) => { nurAbi = an; filtere(); }) : null);
+    // „Nur Abitur“ geht vor: Prüfungspersonen sollen nie an der Bekanntheit scheitern
+    let nurAbi = false, stufe = 3;
+    const stufen = stufenwahl((s) => { stufe = s; filtere(); });
+    const filtere = () => {
+      for (const l of listen) {
+        const karten = [...l.querySelectorAll('.pe-karte')];
+        karten.forEach((k) => { k.hidden = nurAbi ? !('abitur' in k.dataset) : k.dataset.bekanntheit > stufe; });
+        (l.closest('section') || l).hidden = karten.every((k) => k.hidden);
+      }
+      stufen.zeige(stufe, nurAbi);
+    };
+    stufen.zeige(stufe, false);
+    (listen[0].closest('section') || listen[0]).before(el('div', { class: 'pe-listenkopf' }, feld, stufen));
     ordne(true);
   }
 

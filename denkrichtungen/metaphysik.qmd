@@ -105,7 +105,7 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 
 **Standpunkt:** Geist oder Bewusstsein ist grundlegend.
 
-**Vertreter:** George Berkeley, Fichte, Schelling, Hegel
+**Vertreter:** George Berkeley, Fichte, Schelling, [Hegel](../personen/philosophie/hegel.qmd)
 
 **In den Büchern:** Für Berkeley besteht das Sein der Dinge darin, wahrgenommen zu werden. Hegel erzählt in der *Phänomenologie des Geistes* (1807), wie das Bewusstsein durch Widersprüche hindurch zum absoluten Wissen gelangt. Dieses Vorgehen heißt *Dialektik*.
 
@@ -124,8 +124,8 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 | Person | Wie viele Substanzen? | Werk |
 |---|---|---|
 | [Descartes](../personen/philosophie/descartes.qmd) | zwei: Denkendes und Ausgedehntes (dazu Gott) | *Meditationen* (1641) |
-| Spinoza | eine: Gott oder die Natur | *Ethik* (1677), aufgebaut wie ein Geometriebuch |
-| Leibniz | unendlich viele Monaden | *Monadologie* (1714) |
+| [Spinoza](../personen/philosophie/spinoza.qmd) | eine: Gott oder die Natur | *Ethik* (1677), aufgebaut wie ein Geometriebuch |
+| [Leibniz](../personen/philosophie/leibniz.qmd) | unendlich viele Monaden | *Monadologie* (1714) |
 
 ::: {.mehr titel="Warum das ein Problem löst, und Kritik"}
 **Der gemeinsame Ausgangspunkt:** Substanz ist, was für sich bestehen kann. Bei Descartes entsteht daraus ein Problem. Der Geist ist nicht ausgedehnt, der Körper denkt nicht. Wie kann dann mein Entschluss den Arm heben? Elisabeth von der Pfalz hat ihn das 1643 in einem Brief gefragt. Eine überzeugende Antwort bekam sie nicht.

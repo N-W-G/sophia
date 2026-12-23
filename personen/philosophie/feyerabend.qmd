@@ -2,6 +2,7 @@
 title: "Paul Feyerabend"
 person:
   id: feyerabend
+  bekanntheit: 3
   nachname: Feyerabend
   geboren: 1924
   gestorben: 1994
@@ -122,7 +123,7 @@ Selbst einfache Sätze sind betroffen. „Der Ball fällt“ klingt neutral. In 
 
 *Inkommensurabel* heißt aber nicht *unvergleichbar*. Man kann Theorien weiterhin danach beurteilen, ob ihre neuen Vorhersagen eintreffen. Man kann nur nicht so tun, als ließe sich die alte Theorie aus der neuen logisch ableiten.
 
-Feyerabend und Thomas S. Kuhn verwenden den Ausdruck beide seit 1962. Bei Kuhn umfasst er mehr, nämlich auch andere Probleme, andere Methoden und eine andere Sicht der Welt. Feyerabend meint enger das Verhältnis der Grundbegriffe umfassender Theorien.
+Feyerabend und [Thomas S. Kuhn](kuhn.qmd) verwenden den Ausdruck beide seit 1962. Bei Kuhn umfasst er mehr, nämlich auch andere Probleme, andere Methoden und eine andere Sicht der Welt. Feyerabend meint enger das Verhältnis der Grundbegriffe umfassender Theorien.
 
 Der Gedanke richtet sich gegen ein beliebtes Bild vom Fortschritt: dass Wissen wie ein Haufen Steine wächst, auf den immer nur neue gelegt werden.
 :::

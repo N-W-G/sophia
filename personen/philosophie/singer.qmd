@@ -1,0 +1,92 @@
+---
+title: "Peter Singer"
+person:
+  id: singer
+  bekanntheit: 3
+  nachname: Singer
+  geboren: 1946
+  lebensdaten: "geb. 1946"
+  orte: "Melbourne, Oxford, Princeton"
+  epoche: moderne
+  richtungen: [utilitarismus, angewandte-ethik]
+  kurz: "Gleiches Leid zählt gleich, egal wen es trifft: ob Mensch oder Tier, ob nah oder fern."
+  abstract: "Singer ist der bekannteste lebende Utilitarist. Alle Wesen, die leiden können, haben Interessen, die gleich zu berücksichtigen sind. Wer Tiere nur wegen ihrer Art benachteiligt, handelt wie ein Rassist (*Speziesismus*). Wohlhabende sind verpflichtet, Armen zu helfen. Sehr umstritten sind seine Ansichten über schwer behinderte Neugeborene."
+  werke:
+    - titel: "Hunger, Wohlstand und Moral"
+      jahr: "1972"
+      inhalt: "Kurzer Aufsatz mit dem Beispiel vom ertrinkenden Kind im Teich."
+    - titel: "Die Befreiung der Tiere"
+      jahr: "1975"
+      inhalt: "Über Tierversuche und Massentierhaltung. Gab der modernen Tierrechtsbewegung ihr Programm."
+    - titel: "Praktische Ethik"
+      jahr: "1979, mehrfach erweitert"
+      inhalt: "Lehrbuch zu Gleichheit, Tieren, Abtreibung, Sterbehilfe, Armut und Umwelt. In Deutschland führte es zu heftigen Protesten."
+  verwandt:
+    - {name: "Jeremy Bentham", art: aehnlich, text: "Von ihm stammt der Satz, es komme auf die Leidensfähigkeit an."}
+    - {name: "John Stuart Mill", art: aehnlich, text: "Vorgänger im Utilitarismus. Singer rechnete lange mit *Präferenzen* statt mit Freude."}
+    - {name: "Arthur Schopenhauer", art: aehnlich, text: "Bezieht die Tiere ein, aber aus Mitleid, nicht aus einer Abwägung."}
+    - {name: "Immanuel Kant", art: kritik, text: "Jeder Mensch hat Würde, unabhängig von seinen Fähigkeiten."}
+    - {name: "Martha Nussbaum", art: kritik, text: "Tiere brauchen mehr als Freiheit von Leid, nämlich ein Leben nach ihrer Art."}
+karten:
+  singer-spezies: ["Was ist Speziesismus?", "Die Benachteiligung eines Wesens nur deshalb, weil es zu einer anderen Art gehört."]
+  singer-interessen: ["Was fordert das Prinzip der gleichen Interessenabwägung?", "Gleiche Interessen zählen gleich, egal wessen es sind. Nicht: Alle werden gleich behandelt."]
+  singer-teich: ["Was soll das Kind im Teich zeigen?", "Kannst du Schlimmes ohne vergleichbares Opfer verhindern, musst du es tun, auch bei Menschen in der Ferne."]
+  singer-leiden: ["Welche Eigenschaft macht ein Wesen moralisch wichtig?", "Dass es leiden und Freude empfinden kann."]
+karten2:
+  singer-person: ["Was versteht Singer unter einer Person?", "Ein Wesen mit Selbstbewusstsein und Wünschen für die Zukunft. Danach sind manche Tiere Personen und manche Menschen nicht."]
+  singer-kritikwuerde: ["Was ist der wichtigste Einwand gegen seinen Personenbegriff?", "Er macht das Lebensrecht von Fähigkeiten abhängig. Säuglinge und schwer behinderte Menschen verlieren so ihren Schutz."]
+  singer-altruismus: ["Was ist effektiver Altruismus?", "Die Bewegung, mit Geld und Zeit nachweisbar möglichst viel Gutes zu bewirken. Singer hat sie angeregt."]
+---
+
+## Leben
+
+Singers Eltern flohen 1938 aus Wien nach Australien. Drei seiner Großeltern wurden im Holocaust ermordet. In Oxford lernte er Vegetarier kennen und begann, über Tiere nachzudenken. Seit 1999 lehrte er in Princeton. Einen großen Teil seines Einkommens spendet er. In Deutschland wurden 1989 und später Vorträge von ihm nach Protesten abgesagt.
+
+## Grundgedanken
+
+### Gleiches Leid zählt gleich
+
+Warum ist Rassismus falsch? Weil die Hautfarbe für das Leid keine Rolle spielt. Genauso wenig, sagt Singer, spielt es eine Rolle, zu welcher *Art* jemand gehört. Ein Schwein spürt Schmerz und Angst. Wer es für ein etwas billigeres Schnitzel ein Leben lang einsperrt, stellt ein kleines eigenes Interesse über ein großes fremdes.
+
+::: {.mehr titel="Genauer"}
+Gleiche Abwägung heißt nicht gleiche Behandlung. Ein Schwein braucht kein Wahlrecht. Auch zählt nicht jedes Leben gleich: Wer Pläne für die Zukunft hat, verliert durch den Tod mehr. **Einwand:** Darf man von *Leid* so sprechen, als ließe es sich über Arten hinweg vergleichen? Und haben wir gegenüber Menschen nicht besondere Pflichten?
+:::
+
+### Das Kind im Teich
+
+Du siehst ein Kind ertrinken. Hilfst du, wenn es deine Schuhe kostet? Natürlich. Warum dann nicht spenden, wenn für einen ähnlichen Betrag anderswo ein Kind gerettet werden kann? Entfernung macht moralisch keinen Unterschied. [Entscheide selbst](../../gedankenexperimente/index.qmd#das-kind-im-teich).
+
+### Der umstrittene Teil
+
+Singer unterscheidet *Mensch* und *Person*. Person ist nur, wer sich seiner selbst bewusst ist. Bei schwerstbehinderten Neugeborenen hält er in bestimmten Fällen eine Tötung auf Wunsch der Eltern für vertretbar.
+
+::: {.mehr titel="Genauer: Warum das so heftigen Widerspruch auslöst"}
+- **Menschenwürde:** Nach dem Grundgesetz hat jeder Mensch Würde, ohne Prüfung seiner Fähigkeiten.
+- **Geschichte:** Im Nationalsozialismus wurden etwa 300 000 kranke und behinderte Menschen ermordet. Singer lehnt staatlichen Zwang ab und weist den Vergleich zurück. Behindertenverbände sehen dennoch den gleichen Gedanken: dass es Leben gibt, das nicht zählt.
+- **Urteil von außen:** Viele Menschen mit Behinderung beschreiben ihr Leben als gut. Wer dürfte etwas anderes behaupten?
+- **Christlich:** Der Mensch ist Bild Gottes und nicht, was er leistet, siehe [Dignitas infinita](../../religion/ethik.qmd#dignitas-infinita).
+
+In einer Klausur solltest du seine Begründung genau wiedergeben und dann begründet Stellung nehmen.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Überforderung:** Müsste ich so lange spenden, bis es mir fast so schlecht geht wie den Ärmsten?
+- **Nur Symptome:** Spenden lindern Armut. Ungerechte Strukturen ändern sie nicht.
+- **Wirkung:** Tierschutzgesetze, vegetarische Ernährung und die Debatten der [angewandten Ethik](../../denkrichtungen/ethik.qmd#angewandte-ethik).
+
+## Lückentext
+
+::: {.lueckentext extra="denken|Rassismus|Pflicht"}
+Singer ist [Utilitarist]{.luecke}. Entscheidend ist, ob ein Wesen [leiden]{.luecke} kann. Die Benachteiligung wegen der Art heißt [Speziesismus]{.luecke}. Gleiche [Interessen]{.luecke} sollen gleich zählen. Das Beispiel vom Kind im [Teich]{.luecke} soll zeigen, dass wir auch in der [Ferne]{.luecke} helfen müssen.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Peter Singer"}
+:::

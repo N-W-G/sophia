@@ -2,6 +2,7 @@
 title: "Karl Barth"
 person:
   id: barth
+  bekanntheit: 2
   nachname: Barth
   geboren: 1886
   gestorben: 1968

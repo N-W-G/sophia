@@ -1,0 +1,97 @@
+---
+title: "Hans Küng"
+person:
+  id: kueng
+  bekanntheit: 2
+  nachname: Küng
+  geboren: 1928
+  gestorben: 2021
+  lebensdaten: "1928–2021"
+  orte: "Sursee, Tübingen"
+  epoche: moderne
+  richtungen: [moderne-theologie, religionskritik]
+  kurz: "Kein Frieden unter den Nationen ohne Frieden unter den Religionen. Dafür gibt es gemeinsame Werte: ein Weltethos."
+  abstract: "Küng war katholischer Priester und Professor in Tübingen. Er stritt für Reformen und bezweifelte die Unfehlbarkeit des Papstes. 1979 entzog ihm Rom die Lehrerlaubnis. In *Existiert Gott?* setzt er sich mit Feuerbach, Marx, Nietzsche und Freud auseinander: Beweisen lässt sich Gott nicht, aber das Vertrauen auf ihn ist vernünftig. Später suchte er nach Werten, die alle Religionen teilen."
+  werke:
+    - titel: "Unfehlbar? Eine Anfrage"
+      jahr: "1970"
+      inhalt: "Bestreitet, dass Lehrsätze des Papstes unfehlbar sein können. Anlass war das Verbot der Pille durch Paul VI."
+    - titel: "Christ sein"
+      jahr: "1974"
+      inhalt: "Was am Christentum wesentlich ist, für Suchende erklärt. Ein Bestseller."
+    - titel: "Existiert Gott?"
+      jahr: "1978"
+      inhalt: "Geht die ganze Religionskritik der Neuzeit durch. Für die Oberstufe sehr brauchbar."
+    - titel: "Projekt Weltethos"
+      jahr: "1990"
+      inhalt: "Warum die Welt gemeinsame Grundwerte braucht und wie Religionen dazu beitragen."
+  verwandt:
+    - {name: "Karl Barth", art: aehnlich, text: "Küng schrieb seine Doktorarbeit über ihn und zeigte, wie nahe sich beide Kirchen in der Rechtfertigungslehre sind."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Auch für ihn ist Gott nicht beweisbar, aber vernünftig anzunehmen."}
+    - {name: "Ludwig Feuerbach", art: kritik, text: "Küng: Dass wir uns Gott wünschen, spricht weder für noch gegen ihn."}
+    - {name: "Joseph Ratzinger", art: kritik, text: "Früher Kollege in Tübingen, später Papst Benedikt XVI. Er warnte vor einem Glauben ohne verbindliche Lehre."}
+karten:
+  kueng-weltethos: ["Was ist das Weltethos?", "Ein Grundbestand gemeinsamer Werte aller Religionen, dem auch Nichtreligiöse zustimmen können. Keine neue Einheitsreligion."]
+  kueng-frieden: ["Wie hängen für Küng Religionen und Weltfrieden zusammen?", "Kein Frieden unter den Nationen ohne Frieden unter den Religionen, und keiner unter den Religionen ohne Dialog."]
+  kueng-entzug: ["Was geschah 1979?", "Rom entzog Küng die kirchliche Lehrerlaubnis, vor allem wegen seiner Kritik an der Unfehlbarkeit des Papstes."]
+  kueng-projektion: ["Was antwortet Küng auf Feuerbachs Projektionsthese?", "Der Wunsch nach Gott beweist nicht, dass es ihn gibt, aber auch nicht das Gegenteil. Einem Wunsch kann etwas Wirkliches entsprechen."]
+karten2:
+  kueng-grundvertrauen: ["Was ist Grundvertrauen?", "Das Ja zur Wirklichkeit trotz aller Fraglichkeit. Der Glaube an Gott gibt diesem Vertrauen nach Küng einen Grund."]
+  kueng-weisungen: ["Welche vier Weisungen nennt die Erklärung von 1993?", "Gewaltlosigkeit und Ehrfurcht vor dem Leben, Solidarität und gerechte Wirtschaft, Toleranz und Wahrhaftigkeit, Gleichberechtigung von Mann und Frau."]
+  kueng-kritik: ["Was wendet man gegen das Weltethos ein?", "Die Werte sind so allgemein, dass jeder zustimmt. Bei der Auslegung beginnt der Streit erst."]
+---
+
+## Leben
+
+Küng studierte in Rom und wurde 1954 Priester. Mit 32 Jahren war er Professor in Tübingen und kurz darauf Berater beim Konzil. Nachdem er 1979 die Lehrerlaubnis verloren hatte, behielt er einen eigenen Lehrstuhl außerhalb der Fakultät. Priester blieb er bis zuletzt. 1993 verabschiedete das Parlament der Weltreligionen in Chicago die von ihm entworfene *Erklärung zum Weltethos*.
+
+## Grundgedanken
+
+### Existiert Gott?
+
+Küng nimmt die Religionskritik ernst. Feuerbach, Marx und Freud haben gezeigt, dass Religion missbraucht werden und kindlich sein kann. *Bewiesen* haben sie nicht, dass es Gott nicht gibt. Der Atheismus ist möglich, der Glaube auch. Man entscheidet sich, aber nicht blind.
+
+::: {.mehr titel="Genauer: Glaube als vernünftiges Vertrauen"}
+1. Jeder muss sich zur Wirklichkeit stellen: mit Vertrauen oder mit Misstrauen.
+2. Vertrauen lässt sich nicht beweisen. Es zeigt sich beim Leben als vernünftig, ähnlich wie in einer Freundschaft.
+3. Wer Gott annimmt, kann begründen, *warum* er der Wirklichkeit vertraut. Wer ihn leugnet, vertraut ohne Grund.
+
+**Einwand:** Atheisten sagen, ein letzter Grund sei nicht nötig. Und dass eine Annahme hilfreich ist, macht sie nicht wahr.
+:::
+
+### Weltethos
+
+> … kein Frieden unter den Nationen ohne Frieden unter den Religionen; kein Friede unter den Religionen ohne Dialog unter den Religionen.
+>
+> *Projekt Weltethos* (1990), S. 171
+
+In fast allen Traditionen findet sich die **Goldene Regel**: Was du nicht willst, dass man dir tut, das tu auch keinem anderen. Dazu kommen vier alte Gebote: nicht töten, nicht stehlen, nicht lügen, Sexualität nicht missbrauchen.
+
+::: {.mehr titel="Genauer: Kritik"}
+- **Zu allgemein:** „Nicht töten“ sagen alle. Aber was gilt bei Krieg, Abtreibung und Sterbehilfe?
+- **Wer spricht für wen?** Religionen sind in sich uneins. Zudem klinge das Ergebnis sehr nach westlicher Moderne.
+- **Robert Spaemann** meint, Moral brauche keine Zustimmung aller Religionen, um zu gelten.
+
+Zum Vergleich: Die Menschenrechte begründen Ähnliches als *Recht*. Küng will ihnen eine innere Haltung zur Seite stellen.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Kirche:** Den einen gilt er als mutiger Reformer, den anderen als eitel und ungehorsam. Vollständig rehabilitiert wurde er nicht.
+- **Wirkung:** Die Stiftung Weltethos arbeitet mit vielen Schulen. Das Thema passt zu [Plurale Gesellschaft](../../religion/kirche.qmd#plurale-gesellschaft) und [Religionskritik](../../denkrichtungen/theologie.qmd#religionskritik).
+
+## Lückentext
+
+::: {.lueckentext extra="Einheitsreligion|Luther|Bischof"}
+Küng bezweifelte die [Unfehlbarkeit]{.luecke} des Papstes und verlor 1979 die [Lehrerlaubnis]{.luecke}. Gemeinsame Werte der Religionen nennt er [Weltethos]{.luecke}. In vielen Traditionen gibt es die [Goldene]{.luecke} Regel. Ohne Frieden unter den [Religionen]{.luecke} gibt es keinen unter den Nationen.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Hans Küng"}
+:::

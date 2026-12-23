@@ -1,0 +1,97 @@
+---
+title: "Simone de Beauvoir"
+person:
+  id: beauvoir
+  bekanntheit: 2
+  nachname: Beauvoir
+  geboren: 1908
+  gestorben: 1986
+  lebensdaten: "1908–1986"
+  orte: "Paris"
+  epoche: moderne
+  richtungen: [existenzphilosophie]
+  kurz: "Man kommt nicht als Frau zur Welt, man wird es. Was Frauen angeblich von Natur sind, hat die Gesellschaft aus ihnen gemacht."
+  abstract: "Beauvoir verbindet Existenzphilosophie und Feminismus. In *Das andere Geschlecht* zeigt sie, wie Frauen zu den *Anderen* gemacht werden: Der Mann gilt als der Mensch, die Frau als Abweichung. Das ist kein Schicksal, sondern Geschichte, und lässt sich ändern. In ihrer Ethik ist meine Freiheit an die der anderen gebunden."
+  werke:
+    - titel: "Das andere Geschlecht"
+      jahr: "1949"
+      inhalt: "Hauptwerk in zwei Bänden. Der erste untersucht Biologie, Geschichte und Mythen, der zweite das Leben von der Kindheit bis zum Alter. Ein Grundbuch der Frauenbewegung."
+    - titel: "Für eine Moral der Doppelsinnigkeit"
+      jahr: "1947"
+      inhalt: "Kurze existenzialistische Ethik: Wer frei sein will, muss auch wollen, dass andere frei sind."
+    - titel: "Memoiren einer Tochter aus gutem Hause"
+      jahr: "1958"
+      inhalt: "Erster Band der Autobiografie. Leicht zu lesen, guter Einstieg."
+  verwandt:
+    - {name: "Jean-Paul Sartre", art: aehnlich, text: "Lebensgefährte. Sie betont stärker als er, wie sehr die Lage eines Menschen seine Freiheit begrenzt."}
+    - {name: "Georg Wilhelm Friedrich Hegel", art: aehnlich, text: "Sein Kapitel über Herr und Knecht hilft ihr, das Verhältnis von Mann und Frau zu beschreiben."}
+    - {name: "John Stuart Mill", art: aehnlich, text: "Schrieb schon 1869, dass niemand die „Natur der Frau“ kennt, solange man Frauen unterdrückt."}
+    - {name: "Aristoteles", art: kritik, text: "Hielt die Frau für einen mangelhaften Mann. Beauvoir zitiert ihn als Beispiel."}
+    - {name: "Sigmund Freud", art: kritik, text: "Miss die Frau am Mann. Beauvoir: Er macht das Männliche zur Norm."}
+    - {name: "Judith Butler", art: kritik, text: "Geht weiter: Auch das biologische Geschlecht verstehen wir nur durch kulturelle Deutung."}
+karten:
+  beauv-satz: ["Was meint „Man kommt nicht als Frau zur Welt, man wird es“?", "Biologie legt nicht fest, was es heißt, eine Frau zu sein. Rollen entstehen durch Erziehung und Gesellschaft."]
+  beauv-andere: ["Was heißt: Die Frau ist die *Andere*?", "Der Mann gilt als Normalfall des Menschen, die Frau wird nur im Vergleich zu ihm bestimmt."]
+  beauv-freiheit: ["Warum muss ich die Freiheit anderer wollen?", "Meine Pläne haben nur in einer Welt freier Menschen Sinn und Zukunft."]
+  beauv-lage: ["Was fügt Beauvoir Sartres Freiheit hinzu?", "Die *Situation*: Wer unterdrückt ist, dem sind viele Möglichkeiten wirklich versperrt."]
+karten2:
+  beauv-sexgender: ["Welche spätere Unterscheidung bereitet sie vor?", "Die von biologischem Geschlecht (*sex*) und sozialem Geschlecht (*gender*)."]
+  beauv-immanenz: ["Was meinen Transzendenz und Immanenz bei Beauvoir?", "Transzendenz: sich Ziele setzen und die Welt gestalten. Immanenz: auf Wiederholung festgelegt sein, etwa im Haushalt."]
+  beauv-mittaeter: ["Sind Frauen bei Beauvoir nur Opfer?", "Nein. Manche richten sich in der Abhängigkeit ein, weil Freiheit anstrengend ist. Schuld ist trotzdem zuerst die Ordnung."]
+---
+
+## Leben
+
+Beauvoir stammte aus einer bürgerlichen katholischen Familie, die ihr Geld verloren hatte. Mit 21 Jahren bestand sie die schwere Lehramtsprüfung in Philosophie als Zweitbeste, knapp hinter Sartre. Beide blieben ein Leben lang verbunden, ohne zu heiraten und ohne zusammenzuwohnen. Sie war Lehrerin und schrieb Romane, bis *Das andere Geschlecht* sie weltberühmt machte. Der Vatikan setzte es auf den Index. In den siebziger Jahren kämpfte sie für das Recht auf Abtreibung.
+
+::: {.mehr titel="Kritik an ihrem Leben"}
+Beauvoir hatte Beziehungen zu jungen Schülerinnen, eine davon später auch Sartre. Mehrere Betroffene haben das als verletzend beschrieben. 1943 verlor sie wegen einer solchen Beschwerde zeitweise ihre Stelle. Das gehört zum Bild dazu, auch wenn ihre Argumente davon unabhängig zu prüfen sind.
+:::
+
+## Grundgedanken
+
+### Man wird zur Frau gemacht
+
+> Man kommt nicht als Frau zur Welt, man wird es.
+>
+> *Das andere Geschlecht*, Beginn des zweiten Buches
+
+Körperliche Unterschiede gibt es. Was sie *bedeuten*, entscheidet die Gesellschaft. **Beispiel:** Das eine Kind bekommt Werkzeug, das andere eine Puppe. Das eine wird für Mut gelobt, das andere für Bravheit. Später heißt es, das liege in ihrer Natur.
+
+### Die Andere
+
+Sagt jemand „der Mensch“, denkt man lange an einen Mann. Die Frau ist das Besondere, das erklärt werden muss. Andere Gruppen kennen das auch. Meist sieht aber jede Seite die andere als fremd. Hier wurde die Sicht der einen Seite zur einzigen.
+
+::: {.mehr titel="Genauer: Warum hat sich das gehalten?"}
+Frauen lebten verstreut, jede verbunden mit einem Mann, nicht als Gruppe mit gemeinsamer Geschichte. Außerdem bietet die Abhängigkeit auch Bequemlichkeit: Man muss sein Leben nicht selbst verantworten. Beauvoir hält zwei Dinge für nötig: eigene Arbeit mit eigenem Geld und eine gemeinsame Bewegung.
+:::
+
+### Freiheit braucht andere
+
+Sartre sagt: Der Mensch ist zur Freiheit verurteilt. Beauvoir fragt nach: auch eine eingesperrte Sklavin? Freiheit braucht Möglichkeiten. Wer andere unterdrückt, zerstört eine Welt, die er selbst braucht. Deshalb darf man gegen Unterdrücker kämpfen, muss aber wissen, dass man auch dabei schuldig werden kann.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Männlicher Maßstab?** Sie beschreibt Mutterschaft fast nur als Last. Differenzfeministinnen wollen das Weibliche aufwerten statt es zu überwinden.
+- **Wessen Erfahrung?** Sie schreibt vor allem über weiße bürgerliche Frauen.
+- **Wirkung:** Frauenbewegung, Genderforschung, [Fürsorgeethik](../../denkrichtungen/ethik.qmd#fürsorgeethik) als Gegenentwurf und [feministische Theologie](../../denkrichtungen/theologie.qmd#befreiungs--und-feministische-theologie).
+
+## Lückentext
+
+::: {.lueckentext extra="Natur|Camus|Pflicht"}
+Beauvoirs Hauptwerk heißt *Das andere* [Geschlecht]{.luecke}. Man kommt nicht als Frau zur Welt, man [wird]{.luecke} es. Der Mann gilt als Maßstab, die Frau als die [Andere]{.luecke}. Ihr Lebensgefährte war [Sartre]{.luecke auch="Jean-Paul Sartre"}. Meine [Freiheit]{.luecke} braucht die Freiheit der anderen.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Simone de Beauvoir"}
+:::
+
+## Zum Weiterlesen
+
+[Simone de Beauvoir](https://plato.stanford.edu/entries/beauvoir/) in der Stanford Encyclopedia of Philosophy

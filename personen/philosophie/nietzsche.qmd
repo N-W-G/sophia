@@ -2,6 +2,7 @@
 title: "Friedrich Nietzsche"
 person:
   id: nietzsche
+  bekanntheit: 1
   nachname: Nietzsche
   geboren: 1844
   gestorben: 1900

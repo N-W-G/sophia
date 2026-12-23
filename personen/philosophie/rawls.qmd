@@ -2,6 +2,7 @@
 title: "John Rawls"
 person:
   id: rawls
+  bekanntheit: 2
   nachname: Rawls
   geboren: 1921
   gestorben: 2002

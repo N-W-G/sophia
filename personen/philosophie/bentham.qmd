@@ -1,0 +1,99 @@
+---
+title: "Jeremy Bentham"
+person:
+  id: bentham
+  bekanntheit: 3
+  nachname: Bentham
+  geboren: 1748
+  gestorben: 1832
+  lebensdaten: "1748–1832"
+  orte: "London"
+  epoche: aufklaerung
+  richtungen: [utilitarismus]
+  kurz: "Gut ist, was mehr Freude als Leid bringt. Und das kann man ausrechnen."
+  abstract: "Bentham begründete den Utilitarismus. Freude und Leid bestimmen, was wir tun, und sie sollen auch bestimmen, was wir tun *sollen*. Zur Prüfung schlägt er eine Rechnung vor, den *hedonistischen Kalkül*. Jeder zählt dabei gleich viel, auch leidensfähige Tiere. Mit diesem Maßstab wollte er Gesetze, Strafen und Gefängnisse vernünftiger machen."
+  werke:
+    - titel: "Einführung in die Prinzipien der Moral und der Gesetzgebung"
+      jahr: "1789"
+      inhalt: "Hauptwerk. Kapitel 1 nennt das Prinzip der Nützlichkeit, Kapitel 4 die Rechnung mit sieben Merkmalen. In einer Fußnote zu Kapitel 17 geht es um die Tiere."
+      extern: {name: "Englischer Text bei Wikisource", url: "https://en.wikisource.org/wiki/An_Introduction_to_the_Principles_of_Morals_and_Legislation"}
+    - titel: "Panopticon"
+      jahr: "1791"
+      inhalt: "Plan eines runden Gefängnisses: Aus der Mitte kann ein Wärter alle Zellen sehen, ohne selbst gesehen zu werden."
+  verwandt:
+    - {name: "John Stuart Mill", art: aehnlich, text: "Sein bekanntester Schüler. Er unterscheidet Freuden auch nach ihrer Qualität."}
+    - {name: "Epikur", art: aehnlich, text: "Auch für ihn sind Lust und Schmerz der Maßstab, aber nur für das eigene Leben."}
+    - {name: "Peter Singer", art: aehnlich, text: "Beruft sich bei den Tieren ausdrücklich auf Bentham."}
+    - {name: "Immanuel Kant", art: kritik, text: "Wer Menschen in eine Rechnung einsetzt, behandelt sie wie Dinge mit einem Preis."}
+    - {name: "John Rawls", art: kritik, text: "Die größte Summe kann ungerecht verteilt sein."}
+karten:
+  benth-prinzip: ["Was besagt Benthams Prinzip der Nützlichkeit?", "Eine Handlung ist gut, wenn sie das Glück der Betroffenen eher vermehrt als vermindert."]
+  benth-herren: ["Welche zwei Herren regieren nach Bentham die Menschen?", "Leid und Freude (*pain and pleasure*)."]
+  benth-kalkuel: ["Was ist der hedonistische Kalkül?", "Eine Rechnung, die Freude und Leid aller Betroffenen nach Stärke, Dauer, Gewissheit und anderen Merkmalen bewertet."]
+  benth-tiere: ["Welche Frage ist bei Tieren entscheidend?", "Nicht ob sie denken oder sprechen können, sondern ob sie leiden können."]
+karten2:
+  benth-sieben: ["Nenne die sieben Merkmale des Kalküls.", "Stärke, Dauer, Gewissheit, Nähe, Folgenreichtum (bringt weitere Freude), Reinheit (ohne Leid danach), Ausmaß (Zahl der Betroffenen)."]
+  benth-push: ["Wie steht Bentham zu Spiel und Dichtung?", "Machen beide gleich viel Freude, sind sie gleich viel wert. Dagegen wendet sich Mill."]
+  benth-strafe: ["Wann ist Strafe für ihn erlaubt?", "Strafe ist selbst ein Übel. Sie ist nur erlaubt, wenn sie größeres Übel verhindert."]
+  benth-panopt: ["Wozu nutzt Foucault das Panopticon?", "Als Bild für moderne Macht: Wer sich beobachtet glaubt, überwacht sich selbst."]
+---
+
+## Leben
+
+Bentham studierte schon mit zwölf Jahren in Oxford. Er wurde Jurist, arbeitete aber nie richtig als Anwalt. Ihn ärgerte, wie unlogisch und grausam die Gesetze waren. Er forderte die Abschaffung der Todesstrafe, bessere Gefängnisse, ein allgemeines Wahlrecht und in Schriften, die er nicht zu veröffentlichen wagte, Straffreiheit für Homosexuelle. Seinen Körper ließ er konservieren. Das bekleidete Skelett mit einem Kopf aus Wachs steht noch heute im University College London.
+
+## Grundgedanken
+
+### Freude und Leid
+
+> Die Natur hat die Menschheit unter die Herrschaft zweier unumschränkter Herren gestellt, des Leids und der Freude. Ihnen allein kommt es zu, uns zu zeigen, was wir tun sollen, und zu bestimmen, was wir tun werden.
+>
+> *Einführung in die Prinzipien der Moral und der Gesetzgebung*, Kapitel 1 (eigene Übersetzung)
+
+### Die Rechnung
+
+Wie misst man Glück? Bentham nennt sieben Merkmale. **Beispiel:** Du überlegst, die Nacht vor einer Klausur durchzufeiern.
+
+| Merkmal | Party | Lernen und Schlafen |
+|---|---|---|
+| Stärke | hoch | gering |
+| Dauer | ein paar Stunden | Wochen |
+| Gewissheit | ziemlich sicher | wahrscheinlich |
+| Nähe | sofort | später |
+| Folgenreichtum | gering | hoch |
+| Reinheit | Kater und Ärger folgen | kaum Nachteile |
+| Ausmaß | du und deine Freunde | vor allem du |
+
+::: {.mehr titel="Genauer: Kann man das wirklich messen?"}
+Bentham weiß, dass man nicht vor jeder Handlung rechnet. Die Merkmale sollen zeigen, worauf es ankommt. Schwierig bleibt: Wie vergleicht man deine Freude mit meinem Leid? Es gibt keine Einheit dafür. Und darf die Freude vieler Zuschauer das Leid eines Gequälten aufwiegen? Rein rechnerisch ginge das, und genau darin sehen Kritiker den Fehler. Der Vergleich mit Kant steht unter [Utilitarismus](../../denkrichtungen/ethik.qmd#utilitarismus).
+:::
+
+### Jeder zählt gleich
+
+Es ist egal, wessen Glück es ist: König oder Bettler. Das war damals eine gefährliche Forderung. Auch bei Tieren fragt Bentham nur, ob sie *leiden* können. Eines Tages werde man es für ebenso willkürlich halten, sie wegen ihres Fells zu quälen, wie Menschen wegen ihrer Hautfarbe.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Menschenrechte** nannte er „Unsinn auf Stelzen“. Rechte gebe es nur durch Gesetze. Damit fehlt dem Einzelnen ein fester Schutz.
+- **Mill:** Freuden unterscheiden sich auch in der Art.
+- **Wirkung:** Reformen im Strafrecht, die Kosten-Nutzen-Rechnung in der Politik und die [Tierethik](singer.qmd).
+
+## Lückentext
+
+::: {.lueckentext extra="Pflicht|sprechen|Mill"}
+Bentham begründete den [Utilitarismus]{.luecke}. Uns regieren zwei Herren, Freude und [Leid]{.luecke auch="Schmerz"}. Die Rechnung mit sieben Merkmalen heißt hedonistischer [Kalkül]{.luecke}. Bei Tieren zählt, ob sie [leiden]{.luecke} können. Sein Plan für ein Gefängnis heißt [Panopticon]{.luecke auch="Panoptikum"}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Jeremy Bentham"}
+:::
+
+## Zum Weiterlesen
+
+[Jeremy Bentham](https://plato.stanford.edu/entries/bentham/) in der Stanford Encyclopedia of Philosophy

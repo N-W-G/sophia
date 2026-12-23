@@ -1,0 +1,90 @@
+---
+title: "Rudolf Bultmann"
+person:
+  id: bultmann
+  bekanntheit: 3
+  nachname: Bultmann
+  geboren: 1884
+  gestorben: 1976
+  lebensdaten: "1884–1976"
+  orte: "Wiefelstede, Marburg"
+  epoche: moderne
+  richtungen: [moderne-theologie, existenzphilosophie]
+  kurz: "Die Bibel spricht in Bildern eines alten Weltbilds. Man muss sie nicht streichen, sondern fragen, was sie über unser Leben sagen."
+  abstract: "Bultmann war Professor für Neues Testament in Marburg. Er fordert die *Entmythologisierung*: Das Neue Testament rechnet mit Himmel, Hölle, Geistern und Wundern, heutige Menschen nicht. Deshalb legt er die Texte *existenzial* aus, also als Aussagen darüber, wie ich mich selbst verstehe. Entscheidend ist nicht, was damals geschah, sondern die Verkündigung, die mich heute trifft."
+  werke:
+    - titel: "Neues Testament und Mythologie"
+      jahr: "Vortrag 1941"
+      inhalt: "Der Aufsatz, der die Debatte auslöste. Kurz und klar geschrieben."
+    - titel: "Die Geschichte der synoptischen Tradition"
+      jahr: "1921"
+      inhalt: "Untersucht, aus welchen kleinen, mündlich erzählten Stücken die Evangelien entstanden sind (*Formgeschichte*)."
+    - titel: "Jesus"
+      jahr: "1926"
+      inhalt: "Kurzes Buch über die Botschaft Jesu. Über sein Leben könne man fast nichts sicher wissen."
+  verwandt:
+    - {name: "Martin Heidegger", art: aehnlich, text: "Freund und Kollege in Marburg. Von ihm stammen die Begriffe, mit denen Bultmann das Menschsein beschreibt."}
+    - {name: "Søren Kierkegaard", art: aehnlich, text: "Glaube ist Entscheidung, nicht das Fürwahrhalten von Tatsachen."}
+    - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Fand ihn mutig, aber nicht radikal genug: Nicht nur die Mythen, die ganze *religiöse* Sprache sei fremd geworden."}
+    - {name: "Karl Barth", art: kritik, text: "Gott müsse sagen dürfen, was er will, auch wenn es nicht in unser Selbstverständnis passt."}
+    - {name: "Dorothee Sölle", art: kritik, text: "Übernimmt seine Frage, will aber nicht nur den Einzelnen, sondern auch die Gesellschaft befreien."}
+karten:
+  bultm-entmyth: ["Was ist Entmythologisierung?", "Mythische Aussagen der Bibel nicht streichen, sondern auslegen: Was sagen sie über das Leben des Menschen vor Gott?"]
+  bultm-weltbild: ["Welches Weltbild hat das Neue Testament nach Bultmann?", "Drei Stockwerke: Himmel oben, Erde in der Mitte, Hölle unten, mit Engeln und Dämonen, die eingreifen."]
+  bultm-kerygma: ["Was ist das *Kerygma*?", "Die Verkündigung, die mich anredet und zur Entscheidung ruft."]
+  bultm-auferstehung: ["Wie versteht Bultmann die Auferstehung?", "Nicht als feststellbares Ereignis, sondern als Glauben daran, dass das Kreuz Heil bedeutet. Jesus sei *ins Kerygma auferstanden*."]
+karten2:
+  bultm-existenzial: ["Was fragt die existenziale Interpretation?", "Welches Verständnis meines eigenen Daseins mir der Text anbietet."]
+  bultm-einwand: ["Nenne einen Einwand gegen Bultmann.", "Der Glaube wird zur Sache des Einzelnen im Augenblick. Geschichte, Gemeinschaft und der wirkliche Jesus drohen zu verschwinden."]
+  bultm-kaesemann: ["Was hielt sein Schüler Ernst Käsemann dagegen?", "Man muss nach dem historischen Jesus fragen, sonst weiß man nicht, *wen* man verkündigt."]
+---
+
+## Leben
+
+Bultmann war Sohn eines Pfarrers aus dem Oldenburger Land und lehrte von 1921 bis 1951 in Marburg. Hannah Arendt und Hans Jonas hörten bei ihm. 1933 widersprach er öffentlich der Einführung eines Arierparagraphen in der Kirche und gehörte zur Bekennenden Kirche. Sein Bruder Peter, ein Gegner der Nationalsozialisten, starb 1942 in einem Internierungslager in Frankreich. Nach dem Krieg wurde über seine Thesen in Gemeinden heftig gestritten. Manche wollten ihn als Irrlehrer verurteilen lassen.
+
+## Grundgedanken
+
+### Radio und Geister
+
+> Man kann nicht elektrisches Licht und Radioapparat benutzen, in Krankheitsfällen moderne medizinische und klinische Mittel in Anspruch nehmen und gleichzeitig an die Geister- und Wunderwelt des Neuen Testaments glauben.
+>
+> *Neues Testament und Mythologie* (1941)
+
+Von niemandem darf man verlangen, den Verstand an der Kirchentür abzugeben. Der Glaube soll ein Ärgernis sein, aber das *richtige*: das Wort vom Kreuz, nicht eine veraltete Physik.
+
+### Auslegen statt streichen
+
+Ein **Mythos** redet vom Unweltlichen in weltlichen Bildern. Seine Absicht ist wahr, sein Bild ist zeitbedingt.
+
+| Bild | Was es über mich sagt |
+|---|---|
+| Der Teufel verführt. | Das Böse ist mächtiger als mein guter Wille. |
+| Jesus kommt auf den Wolken wieder. | Mein Leben steht jetzt vor einer Entscheidung. |
+| Christus ist auferstanden. | Ich kann aus Vertrauen leben statt aus Angst. |
+
+::: {.mehr titel="Genauer: Glaube und Sicherheit"}
+Wer Wunder als Beweise braucht, sucht Sicherheit und nicht Gott. Bultmann sieht sich darin als Schüler Luthers: So wie gute Werke niemanden retten, so auch kein gesichertes Wissen. Glauben heißt, sich selbst loszulassen und offen für die Zukunft zu werden.
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Was bleibt?** Ist die Auferstehung nur eine Deutung, fragen viele, worauf man dann hofft. Paulus schreibt: Ist Christus nicht auferweckt, ist euer Glaube nutzlos (1 Kor 15,17). Andere Sichtweisen unter [Auferweckung](../../religion/jesus.qmd#auferweckung).
+- **Weltbild:** Auch das „moderne Weltbild“ ändert sich. Warum soll gerade unseres der Maßstab sein?
+- **Wirkung:** Der heutige Umgang mit [Wundergeschichten](../../religion/jesus.qmd#wunder-und-bergpredigt) im Unterricht ist ohne ihn nicht zu denken.
+
+## Lückentext
+
+::: {.lueckentext extra="Streichung|Dogma|Barth"}
+Bultmann forderte die [Entmythologisierung]{.luecke} des Neuen Testaments. Mythen soll man nicht streichen, sondern [auslegen]{.luecke auch="deuten|interpretieren"}. Die Verkündigung, die mich anredet, heißt [Kerygma]{.luecke}. Seine Begriffe übernahm er von dem Philosophen [Heidegger]{.luecke auch="Martin Heidegger"}. Er lehrte in [Marburg]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Rudolf Bultmann"}
+:::

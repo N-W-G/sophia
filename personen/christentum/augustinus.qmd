@@ -2,6 +2,7 @@
 title: "Augustinus"
 person:
   id: augustinus
+  bekanntheit: 1
   geboren: 354
   gestorben: 430
   lebensdaten: "354–430"

@@ -2,6 +2,7 @@
 title: "Thomas Hobbes"
 person:
   id: hobbes
+  bekanntheit: 2
   nachname: Hobbes
   geboren: 1588
   gestorben: 1679

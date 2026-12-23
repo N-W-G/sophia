@@ -1,0 +1,89 @@
+---
+title: "Thomas S. Kuhn"
+person:
+  id: kuhn
+  bekanntheit: 3
+  nachname: Kuhn
+  geboren: 1922
+  gestorben: 1996
+  lebensdaten: "1922–1996"
+  orte: "Cincinnati, Harvard, Princeton, Boston"
+  epoche: moderne
+  richtungen: [wissenschaftstheorie]
+  kurz: "Wissenschaft wächst nicht einfach Stück für Stück. Von Zeit zu Zeit wechselt sie ihr ganzes Weltbild."
+  abstract: "Kuhn war Physiker und Wissenschaftshistoriker. Forschung folgt meist einem *Paradigma*, also gemeinsamen Vorbildern und Grundannahmen. Häufen sich Fälle, die nicht passen, kommt es zur Krise und manchmal zur *Revolution*. Danach sieht man die Welt anders. Das Wort *Paradigmenwechsel* stammt von hier. Umstritten ist, ob es dann noch Fortschritt zur Wahrheit gibt."
+  werke:
+    - titel: "Die Struktur wissenschaftlicher Revolutionen"
+      jahr: "1962, erweitert 1970"
+      inhalt: "Eines der einflussreichsten Bücher des 20. Jahrhunderts. Im Nachwort von 1970 klärt Kuhn, was er mit *Paradigma* meint."
+    - titel: "Die kopernikanische Revolution"
+      jahr: "1957"
+      inhalt: "Das große Beispiel: wie aus der Erde im Mittelpunkt ein Planet unter anderen wurde."
+  verwandt:
+    - {name: "Paul Feyerabend", art: aehnlich, text: "Kollege in Berkeley. Zeigt ebenfalls an der Geschichte, dass Forschung nicht nach festen Regeln läuft, und geht noch weiter."}
+    - {name: "Immanuel Kant", art: aehnlich, text: "Wir sehen die Welt durch Begriffe. Bei Kuhn können diese sich aber ändern."}
+    - {name: "Karl Popper", art: kritik, text: "Forscher, die ihr Paradigma nicht in Frage stellen, seien schlecht ausgebildet."}
+    - {name: "Imre Lakatos", art: kritik, text: "Bei Kuhn klinge der Wechsel wie Massenpsychologie. Er sucht vernünftige Maßstäbe dafür."}
+karten:
+  kuhn-paradigma: ["Was ist ein Paradigma?", "Was eine Gruppe von Forschenden teilt: Grundannahmen, Methoden und vorbildliche Lösungen."]
+  kuhn-ablauf: ["In welchen Schritten verläuft Wissenschaft nach Kuhn?", "Normale Wissenschaft, Anomalien, Krise, Revolution, neue normale Wissenschaft."]
+  kuhn-normal: ["Was tun Forschende in der normalen Wissenschaft?", "Sie lösen Rätsel innerhalb des Paradigmas, ohne es selbst in Frage zu stellen."]
+  kuhn-popper: ["Was hält Kuhn gegen Popper?", "Einzelne Widersprüche führen nicht dazu, dass man eine Theorie aufgibt. Das geschieht erst in einer Krise und wenn es eine Alternative gibt."]
+karten2:
+  kuhn-inkommen: ["Was heißt *inkommensurabel*?", "Zwei Paradigmen haben kein gemeinsames Maß. Dieselben Wörter bedeuten Verschiedenes."]
+  kuhn-relativ: ["Welcher Vorwurf wird Kuhn gemacht?", "Relativismus: Dann wäre keine Theorie besser als die andere. Kuhn wies das zurück und nannte Maßstäbe wie Genauigkeit und Reichweite."]
+  kuhn-hase: ["Wozu benutzt Kuhn Kippbilder wie Hase und Ente?", "Um zu zeigen: Die Daten bleiben gleich, aber man sieht etwas anderes."]
+---
+
+## Leben
+
+Kuhn schrieb in Harvard an seiner Doktorarbeit in Physik, als er einen Kurs über alte Wissenschaft geben sollte. Er las die *Physik* des Aristoteles und fand sie zuerst schlicht dumm. Dann verstand er: Aristoteles stellte andere Fragen. *Bewegung* hieß für ihn jede Veränderung, auch das Reifen einer Frucht. Von da an wollte Kuhn wissen, wie Weltbilder wechseln.
+
+## Grundgedanken
+
+### Wie eine Revolution abläuft
+
+| Phase | Was geschieht | Beispiel |
+|---|---|---|
+| **Normale Wissenschaft** | Rätsel lösen im bekannten Rahmen | Planetenbahnen um die Erde berechnen |
+| **Anomalien** | Manches passt nicht. | Rechnungen werden immer verwickelter. |
+| **Krise** | Man zweifelt am Rahmen. | Kopernikus sucht einen neuen Ansatz. |
+| **Revolution** | neues Paradigma | Die Erde kreist um die Sonne. |
+
+::: {.mehr titel="Genauer: Warum geben Forscher nicht früher auf?"}
+Das ist nicht nur Sturheit. Ohne Vertrauen in einen Rahmen käme man nie in die Tiefe. Die meisten Rätsel lösen sich ja. Den neuen Rahmen übernehmen oft die Jüngeren. Kuhn zitiert Max Planck: Eine neue Wahrheit setzt sich eher dadurch durch, dass ihre Gegner aussterben.
+:::
+
+### Eine andere Welt
+
+Nach einer Revolution sehen Forschende, wo vorher eine Ente war, einen Hasen. *Masse* bedeutet bei Newton etwas anderes als bei Einstein. Deshalb reden Anhänger verschiedener Paradigmen leicht aneinander vorbei.
+
+::: {.mehr titel="Genauer: Gibt es dann noch Fortschritt?"}
+Kuhn sagt: Ja, spätere Theorien lösen mehr Rätsel. Nur solle man nicht behaupten, sie kämen *der Wahrheit* immer näher. Er vergleicht es mit der Evolution. Sie bringt Neues hervor, ohne ein Ziel zu haben. Kritiker fragen: Warum funktionieren Flugzeuge und Impfungen, wenn unsere Theorien die Wirklichkeit nicht wenigstens ungefähr treffen?
+:::
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Unklares Wort:** Margaret Masterman zählte 21 Bedeutungen von *Paradigma* in seinem Buch.
+- **Zu schwarz-weiß:** Viele Fächer kennen mehrere Ansätze nebeneinander.
+- **Wirkung:** Theologen wie [Hans Küng](../christentum/kueng.qmd) übertrugen das Modell auf die Religionsgeschichte. Zum Abiturthema passt der Vergleich mit [Feyerabend](feyerabend.qmd) und [Popper](popper.qmd).
+
+## Lückentext
+
+::: {.lueckentext extra="Wahrheit|Popper|Beweis"}
+Gemeinsame Grundannahmen einer Wissenschaft nennt Kuhn [Paradigma]{.luecke}. In der [normalen]{.luecke} Wissenschaft löst man Rätsel. Was nicht passt, heißt [Anomalie]{.luecke}. Häufen sich solche Fälle, kommt es zur [Krise]{.luecke} und dann zur wissenschaftlichen [Revolution]{.luecke}. Zwei Paradigmen sind [inkommensurabel]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Thomas S. Kuhn"}
+:::
+
+## Zum Weiterlesen
+
+[Thomas Kuhn](https://plato.stanford.edu/entries/thomas-kuhn/) in der Stanford Encyclopedia of Philosophy

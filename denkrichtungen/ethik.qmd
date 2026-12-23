@@ -68,7 +68,7 @@ karten2:
 Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 - **[Epikur](../personen/philosophie/epikur.qmd)** (*Brief an Menoikeus*) setzt auf Lust, versteht darunter aber Schmerzfreiheit und Seelenruhe. Der Tod gehe uns nichts an: Solange wir sind, ist er nicht da.
-- Die **Stoa** (Seneca, Epiktet, Marc Aurel) rät, nur das wichtig zu nehmen, was in unserer Macht steht.
+- Die **Stoa** ([Seneca](../personen/philosophie/stoiker.qmd), Epiktet, Marc Aurel) rät, nur das wichtig zu nehmen, was in unserer Macht steht.
 
 ::: {.mehr titel="Beispiel und Kritik"}
 **Epikur** teilt die Wünsche ein: natürliche und notwendige (essen), natürliche und nicht notwendige (fein essen), weder noch (Ruhm). Wer sich an die ersten hält, ist leicht zufrieden.
@@ -102,7 +102,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 **Standpunkt:** Richtig ist, was das Glück aller Betroffenen insgesamt am meisten fördert.
 
-**Vertreter:** Jeremy Bentham, [John Stuart Mill](../personen/philosophie/mill.qmd), Henry Sidgwick, Peter Singer
+**Vertreter:** [Jeremy Bentham](../personen/philosophie/bentham.qmd), [John Stuart Mill](../personen/philosophie/mill.qmd), Henry Sidgwick, [Peter Singer](../personen/philosophie/singer.qmd)
 
 **In den Büchern:** Bentham entwirft in der *Einführung in die Prinzipien der Moral und Gesetzgebung* (1789) eine Rechnung für Freud und Leid. Mill verteidigt in *Utilitarismus* (1861) den Ansatz gegen den Vorwurf, eine Lehre für Schweine zu sein: Geistige Freuden sind wertvoller. Singer bezieht in der *Praktischen Ethik* (1979) leidensfähige Tiere ein.
 
