@@ -63,12 +63,12 @@
     const { epochen, richtungen, personen } = JSON.parse(wurzelEl.querySelector('script').textContent);
     const pfad = wurzelEl.dataset.wurzel;
     personen.forEach((p) => { p.ende = p.gestorben ?? new Date().getFullYear(); });
-    let nurAbi = false, schritt = 0, gezeigt = new Set(), bereich = '', richtung = '', suche = '', alsListe = innerWidth < 700;
+    let nurAbi = false, schritt = 0, gezeigt = new Set(), bereich = '', thema = '', suche = '', alsListe = innerWidth < 700;
 
     // Wie bei einer Landkarte: Jeder Schritt zeigt mehr Namen, danach wird vergrößert. [Vergrößerung, Stufe, Mindestbreite]
     const ZOOM = [[1, 1, 860], [1, 2, 1050], [1, 3, 1250], [1.6, 3, 1250], [2.6, 3, 1250]];
     const stufe = () => ZOOM[schritt][1];
-    const jedeStufe = () => Boolean(nurAbi || richtung || suche);
+    const jedeStufe = () => Boolean(nurAbi || thema || suche);
 
     // Jede Epoche bekommt so viel Breite, wie sie Personen hat. Zusammen füllen sie genau die Bühne.
     const RAND = 22;
@@ -84,8 +84,8 @@
       }
       return s;
     };
-    const passt = (p) => (jedeStufe() || p.bekanntheit <= stufe()) && (!nurAbi || p.abitur.length) && (!bereich || p.bereich === bereich) && (!richtung || p.richtungen.includes(richtung))
-      && (!suche || `${p.name} ${p.werke.map((w) => w.titel).join(' ')}`.toLowerCase().includes(suche));
+    const passt = (p) => (jedeStufe() || p.bekanntheit <= stufe()) && (!nurAbi || p.abitur.length) && (!bereich || p.bereich === bereich) && (!thema || p.richtungen.some((r) => richtungen[r].thema === thema))
+      && (!suche || `${p.name} ${p.werke.map((w) => w.titel).join(' ')} ${p.richtungen.map((r) => richtungen[r].name).join(' ')}`.toLowerCase().includes(suche));
 
     function popup(p) {
       dialog('pe-popup', p.name,
@@ -169,7 +169,7 @@
 
     const auswahl = (name, alle, paare, setze) => el('select', { class: 'form-select form-select-sm', 'aria-label': name, onchange: (e) => { setze(e.target.value); zeichne(); } },
       el('option', { value: '' }, alle), ...paare.map(([v, t]) => el('option', { value: v }, t)));
-    const da = new Set(personen.flatMap((p) => p.richtungen));
+    const themen = [...new Set(personen.flatMap((p) => p.richtungen.map((r) => richtungen[r].thema)))].sort((a, b) => a.localeCompare(b, 'de'));
     const lupe = (richtungsschritt, zeichen, name) => el('button', { type: 'button', class: 'pe-zoom', 'aria-label': name, title: name, onclick: () => { schritt = Math.min(ZOOM.length - 1, Math.max(0, schritt + richtungsschritt)); zeichne(); } }, zeichen);
     const minus = lupe(-1, '−', 'Verkleinern, weniger Namen'), plus = lupe(1, '+', 'Vergrößern, mehr Namen');
     const stufen = stufenwahl((s) => { schritt = s - 1; zeichne(); });
@@ -182,9 +182,9 @@
       } }, symbol(bild), text)));
     wurzelEl.append(
       el('div', { class: 'pe-filter' },
-        el('input', { type: 'search', class: 'form-control form-control-sm', placeholder: 'Name oder Werk', 'aria-label': 'Name oder Werk suchen', oninput: (e) => { suche = e.target.value.trim().toLowerCase(); zeichne(); } }),
+        el('input', { type: 'search', class: 'form-control form-control-sm', placeholder: 'Name, Werk, Richtung', 'aria-label': 'Name, Werk oder Denkrichtung suchen', oninput: (e) => { suche = e.target.value.trim().toLowerCase(); zeichne(); } }),
         auswahl('Bereich', 'Alle Bereiche', Object.entries(BEREICH).filter(([b]) => personen.some((p) => p.bereich === b)), (v) => { bereich = v; }),
-        auswahl('Denkrichtung', 'Alle Denkrichtungen', Object.entries(richtungen).filter(([k]) => da.has(k)).map(([k, r]) => [k, r.name]), (v) => { richtung = v; }),
+        auswahl('Denkrichtung', 'Alle Denkrichtungen', themen.map((t) => [t, t]), (v) => { thema = v; }),
         schalter('Nur Abitur', (an) => { nurAbi = an; zeichne(); }), anzahl),
       el('div', { class: 'pe-filter pe-werkzeug' }, stufen, el('div', { class: 'pe-lupen', role: 'group', 'aria-label': 'Vergrößerung' }, minus, plus), ansichten),
       buehne);

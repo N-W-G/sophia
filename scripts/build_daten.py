@@ -150,6 +150,11 @@ if fehler:
     sys.exit("build_daten.py:\n  - " + "\n  - ".join(fehler))
 
 personen.sort(key=lambda p: p["geboren"])
+# Oberthema jeder Richtung = Titel der Themenseite, auf der sie erklärt wird (Auswahl im Zeitstrahl)
+for r in richtungen.values():
+    seite = r["seite"].split("#")[0].replace(".html", ".qmd")
+    r["thema"] = re.search(r'^title:\s*"?(.+?)"?\s*$', (WURZEL / seite).read_text(encoding="utf-8"), re.M).group(1)
+
 schreibe("personen.json", {"epochen": epochen, "richtungen": richtungen, "texte": texte, "personen": personen})
 schreibe("karten.json", karten)
 schreibe("abitur.json", abitur)
