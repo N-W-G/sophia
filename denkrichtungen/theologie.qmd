@@ -18,7 +18,7 @@ karten2:
 
 ## Worum es geht
 
-Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von außen, ob er vernünftig ist. Diese Seite behandelt das Christentum. Zum Buddhismus siehe [Asiatisches Denken](asien.qmd#buddhismus), zum Islam [Islamische Philosophie](metaphysik.qmd#islamische-philosophie).
+Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von außen, ob er vernünftig ist. Diese Seite behandelt das Christentum. Zum Buddhismus siehe [Philosophie aus China und Indien](asien.qmd#buddhismus), zum Islam [Islamische Philosophie](metaphysik.qmd#islamische-philosophie).
 
 ## Urchristentum
 

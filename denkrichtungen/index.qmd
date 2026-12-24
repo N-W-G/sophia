@@ -26,7 +26,7 @@ Kant fasst die Philosophie in vier Fragen zusammen. Sie passen gut zu den Diszip
 | Was darf ich hoffen? | Religionsphilosophie | [Theologie und Religionskritik](theologie.qmd), [Gottesbeweise](../gottesbeweise/index.qmd) |
 | Was ist der Mensch? | Anthropologie | [Anthropologie](anthropologie.qmd) |
 
-Kants Fragen stellen sich überall. Wie man sie in China und Indien beantwortet hat, steht unter [Asiatisches Denken](asien.qmd).
+Kants Fragen stellen sich überall. Wie man sie in China und Indien beantwortet hat, steht unter [Philosophie aus China und Indien](asien.qmd).
 
 ## Theoretisch und praktisch
 

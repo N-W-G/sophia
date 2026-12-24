@@ -8,6 +8,6 @@ page-layout: full
 ::: {.zeitstrahl}
 :::
 
-Der Balken zeigt die Lebenszeit, jede Spur eine Tradition. Zuerst siehst du die bekanntesten Personen, mit **Mehr** und **Alle** kommen weitere dazu, mit **+** wird es größer. Suche, Denkrichtung und „Nur Abitur“ finden immer alle. Die Suche kennt auch einzelne Richtungen, etwa „Stoa“ oder „Empirismus“.
+Der Balken zeigt die Lebenszeit, jede Spur eine Tradition. Zuerst siehst du die bekanntesten Personen. Mit **+** kommen weitere dazu, danach wird es größer. Unter **Filter** wählst du Bereich, Denkrichtung, Anzahl oder nur die Personen fürs Abitur. Die Suche kennt auch einzelne Richtungen, etwa „Stoa“ oder „Empirismus“.
 
 Der Maßstab wechselt zwischen den Epochen: Zeiten mit vielen Personen bekommen mehr Platz als die Antike und das Mittelalter.

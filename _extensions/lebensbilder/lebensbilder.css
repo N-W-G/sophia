@@ -68,6 +68,23 @@ details.mehr > :last-child { margin-bottom: .3rem; }
 .pe-anzahl { color: var(--so-leise, #655f55); font-size: .9rem; margin-left: .3rem; }
 .pe-listenansicht .pe-lupen { display: none; }
 .pe-lupen { display: inline-flex; gap: .3rem; }
+.pe-ansicht { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-left: auto; }
+.pe-filterknopf { display: inline-flex; align-items: center; gap: .45rem; padding: .3rem 1rem; font-weight: 600; }
+.pe-filterknopf:hover, .pe-filterknopf[aria-expanded=true] { border-color: var(--so-akzent, #1f4e79); }
+.pe-filterknopf .bi-chevron-down { font-size: .75em; }
+.pe-filterknopf[aria-expanded=true] .bi-chevron-down { transform: rotate(180deg); }
+.pe-zahl { min-width: 1.35rem; padding: 0 .35rem; border-radius: 99px; background: var(--so-akzent, #1f4e79); color: var(--so-auf-akzent, #fff); font-size: .82rem; line-height: 1.35rem; text-align: center; }
+.pe-filterfeld { display: grid; gap: .8rem; width: fit-content; max-width: 100%; margin: .1rem 0 1rem; padding: 1.1rem 1.3rem; border-radius: var(--so-rund, 16px); background: var(--so-grund, #fff); box-shadow: var(--so-schatten, none); }
+.pe-filterzeile { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: .8rem; align-items: center; justify-items: start; }
+.pe-filterzeile select { width: auto; max-width: 100%; }
+.pe-filtername { font-weight: 600; font-size: .92rem; }
+.pe-zuruecksetzen { justify-self: start; }
+.pe-filterfeld[hidden], .pe-filterzeile[hidden], .pe-zahl[hidden], .pe-zuruecksetzen[hidden] { display: none; }
+@media (max-width: 600px) {
+  .pe-ansicht { margin-left: 0; }
+  .pe-filterfeld { width: 100%; padding: 1rem; }
+  .pe-filterzeile { grid-template-columns: minmax(0, 1fr); gap: .3rem; }
+}
 .pe-zoom { width: 2.1rem; height: 2.1rem; border: 1px solid var(--so-linie, #cfc7b6); border-radius: 99px; background: var(--so-grund, #fff); color: inherit; font-size: 1.15rem; line-height: 1; }
 .pe-zoom:hover:not(:disabled) { border-color: var(--so-akzent, #1f4e79); color: var(--so-akzent, #1f4e79); } .pe-zoom:disabled { opacity: .4; }
 .pe-buehne { overflow-x: auto; border-radius: var(--so-rund, 16px); box-shadow: var(--so-schatten, none); background: var(--so-grund, #fff); }

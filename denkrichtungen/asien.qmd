@@ -1,6 +1,6 @@
 ---
-title: "Asiatisches Denken"
-subtitle: "Philosophie begann nicht nur in Griechenland. Drei große Wege aus China und Indien."
+title: "Philosophie aus China und Indien"
+subtitle: "Philosophie begann nicht nur in Griechenland: Konfuzianismus, Daoismus und Buddhismus."
 karten:
   asi-konfuz: ["Was ist das Ziel des Konfuzianismus?", "Eine gute Ordnung durch Menschen, die an sich arbeiten: Menschlichkeit (*ren*), gelebte Formen (*li*) und Vorbilder."]
   asi-dao: ["Was heißt *Dao* und was heißt *wuwei*?", "*Dao* ist der Weg, aus dem alles kommt. *Wuwei* heißt handeln, ohne etwas zu erzwingen."]
@@ -20,7 +20,7 @@ Diese Seite zeigt nur einen kleinen Ausschnitt. Es fehlen zum Beispiel der Hindu
 ::: {.mehr titel="Ist das Philosophie oder Religion?"}
 Die Trennung stammt aus Europa und passt hier schlecht. Buddhismus und Daoismus haben Tempel, Mönche und Rituale, aber auch strenge Argumente. Konfuzianer sprechen wenig über Götter und opfern trotzdem den Ahnen.
 
-Auch das Wort *asiatisch* ist grob. China und Indien sind so verschieden wie zwei Kontinente. Und innerhalb jeder Lehre wird gestritten, genau wie in Europa.
+Von *asiatischem Denken* zu sprechen, wäre zu grob. China und Indien haben ganz eigene Traditionen, und Asien hat noch viele weitere. Und innerhalb jeder Lehre wird gestritten, genau wie in Europa.
 :::
 
 ## Konfuzianismus
@@ -89,5 +89,5 @@ Die Tabelle vereinfacht. Im Buddhismus des *Reinen Landes* zum Beispiel vertraut
 
 ## Karteikarten
 
-::: {.karteikarten quelle="_daten/karten.json" stapel="Asiatisches Denken"}
+::: {.karteikarten quelle="_daten/karten.json" stapel="Philosophie aus China und Indien"}
 :::
