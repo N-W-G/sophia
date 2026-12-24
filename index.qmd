@@ -1,10 +1,13 @@
 ---
-title: "Sophia"
-subtitle: "Philosophie und Theologie im Überblick. Womit möchtest du anfangen?"
+title: "[σοφία]{lang=el}"
+pagetitle: "Sophia"
+subtitle: "Sophia, griechisch für „Weisheit“"
 toc: false
 sidebar: false
 page-layout: full
 ---
+
+Wissen kann man sammeln, Weisheit muss wachsen. Wer die großen Fragen kennenlernt, fremde Antworten prüft und das eigene Leben daran misst, kommt ihr mit jedem Gedanken ein Stück näher.
 
 ## Nachschlagen
 
