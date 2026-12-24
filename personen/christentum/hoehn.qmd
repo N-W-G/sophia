@@ -1,0 +1,101 @@
+---
+title: "Hans-Joachim Höhn"
+person:
+  id: hoehn
+  bekanntheit: 3
+  nachname: Höhn
+  geboren: 1957
+  lebensdaten: "geboren 1957"
+  orte: "Nomborn, Frankfurt am Main, Köln"
+  epoche: moderne
+  richtungen: [moderne-theologie]
+  kurz: "Die moderne Welt läuft auch ohne Gott. Höhn beginnt genau damit: Gott ist kein fehlendes Teil im Getriebe, und erst deshalb kann der Glaube an ihn frei sein."
+  abstract: "Früher schien Gott gebraucht zu werden: als Erklärung für die Welt, als Stütze der Moral oder als Kitt der Gesellschaft. Heute leisten das Wissenschaft, Recht und Politik. Viele Theologen suchen dann nach einer letzten Lücke, in die Gott noch passt. Höhn hält das für falsch. Man müsse Gott als einen denken, den die Welt nicht braucht. Wer etwas nur braucht, tauscht es aus, sobald es etwas Besseres gibt. Der Glaube sagt deshalb nicht, dass ohne Gott etwas nicht funktioniert. Er weigert sich, sich mit Tod, Leid und Unrecht abzufinden, und vertraut darauf, dass das Dasein trotz allem bejaht ist. Höhn beobachtet auch, wohin die Religion gewandert ist. Verschwunden ist sie nicht, sie hat sich zerstreut: Werbung, Medien und Politik benutzen ihre Bilder und Rituale für eigene Zwecke. Das ist noch keine Rückkehr des Glaubens. Kritiker fragen, warum man an einen Gott glauben soll, der für nichts nötig ist."
+  werke:
+    - titel: "Postsäkular"
+      jahr: "2007"
+      inhalt: "Was wird aus der Religion in einer modernen Gesellschaft? Entwickelt die These von der Zerstreuung des Religiösen."
+    - titel: "Der fremde Gott"
+      jahr: "2008"
+      inhalt: "Gotteslehre für eine Kultur, die ohne Gott auskommt. Warum es kein Mangel ist, dass die Welt ihn nicht braucht."
+    - titel: "Gott – Offenbarung – Heilswege"
+      jahr: "2011"
+      inhalt: "Fundamentaltheologie: Wie lässt sich der Glaube vor der Vernunft verantworten?"
+    - titel: "Gewinnwarnung"
+      jahr: "2015"
+      inhalt: "Prüft nüchtern, was hinter der viel beschworenen Rückkehr der Religion steckt."
+  verwandt:
+    - {name: "Dietrich Bonhoeffer", art: aehnlich, text: "Auch er lehnt Gott als Lückenbüßer ab und sucht den Glauben in einer mündigen Welt."}
+    - {name: "Jürgen Habermas", art: aehnlich, text: "Prägte das Wort *postsäkular*. Höhn fragt genauer, was dabei mit der Religion geschieht."}
+    - {name: "Karl Rahner", art: kritik, text: "Findet Gott in jeder menschlichen Frage schon mitgemeint. Höhn betont stärker, dass man auch ohne ihn sinnvoll leben kann."}
+    - {name: "Malte Dominik Krüger", art: kritik, text: "Fragt, ob es nicht stärker zum Gottesbegriff selbst gehören müsste, dass Gott nicht notwendig ist.", beleg: "Theologische Literaturzeitung 2012, Nr. 11"}
+karten:
+  hoehn-nichtnoetig: ["Warum ist Gott für Höhn einer, „den die Welt nicht braucht“?", "Die Natur lässt sich ohne ihn erklären, und gut handeln kann man auch ohne ihn. Höhn sieht darin keinen Verlust. Wer Gott nur braucht, meint eigentlich etwas anderes, zum Beispiel Trost oder Ordnung. Auch einen Freund hat man nicht, weil er nützlich ist. Erst ein Gott, den man nicht braucht, kann um seiner selbst willen gesucht werden."]
+  hoehn-dispersion: ["Was meint Höhn mit der *Dispersion* der Religion?", "Zerstreuung. Religion verschwindet in der Moderne nicht einfach, ihre Bilder und Rituale tauchen anderswo wieder auf. Werbung verspricht Erlösung, Stadien feiern Hymnen, Politiker nutzen heilige Symbole. Das ist meist keine Rückkehr zum Glauben. Religiöser Stoff wird für nicht religiöse Zwecke verwertet."]
+  hoehn-abfinden: ["Wofür steht der Gedanke an Gott, wenn er nichts erklärt?", "Für den Widerspruch, sich mit Tod, Leid und Unrecht nicht abzufinden. Rein sachlich könnte man sagen: So ist die Welt eben. Der Glaube hält daran fest, dass das Leben trotzdem bejaht ist und die Opfer nicht vergessen sind. Beweisen lässt sich das nicht. Man kann aber zeigen, dass es vernünftig ist, darauf zu hoffen."]
+karten2:
+  hoehn-postsaekular: ["Was heißt *postsäkular*?", "Nicht, dass die Gesellschaft wieder fromm wird. Gemeint ist: Man hat sich darauf eingestellt, dass Religion auch in einer weltlichen Gesellschaft nicht verschwindet. Bekannt machte das Wort Jürgen Habermas. Höhn ergänzt, dass sie dabei ihre Gestalt ändert. Vieles, was wie eine Wiederkehr aussieht, ist nur eine neue Verwendung alter Zeichen."]
+  hoehn-offenbarung: ["Warum bleibt Gott für Höhn auch in der Offenbarung verborgen?", "Weil er kein Gegenstand ist, den man danach besitzt. Offenbarung zeigt gerade, *dass* Gott unverfügbar ist. Eine negative Theologie sagt deshalb, was Gott nicht ist. In Jesus wird Gott trotzdem anschaulich, und zwar in der Art, wie er sich anderen ohne Bedingung zuwendet. An dieser Zuwendung erkennt man, wer Gott ist."]
+  hoehn-einwand: ["Welche Rückfrage stellt sich an Höhns Gottesbegriff?", "Wenn Gott für nichts gebraucht wird, warum soll man dann an ihn glauben? Höhn könnte antworten, dass wir das Wichtigste, etwa Liebe oder Schönheit, nie wegen seines Nutzens wollen. Offen bleibt, ob das Menschen in Not genügt. Wer betet, weil er Hilfe sucht, braucht Gott ja durchaus."]
+---
+
+## Leben
+
+Höhn wurde 1957 in Nomborn im Westerwald geboren. Er studierte katholische Theologie und Philosophie in Frankfurt und Rom. Seine Doktorarbeit schrieb er über zwei Denker, die nicht als Theologen bekannt sind, den Soziologen Niklas Luhmann und den Philosophen [Jürgen Habermas](../philosophie/habermas.qmd). Diese Verbindung ist bezeichnend: Höhn will zuerst verstehen, wie die moderne Gesellschaft funktioniert, bevor er von Gott spricht.
+
+Von 1991 bis 2023 war er Professor in Köln, zuerst für Systematische Theologie, später auch für Religionsphilosophie. 2011 unterschrieb er ein Memorandum, in dem viele Theologinnen und Theologen Reformen in der katholischen Kirche forderten.
+
+## Grundgedanken
+
+### Ein Gott, den die Welt nicht braucht
+
+Wozu ist Gott gut? Die Frage klingt harmlos, führt aber in eine Falle. Sagt man: „Er erklärt den Anfang der Welt“, dann tritt er gegen die Physik an. Sagt man: „Ohne ihn gibt es keine Moral“, widerlegen einen anständige Atheisten. Mit jedem Fortschritt wird der Platz für Gott kleiner.
+
+Höhn dreht das um. Es ist gar nicht Gottes Aufgabe, eine Lücke zu füllen. Die Welt darf ganz weltlich sein und nach eigenen Regeln laufen. Für den Glauben ist das ein Gewinn, denn er wird frei. Niemand muss glauben, damit sein Leben funktioniert.
+
+::: {.mehr titel="Genauer: Schöpfung ohne Baumeister"}
+Heißt das, die Welt hat mit Gott nichts zu tun? Nein. *Schöpfung* bedeutet für Höhn nicht, dass Gott am Anfang etwas angestoßen hat. Sie sagt etwas über jeden Augenblick: Dass überhaupt etwas ist und nicht nichts, versteht sich nicht von selbst.
+
+Höhn nutzt hier Gedanken des Theologen Peter Knauer. Die Welt ist ganz auf Gott bezogen und zugleich ganz von ihm verschieden. Deshalb findet man ihn in ihr nicht als eine Ursache neben anderen.
+
+**Rückfrage:** Ist die Welt dann nicht doch auf Gott angewiesen, nur eben anders? In diese Richtung zielt auch die Kritik von Malte Dominik Krüger.
+:::
+
+### Sich nicht abfinden
+
+Was bleibt dann vom Glauben? Höhn zeigt auf eine Erfahrung, die auch Menschen ohne Religion kennen. Ein Kind stirbt, und alles in uns sagt: Das darf nicht sein. Die Natur kennt dieses „darf nicht“ nicht. In der Weigerung, sich mit Tod und Unrecht abzufinden, steckt ein Anspruch, den die Welt nicht einlöst. Der Glaube traut diesem Anspruch mehr als den Tatsachen.
+
+### Wohin die Religion gewandert ist
+
+Lange nahm man an, Religion werde in der Moderne aussterben. Dann sprach man von ihrer Wiederkehr. Höhn hält beides für ungenau. Religiöse Stoffe haben sich *zerstreut*. Ein Autohersteller wirbt mit dem Paradies, ein Konzert endet wie eine Messe mit tausend Lichtern. Höhn nennt das *Dispersion*.
+
+Zwei Fehler kann man hier machen. Die Kirchen könnten sich zu früh freuen, denn wer religiöse Zeichen benutzt, glaubt noch nicht. Man könnte aber auch übersehen, dass in solchen Zeichen eine echte Sehnsucht steckt, die Werbung nicht erfüllen kann.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Ein überflüssiger Gott?** Wer Gott aus allen Aufgaben entlässt, muss erklären, warum es ihn noch gibt. Höhn verweist auf Dinge, die ihren Wert gerade nicht aus dem Nutzen haben.
+- **Und das Bittgebet?** Die Bibel ist voll von Menschen, die Gott dringend brauchen. Hier wirkt der Ansatz manchen zu sehr vom Schreibtisch aus gedacht.
+- **Nicht folgerichtig genug?** Krüger lobt Höhns Weg, fragt aber, ob die Nichtnotwendigkeit nicht in Gottes Begriff selbst gehört, zum Beispiel weil Liebe immer frei ist.
+- **Wirkung:** Höhn hat die Debatte über Religion in der Gegenwart im katholischen Deutschland mitgeprägt. Mehr zum Hintergrund unter [Religionskritik](../../denkrichtungen/theologie.qmd#religionskritik).
+
+## Lückentext
+
+::: {.lueckentext extra="Beweis|Rückkehr|Moral"}
+Höhn denkt Gott als einen, den die Welt nicht [braucht]{.luecke}. Gott soll keine [Lücke]{.luecke} füllen, die die Wissenschaft lässt. Der Glaube weigert sich, sich mit Tod und [Unrecht]{.luecke} abzufinden. Religiöse Zeichen tauchen heute auch in der [Werbung]{.luecke} auf. Diese Zerstreuung nennt er [Dispersion]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Hans-Joachim Höhn"}
+:::
+
+## Zum Weiterlesen
+
+- **Einführung:** *Gewinnwarnung. Religion – nach ihrer Wiederkehr*, Paderborn: Schöningh 2015
+- **Ausgabe:** *Der fremde Gott. Glaube in postsäkularer Kultur*, Würzburg: Echter 2008
+- **Online:** [Radikale Säkularität](https://www.feinschwarz.net/radikale-saekularitaet/) im theologischen Feuilleton *feinschwarz*, und eine [Rezension von Malte Dominik Krüger](http://www.thlz.com/artikel/15634/) in der Theologischen Literaturzeitung

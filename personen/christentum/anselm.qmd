@@ -9,8 +9,8 @@ person:
   orte: "Aosta, Bec (Normandie), Canterbury"
   epoche: mittelalter
   richtungen: [scholastik]
-  kurz: "Will verstehen, was er glaubt, und findet einen Gottesbeweis, der allein aus dem Begriff Gottes folgen soll."
-  abstract: "Anselm war Mönch, Abt und Erzbischof. Glaube und Vernunft gehören für ihn zusammen: Der Glaube kommt zuerst, aber er will verstehen (*fides quaerens intellectum*). Berühmt ist sein Gottesbeweis im *Proslogion*, der ohne Erfahrung auskommt. In *Cur deus homo* erklärt er, warum Gott Mensch werden musste: um die Schuld auszugleichen, die der Mensch allein nicht begleichen kann. Er gilt als Vater der Scholastik."
+  kurz: "Der Glaube will verstehen, was er glaubt. Darum zeigt Anselm allein mit der Vernunft, dass das Größte, was sich denken lässt, nicht bloß gedacht sein kann."
+  abstract: "Anselm glaubt nicht, weil er verstanden hat, sondern er will verstehen, was er glaubt (*fides quaerens intellectum*). Dabei verzichtet er bewusst auf Bibelstellen als Beweis und argumentiert allein mit Gründen. Deshalb gilt er als Vater der Scholastik. Im *Proslogion* denkt er Gott als „etwas, worüber hinaus nichts Größeres gedacht werden kann“. Wäre dieses Etwas nur ein Gedanke, ließe sich noch Größeres denken, nämlich dass es auch wirklich ist. Also muss Gott existieren, und zwar so, dass sein Nichtsein nicht einmal denkbar ist. In *Cur deus homo* fragt er, warum Gott Mensch wurde. Die Sünde verweigert Gott, was ihm zusteht, und zerstört so die Ordnung der Welt. Ausgleichen *muss* das der Mensch, denn er ist schuldig. Ausgleichen *kann* es nur Gott, denn der Mensch schuldet ihm ohnehin schon alles. Darum braucht es einen, der beides ist und sein Leben freiwillig gibt."
   werke:
     - titel: "Proslogion"
       jahr: "1077/78"
@@ -30,16 +30,16 @@ person:
     - {name: "Thomas von Aquin", art: kritik, text: "Wir kennen Gottes Wesen nicht gut genug, um aus seinem Begriff zu schließen.", beleg: "*Summa theologiae* I, Frage 2, Artikel 1"}
     - {name: "Immanuel Kant", art: kritik, text: "Dasein ist keine Eigenschaft, die man einem Begriff hinzufügen kann.", beleg: "*Kritik der reinen Vernunft*, B 626"}
 karten:
-  anselm-fides: ["Was heißt *fides quaerens intellectum*?", "Der Glaube, der nach Einsicht sucht. Anselm glaubt nicht, weil er versteht, sondern will verstehen, was er glaubt."]
-  anselm-formel: ["Wie lautet Anselms Begriff von Gott?", "Etwas, worüber hinaus nichts Größeres gedacht werden kann."]
-  anselm-kern: ["Warum muss dieses Wesen wirklich existieren?", "Gäbe es das nur im Verstand, könnte man etwas Größeres denken: dasselbe in Wirklichkeit. Das wäre ein Widerspruch."]
-  anselm-satisfaktion: ["Was besagt Anselms Satisfaktionslehre?", "Die Sünde verletzt Gottes Ehre. Der Mensch schuldet Ausgleich, kann ihn aber nicht leisten. Christus als Gott und Mensch leistet ihn freiwillig."]
+  anselm-fides: ["Was heißt *fides quaerens intellectum*?", "„Glaube, der nach Einsicht sucht.“ Der Glaube steht am Anfang und hängt nicht vom Beweis ab. Weil er aber liebt, was er glaubt, will er es auch mit der Vernunft durchdringen. Anselm hielte es für nachlässig, dabei stehen zu bleiben."]
+  anselm-formel: ["Wie lautet Anselms Begriff von Gott?", "„Etwas, worüber hinaus nichts Größeres gedacht werden kann.“ Das heißt nicht einfach „das größte Wesen“. Die Formel ist eine Denkregel: Was immer du dir als größer vorstellst, du hast dann noch nicht Gott gedacht."]
+  anselm-kern: ["Warum muss dieses Wesen wirklich existieren?", "Auch wer Gott leugnet, versteht die Formel, also ist das Gemeinte in seinem Verstand. Wäre es *nur* dort, könnte man es sich zusätzlich als wirklich denken, und das wäre größer. Dann gäbe es doch etwas Größeres als das, worüber hinaus nichts Größeres denkbar ist. Das ist ein Widerspruch."]
+  anselm-satisfaktion: ["Was besagt Anselms Satisfaktionslehre?", "Sünde heißt, Gott nicht zu geben, was man ihm schuldet. Das verletzt seine Ehre und damit die Ordnung der Welt. Der Mensch *muss* Genugtuung (*satisfactio*) leisten, *kann* es aber nicht, weil er Gott schon alles schuldet. Christus ist Mensch und Gott zugleich. Sein Leben, das er nicht schuldet, gibt er freiwillig, und das wiegt die Schuld auf."]
 karten2:
-  anselm-scholastik: ["Warum heißt Anselm „Vater der Scholastik“?", "Er klärt Glaubensfragen mit Mitteln der Vernunft und verzichtet dabei bewusst auf Bibelzitate als Beweis."]
-  anselm-kap3: ["Was fügt Kapitel 3 des Proslogion hinzu?", "Gott existiert nicht nur, man kann ihn nicht einmal als nicht existierend *denken*. Er existiert notwendig."]
-  anselm-tor: ["Wie kann der Tor dann sagen, es gebe keinen Gott?", "Er spricht nur die Worte und denkt die Sache nicht wirklich (Kapitel 4)."]
-  anselm-kritik-satis: ["Was wendet man gegen die Satisfaktionslehre ein?", "Gott wirkt wie ein beleidigter Fürst, der ohne Ausgleich nicht vergeben kann. Im Gleichnis vom verlorenen Sohn vergibt der Vater ohne Bedingung."]
-  anselm-barth: ["Wie deutet Karl Barth den Beweis?", "Als Auslegung des Glaubens: „Worüber hinaus nichts Größeres gedacht werden kann“ sei ein Name Gottes, den der Glaubende empfängt, keine neutrale Definition."]
+  anselm-scholastik: ["Warum heißt Anselm „Vater der Scholastik“?", "Er behandelt Glaubensfragen so, dass jeder Schritt durch Gründe überzeugen soll und nicht durch die Autorität von Bibel oder Kirchenvätern (*sola ratione*, allein durch Vernunft). Dieses begründende Vorgehen wird zum Kennzeichen der Scholastik."]
+  anselm-kap3: ["Was fügt Kapitel 3 des Proslogion hinzu?", "Kapitel 2 zeigt, *dass* Gott existiert. Kapitel 3 zeigt, *wie*: Was man als nicht existierend denken kann, ist weniger groß als das, bei dem das unmöglich ist. Gott existiert also nicht zufällig wie wir, sondern so, dass sein Nichtsein undenkbar ist."]
+  anselm-tor: ["Wie kann der Tor dann sagen, es gebe keinen Gott?", "Er spricht nur die Worte und denkt die Sache nicht wirklich (Kapitel 4). Man kann auch „viereckiger Kreis“ sagen, ohne sich etwas dabei zu denken. Wer versteht, was mit dem gemeint ist, worüber hinaus nichts Größeres gedacht werden kann, kann es nach Anselm nicht als nicht existierend denken."]
+  anselm-kritik-satis: ["Was wendet man gegen die Satisfaktionslehre ein?", "Gott wirkt wie ein gekränkter Fürst, der erst nach Ausgleich vergibt, während der Vater im Gleichnis vom verlorenen Sohn bedingungslos verzeiht. Anselm würde antworten: Vergeben ohne Ausgleich ließe das Unrecht einfach stehen. Und Gott fordert nicht nur, er bringt den Ausgleich in Christus selbst auf."]
+  anselm-barth: ["Wie deutet Karl Barth den Beweis?", "Als Auslegung des Glaubens und nicht als Beweis für Ungläubige. „Worüber hinaus nichts Größeres gedacht werden kann“ sei ein Name Gottes, den der Glaubende empfängt, keine neutrale Definition. Dafür spricht, dass Anselm den Text als Gebet schreibt. Dagegen spricht, dass er ausdrücklich auch den Toren überzeugen will, der nicht glaubt."]
 ---
 
 ## Leben

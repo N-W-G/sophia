@@ -10,8 +10,8 @@ person:
   orte: "Kopenhagen"
   epoche: 19-jahrhundert
   richtungen: [existenzphilosophie]
-  kurz: "Es kommt nicht darauf an, ein System zu kennen, sondern selbst zu existieren: sich zu entscheiden, mit Angst und ohne Garantie."
-  abstract: "Kierkegaard gilt als Vater der Existenzphilosophie. Gegen Hegels großes System stellt er den einzelnen Menschen. Er beschreibt drei Arten zu leben: ästhetisch, ethisch und religiös. Von einer zur nächsten führt kein Beweis, sondern nur eine Entscheidung, ein *Sprung*. Angst zeigt uns unsere Freiheit. Glaube ist ein Wagnis und nichts, was man als Mitglied der Kirche einfach hat."
+  kurz: "Wie ich leben soll, kann mir kein System abnehmen. Ich muss mich entscheiden, ohne Garantie, und gerade darin werde ich ich selbst."
+  abstract: "Hegel hatte die ganze Wirklichkeit in einem System erklärt. Kierkegaard vermisst darin eines: den einzelnen Menschen, der morgen eine Entscheidung treffen muss. Dabei hilft ihm kein Überblick über die Weltgeschichte. Kierkegaard beschreibt deshalb von innen, wie man leben kann. Der *Ästhetiker* sucht Genuss und bindet sich an nichts, bis alles ihn langweilt. Der *Ethiker* wählt sich selbst und übernimmt Pflichten, erfährt aber, dass er ihnen nie genügt. Der *Religiöse* vertraut sich Gott an. Von einer Lebensweise zur anderen führt kein Beweis, sondern ein *Sprung*. Dass wir wählen müssen, spüren wir als *Angst*: Uns schwindelt vor den eigenen Möglichkeiten. Glaube ist darum kein Wissen, das man geerbt hat, und keine Kirchenmitgliedschaft. Er hält an etwas fest, das für den Verstand ein Paradox bleibt: dass der ewige Gott in Jesus ein einzelner Mensch wurde."
   werke:
     - titel: "Entweder – Oder"
       jahr: "1843"
@@ -33,15 +33,15 @@ person:
     - {name: "Georg Wilhelm Friedrich Hegel", art: kritik, text: "Erklärt die ganze Welt und vergisst dabei, dass er selbst leben muss."}
     - {name: "Theodor W. Adorno", art: kritik, text: "Schrieb seine Habilitation über ihn: Der Rückzug nach innen übersehe die Gesellschaft.", beleg: "*Kierkegaard. Konstruktion des Ästhetischen*, 1933"}
 karten:
-  kierk-stadien: ["Welche drei Stadien unterscheidet Kierkegaard?", "Ästhetisch (Genuss), ethisch (Pflicht und Bindung), religiös (Glaube)."]
-  kierk-angst: ["Was unterscheidet Angst von Furcht?", "Furcht hat einen Gegenstand. Angst hat keinen: Sie ist der Schwindel vor den eigenen Möglichkeiten."]
-  kierk-sprung: ["Was ist der *Sprung*?", "Der Übergang zu einer anderen Art zu leben, vor allem zum Glauben. Man kann ihn nicht beweisen, nur wagen. Die Formel „Sprung in den Glauben“ stammt so nicht von ihm."]
-  kierk-einzelne: ["Was setzt er Hegel entgegen?", "Den einzelnen Menschen. Ein System kann mir nicht abnehmen, wie ich leben soll."]
+  kierk-stadien: ["Welche drei Stadien unterscheidet Kierkegaard?", "*Ästhetisch*: Ich suche, was reizt, und binde mich nicht. Am Ende stehen Langeweile und Leere. *Ethisch*: Ich übernehme Verantwortung, etwa in der Ehe, und merke, dass ich schuldig bleibe. *Religiös*: Ich stehe als Einzelner vor Gott. Es sind keine Altersstufen, sondern Weisen zu leben, zwischen denen man wählt."]
+  kierk-angst: ["Was unterscheidet Angst von Furcht?", "Furcht gilt etwas Bestimmtem, etwa einem Hund. Angst hat keinen Gegenstand. Kierkegaard vergleicht sie mit dem Schwindel am Abgrund: Ich könnte fallen, aber auch *springen*, und nur ich selbst halte mich zurück. Angst zeigt also, dass ich frei bin. Deshalb gehört sie zum Menschen und ist keine Krankheit."]
+  kierk-sprung: ["Was ist der *Sprung*?", "Der Übergang zu einer anderen Art zu leben, vor allem zum Glauben. Zwischen Argument und Entscheidung bleibt eine Lücke, die keine weiteren Gründe schließen. Gemeint ist nicht, das Denken abzuschalten: Es führt bis an die Grenze, dort muss ich mich selbst entscheiden. „Sprung in den Glauben“ steht so nicht bei ihm."]
+  kierk-einzelne: ["Was setzt er Hegel entgegen?", "Den einzelnen Menschen. Hegel baue einen Palast und wohne selbst daneben in der Hütte, spottet Kierkegaard: Sein System erklärt alles, nur nicht, wie sein Verfasser leben soll. Existieren heißt, unfertig zu sein und sich nach vorn entscheiden zu müssen. Das kann kein Rückblick aufs Ganze ersetzen."]
 karten2:
-  kierk-abraham: ["Was zeigt das Beispiel Abrahams?", "Eine *Suspension des Ethischen*: Im Glauben steht der Einzelne unmittelbar vor Gott, auch gegen das allgemeine Gebot."]
-  kierk-verzweiflung: ["Was ist für Kierkegaard Verzweiflung?", "Ein Missverhältnis zu sich selbst: nicht man selbst sein wollen oder verzweifelt nur aus sich selbst sein wollen."]
-  kierk-wahrheit: ["Was meint „Die Subjektivität ist die Wahrheit“?", "Bei Lebensfragen zählt, ob ich mich etwas ganz aneigne. Nicht: Alles ist wahr, was ich meine."]
-  kierk-pseudonym: ["Warum schrieb er unter erfundenen Namen?", "Damit niemand eine fertige Lehre übernimmt. Die Leser sollen selbst urteilen."]
+  kierk-abraham: ["Was zeigt das Beispiel Abrahams?", "Eine *teleologische Suspension des Ethischen*: Abraham soll seinen Sohn opfern, ethisch wäre das Mord. Das allgemeine Gebot wird für einen höheren Zweck ausgesetzt, weil der Einzelne unmittelbar vor Gott steht. *Furcht und Zittern* will zeigen, wie erschreckend Glaube ist, nicht zur Nachahmung aufrufen."]
+  kierk-verzweiflung: ["Was ist für Kierkegaard Verzweiflung?", "Ein Missverhältnis im Verhältnis zu sich selbst. Entweder will ich nicht ich selbst sein und verstecke mich in der Menge. Oder ich will es aus eigener Kraft sein, ohne den Grund, der mich gesetzt hat, also Gott. Man kann verzweifelt sein, ohne es zu merken. Geheilt wird sie im Glauben."]
+  kierk-wahrheit: ["Was meint „Die Subjektivität ist die Wahrheit“?", "Bei Lebensfragen kommt es nicht nur darauf an, *was* ich für wahr halte, sondern *wie* ich dazu stehe. Wer korrekt über Gott redet, ohne dass es ihn angeht, ist weiter von der Wahrheit entfernt als einer, der leidenschaftlich sucht. Es heißt nicht, dass alles wahr ist, was ich meine."]
+  kierk-pseudonym: ["Warum schrieb er unter erfundenen Namen?", "Die Namen gehören zu Figuren, die eine Lebensweise von innen darstellen, etwa ein Genießer oder ein Richter. So kann niemand einfach die Meinung des Autors übernehmen, die Leser müssen selbst wählen. Kierkegaard nennt das *indirekte Mitteilung*. Zitiere deshalb besser das Buch oder die Figur als ihn selbst."]
 ---
 
 ## Leben

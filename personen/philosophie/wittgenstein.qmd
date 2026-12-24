@@ -10,8 +10,8 @@ person:
   orte: "Wien, Cambridge"
   epoche: moderne
   richtungen: [sprachphilosophie]
-  kurz: "Viele Rätsel der Philosophie entstehen, weil wir unsere eigene Sprache falsch verstehen."
-  abstract: "Wittgenstein hat gleich zwei Philosophien entworfen. Im *Tractatus* bildet Sprache die Welt ab. Was sich nicht abbilden lässt, etwa Ethik und Religion, kann man nicht sagen, es zeigt sich nur. Später verwarf er das. In den *Philosophischen Untersuchungen* ist Sprache ein Werkzeugkasten: Wörter bekommen ihre Bedeutung durch ihren Gebrauch in *Sprachspielen*."
+  kurz: "Bevor wir philosophische Fragen beantworten, sollten wir prüfen, ob uns nicht die Sprache in die Irre führt. Viele Rätsel lösen sich, wenn man zusieht, wie Wörter wirklich gebraucht werden."
+  abstract: "Was ist Zeit? Was ist die Seele? Solche Fragen klingen wie „Was ist ein Hammer?“, und deshalb suchen wir nach einem Ding, das dem Wort entspricht. Wittgenstein vermutet, dass uns hier die Sprache täuscht. Darauf hat er zwei sehr verschiedene Antworten gegeben. Im *Tractatus* ist ein sinnvoller Satz ein Bild einer möglichen Tatsache. Ethik, Religion und der Sinn des Lebens sind keine Tatsachen, also lässt sich über sie nichts aussagen. Unwichtig sind sie deshalb nicht. Sie *zeigen* sich, etwa darin, wie jemand lebt. Später hielt er dieses Bild der Sprache für zu eng. Wir beschreiben nicht nur, wir bitten auch, danken, scherzen und beten. In den *Philosophischen Untersuchungen* vergleicht er die Sprache mit einem Werkzeugkasten. Was ein Wort bedeutet, zeigt sich in der Regel daran, wie es im *Sprachspiel* gebraucht wird. Philosophie liefert dann keine neuen Lehren, sie klärt Missverständnisse. Kritiker fragen, ob damit wirklich alle großen Fragen verschwinden oder ob man sie nur nicht mehr stellen darf."
   werke:
     - titel: "Tractatus logico-philosophicus"
       jahr: "1921"
@@ -30,15 +30,15 @@ person:
     - {name: "René Descartes", art: kritik, text: "Will an allem zweifeln. Schon das Zweifeln braucht aber eine gemeinsame Sprache."}
     - {name: "Karl Popper", art: kritik, text: "Es gibt echte philosophische Probleme, nicht nur Missverständnisse der Sprache."}
 karten:
-  witt-schweigen: ["Wie lautet der letzte Satz des *Tractatus*?", "„Wovon man nicht sprechen kann, darüber muß man schweigen.“"]
-  witt-bild: ["Wie hängen Sprache und Welt im *Tractatus* zusammen?", "Ein sinnvoller Satz ist ein Bild einer möglichen Tatsache."]
-  witt-gebrauch: ["Was bestimmt nach dem späten Wittgenstein die Bedeutung eines Wortes?", "In der Regel sein Gebrauch in der Sprache."]
-  witt-sprachspiel: ["Was ist ein Sprachspiel?", "Sprechen, das mit einer Tätigkeit verbunden ist und Regeln folgt: befehlen, grüßen, beten, rechnen."]
+  witt-schweigen: ["Wie lautet der letzte Satz des *Tractatus*?", "„Wovon man nicht sprechen kann, darüber muß man schweigen.“ Sagen lässt sich nur, was der Fall sein könnte, also Tatsachen. Ethik und Religion gehören nicht dazu. Abwerten will Wittgenstein sie nicht: In einem Brief nannte er gerade den nicht geschriebenen Teil des Buches den wichtigen. Der Wiener Kreis las den Satz dagegen als Absage an die Metaphysik."]
+  witt-bild: ["Wie hängen Sprache und Welt im *Tractatus* zusammen?", "Ein sinnvoller Satz ist ein Bild einer möglichen Tatsache. Wie in einem Modell eines Verkehrsunfalls Klötzchen für Autos stehen, stehen im Satz Namen für Dinge, und ihre Anordnung zeigt, wie es sein könnte. Man versteht einen Satz also, wenn man weiß, was der Fall ist, falls er wahr ist. Auf Bitten oder Grüße passt das schlecht."]
+  witt-gebrauch: ["Was bestimmt nach dem späten Wittgenstein die Bedeutung eines Wortes?", "In der Regel sein Gebrauch in der Sprache. Beim Schach verstehst du den König nicht, wenn man nur auf die Figur zeigt, sondern wenn du weißt, wie sie zieht. So ist es mit Wörtern. „Wasser!“ kann je nach Lage eine Bitte, eine Warnung oder eine Antwort sein. Das Wort allein verrät es nicht."]
+  witt-sprachspiel: ["Was ist ein Sprachspiel?", "Sprechen, das mit einer Tätigkeit verwoben ist und Regeln folgt: befehlen, grüßen, beten, rechnen, Witze erzählen. *Spiel* meint nicht, dass es unernst wäre. Wie bei Spielen gelten jeweils eigene Regeln, und wer sie vermischt, macht Fehler. Ein Gebet nach den Regeln eines Laborberichts zu beurteilen, wäre etwa so, als wollte man beim Schach ein Tor schießen."]
 karten2:
-  witt-familie: ["Was sind Familienähnlichkeiten?", "Dinge mit demselben Namen müssen kein gemeinsames Merkmal haben. Sie ähneln sich wie Mitglieder einer Familie, zum Beispiel Spiele."]
-  witt-kaefer: ["Was zeigt der Käfer in der Schachtel?", "Auch Wörter für Empfindungen wie *Schmerz* bekommen ihre Bedeutung durch den gemeinsamen Gebrauch, nicht durch etwas rein Privates."]
-  witt-therapie: ["Wozu dient Philosophie beim späten Wittgenstein?", "Sie löst Verwirrungen auf, die durch die Sprache entstehen. Er vergleicht sie mit einer Behandlung."]
-  witt-religion: ["Was folgt aus Sprachspielen für die Religion?", "Ein Glaubenssatz ist keine naturwissenschaftliche Behauptung. Man versteht ihn nur in der Lebensform, zu der er gehört."]
+  witt-familie: ["Was sind Familienähnlichkeiten?", "Dinge mit demselben Namen brauchen kein gemeinsames Merkmal. Schach, Fußball und Patience heißen alle *Spiel*, doch weder Gewinnen noch Mitspieler noch Bewegung kommen bei allen vor. Sie ähneln sich kreuz und quer wie Verwandte. Das trifft die alte Frage „Was ist das Wesen von X?“, die Sokrates stellt: Vielleicht gibt es dieses eine Wesen oft nicht."]
+  witt-kaefer: ["Was zeigt der Käfer in der Schachtel?", "Dass Wörter wie *Schmerz* ihre Bedeutung nicht durch etwas rein Privates bekommen. Jeder hat eine Schachtel, in die nur er blicken kann, und nennt den Inhalt „Käfer“. Darin könnte bei jedem etwas anderes sein oder gar nichts, das Wort würde trotzdem funktionieren. Wittgenstein leugnet Schmerzen nicht. Wir lernen das Wort nur über Schreien, Trösten und Helfen, also gemeinsam."]
+  witt-therapie: ["Wozu dient Philosophie beim späten Wittgenstein?", "Sie löst Verwirrungen auf, in die uns die Sprache bringt. Wer fragt, wo die Zeit hingeht, hat sich von einem Bild verführen lassen. Wittgenstein vergleicht das mit der Behandlung einer Krankheit. Sein Ziel sei, der Fliege den Weg aus dem Fliegenglas zu zeigen. Eine neue Theorie über die Welt ist dafür nicht nötig."]
+  witt-religion: ["Was folgt aus Sprachspielen für die Religion?", "Dass ein Glaubenssatz anders gebraucht wird als eine naturwissenschaftliche Behauptung. Wer an das Jüngste Gericht glaubt, sagt kein Ereignis voraus wie ein Wetterbericht, er richtet sein ganzes Leben danach aus. Verstehen kann man das nur in der Lebensform, zu der es gehört. Kritiker warnen: Dann ließe sich Religion von außen gar nicht mehr prüfen."]
 ---
 
 ## Leben

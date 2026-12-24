@@ -10,8 +10,8 @@ person:
   orte: "London"
   epoche: aufklaerung
   richtungen: [utilitarismus]
-  kurz: "Gut ist, was mehr Freude als Leid bringt. Und das kann man ausrechnen."
-  abstract: "Bentham begründete den Utilitarismus. Freude und Leid bestimmen, was wir tun, und sie sollen auch bestimmen, was wir tun *sollen*. Zur Prüfung schlägt er eine Rechnung vor, den *hedonistischen Kalkül*. Jeder zählt dabei gleich viel, auch leidensfähige Tiere. Mit diesem Maßstab wollte er Gesetze, Strafen und Gefängnisse vernünftiger machen."
+  kurz: "Richtig ist, was das Glück aller Betroffenen am meisten vermehrt. Dabei zählt jeder gleich viel, auch das Tier, sofern es leiden kann."
+  abstract: "Bentham suchte einen Maßstab, mit dem sich Gesetze prüfen lassen, ohne sich auf Tradition, Gottes Willen oder das eigene Gefühl zu berufen. Er findet ihn in dem, was jeder kennt: Alle Menschen suchen Freude und meiden Leid. Gut ist deshalb eine Handlung, wenn sie das Glück aller Betroffenen eher vermehrt als vermindert (*Prinzip der Nützlichkeit*). Auf Absichten oder die Handlung selbst kommt es dabei nicht an, nur auf die Folgen. Um sie zu vergleichen, nennt er sieben Merkmale von Freude und Leid, etwa Stärke, Dauer und Zahl der Betroffenen (*hedonistischer Kalkül*). Welcher Art eine Freude ist, spielt keine Rolle. Das Glück des Königs wiegt nicht schwerer als das des Bettlers, und auch Tiere zählen, denn sie können leiden. So wird das Prinzip zum Werkzeug der Reform. Strafe etwa ist selbst ein Übel und nur erlaubt, wenn sie ein größeres verhindert."
   werke:
     - titel: "Einführung in die Prinzipien der Moral und der Gesetzgebung"
       jahr: "1789"
@@ -27,15 +27,15 @@ person:
     - {name: "Immanuel Kant", art: kritik, text: "Wer Menschen in eine Rechnung einsetzt, behandelt sie wie Dinge mit einem Preis."}
     - {name: "John Rawls", art: kritik, text: "Die größte Summe kann ungerecht verteilt sein.", beleg: "*Eine Theorie der Gerechtigkeit*, 1971"}
 karten:
-  benth-prinzip: ["Was besagt Benthams Prinzip der Nützlichkeit?", "Eine Handlung ist gut, wenn sie das Glück der Betroffenen eher vermehrt als vermindert."]
-  benth-herren: ["Welche zwei Herren regieren nach Bentham die Menschen?", "Leid und Freude (*pain and pleasure*)."]
-  benth-kalkuel: ["Was ist der hedonistische Kalkül?", "Eine Rechnung, die Freude und Leid aller Betroffenen nach Stärke, Dauer, Gewissheit und anderen Merkmalen bewertet."]
-  benth-tiere: ["Welche Frage ist bei Tieren entscheidend?", "Nicht ob sie denken oder sprechen können, sondern ob sie leiden können."]
+  benth-prinzip: ["Was besagt Benthams Prinzip der Nützlichkeit?", "Eine Handlung ist zu billigen, wenn sie das Glück der Betroffenen eher vermehrt als vermindert. Glück heißt Freude und Freiheit von Leid. Entscheidend sind also die Folgen für *alle* Betroffenen, nicht nur für mich. Das Prinzip gilt für Einzelne ebenso wie für jede Maßnahme einer Regierung."]
+  benth-herren: ["Welche zwei Herren regieren nach Bentham die Menschen?", "Leid und Freude (*pain and pleasure*). Sie haben eine doppelte Rolle: Sie bestimmen, was wir tatsächlich tun, und zeigen, was wir tun *sollen*. Gerade diesen Übergang vom Sein zum Sollen halten Kritiker für fraglich, denn dass Menschen etwas erstreben, beweist nicht, dass es gut ist."]
+  benth-kalkuel: ["Was ist der hedonistische Kalkül?", "Ein Verfahren, um Handlungen zu vergleichen. Man schätzt für jeden Betroffenen Freude und Leid nach Merkmalen wie Stärke, Dauer und Gewissheit, zählt alles zusammen und wählt die beste Bilanz. Bentham erwartet nicht, dass man vor jeder Handlung so rechnet. Es soll zeigen, worauf ein begründetes Urteil achten muss."]
+  benth-tiere: ["Welche Frage ist bei Tieren entscheidend?", "„Die Frage ist nicht: Können sie *denken*? oder: Können sie *sprechen*?, sondern: Können sie *leiden*?“ Moralisch zählt, wem etwas gut oder schlecht gehen kann. Vernunft als Grenze würde auch Säuglinge ausschließen. Verboten ist damit nicht jede Tötung, wohl aber, Tieren unnötig Leid zuzufügen."]
 karten2:
-  benth-sieben: ["Nenne die sieben Merkmale des Kalküls.", "Stärke, Dauer, Gewissheit, Nähe, Folgenreichtum (bringt weitere Freude), Reinheit (ohne Leid danach), Ausmaß (Zahl der Betroffenen)."]
-  benth-push: ["Wie steht Bentham zu Spiel und Dichtung?", "Machen beide gleich viel Freude, sind sie gleich viel wert. Dagegen wendet sich Mill."]
-  benth-strafe: ["Wann ist Strafe für ihn erlaubt?", "Strafe ist selbst ein Übel. Sie ist nur erlaubt, wenn sie größeres Übel verhindert."]
-  benth-panopt: ["Wozu nutzt Foucault das Panopticon?", "Als Bild für moderne Macht: Wer sich beobachtet glaubt, überwacht sich selbst."]
+  benth-sieben: ["Nenne die sieben Merkmale des Kalküls.", "Stärke, Dauer, Gewissheit, Nähe, Folgenreichtum (bringt weitere Freude), Reinheit (ohne Leid danach), Ausmaß (Zahl der Betroffenen). Ein Rausch ist zum Beispiel stark und nah, aber kurz und nicht rein. Das letzte Merkmal macht aus kluger Selbstsorge erst Moral, denn nun zählen auch alle anderen."]
+  benth-push: ["Wie steht Bentham zu Spiel und Dichtung?", "„Vom Vorurteil abgesehen“ sei das Kinderspiel Push-pin so viel wert wie Dichtung, wenn es gleich viel Freude macht. Höhere und niedere Freuden gibt es für Bentham nicht, nur größere und kleinere. Darin steckt etwas Demokratisches: Niemand soll anderen vorschreiben, woran sie sich freuen. Mill hält dagegen."]
+  benth-strafe: ["Wann ist Strafe für ihn erlaubt?", "Strafe fügt Leid zu und ist deshalb für sich genommen ein Übel. Berechtigt ist sie nur, wenn sie größeres Leid verhindert, vor allem durch Abschreckung. Sie soll nicht härter sein, als dafür nötig. Vergeltung für vergangene Schuld ist für Bentham kein Grund. Kant sieht das genau umgekehrt."]
+  benth-panopt: ["Wozu nutzt Foucault das Panopticon?", "Als Bild für moderne Macht. Im Rundgefängnis weiß niemand, ob er gerade beobachtet wird, und verhält sich deshalb immer so. Der Zwang wandert nach innen. Foucault findet dieses Muster auch in Schulen, Fabriken und Kliniken. Bentham selbst hielt den Plan für menschlicher und billiger als die üblichen Kerker."]
 ---
 
 ## Leben

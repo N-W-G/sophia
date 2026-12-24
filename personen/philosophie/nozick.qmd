@@ -10,8 +10,8 @@ person:
   orte: "New York, Cambridge (Massachusetts)"
   epoche: moderne
   richtungen: [liberalismus, gerechtigkeit-heute]
-  kurz: "Was du rechtmäßig erworben hast, gehört dir. Auch der Staat darf es nicht einfach umverteilen."
-  abstract: "Nozick ist der wichtigste Gegenspieler von John Rawls. Beide lehrten in Harvard. Rawls wollte Ungleichheit begrenzen, Nozick verteidigte die Freiheit der Einzelnen. Der Staat darf nur vor Gewalt, Diebstahl und Betrug schützen. Alles darüber hinaus verletzt Rechte. Diese Haltung heißt *Libertarismus*. Berühmt sind auch seine Gedankenexperimente, zum Beispiel die Erlebnismaschine."
+  kurz: "Jeder Mensch hat Rechte, die auch für einen guten Zweck niemand verletzen darf. Gerecht ist Besitz deshalb, wenn er sauber erworben wurde, nicht wenn er gleich verteilt ist."
+  abstract: "Darf der Staat den einen nehmen, um den anderen zu geben? Rawls hatte das begründet, Nozick widerspricht. Er geht von Rechten aus, die jeder Mensch hat und die wie Grenzen wirken: Man darf sie auch dann nicht überschreiten, wenn es vielen nützt. Sonst würde jemand bloß als Mittel benutzt. Ein Staat darf daher vor Gewalt, Diebstahl und Betrug schützen, mehr nicht. Ob eine Verteilung gerecht ist, sieht man ihr nicht an. Es kommt auf ihre Geschichte an: Wurde rechtmäßig erworben und freiwillig weitergegeben, ist auch großer Reichtum gerecht. Wer dagegen ein bestimmtes Muster will, etwa Gleichheit, müsste ständig in freie Entscheidungen eingreifen. Offen bleibt, woher diese Rechte kommen und was aus Vermögen folgt, die auf altem Unrecht beruhen. Mit der *Erlebnismaschine* zeigt er außerdem, dass wir mehr wollen als angenehme Gefühle."
   werke:
     - titel: "Anarchie, Staat, Utopia"
       jahr: "1974"
@@ -29,14 +29,14 @@ person:
     - {name: "Karl Marx", art: kritik, text: "Hinter dem „freien“ Vertrag steckt oft bloßer Zwang, weil der eine Hunger hat."}
     - {name: "Martha Nussbaum", art: kritik, text: "Freiheit braucht Bildung, Gesundheit und Nahrung. Dafür muss der Staat sorgen."}
 karten:
-  noz-minimal: ["Was darf der Minimalstaat bei Nozick?", "Nur schützen: vor Gewalt, Diebstahl und Betrug, und Verträge durchsetzen. Nicht umverteilen."]
-  noz-anspruch: ["Wann ist Besitz nach der Anspruchstheorie gerecht?", "Wenn er rechtmäßig erworben oder freiwillig übertragen wurde. Früheres Unrecht muss berichtigt werden."]
-  noz-chamberlain: ["Was zeigt das Beispiel von Wilt Chamberlain?", "Freiwillige Zahlungen zerstören jede gleiche Verteilung. Wer sie erhalten will, muss ständig in die Freiheit eingreifen."]
-  noz-maschine: ["Was zeigt die Erlebnismaschine?", "Wir wollen nicht nur angenehme Gefühle, sondern wirklich etwas tun und jemand sein."]
+  noz-minimal: ["Was darf der Minimalstaat bei Nozick?", "Nur schützen: vor Gewalt, Diebstahl und Betrug, und Verträge durchsetzen, wie ein Nachtwächter. Jede weitere Aufgabe, auch Schulen oder Sozialhilfe, müsste er mit Geld bezahlen, das er anderen gegen ihren Willen nimmt. Helfen soll man für Nozick durchaus, aber freiwillig."]
+  noz-anspruch: ["Wann ist Besitz nach der Anspruchstheorie gerecht?", "Wenn er rechtmäßig *erworben* (aus Herrenlosem, ohne andere schlechterzustellen) oder freiwillig *übertragen* wurde (Tausch, Geschenk). Was durch Unrecht entstand, muss *berichtigt* werden. Entscheidend ist also der Weg, nicht das Ergebnis. Schwierig: Wie viel heutiger Besitz hat eine saubere Geschichte?"]
+  noz-chamberlain: ["Was zeigt das Beispiel von Wilt Chamberlain?", "Alle haben gleich viel. Dann zahlen viele gern 25 Cent extra, um den Basketballstar zu sehen, und er wird reich. Niemandem ist Unrecht geschehen, die Gleichheit ist trotzdem dahin. Freiheit stört also jedes Muster. Einwand: Freiwillig war nur die einzelne Zahlung, der großen Ungleichheit am Ende hat niemand zugestimmt."]
+  noz-maschine: ["Was zeigt die Erlebnismaschine?", "Sie gäbe mir jedes gewünschte Erlebnis, ohne dass etwas davon echt wäre. Zögere ich, sie für immer zu betreten, kann es mir nicht nur um angenehme Gefühle gehen. Ich will etwas wirklich *tun*, jemand *sein* und mit der Wirklichkeit verbunden sein. Das spricht gegen den Hedonismus."]
 karten2:
-  noz-steuer: ["Womit vergleicht Nozick die Steuer auf Arbeitslohn?", "Mit Zwangsarbeit: Ein Teil der Arbeitszeit gehört dann anderen."]
-  noz-muster: ["Was kritisiert er an *Verteilungsmustern*?", "Sie schauen nur auf das Ergebnis. Es kommt aber darauf an, wie es zustande kam."]
-  noz-einwand: ["Welchen Einwand macht Amartya Sen?", "Eine Hungersnot kann entstehen, ohne dass jemand Eigentumsrechte verletzt. Dann reichen diese Rechte nicht."]
+  noz-steuer: ["Womit vergleicht Nozick die Steuer auf Arbeitslohn?", "Mit Zwangsarbeit: Wer für fünf Stunden Lohn Steuern zahlt, hat diese Stunden für fremde Zwecke gearbeitet, ohne gefragt zu werden. Einwand: Steuern lassen mir die Wahl der Arbeit, und ohne Straßen, Schulen und Gerichte, die andere mitbezahlt haben, gäbe es den Lohn gar nicht."]
+  noz-muster: ["Was kritisiert er an *Verteilungsmustern*?", "Muster wie „jedem gleich viel“ oder „jedem nach Leistung“ schauen nur auf das Ergebnis. Güter fallen aber nicht vom Himmel, sie sind schon mit Ansprüchen von Menschen verbunden, die sie hergestellt oder erhalten haben. Gerechtigkeit ist für Nozick *historisch*: Man muss wissen, wie es dazu kam."]
+  noz-einwand: ["Welchen Einwand macht Amartya Sen?", "Bei großen Hungersnöten gab es oft genug Nahrung, nur konnten viele sie nicht bezahlen. Kein Eigentumsrecht wurde verletzt, und doch verhungerten Menschen. Eine Theorie, die das gerecht nennen muss, hat für Sen etwas Wesentliches übersehen: was Menschen mit ihren Rechten tatsächlich anfangen können."]
 ---
 
 ## Leben

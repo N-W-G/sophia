@@ -10,8 +10,8 @@ person:
   orte: "Malmesbury, Paris, London"
   epoche: fruehe-neuzeit
   richtungen: [vertragstheorie, materialismus]
-  kurz: "Ohne Staat herrscht Krieg aller gegen alle. Deshalb geben alle ihre Macht an einen Souverän ab, der den Frieden erzwingt."
-  abstract: "Hobbes erlebte den englischen Bürgerkrieg. Er fragt, wie Menschen ohne Staat leben würden, und antwortet: in ständiger Angst. Nicht weil sie böse wären, sondern weil keiner dem anderen trauen kann. Aus Vernunft schließen sie einen Vertrag und übertragen ihr Recht auf alles einem Souverän. Dessen Macht ist fast unbegrenzt, sie endet nur dort, wo er das Leben nicht mehr schützt."
+  kurz: "Wo keine gemeinsame Macht herrscht, muss jeder jedem misstrauen. Aus Vernunft unterwerfen sich deshalb alle einem Souverän, der den Frieden erzwingt."
+  abstract: "Wozu braucht es einen Staat? Hobbes denkt ihn sich weg. Im *Naturzustand* sind alle ungefähr gleich stark und wollen überleben, und niemand setzt Regeln durch. Auch wer friedlich ist, muss fürchten, dass der andere es nicht ist, und greift zur Sicherheit zuerst an. So entsteht ein Krieg aller gegen alle, ohne dass die Menschen böse sein müssten. Die Vernunft rät zum Frieden, doch wer allein die Waffen ablegt, wird zur Beute. Deshalb verspricht jeder jedem, auf sein Recht auf alles zu verzichten, und sie übertragen es gemeinsam einem *Souverän*. Dessen Macht muss ungeteilt sein, sonst beginnt der Streit von vorn. Sie endet aber, wo er seinen Zweck verfehlt, nämlich Leben zu schützen. Neu daran ist die Begründung: Herrschaft kommt nicht von Gott, sondern muss sich vor dem Interesse jedes Einzelnen rechtfertigen. Hobbes schrieb das unter dem Eindruck des englischen Bürgerkriegs."
   werke:
     - titel: "Leviathan"
       jahr: "1651"
@@ -31,17 +31,17 @@ person:
     - {name: "Jean-Jacques Rousseau", art: kritik, text: "Hobbes beschreibe nicht den Naturmenschen, sondern den Menschen, den die Gesellschaft verdorben hat.", beleg: "*Diskurs über die Ungleichheit*, 1755"}
     - {name: "Immanuel Kant", art: kritik, text: "Bürger behalten auch gegenüber dem Herrscher Rechte. Hobbes’ Gegenthese nennt er erschreckend.", beleg: "*Über den Gemeinspruch*, 1793"}
 karten:
-  hobbes-natur: ["Wie beschreibt Hobbes den Naturzustand?", "Als Krieg aller gegen alle. Das Leben ist „einsam, armselig, scheußlich, tierisch und kurz“."]
-  hobbes-gruende: ["Welche drei Gründe für Streit nennt Hobbes?", "Konkurrenz (um Gewinn), Misstrauen (um Sicherheit) und Ruhmsucht (um Ansehen)."]
-  hobbes-gleich: ["Warum macht Gleichheit den Naturzustand gefährlich?", "Auch der Schwächste kann den Stärksten töten, durch List oder mit anderen zusammen. Niemand ist sicher."]
-  hobbes-vertrag: ["Wer schließt bei Hobbes mit wem den Vertrag?", "Jeder mit jedem, zugunsten eines Dritten. Der Souverän ist selbst *nicht* Vertragspartner und kann den Vertrag deshalb nicht brechen."]
-  hobbes-leviathan: ["Was ist der Leviathan?", "Der Staat als künstlicher, übermächtiger Mensch, zusammengesetzt aus allen Bürgern. Hobbes nennt ihn auch den sterblichen Gott."]
+  hobbes-natur: ["Wie beschreibt Hobbes den Naturzustand?", "Als Krieg aller gegen alle. Weil keine Macht Regeln durchsetzt, kann sich niemand auf etwas verlassen, und niemand sät, baut oder forscht. Das Leben ist „einsam, armselig, scheußlich, tierisch und kurz“. Gemeint ist vor allem ein Gedankenversuch: So wäre es, wenn der Staat zerfiele, wie im Bürgerkrieg."]
+  hobbes-gruende: ["Welche drei Gründe für Streit nennt Hobbes?", "*Konkurrenz*: Zwei wollen dasselbe, es geht um Gewinn. *Misstrauen*: Man greift vorsorglich an, es geht um Sicherheit. *Ruhmsucht*: Man rächt Geringschätzung, es geht um Ansehen. Am wichtigsten ist das Misstrauen, denn es zieht auch die Friedlichen in den Kampf hinein."]
+  hobbes-gleich: ["Warum macht Gleichheit den Naturzustand gefährlich?", "Auch der Schwächste kann den Stärksten töten, durch List oder mit anderen zusammen. Niemand ist so überlegen, dass er sicher wäre, und jeder darf auf dasselbe hoffen. Gleichheit begründet hier also keine Würde, sondern gegenseitige Bedrohung. Gäbe es einen klar Stärksten, bräuchte man keinen Vertrag."]
+  hobbes-vertrag: ["Wer schließt bei Hobbes mit wem den Vertrag?", "Jeder mit jedem, zugunsten eines Dritten: Ich gebe mein Recht auf, wenn du es auch tust. Der Souverän verspricht dabei nichts. Er kann den Vertrag also nicht brechen, und niemand kann sich ihm gegenüber darauf berufen. Genau das kritisiert Locke."]
+  hobbes-leviathan: ["Was ist der Leviathan?", "Der Staat, gedacht als künstlicher Mensch aus allen Bürgern, benannt nach dem Ungeheuer im Buch Hiob. Seine Übermacht ist gewollt: Nur wer alle in Furcht hält, kann Verträge durchsetzen. Hobbes nennt ihn den „sterblichen Gott“, dem wir unter dem unsterblichen Frieden und Schutz verdanken."]
 karten2:
-  hobbes-krieg: ["Bedeutet Krieg bei Hobbes, dass ständig gekämpft wird?", "Nein. Krieg ist auch die Zeit, in der man jederzeit mit Kampf rechnen muss, so wie schlechtes Wetter mehr ist als ein einzelner Schauer."]
-  hobbes-naturrecht: ["Was ist das natürliche Recht bei Hobbes?", "Die Freiheit eines jeden, alles zu tun, was er zu seiner Selbsterhaltung für nötig hält, im Naturzustand also ein Recht auf alles."]
-  hobbes-gesetz: ["Was fordert das erste natürliche Gesetz?", "Suche Frieden, solange Hoffnung darauf besteht. Sonst darfst du dich mit allen Mitteln verteidigen."]
-  hobbes-grenze: ["Wo endet die Pflicht zum Gehorsam?", "Wo der Staat mich nicht mehr schützt oder mir ans Leben will. Das Recht, sich zu verteidigen, kann niemand abgeben."]
-  hobbes-dilemma: ["Was hat das Gefangenendilemma mit Hobbes zu tun?", "Für jeden Einzelnen ist es klug, zu misstrauen. Tun das alle, geht es allen schlechter. Der Souverän macht Vertrauen erst möglich."]
+  hobbes-krieg: ["Bedeutet Krieg bei Hobbes, dass ständig gekämpft wird?", "Nein. Krieg ist die ganze Zeit, in der die Bereitschaft zum Kampf bekannt ist und nichts den Frieden sichert. So wie schlechtes Wetter nicht ein Schauer ist, sondern die Neigung zum Regen über viele Tage. Schon die ständige *Unsicherheit* zerstört also das Leben."]
+  hobbes-naturrecht: ["Was ist das natürliche Recht bei Hobbes?", "Die Freiheit eines jeden, alles zu tun, was er zu seiner Selbsterhaltung für nötig hält, im Naturzustand also ein Recht auf alles, sogar auf den Körper des anderen. Haben es alle, nützt es niemandem. Es ist eine bloße Freiheit, der keine Pflicht der anderen gegenübersteht, also anders als bei Locke."]
+  hobbes-gesetz: ["Was fordert das erste natürliche Gesetz?", "Suche Frieden, solange Hoffnung darauf besteht. Sonst darfst du dich mit allen Mitteln verteidigen. Das zweite Gesetz folgt daraus: Verzichte auf dein Recht auf alles, *wenn* die anderen es auch tun. Es sind Ratschläge der Vernunft. Verlässlich werden sie erst, wenn ein Staat sie durchsetzt."]
+  hobbes-grenze: ["Wo endet die Pflicht zum Gehorsam?", "Wo der Staat mich nicht mehr schützen kann oder mir ans Leben will. Ich habe mein Recht ja nur übertragen, um zu überleben. Dieses Ziel kann ich nicht mit abgeben. Selbst ein rechtmäßig Verurteilter darf sich wehren. Ein Recht, eine ungerechte Regierung zu stürzen, folgt daraus für Hobbes nicht."]
+  hobbes-dilemma: ["Was hat das Gefangenendilemma mit Hobbes zu tun?", "Für jeden Einzelnen ist es klug, sich nicht auf den anderen zu verlassen, egal was dieser tut. Handeln alle so, stehen alle schlechter da als bei Vertrauen. Vernunft allein führt also nicht heraus. Der Souverän ändert die Lage: Er bestraft den Vertragsbruch, und erst dann lohnt es sich, Wort zu halten."]
 ---
 
 ## Leben

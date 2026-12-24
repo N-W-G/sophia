@@ -10,8 +10,8 @@ person:
   orte: "Clermont-Ferrand, Paris"
   epoche: fruehe-neuzeit
   richtungen: [existenzphilosophie]
-  kurz: "Der Mensch ist ein denkendes Schilfrohr: schwach und doch groß, weil er es weiß. Zu Gott führt nicht der Beweis, sondern das Herz."
-  abstract: "Pascal war ein Wunderkind der Mathematik und Physik und ein leidenschaftlicher Christ. In den *Pensées* beschreibt er den Menschen als widersprüchlich: elend und groß zugleich. Er flieht in Zerstreuung, um nicht über sich nachzudenken. Gott lässt sich nicht beweisen, aber man muss sich entscheiden. Seine berühmte *Wette* rät zum Glauben."
+  kurz: "Der Mensch ist elend und groß zugleich: ein Schilfrohr, aber eines, das denkt. Über Gott entscheidet kein Beweis, und doch muss er sich entscheiden."
+  abstract: "Pascal war selbst ein großer Mathematiker und kannte darum die Grenzen der Beweise. Er sieht den Menschen verloren zwischen dem unendlich Großen des Weltalls und dem unendlich Kleinen. Ein Tropfen Wasser kann ihn töten. Aber er *weiß* es, und darin ist er größer als das All. Elend und Größe gehören zusammen, und wer nur eines sieht, verzweifelt oder wird überheblich. Meist weichen wir dem aus. Wir stürzen uns in Geschäfte und Spiele, damit wir nicht still sitzen und an Tod und Leere denken müssen (*Zerstreuung*). Die Vernunft kann Gott weder beweisen noch widerlegen. Trotzdem leben wir immer schon so, als gäbe es ihn oder als gäbe es ihn nicht. Die *Wette* soll Zweifelnde dazu bringen, sich ernsthaft auf die Suche zu machen. Gefunden wird Gott aber nicht durch Rechnen, sondern mit dem *Herzen*, einem unmittelbaren Erkennen, das der Vernunft vorausgeht."
   werke:
     - titel: "Pensées (Gedanken)"
       jahr: "1670, nach seinem Tod"
@@ -26,14 +26,14 @@ person:
     - {name: "René Descartes", art: kritik, text: "Pascal hielt dessen Vertrauen in die Vernunft für nutzlos und unsicher."}
     - {name: "Friedrich Nietzsche", art: kritik, text: "Bewunderte Pascal und sah in ihm zugleich ein Opfer des Christentums."}
 karten:
-  pascal-schilf: ["Warum nennt Pascal den Menschen ein *denkendes Schilfrohr*?", "Er ist schwach, ein Tropfen Wasser kann ihn töten. Aber er weiß es, das Weltall nicht. Darin liegt seine Würde."]
-  pascal-herz: ["Was meint Pascal mit dem Herzen, das eigene Gründe hat?", "Eine unmittelbare Einsicht, die nicht auf Beweisen beruht. Nicht bloß ein Gefühl."]
-  pascal-wette: ["Wie argumentiert Pascals Wette?", "Setze auf Gott: Gibt es ihn, gewinnst du alles. Gibt es ihn nicht, verlierst du nichts."]
-  pascal-zerstreuung: ["Warum suchen wir nach Pascal Zerstreuung?", "Um nicht an Tod und Elend denken zu müssen. Ablenkung tröstet uns und hindert uns, uns selbst zu finden."]
+  pascal-schilf: ["Warum nennt Pascal den Menschen ein *denkendes Schilfrohr*?", "Er ist das Schwächste in der Natur, ein Tropfen Wasser genügt, um ihn zu töten. Aber selbst wenn das All ihn zermalmt, ist er edler als das All, denn er weiß, dass er stirbt. Seine Würde liegt im Denken, nicht in Raum oder Macht. Daraus folgt für Pascal eine Aufgabe: gut zu denken."]
+  pascal-herz: ["Was meint Pascal mit dem Herzen, das eigene Gründe hat?", "Keine Laune und kein bloßes Gefühl, sondern ein unmittelbares Erfassen. So erkennen wir auch, dass der Raum drei Dimensionen hat: Beweisen können wir es nicht, aber jeder Beweis setzt solche Einsichten voraus. Ebenso wird Gott vom Herzen „gespürt“, nicht von der Vernunft. Gegen sie ist das nicht gerichtet."]
+  pascal-wette: ["Wie argumentiert Pascals Wette?", "Beweisen lässt sich nichts, wählen muss ich trotzdem, denn auch Abwarten ist eine Wahl. Setze ich auf Gott und gibt es ihn, gewinne ich Unendliches. Gibt es ihn nicht, verliere ich wenig. Also ist es klug, auf ihn zu setzen. Die Wette zeigt nicht, *dass* es Gott gibt, sondern dass sich die Suche lohnt."]
+  pascal-zerstreuung: ["Warum suchen wir nach Pascal Zerstreuung?", "Weil in der Stille die Fragen kämen, denen wir ausweichen: Tod, Schuld, Leere. „Alles Unglück“ komme daher, dass Menschen nicht ruhig in einem Zimmer bleiben können. Der Jäger will nicht den Hasen, sondern die Jagd. Zerstreuung tröstet und ist zugleich unser größtes Elend, weil sie uns hindert, an uns zu denken."]
 karten2:
-  pascal-gott: ["Welchen Gegensatz nennt Pascals *Mémorial*?", "Den Gott Abrahams, Isaaks und Jakobs, nicht den der Philosophen und Gelehrten."]
-  pascal-wettekritik: ["Nenne zwei Einwände gegen die Wette.", "1. Auf *welchen* Gott soll man setzen? 2. Glaube aus Berechnung ist kein echter Glaube."]
-  pascal-ordnungen: ["Welche drei Ordnungen unterscheidet Pascal?", "Körper (Macht), Geist (Wissen) und Liebe. Jede ist unendlich höher als die vorige."]
+  pascal-gott: ["Welchen Gegensatz nennt Pascals *Mémorial*?", "„Gott Abrahams, Gott Isaaks, Gott Jakobs, nicht der Philosophen und Gelehrten.“ Der Gott der Philosophen ist das Ergebnis eines Gedankengangs, etwa ein erster Beweger. Der biblische Gott begegnet Menschen, ruft sie und handelt an ihnen. Ein Beweis könnte deshalb höchstens zum ersten führen."]
+  pascal-wettekritik: ["Nenne zwei Einwände gegen die Wette.", "1. Auf *welchen* Gott? Dieselbe Rechnung gilt für jede Religion, die ewiges Glück verspricht. 2. Glaube lässt sich nicht beschließen, und Glaube aus Berechnung wirkt unaufrichtig. Pascal antwortet auf das Zweite: Die Wette ist nur der Anfang. Wer lebt, als glaube er, kann mit der Zeit wirklich dazu finden."]
+  pascal-ordnungen: ["Welche drei Ordnungen unterscheidet Pascal?", "*Körper* (Macht, Reichtum), *Geist* (Wissen) und *Liebe* (Heiligkeit). Jede hat eigene Größe und eigene Maßstäbe: Archimedes glänzt ohne Königreich, Jesus ohne Entdeckungen. Alle Körper zusammen ergeben keinen Gedanken, alle Gedanken keine Regung der Liebe. *Tyrannisch* ist, wer mit der einen über die andere herrschen will."]
 ---
 
 ## Leben

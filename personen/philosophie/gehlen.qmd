@@ -10,8 +10,8 @@ person:
   orte: "Leipzig, Speyer, Aachen"
   epoche: moderne
   richtungen: [philosophische-anthropologie]
-  kurz: "Der Mensch ist ein Mängelwesen. Weil ihm die Natur wenig mitgibt, muss er sich Kultur schaffen."
-  abstract: "Gehlen vergleicht den Menschen mit dem Tier. Dem Menschen fehlen Fell, Krallen und sichere Instinkte. Er überlebt nur, weil er handelt und sich eine zweite Natur baut, die Kultur. Feste *Institutionen* wie Familie, Recht und Staat entlasten ihn. Daraus zog Gehlen konservative Schlüsse. Belastet ist er durch seine Karriere im Nationalsozialismus."
+  kurz: "Dem Menschen fehlen Instinkte und natürliche Waffen. Er überlebt, weil er sich eine Kultur schafft und Institutionen ihm Halt geben."
+  abstract: "Gehlen fragt, was den Menschen vom Tier unterscheidet, und beginnt beim Körper. Ein Tier passt durch Organe und Instinkte in seine Umwelt. Der Mensch hat kein Fell, keine Krallen und keinen Instinkt, der ihm sagt, was zu tun ist. Er ist ein *Mängelwesen*. Daraus folgt aber auch seine Stärke: Weil er nicht festgelegt ist, muss er *handeln* und baut sich die Natur zu einer Welt um, in der er leben kann. Kultur ist also kein Schmuck, sondern seine Überlebensbedingung, eine *zweite Natur*. Offen bleibt er trotzdem, und das überfordert ihn: Zu viele Eindrücke, zu viele Möglichkeiten strömen auf ihn ein. Halt geben *Institutionen* wie Familie, Recht und Staat, die ihm Entscheidungen abnehmen (*Entlastung*). Gehlen folgerte daraus, man dürfe sie nicht schwächen. Kritiker sehen hier den Schritt von einer Beschreibung zur Forderung nach Gehorsam, auch mit Blick auf seine Karriere im Nationalsozialismus."
   werke:
     - titel: "Der Mensch. Seine Natur und seine Stellung in der Welt"
       jahr: "1940, überarbeitet 1950"
@@ -29,13 +29,13 @@ person:
     - {name: "Jürgen Habermas", art: kritik, text: "Aus der Biologie folgt nicht, dass wir uns Autoritäten unterwerfen müssen."}
     - {name: "Theodor W. Adorno", art: kritik, text: "In einem Radiogespräch: Gehlen halte Menschen klein, statt ihnen Mündigkeit zuzutrauen."}
 karten:
-  gehlen-mangel: ["Was ist ein *Mängelwesen*?", "Ein Wesen ohne spezialisierte Organe und sichere Instinkte. So beschreibt Gehlen den Menschen im Vergleich zum Tier."]
-  gehlen-kultur: ["Warum nennt Gehlen Kultur die *zweite Natur*?", "Der Mensch kann in der rohen Natur nicht überleben und baut sie um: mit Kleidung, Werkzeug, Sprache, Regeln."]
-  gehlen-institution: ["Was leisten Institutionen?", "Sie entlasten: Man muss nicht alles jedes Mal neu entscheiden und kann sich aufeinander verlassen."]
+  gehlen-mangel: ["Was ist ein *Mängelwesen*?", "Ein Wesen ohne spezialisierte Organe, natürliche Waffen und sichere Instinkte. Gemeint ist der Vergleich mit dem Tier: In der rohen Natur könnte der Mensch nicht überleben. Das ist nicht nur abwertend. Weil er auf nichts festgelegt ist, kann er lernen und fast überall leben."]
+  gehlen-kultur: ["Warum nennt Gehlen Kultur die *zweite Natur*?", "Das Tier lebt in einer Umwelt, zu der es passt. Der Mensch muss sich eine passende erst schaffen: mit Feuer, Kleidung, Werkzeug, Sprache und Regeln. Diese umgebaute Natur ist für ihn so lebensnotwendig wie für den Fisch das Wasser. Einen Menschen *ohne* Kultur gibt es deshalb nicht."]
+  gehlen-institution: ["Was leisten Institutionen?", "Sie *entlasten*. Institutionen wie Familie, Recht oder Eigentum ersetzen die fehlenden Instinkte: Sie legen fest, was gilt, sodass nicht jeder alles ständig neu entscheiden muss. Das gibt Sicherheit und macht den Kopf frei für Neues. Die Kehrseite: Sie verlangen auch dort Gehorsam, wo man fragen müsste."]
 karten2:
-  gehlen-weltoffen: ["Was heißt *weltoffen*?", "Der Mensch ist nicht an eine bestimmte Umwelt gebunden. Das ist Chance und Belastung zugleich."]
-  gehlen-herder: ["Von wem stammt der Gedanke des Mängelwesens?", "Von Johann Gottfried Herder (1772). Ähnliches erzählt schon der Mythos von Prometheus in Platons *Protagoras*."]
-  gehlen-kritik: ["Was spricht gegen den Begriff Mängelwesen?", "Er misst den Menschen am Tier. Gehirn, Hand und Sprache sind keine Mängel, sondern besonders leistungsfähig."]
+  gehlen-weltoffen: ["Was heißt *weltoffen*?", "Das Tier nimmt nur wahr, was für sein Überleben zählt. Der Mensch ist an keine feste Umwelt gebunden, ihm steht die ganze Welt offen. Das ist eine Chance, denn er kann sich überall einrichten, und eine Last, denn eine Flut von Eindrücken muss er selbst ordnen. Der Gedanke stammt von Max Scheler."]
+  gehlen-herder: ["Von wem stammt der Gedanke des Mängelwesens?", "Von Johann Gottfried Herder (1772), der daraus die Sprache erklärt. Ähnliches erzählt der Mythos in Platons *Protagoras*: Epimetheus verteilt alle Gaben an die Tiere und vergisst den Menschen. Prometheus stiehlt zum Ausgleich Feuer und Technik, Zeus gibt Recht und Scham dazu."]
+  gehlen-kritik: ["Was spricht gegen den Begriff Mängelwesen?", "Er misst den Menschen am Tier und übersieht, was er *hat*: Gehirn, Hand, Sprache, Ausdauer und ein Leben in Gruppen. Und er legt eine Wertung nahe: Wer den Menschen als schwach beschreibt, kann leichter starke Ordnungen fordern. Aus dem Bedarf nach Halt folgt aber nicht, dass man jeder Ordnung gehorchen muss."]
 ---
 
 ## Leben

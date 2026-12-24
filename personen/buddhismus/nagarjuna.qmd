@@ -9,8 +9,8 @@ person:
   orte: "Indien"
   epoche: antike
   richtungen: [buddhismus]
-  kurz: "Nichts besteht für sich allein. Alles ist, was es ist, nur durch anderes."
-  abstract: "Nagarjuna gilt als der wichtigste buddhistische Philosoph nach dem Buddha. Sein Grundwort ist *Leerheit* (*shunyata*). Damit meint er nicht, dass es nichts gibt. Die Dinge haben nur keinen festen Kern, weil sie von Ursachen, Teilen und Begriffen abhängen. Mit scharfer Logik zeigt er, dass gegenteilige Ansichten sich selbst widersprechen. Seine Schule heißt *Madhyamaka*, Mittlerer Weg."
+  kurz: "Nichts besteht aus sich selbst, alles entsteht in Abhängigkeit. Das heißt „Leerheit“, und gerade weil nichts festliegt, ist Veränderung und Befreiung möglich."
+  abstract: "Nagarjuna denkt eine Einsicht des Buddha zu Ende: Alles entsteht in Abhängigkeit. Ein Tisch hängt von Holz, Handwerk, Gebrauch und Namen ab. Nimmt man das weg, bleibt kein Tisch „an sich“. Einen festen, unabhängigen Kern (*svabhava*) haben die Dinge also nicht. Eben das nennt er *Leerheit* (*shunyata*). Gemeint ist nicht, dass es nichts gibt. Alltäglich gibt es Tische und Menschen, nur bestehen sie nie für sich. Darum unterscheidet er zwei Wahrheiten, die alltägliche und die höchste. Diese Mitte zwischen „alles besteht fest“ und „nichts ist“ gibt seiner Schule den Namen *Madhyamaka*. Mit strenger Logik zeigt er, dass jede Lehre von einem festen Wesen in Widersprüche führt. Auch die Leerheit ist leer, sie ist kein verborgener Urgrund. Für Nagarjuna ist das befreiend: Hätten die Dinge ein festes Wesen, könnte sich nichts ändern und Leid niemals enden."
   werke:
     - titel: "Die mittlere Lehre (Mulamadhyamakakarika)"
       jahr: "um 200"
@@ -22,13 +22,13 @@ person:
     - {name: "Ludwig Wittgenstein", art: aehnlich, text: "Auch er will Probleme auflösen, statt eine neue Theorie aufzustellen."}
     - {name: "Aristoteles", art: kritik, text: "Hinter den Eigenschaften steht eine Substanz, die für sich besteht. Genau das bestreitet Nagarjuna."}
 karten:
-  naga-leer: ["Was bedeutet *Leerheit* bei Nagarjuna?", "Kein Ding hat einen festen, unabhängigen Kern. Es heißt nicht, dass es nichts gibt."]
-  naga-abhaengig: ["Warum sind alle Dinge leer?", "Weil sie nur in Abhängigkeit von anderem entstehen."]
-  naga-mitte: ["Zwischen welchen Extremen liegt sein Mittlerer Weg?", "Zwischen „alles besteht fest und ewig“ und „es gibt gar nichts“."]
+  naga-leer: ["Was bedeutet *Leerheit* bei Nagarjuna?", "Leer sind die Dinge von *svabhava*, einem eigenen Wesen, das sie unabhängig von allem anderen hätten. Es gibt sie, aber nur im Zusammenspiel von Ursachen, Teilen und Benennungen. „Leer“ sagt also, *wie* Dinge existieren, und nicht, *dass* sie fehlen."]
+  naga-abhaengig: ["Warum sind alle Dinge leer?", "Was ein eigenes, festes Wesen hätte, bräuchte nichts anderes und könnte sich nicht ändern. Alles, was wir kennen, entsteht aber aus Bedingungen und vergeht mit ihnen. Abhängigsein und Leersein sind für Nagarjuna deshalb dasselbe, nur mit zwei Wörtern gesagt."]
+  naga-mitte: ["Zwischen welchen Extremen liegt sein Mittlerer Weg?", "Zwischen dem Glauben, dass die Dinge fest und ewig bestehen, und dem, dass es gar nichts gibt. Beide setzen voraus, dass „sein“ heißt, aus sich selbst zu bestehen. Lässt man das fallen, bleibt die Mitte: Die Dinge sind, aber in Abhängigkeit."]
 karten2:
-  naga-wahrheiten: ["Was sind die zwei Wahrheiten?", "Die alltägliche Wahrheit, nach der es Tische und Personen gibt, und die höchste, nach der alles leer ist."]
-  naga-selbst: ["Ist auch die Leerheit leer?", "Ja. Sie ist kein geheimer Urgrund hinter den Dingen."]
-  naga-schlange: ["Warum vergleicht er die Leerheit mit einer Schlange?", "Falsch angefasst ist sie gefährlich: Wer sie als „alles egal“ versteht, schadet sich."]
+  naga-wahrheiten: ["Was sind die zwei Wahrheiten?", "Nach der alltäglichen Wahrheit gibt es Personen, Tische, gute und schlechte Taten. Nach der höchsten hat nichts davon ein eigenes Wesen. Das sind keine zwei Welten, sondern zwei Blicke auf dieselbe. Ohne die alltägliche Sprache könnte man die höchste Wahrheit weder lehren noch erreichen."]
+  naga-selbst: ["Ist auch die Leerheit leer?", "Ja. Auch die Leerheit besteht nicht für sich, sie ist nur die Leerheit *von etwas*. Machte man sie zum geheimen Grund der Welt, hätte man wieder ein festes Wesen. Sie gleicht einer Arznei, die das Festhalten heilt und dann selbst ausgeschieden werden muss."]
+  naga-schlange: ["Warum vergleicht er die Leerheit mit einer Schlange?", "Wer eine Schlange falsch packt, wird gebissen. Wer Leerheit als „nichts ist wirklich, also ist alles egal“ versteht, richtet sich zugrunde. Nagarjuna meint das Gegenteil: Nur wenn nichts starr ist, haben Taten Folgen, und nur dann lässt sich Leid beenden."]
 ---
 
 ## Leben

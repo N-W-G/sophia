@@ -10,8 +10,8 @@ person:
   orte: "Noyon, Straßburg, Genf"
   epoche: fruehe-neuzeit
   richtungen: [reformation]
-  kurz: "Gott allein gebührt die Ehre. Er entscheidet auch, wer gerettet wird, und der Mensch antwortet mit seinem ganzen Leben."
-  abstract: "Calvin gehört zur zweiten Generation der Reformatoren und machte Genf zu einem Zentrum des Protestantismus. Sein Hauptwerk, die *Institutio*, fasst den evangelischen Glauben geordnet zusammen. Bekannt ist seine Lehre von der doppelten *Prädestination*: Gott hat von Ewigkeit bestimmt, wer erwählt und wer verworfen ist. Auf ihn gehen die reformierten Kirchen zurück."
+  kurz: "Gott ist in allem der Handelnde, auch darin, wer zum Glauben kommt. Der Mensch verdient nichts, antwortet aber mit einem Leben zu Gottes Ehre."
+  abstract: "Calvin ordnet den evangelischen Glauben in seiner *Institutio* zu einem Ganzen. Er beginnt bei einer doppelten Erkenntnis: Wer Gott erkennt, sieht, wer er selbst ist, und umgekehrt. Weil das menschliche Herz sich ständig eigene Götter macht, soll allein die Bibel zeigen, wer Gott ist. Wie Luther lehrt er, dass der Mensch nur aus Gnade gerettet wird. Dann ist aber auch der Glaube kein eigener Beitrag. Warum glaubt der eine und der andere nicht? Calvin antwortet: weil Gott es von Ewigkeit so beschlossen hat, zum Heil der einen und zur Verdammnis der anderen (*doppelte Prädestination*). Als Trost ist das gemeint, denn das Heil hängt so nicht an meiner schwankenden Kraft. Gleichgültig wird das Leben dadurch nicht. Das Gesetz zeigt dem Geretteten, wie er dankbar leben kann, im Beruf, in der Gemeinde und im Staat. Auf Calvin gehen die reformierten Kirchen zurück."
   werke:
     - titel: "Institutio Christianae Religionis (Unterricht in der christlichen Religion)"
       jahr: "1536, letzte Fassung 1559"
@@ -27,15 +27,15 @@ person:
     - {name: "Max Weber", art: kritik, text: "Sieht im Calvinismus eine Wurzel des kapitalistischen Geistes.", beleg: "*Die protestantische Ethik und der „Geist“ des Kapitalismus*, 1904/05"}
     - {name: "Sebastian Castellio", art: kritik, text: "Einen Menschen töten heiße nicht, eine Lehre zu verteidigen, sondern einen Menschen zu töten.", beleg: "*Contra libellum Calvini*, 1554 verfasst, 1612 gedruckt"}
 karten:
-  calvin-praedest: ["Was ist doppelte Prädestination?", "Gott hat von Ewigkeit bestimmt, wer zum ewigen Leben und wer zur Verdammnis kommt."]
-  calvin-institutio: ["Wie heißt Calvins Hauptwerk?", "*Institutio Christianae Religionis*, Unterricht in der christlichen Religion."]
-  calvin-weisheit: ["Aus welchen zwei Teilen besteht wahre Weisheit nach Calvin?", "Aus der Erkenntnis Gottes und der Erkenntnis unserer selbst. Beide hängen zusammen."]
-  calvin-genf: ["Welche Ämter ordnete Calvin für die Kirche?", "Pastoren, Lehrer, Älteste und Diakone. Leiten soll nicht ein Bischof allein."]
+  calvin-praedest: ["Was ist doppelte Prädestination?", "Gott hat vor aller Zeit beschlossen, wen er zum ewigen Leben erwählt und wen er der Verdammnis überlässt. *Doppelt* heißt die Lehre, weil auch die Verwerfung auf Gottes Entschluss beruht. Gott wählt nicht, weil er künftigen Glauben oder gute Taten voraussieht. Der Glaube ist umgekehrt Folge der Erwählung."]
+  calvin-institutio: ["Wie heißt Calvins Hauptwerk?", "*Institutio Christianae Religionis*, Unterricht in der christlichen Religion. Calvin begann sie als kurzes Lehrbuch (1536) und erweiterte sie bis 1559 zu einem großen Werk. Sie beginnt mit dem Gedanken, dass Gotteserkenntnis und Selbsterkenntnis zusammengehören: Wer Gott nicht kennt, macht sich auch von sich selbst ein falsches Bild."]
+  calvin-weisheit: ["Aus welchen zwei Teilen besteht wahre Weisheit nach Calvin?", "Aus der Erkenntnis Gottes und der Erkenntnis unserer selbst. Wer ehrlich auf sich blickt, bemerkt seinen Mangel und fragt nach Gott. Und erst an Gottes Größe gemessen sieht der Mensch, wie es wirklich um ihn steht. Keine der beiden Erkenntnisse gibt es ohne die andere."]
+  calvin-genf: ["Welche Ämter ordnete Calvin für die Kirche?", "Pastoren verkündigen, Lehrer legen die Schrift aus, Älteste wachen über das Leben der Gemeinde, Diakone sorgen für Arme und Kranke. Leitung ist damit auf mehrere verteilt, denn Haupt der Kirche ist allein Christus und kein Bischof."]
 karten2:
-  calvin-abendmahl: ["Wie versteht Calvin das Abendmahl?", "Christus ist wirklich gegenwärtig, aber durch den Heiligen Geist und nicht leiblich in Brot und Wein."]
-  calvin-servet: ["Was geschah mit Michael Servet?", "Er leugnete die Dreieinigkeit und wurde 1553 in Genf verbrannt. Calvin befürwortete das Todesurteil."]
-  calvin-gesetz: ["Wozu dient den Christen das Gesetz nach Calvin noch?", "Als Richtschnur für ein dankbares Leben. Man nennt das den dritten Gebrauch des Gesetzes."]
-  calvin-widerstand: ["Darf man einem Tyrannen widerstehen?", "Einzelne nicht. Von unten eingesetzte Ämter wie Ständevertreter sollen es aber tun."]
+  calvin-abendmahl: ["Wie versteht Calvin das Abendmahl?", "Christus schenkt sich den Glaubenden wirklich, aber nicht leiblich in Brot und Wein. Sein Leib ist im Himmel, und der Heilige Geist verbindet uns mit ihm. Calvin steht damit zwischen Luther (Christus ist in Brot und Wein leiblich gegenwärtig) und Zwingli (das Mahl ist vor allem Gedächtnis und Bekenntnis)."]
+  calvin-servet: ["Was geschah mit Michael Servet?", "Er leugnete die Dreieinigkeit und wurde 1553 in Genf verbrannt. Calvin befürwortete das Todesurteil, bat aber um eine mildere Hinrichtungsart. Sebastian Castellio widersprach: Einen Menschen töten heiße nicht, eine Lehre verteidigen, sondern einen Menschen töten. Der Streit gehört zur Vorgeschichte der Glaubensfreiheit."]
+  calvin-gesetz: ["Wozu dient den Christen das Gesetz nach Calvin noch?", "Das Gesetz überführt den Sünder und hält das Böse in der Gesellschaft in Grenzen. Für Calvin ist ein dritter Gebrauch der wichtigste: Es zeigt den Glaubenden, was Gott gefällt, und treibt sie an. Es ist kein Weg zur Rettung, sondern die Form der Dankbarkeit."]
+  calvin-widerstand: ["Darf man einem Tyrannen widerstehen?", "Einzelne sollen auch einen schlechten Herrscher ertragen, es sei denn, er verlangt etwas gegen Gottes Gebot. Dann gilt: Gott mehr gehorchen als den Menschen. Ämter, die zum Schutz des Volkes eingesetzt sind, etwa Ständeversammlungen, *müssen* dem Tyrannen dagegen entgegentreten (*Institutio* IV, 20)."]
 ---
 
 ## Leben

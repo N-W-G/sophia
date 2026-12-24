@@ -10,8 +10,8 @@ person:
   orte: "Basel, Safenwil, Bonn"
   epoche: moderne
   richtungen: [dialektische-theologie]
-  kurz: "Gott ist Gott und der Mensch ist Mensch. Von sich aus findet der Mensch nicht zu Gott, Gott muss sich selbst zeigen, und das tat er in Jesus Christus."
-  abstract: "Barth war reformierter Pfarrer und Professor aus der Schweiz. Er brach mit einer Theologie, die beim religiösen Gefühl oder bei der Kultur beginnt. Gott ist der ganz Andere und wird nur erkannt, weil er sich offenbart. Daraus zog er politische Folgen: 1934 verfasste er wesentlich die *Barmer Theologische Erklärung* gegen die „Deutschen Christen“. Sein Hauptwerk, die *Kirchliche Dogmatik*, umfasst rund 9000 Seiten und blieb unvollendet."
+  kurz: "Von sich aus findet der Mensch nicht zu Gott, er erfindet sich nur Götter. Erkennbar wird Gott allein dort, wo er sich selbst zeigt: in Jesus Christus."
+  abstract: "Die liberale Theologie, bei der Barth studiert hatte, suchte Gott im religiösen Gefühl, im Gewissen und in der Kultur. Als viele ihrer Vertreter 1914 den Krieg rechtfertigten, brach er mit ihr. Wer beim Menschen anfängt, findet nach Barth am Ende nur den vergrößerten Menschen, da hat Feuerbach recht. Gott ist der *ganz Andere*. Kein Weg führt von uns zu ihm, auch nicht die Religion, denn mit ihr will sich der Mensch Gottes bemächtigen. Der Weg führt umgekehrt: Gott macht sich in Jesus Christus selbst bekannt. Dieses Ereignis kann der Mensch nicht herstellen, nur bezeugen. Später betont Barth stärker das Ja in dieser Offenbarung: In Christus trägt Gott selbst die Verwerfung und erwählt den Menschen. Politisch folgt daraus die *Barmer Theologische Erklärung* von 1934: Wer nur *ein* Wort Gottes kennt, kann nicht auch noch in Volk und Führer eine Offenbarung sehen."
   werke:
     - titel: "Der Römerbrief"
       jahr: "1919, völlig neu 1922"
@@ -35,17 +35,17 @@ person:
     - {name: "Ludwig Feuerbach", art: kritik, text: "Hält alle Rede von Gott für Rede vom Menschen. Barth: Das gilt für die Religion, nicht für Gottes Offenbarung."}
     - {name: "Rudolf Bultmann", art: kritik, text: "Will den Glauben vom Menschen und seiner Existenz her auslegen. Barth fürchtet, dass Gott dabei verloren geht."}
 karten:
-  barth-andere: ["Was meint Barth mit Gott als dem „ganz Anderen“?", "Gott gehört nicht zur Welt und ist nicht die Verlängerung menschlicher Ideale. Zwischen Gott und Mensch besteht ein unendlicher Unterschied."]
-  barth-offenbarung: ["Wie erkennt der Mensch nach Barth Gott?", "Nur weil Gott sich selbst offenbart, in Jesus Christus. Kein Weg führt von unten nach oben."]
-  barth-religion: ["Warum kritisiert Barth die Religion?", "Sie ist der Versuch des Menschen, sich Gott selbst zurechtzumachen. Barth nennt sie Unglaube, auch im Christentum."]
-  barth-1914: ["Welches Ereignis erschütterte Barths Vertrauen in die liberale Theologie?", "1914 stellten sich viele seiner theologischen Lehrer hinter die deutsche Kriegspolitik."]
-  barth-barmen: ["Was sagt die erste These von Barmen?", "Jesus Christus ist das eine Wort Gottes, auf das wir zu hören haben. Andere Ereignisse und Mächte sind keine Offenbarung Gottes."]
+  barth-andere: ["Was meint Barth mit Gott als dem „ganz Anderen“?", "Gott ist kein Teil der Welt und auch nicht das Höchste, was Menschen sich ausdenken. Zwischen ihm und uns besteht ein „unendlicher qualitativer Unterschied“, wie Barth mit Kierkegaard sagt. Unsere Begriffe, Gefühle und Ideale reichen deshalb nicht bis zu ihm. Fern bleibt er trotzdem nicht: Er selbst überbrückt den Abstand."]
+  barth-offenbarung: ["Wie erkennt der Mensch nach Barth Gott?", "Nur dadurch, dass Gott sich selbst zu erkennen gibt. Das geschieht in Jesus Christus, bezeugt durch die Bibel und die Predigt. Vernunft, Natur oder Gefühl liefern keine Vorstufe dazu. Auch dass jemand das versteht und glaubt, ist Gottes Werk."]
+  barth-religion: ["Warum kritisiert Barth die Religion?", "In der Religion will der Mensch von sich aus zu Gott kommen, sich ein Bild von ihm machen und sich vor ihm rechtfertigen. Damit weicht er Gottes Offenbarung aus. Darum nennt Barth sie *Unglaube* (*Kirchliche Dogmatik*, § 17). Das trifft zuerst das Christentum. Wahr wird Religion nur so, wie ein Sünder gerecht wird: durch Gnade."]
+  barth-1914: ["Welches Ereignis erschütterte Barths Vertrauen in die liberale Theologie?", "Im Oktober 1914 unterschrieben 93 deutsche Gelehrte einen Aufruf, der die deutsche Kriegsführung rechtfertigte, darunter theologische Lehrer Barths. Er schloss daraus: Eine Theologie, die Gott so eng mit Kultur und Nation verbindet, hat dem Krieg nichts entgegenzusetzen."]
+  barth-barmen: ["Was sagt die erste These von Barmen?", "Jesus Christus ist „das *eine* Wort Gottes, das wir zu hören, dem wir im Leben und im Sterben zu vertrauen und zu gehorchen haben“. Verworfen wird, daneben andere Ereignisse, Mächte und Gestalten als Offenbarung anzuerkennen. Gemeint waren Volk, Rasse und Führer bei den „Deutschen Christen“."]
 karten2:
-  barth-dialektisch: ["Warum heißt diese Theologie *dialektisch*?", "Der Mensch soll von Gott reden, kann es aber nicht. Beides muss man zugleich sagen, Ja und Nein."]
-  barth-brunner: ["Worum ging es im Streit mit Emil Brunner?", "Ob es im Menschen einen Anknüpfungspunkt für Gottes Wort gibt. Barth antwortete mit einer Schrift namens *Nein!*"]
-  barth-koenig: ["Was heißt Königsherrschaft Christi?", "Kein Lebensbereich ist Christus entzogen, auch die Politik nicht. Gegenmodell zu einer strengen Trennung der zwei Reiche."]
-  barth-positivismus: ["Was meint Bonhoeffer mit „Offenbarungspositivismus“?", "Den Vorwurf, Barth stelle Glaubenssätze einfach hin, nach dem Motto: Friss, Vogel, oder stirb."]
-  barth-schuld: ["Welches Versäumnis hat Barth später eingeräumt?", "Dass die Barmer Erklärung zur Verfolgung der Juden schweigt."]
+  barth-dialektisch: ["Warum heißt diese Theologie *dialektisch*?", "Weil sie nur in Spruch und Widerspruch von Gott reden kann. Barth 1922: Als Theologen *sollen* wir von Gott reden, als Menschen *können* wir es nicht. Beides müssen wir wissen und eben damit Gott die Ehre geben. Jedes Ja braucht deshalb ein Nein, damit niemand Gott im Griff zu haben meint."]
+  barth-brunner: ["Worum ging es im Streit mit Emil Brunner?", "Ob es im Menschen von Natur aus einen *Anknüpfungspunkt* für Gottes Wort gibt. Brunner bejahte das, weil auch der Sünder ein ansprechbares, verantwortliches Wesen bleibt. Barth antwortete 1934 mit *Nein!*: Das Wort schafft sich selbst den Punkt, an dem es ankommt. Jede natürliche Theologie öffnete für ihn den „Deutschen Christen“ die Tür."]
+  barth-koenig: ["Was heißt Königsherrschaft Christi?", "Christus ist Herr über *alle* Bereiche des Lebens, nicht nur über die Seele. Politik und Wirtschaft folgen also keinen eigenen Gesetzen, die Christen einfach hinnehmen müssten. Das richtet sich gegen eine Auslegung der Zwei-Reiche-Lehre, die den Staat sich selbst überlässt."]
+  barth-positivismus: ["Was meint Bonhoeffer mit „Offenbarungspositivismus“?", "Bonhoeffer wirft ihm vor, die Glaubenssätze als Ganzes hinzustellen, das man nur annehmen oder ablehnen kann: „Friss, Vogel, oder stirb“. Barth habe zwar die Religion kritisiert, sage aber nicht, was Dreieinigkeit oder Jungfrauengeburt für den Menschen heute bedeuten."]
+  barth-schuld: ["Welches Versäumnis hat Barth später eingeräumt?", "Dass die Barmer Erklärung zur Verfolgung der Juden schweigt. Barth hatte sie 1934 wesentlich verfasst. Sie verteidigt die Freiheit der Kirche, sagt aber nichts über die Menschen, die der Staat entrechtete. Barth empfand es später als eigene Schuld, dass er das nicht wenigstens öffentlich verlangt hatte."]
 ---
 
 ## Leben

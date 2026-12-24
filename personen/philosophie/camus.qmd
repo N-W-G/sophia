@@ -10,8 +10,8 @@ person:
   orte: "Algerien, Paris"
   epoche: moderne
   richtungen: [existenzphilosophie]
-  kurz: "Die Welt antwortet nicht auf unsere Frage nach dem Sinn. Trotzdem lohnt es sich, zu leben, aufzubegehren und füreinander da zu sein."
-  abstract: "Camus war Schriftsteller und Philosoph. Der Mensch sucht Sinn, die Welt schweigt: Dieses Missverhältnis nennt er das *Absurde*. Er lehnt den Selbstmord ab, aber auch die Flucht in Religion oder Ideologie. Man soll das Absurde aushalten und dagegen aufbegehren. Aus der Revolte wird Solidarität. 1957 bekam er den Nobelpreis für Literatur."
+  kurz: "Der Mensch verlangt nach Sinn, und die Welt schweigt. Dieses Absurde soll man weder leugnen noch fliehen. Aus der Auflehnung dagegen wächst die Solidarität mit anderen."
+  abstract: "Der Mensch fragt nach Sinn, und die Welt antwortet nicht. Das *Absurde* liegt für Camus weder im Menschen noch in der Welt, sondern in diesem Missverhältnis. Man kann ihm ausweichen. Der Selbstmord löscht den Fragenden aus, der Sprung in Religion oder Ideologie erfindet die fehlende Antwort. Beides hält Camus für unredlich. Er will das Absurde wach aushalten und gerade so frei und leidenschaftlich leben. Dafür steht Sisyphos, der seinen Stein immer wieder hinaufrollt und sein Schicksal zu seiner eigenen Sache macht. Folgt daraus, dass alles erlaubt ist? In *Der Mensch in der Revolte* sagt Camus Nein. Wer sich gegen Unrecht auflehnt, zieht eine Grenze und verteidigt etwas, das allen Menschen zukommt. „Ich empöre mich, also sind wir.“ Diese Grenze gilt auch für die Revolte selbst: Sobald sie für eine vollkommene Zukunft Menschen opfert, verrät sie ihren Ursprung."
   werke:
     - titel: "Der Mythos des Sisyphos"
       jahr: "1942"
@@ -31,14 +31,14 @@ person:
     - {name: "Søren Kierkegaard", art: kritik, text: "Erkennt das Absurde und springt dann in den Glauben. Für Camus ist das eine Flucht."}
     - {name: "Karl Marx", art: kritik, text: "Wer an ein Ziel der Geschichte glaubt, opfert ihm leicht die Lebenden."}
 karten:
-  camus-absurd: ["Was ist das Absurde?", "Das Missverhältnis zwischen dem Menschen, der nach Sinn fragt, und einer Welt, die schweigt."]
-  camus-sisyphos: ["Warum ist Sisyphos glücklich?", "Er kennt sein Schicksal und nimmt es als seine eigene Sache. Der Kampf selbst füllt ihn aus."]
-  camus-auswege: ["Welche zwei Auswege lehnt Camus ab?", "Den Selbstmord und den Sprung in den Glauben oder eine Ideologie. Beide beseitigen das Absurde nur scheinbar."]
-  camus-revolte: ["Was entsteht nach Camus aus der Revolte?", "Solidarität: Wer Nein zu Unrecht sagt, verteidigt etwas, das allen gemeinsam ist."]
+  camus-absurd: ["Was ist das Absurde?", "Der Zusammenstoß zwischen dem Menschen, der nach Sinn und Klarheit ruft, und der Welt, die „vernunftlos schweigt“. Absurd ist weder der eine noch die andere allein, sondern ihr Verhältnis. Es endet deshalb, sobald man eine Seite streicht. Genau das will Camus nicht. Für ihn ist es kein Schluss, sondern ein Ausgangspunkt."]
+  camus-sisyphos: ["Warum ist Sisyphos glücklich?", "Die Götter wollten ihn mit sinnloser Arbeit strafen. Beim Hinabgehen ist er sich seiner Lage ganz bewusst und verachtet sie. Er hofft auf nichts und nimmt den Stein als seine eigene Sache. Damit verliert die Strafe ihre Macht. „Der Kampf gegen Gipfel vermag ein Menschenherz auszufüllen.“"]
+  camus-auswege: ["Welche zwei Auswege lehnt Camus ab?", "Den Selbstmord, denn er löst die Frage nicht, sondern beseitigt den, der sie stellt. Und den „philosophischen Selbstmord“, den Sprung in Glauben oder Ideologie: Wer ihn wagt, erkennt das Absurde erst an und erklärt es dann doch zum Sinn. Das wirft Camus Kierkegaard vor. Ehrlich ist nur, die Spannung auszuhalten."]
+  camus-revolte: ["Was entsteht nach Camus aus der Revolte?", "Solidarität. Wer Nein sagt, sagt zugleich Ja zu etwas in sich, das niemand verletzen darf. Dieser Wert gehört nicht ihm allein, sonst würde er nicht sein Leben dafür einsetzen. Er gilt für alle. Das Leid ist damit nicht mehr nur das des Einzelnen: „Ich empöre mich, also sind wir.“"]
 karten2:
-  camus-mass: ["Warum enden Revolutionen oft in Terror?", "Sie vergessen das Maß. Für eine perfekte Zukunft opfern sie wirkliche Menschen."]
-  camus-exist: ["War Camus Existenzialist?", "Er selbst lehnte den Namen ab, weil er bei den Existenzialisten eine Flucht aus dem Absurden sah."]
-  camus-pest: ["Was wendet Rieux gegen die Theodizee ein?", "Eine Schöpfung, in der Kinder gemartert werden, werde er bis in den Tod nicht lieben."]
+  camus-mass: ["Warum enden Revolutionen oft in Terror?", "Sie beginnen als Nein zum Unrecht und setzen dann ein endgültiges Ziel der Geschichte an die Stelle Gottes. Für diese Zukunft scheint jedes Mittel erlaubt, und wirkliche Menschen werden geopfert. Dagegen fordert Camus *Maß*: Eine Revolte, die Mord rechtfertigt, zerstört, worin sie begründet war."]
+  camus-exist: ["War Camus Existenzialist?", "Er selbst lehnte den Namen ab. Bei Existenzphilosophen wie Kierkegaard sah er eine Flucht: Sie erkennen das Absurde und springen dann doch in den Glauben oder einen anderen Sinn. Camus will es aushalten. Auch Sartres Freiheit, die alle Werte selbst setzt, war ihm fremd. Thematisch gehört er trotzdem in diese Nachbarschaft."]
+  camus-pest: ["Was wendet Rieux gegen die Theodizee ein?", "Nach dem qualvollen Tod eines Kindes sagt der Arzt zum Priester, er werde sich bis in den Tod weigern, eine Schöpfung zu lieben, in der Kinder gemartert werden. Keine spätere Harmonie wiegt das auf. Statt zu erklären, hilft Rieux. Darin treffen sich beide: Sie arbeiten gemeinsam gegen das, was Menschen leiden lässt."]
 ---
 
 ## Leben

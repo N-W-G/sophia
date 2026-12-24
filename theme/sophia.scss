@@ -34,6 +34,8 @@ details > summary { color: inherit; }
 main table.table { font-size: .95rem; --bs-table-bg: transparent; background: var(--so-grund); border-collapse: separate; border-spacing: 0; border-radius: var(--so-rund); box-shadow: var(--so-schatten); overflow: hidden; border: 0; }
 main table.table td, main table.table th { vertical-align: top; padding: .7rem 1rem; border-color: var(--so-linie); }
 main table.table tbody tr:last-child td { border-bottom: 0; }
+// Namen in der ersten Spalte nicht mitten im Wort umbrechen
+main table.table :is(td, th):first-child, main table.table :is(td, th):first-child a { overflow-wrap: normal; word-break: normal; }
 .btn-outline-secondary { --bs-btn-color: var(--so-leise); --bs-btn-border-color: var(--so-linie); --bs-btn-hover-bg: var(--so-flaeche2); --bs-btn-hover-color: var(--so-akzent); --bs-btn-hover-border-color: var(--so-akzent); --bs-btn-active-bg: var(--so-flaeche2); --bs-btn-active-color: var(--so-akzent); font-weight: 500; }
 .form-control, .form-select { background-color: var(--so-grund); border-color: var(--so-linie); }
 

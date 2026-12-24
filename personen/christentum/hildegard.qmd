@@ -9,8 +9,8 @@ person:
   orte: "Disibodenberg, Rupertsberg bei Bingen"
   epoche: mittelalter
   richtungen: [mystik]
-  kurz: "Alles Lebendige hängt zusammen, und in allem wirkt Gottes grüne Kraft."
-  abstract: "Hildegard war Äbtissin, Seherin, Komponistin und Naturkundige. Von Kindheit an sah sie Bilder in einem hellen Licht. Mit gut vierzig Jahren begann sie, diese Visionen aufzuschreiben. Mensch, Natur und Gott bilden für sie ein Ganzes. Was gesund und lebendig macht, nennt sie *Grünkraft*. Obwohl Frauen in der Kirche nicht lehren sollten, predigte sie öffentlich und schrieb Päpsten und Kaisern ins Gewissen."
+  kurz: "Gott durchdringt die ganze Schöpfung mit seiner Lebenskraft. Der Mensch steht in ihrer Mitte: Lebt er gegen Gott, gerät auch die Welt um ihn in Unordnung."
+  abstract: "Hildegard versteht die Welt als einen einzigen Zusammenhang. Der Mensch ist eine kleine Welt in der großen, und in beiden wirken dieselben Kräfte. Was alles grünen und wachsen lässt, nennt sie *viriditas*, Grünkraft. Sie ist mehr als Natur, denn in ihr teilt Gott der Schöpfung sein eigenes Leben mit. Auch die Seele kann darum grünen oder verdorren. Weil der Mensch als Gottes Mitarbeiter in der Mitte steht, bleibt seine Sünde nicht privat, sie bringt auch die Elemente in Unordnung. Heil und Heilung gehören deshalb zusammen. Diese Einsichten kommen ihr in Visionen, die sie wach und bei klarem Verstand in einem Licht sieht und dann Bild für Bild deutet. Als Frau durfte sie eigentlich nicht lehren. Sie verstand sich aber als Sprachrohr Gottes, und mit dieser Autorität predigte sie öffentlich und ermahnte Bischöfe, Päpste und den Kaiser."
   werke:
     - titel: "Scivias (Wisse die Wege)"
       jahr: "1141–1151"
@@ -27,14 +27,14 @@ person:
     - {name: "Hans Jonas", art: aehnlich, text: "Auch bei ihm haben Menschen eine Verantwortung für die Natur, nun mit philosophischer Begründung."}
     - {name: "Tenxwind von Andernach", art: kritik, text: "Eine Leiterin aus der Nachbarschaft. Sie fragt, warum Hildegard nur adlige Frauen aufnimmt. Vor Gott seien doch alle gleich."}
 karten:
-  hild-wer: ["Wer war Hildegard von Bingen?", "Eine Benediktinerin des 12. Jahrhunderts: Klostergründerin, Seherin, Komponistin und Naturkundige."]
-  hild-viriditas: ["Was bedeutet *viriditas*?", "Grünkraft: die Lebenskraft Gottes, die in Pflanzen, Tieren und Menschen wirkt."]
-  hild-scivias: ["Was ist *Scivias*?", "Ihr erstes großes Buch mit 26 Visionen und Deutungen. Der Titel heißt „Wisse die Wege“."]
-  hild-vision: ["Wie beschreibt sie ihre Visionen?", "Als Bilder in einem Licht, die sie wach und bei klarem Verstand sieht, nicht im Traum."]
+  hild-wer: ["Wer war Hildegard von Bingen?", "Eine Benediktinerin des 12. Jahrhunderts: Klostergründerin, Seherin, Komponistin und Naturkundige. Frauen durften damals nicht öffentlich lehren. Hildegard berief sich auf ihre Visionen: Nicht sie spreche, Gott spreche durch sie. So konnte sie predigen und Bischöfen und dem Kaiser schreiben."]
+  hild-viriditas: ["Was bedeutet *viriditas*?", "Wörtlich „Grünkraft“. Hildegard sieht im Grünen der Pflanzen die Kraft, mit der Gott alles Geschaffene lebendig macht. Sie wirkt auch in Leib und Seele des Menschen: Wer Gutes tut, grünt, wer sich verhärtet, vertrocknet. Natur und Heil sind so *ein* Zusammenhang."]
+  hild-scivias: ["Was ist *Scivias*?", "Ihr erstes großes Werk mit 26 Visionen, entstanden 1141 bis 1151. Der Titel steht für *Sci vias (Domini)*, „Wisse die Wege des Herrn“. Es führt von der Schöpfung und dem Fall über die Erlösung durch Christus und die Kirche bis zum Ende der Zeit."]
+  hild-vision: ["Wie beschreibt sie ihre Visionen?", "Als Bilder in einem Licht, das sie den „Schatten des lebendigen Lichts“ nennt. Sie sieht sie wach, mit offenen Augen und bei klarem Verstand, nicht im Traum und nicht in Ekstase. Zum Bild gehört eine Stimme, die es deutet. Sie versteht sich also als Empfängerin, nicht als Erfinderin."]
 karten2:
-  hild-frau: ["Wie konnte sie als Frau öffentlich lehren?", "Sie nannte sich ungebildet und nur ein Sprachrohr Gottes. Der Papst erkannte ihre Visionen an."]
-  hild-adel: ["Was warf Tenxwind ihr vor?", "Sie nehme nur adlige Frauen auf, obwohl vor Gott alle gleich seien. Hildegard verteidigte die Standesgrenzen."]
-  hild-interdikt: ["Worum ging es im Streit am Ende ihres Lebens?", "Sie ließ einen angeblich Gebannten auf ihrem Friedhof und verlor dafür zeitweise das Recht auf Messe und Gesang."]
+  hild-frau: ["Wie konnte sie als Frau öffentlich lehren?", "Sie berief sich nicht auf Bildung, sondern auf Gott: Gerade weil sie eine einfache, ungelehrte Frau sei, könne das Gesagte nicht von ihr stammen. Bernhard von Clairvaux setzte sich für sie ein, und Papst Eugen III. ermutigte sie zum Schreiben. Als Prophetin durfte sie, was Frauen im Lehramt verwehrt war."]
+  hild-adel: ["Was warf Tenxwind ihr vor?", "Sie nehme nur adlige Frauen auf, obwohl Jesus einfache Fischer berief. Hildegard antwortet, Gott habe selbst Ränge geordnet, auch unter den Engeln. Man sperre ja auch nicht verschiedene Tiere in einen Stall. An dieser Stelle dachte Tenxwind näher am Evangelium. Es zeigt, wie sehr auch Hildegard ein Kind ihrer Zeit war."]
+  hild-interdikt: ["Worum ging es im Streit am Ende ihres Lebens?", "Sie ließ einen Adligen, den die Mainzer Kirchenleitung für gebannt hielt, auf ihrem Friedhof ruhen. Zur Strafe durften die Schwestern keine Messe feiern und nicht mehr singen. Hildegard schrieb dagegen: Im Gesang erinnere sich der Mensch an die Harmonie vor dem Sündenfall. Wer ihn verbietet, raube Gott sein Lob."]
 ---
 
 ## Leben

@@ -1,0 +1,94 @@
+---
+title: "Sigrid Brandt"
+person:
+  id: brandt
+  bekanntheit: 3
+  nachname: Brandt
+  aktiv_ab: 1993
+  lebensdaten: "Bücher seit 1993, Lebensdaten nicht veröffentlicht"
+  orte: "Heidelberg"
+  epoche: moderne
+  richtungen: [moderne-theologie, feministische-theologie]
+  kurz: "Das Wort Opfer kann Gewalt verschleiern oder Hingabe benennen. Brandt will beides klar trennen, damit man vom Kreuz reden kann, ohne Leid zu verklären."
+  abstract: "Im Deutschen heißt beides *Opfer*: der Mensch, der überfallen wird, und die Zeit, die jemand für einen Kranken opfert. Andere Sprachen unterscheiden. Lateinisch ist das eine *victima*, das Erleiden von Gewalt, und das andere *sacrificium*, die bewusste Hingabe. Brandt zeigt, warum die Verwechslung gefährlich ist. Wer sagt, Jesus habe sich geopfert und darum sollten auch andere ihr Leid still tragen, macht aus Gewalt etwas Frommes. Das traf oft Frauen und Abhängige. Manche Theologen wollen das Wort deshalb ganz streichen. Brandt schlägt einen anderen Weg vor. In der Bibel hängt Opfer mit Erinnerung zusammen: Eine Gemeinschaft hält fest, wovon sie lebt und was geschehen ist. So verstanden macht die Rede vom Opfer Gewalt sichtbar, statt sie zu rechtfertigen. Kriterium ist für sie, ob eine Rede von Gottes Liebe auch seine Liebe zu den Feinden ernst nimmt. Offen bleibt, ob ein so belastetes Wort sich wirklich reinigen lässt. Zu ihrer Person ist kaum etwas veröffentlicht."
+  werke:
+    - titel: "Religiöses Handeln in moderner Welt"
+      jahr: "1993"
+      inhalt: "Untersucht, wie der Soziologe Talcott Parsons Religion in der modernen Gesellschaft versteht."
+    - titel: "Opfer als Gedächtnis"
+      jahr: "2001"
+      inhalt: "Hauptwerk, aus ihrer Heidelberger Habilitation von 1997. Sucht eine Rede vom Opfer, die befreit und nicht unterdrückt."
+  verwandt:
+    - {name: "Dorothee Sölle", art: aehnlich, text: "Auch sie wehrt sich dagegen, dass Christen Leid verklären und bloß hinnehmen."}
+    - {name: "Johann Baptist Metz", art: aehnlich, text: "Auch er verbindet Glauben mit Erinnerung, nämlich an das Leiden der anderen."}
+    - {name: "Michael Welker", art: aehnlich, text: "Betreute ihre Habilitation in Heidelberg."}
+    - {name: "Anselm von Canterbury", art: kritik, text: "Er versteht Jesu Tod als Genugtuung für Gottes verletzte Ehre. Neuere Entwürfe vom Opfer fragen, was für ein Gott das wäre."}
+    - {name: "René Girard", art: kritik, text: "Sieht im Opfer vor allem Gewalt gegen Sündenböcke. Brandt setzt sich mit ihm auseinander und will den Begriff trotzdem nicht aufgeben."}
+karten:
+  brandt-zweideutig: ["Warum ist das Wort *Opfer* so missverständlich?", "Es meint zweierlei: jemanden, dem Gewalt angetan wird (lateinisch *victima*), und eine bewusste Hingabe (*sacrificium*). Wer im Krieg stirbt, wird oft als jemand gefeiert, der sich geopfert hat, obwohl man ihn geschickt hat. So verschwinden die Täter. Deshalb muss man jedes Mal fragen, welches von beiden gemeint ist."]
+  brandt-gefahr: ["Wie kann die Rede vom Kreuz unterdrücken?", "Wenn aus Jesu Tod folgt, dass Leiden an sich gut ist. Dann soll eine geschlagene Frau ihr Kreuz tragen und ein Ausgebeuteter geduldig sein. Aus Gewalt wird scheinbar etwas Heiliges. Dagegen gilt: Jesu Hingabe war frei und galt dem Leben. Wer andere zum Opfer macht, kann sich darauf nicht berufen."]
+karten2:
+  brandt-gedaechtnis: ["Was meint *Opfer als Gedächtnis*?", "In der Bibel hängt das Opfer mit Erinnerung zusammen: Eine Gemeinschaft hält vor Gott fest, wovon sie lebt. Auch das Abendmahl geschieht „zu meinem Gedächtnis“. So verstanden soll nicht immer wieder Blut fließen. Man vergisst vielmehr nicht, was Menschen erlitten haben und was für sie getan wurde."]
+  brandt-streichen: ["Sollte man auf das Wort *Opfer* in der Theologie verzichten?", "Dafür spricht, dass es Gewalt oft verschönert hat. Dagegen spricht, dass es in der Bibel und im Abendmahl fest verankert ist und auch im Alltag nicht verschwindet. Wer es streicht, überlässt es anderen. Brandt will es deshalb klären und befreiend gebrauchen. Ob das gelingt, wird sich am Umgang mit den Leidenden zeigen."]
+---
+
+## Leben
+
+Über das Leben von Sigrid Brandt ist wenig öffentlich bekannt. Auch ein Geburtsdatum war in den üblichen Verzeichnissen nicht zu finden, darum steht hier keines. Gesichert ist ihr wissenschaftlicher Weg: Sie arbeitete an der Universität Heidelberg über den amerikanischen Soziologen Talcott Parsons und habilitierte sich dort 1997 bei dem evangelischen Theologen Michael Welker. Aus dieser Arbeit entstand 2001 ihr Buch *Opfer als Gedächtnis*.
+
+Im selben Jahr sprach sie in Münster auf einer Tagung über Kreuz, Gewalt und Sühne. Dort stritten evangelische Theologinnen und Theologen darüber, ob man heute noch sagen kann, Jesus sei als Opfer gestorben.
+
+::: {.callout-note}
+Diese Seite stützt sich auf Verlagsangaben, das Inhaltsverzeichnis, einen Tagungsbericht und Hinweise in anderer Literatur. Für eine Facharbeit solltest du *Opfer als Gedächtnis* selbst lesen.
+:::
+
+## Grundgedanken
+
+### Ein Wort, zwei Bedeutungen
+
+Ein Kind wird von einem Auto angefahren: Es ist ein *Opfer*. Eine Mutter verzichtet auf Schlaf, um bei ihm zu sein: Sie bringt ein *Opfer*. Das eine ist erlitten, das andere gewählt. Im Deutschen klingt beides gleich, und genau darin steckt eine Gefahr. Man kann so tun, als hätte jemand freiwillig gegeben, was ihm genommen wurde.
+
+In Kriegen ist das oft geschehen. Aus Soldaten, die getötet wurden, machte man Helden, die sich für das Vaterland geopfert haben. Wer dafür verantwortlich war, musste sich dann nicht mehr rechtfertigen.
+
+### Das Kreuz und die Gewalt
+
+Für den christlichen Glauben ist die Frage besonders ernst. Jesus wurde hingerichtet, war also ein Opfer von Gewalt. Zugleich sagt das Neue Testament, dass er sein Leben hingab. Wer beides vermischt, landet leicht bei einem Gott, der Blut braucht, um versöhnt zu werden.
+
+Brandt misst die Rede vom Opfer deshalb an der Liebe Gottes, und zwar an ihrer schwierigsten Gestalt, der Liebe zu den Feinden. Ein Gott, der seine Feinde liebt, muss nicht erst durch Blut umgestimmt werden. Jesu Hingabe zeigt dann, wie weit diese Liebe geht. Sie rechtfertigt nicht, dass ihn Menschen getötet haben.
+
+::: {.mehr titel="Genauer: Opfer in der Bibel"}
+Schon in der Bibel gibt es Kritik am Opfer. „An Schlacht- und Speiseopfern hast du kein Gefallen“, betet jemand in Psalm 40. Was Gott will, ist ein Leben nach seinem Willen. Auf der Tagung in Münster legte Brandt diesen Psalm aus.
+
+Die Geschichte von Abraham und Isaak (Gen 22) endet damit, dass das Kind *nicht* stirbt. Das Abendmahl feiert man „zum Gedächtnis“. Das Neue Testament nennt Jesu Hingabe außerdem „ein für alle Mal“ geschehen (Hebr 10,10). Weitere Opfer sind danach nicht mehr nötig.
+:::
+
+### Gedächtnis statt Wiederholung
+
+Der Titel ihres Buches nennt den Ausweg: Opfer *als Gedächtnis*. Eine Gemeinschaft erinnert sich vor Gott daran, wovon sie lebt und was Menschen einander angetan haben. So bleibt sichtbar, was Gewalt anrichtet, und die Leidenden geraten nicht in Vergessenheit. Das Wort wird nicht abgeschafft, es dient jetzt den Opfern und nicht den Tätern.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Lässt sich das Wort retten?** Manche feministische Theologinnen halten den Opferbegriff für so belastet, dass man ihn aufgeben sollte. Brandts Weg verlangt, ihn jedes Mal zu erklären.
+- **Wird das Kreuz zu harmlos?** Die ältere Theologie fragt zurück, ob von Schuld und Sühne genug übrig bleibt, wenn man vor allem von Erinnerung spricht. Dazu passt der Vergleich mit [Anselm](anselm.qmd).
+- **Wirkung:** Bekannt ist das Buch vor allem in der Fachdiskussion über Kreuz und Sühne. Zum Thema siehe auch [Jesus Christus](../../religion/jesus.qmd).
+
+## Lückentext
+
+::: {.lueckentext extra="Schuld|Tempel|Gewohnheit"}
+Lateinisch heißt das Erleiden von Gewalt [victima]{.luecke}, die bewusste Hingabe dagegen [sacrificium]{.luecke}. Brandt misst die Rede vom Opfer an Gottes Liebe zu den [Feinden]{.luecke}. Ihr Buch heißt *Opfer als* [Gedächtnis]{.luecke}. Es will Gewalt sichtbar machen und nicht [rechtfertigen]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Sigrid Brandt"}
+:::
+
+## Zum Weiterlesen
+
+- **Hauptwerk:** *Opfer als Gedächtnis. Auf dem Weg zu einer befreienden theologischen Rede von Opfer*, Münster: LIT 2001
+- **Online:** [Bericht über die Tagung in Münster 2001](https://www.der-schwache-glaube.de/2010/08/03/kreuz-und-auferstehung-statt-gewalt-und-suhnendem-opfer-ein-bericht-christoph-fleischer-dortmund-2001/) von Christoph Fleischer

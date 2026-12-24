@@ -2,19 +2,19 @@
 title: "Ethik"
 subtitle: "Was soll ich tun, und warum?"
 karten:
-  ethik-moral: ["Unterschied zwischen Moral und Ethik?", "Moral: die Regeln und Werte, nach denen Menschen leben. Ethik: das Nachdenken darüber, ob und warum sie gelten."]
-  ethik-deontologie: ["Was ist deontologische Ethik?", "Pflichtethik (griechisch *deon* = das Gesollte): Ob eine Handlung richtig ist, hängt von ihr selbst und vom Willen ab, nicht von den Folgen. Hauptvertreter: Kant."]
-  ethik-teleologie: ["Was ist teleologische Ethik?", "Zielethik (griechisch *telos* = Ziel): Richtig ist, was zu einem guten Ziel führt. Beispiele: Utilitarismus, Aristoteles."]
-  ethik-utilitarismus: ["Wie lautet das Prinzip des Utilitarismus?", "Richtig ist die Handlung, die das größte Glück der größten Zahl fördert. Vertreter: Bentham, Mill."]
-  ethik-hedonismus: ["Was lehrt Epikur über Lust?", "Lust ist das höchste Gut, gemeint ist aber vor allem Freiheit von Schmerz und innere Ruhe (*Ataraxie*), nicht Genuss ohne Grenzen."]
+  ethik-moral: ["Unterschied zwischen Moral und Ethik?", "*Moral* sind die Regeln und Werte, nach denen Menschen tatsächlich leben, etwa: Man lügt nicht. *Ethik* ist das Nachdenken darüber: Warum eigentlich nicht, und gilt das immer? Sie verhält sich zur Moral ungefähr wie die Musikwissenschaft zur Musik. Man kann also moralisch handeln, ohne je Ethik betrieben zu haben."]
+  ethik-deontologie: ["Was ist deontologische Ethik?", "Pflichtethik (griechisch *deon* = das Gesollte). Ob eine Handlung richtig ist, liegt an ihr selbst und am Willen dahinter, nicht an den Folgen. Ein falsches Versprechen bleibt falsch, auch wenn es zufällig nützt. Hauptvertreter ist Kant. Schwierig wird es, wenn zwei Pflichten sich widersprechen."]
+  ethik-teleologie: ["Was ist teleologische Ethik?", "Zielethik (griechisch *telos* = Ziel). Richtig ist, was zu einem guten Ziel führt. Welches Ziel das ist, wird verschieden bestimmt: Für Utilitaristen ist es das Glück aller Betroffenen, für Aristoteles das gelingende Leben. Der Utilitarismus zählt dafür Folgen zusammen. Bei Aristoteles ist gutes Handeln selbst schon Teil des Ziels."]
+  ethik-utilitarismus: ["Wie lautet das Prinzip des Utilitarismus?", "Richtig ist die Handlung, die für alle Betroffenen zusammen am meisten Glück und am wenigsten Leid bringt. Drei Gedanken stecken darin: Es zählen die Folgen, es zählt das Wohlergehen, und jeder zählt gleich viel. Bekannt ist die Formel vom „größten Glück der größten Zahl“. Vertreter: Bentham und Mill."]
+  ethik-hedonismus: ["Was lehrt Epikur über Lust?", "Dass Lust das höchste Gut ist. Er meint damit aber keinen Genuss ohne Grenzen, denn der bringt oft hinterher Schmerz. Am größten ist die Lust, wenn dem Körper nichts wehtut und die Seele ruhig ist (*Ataraxie*). Wer wenig braucht und Freunde hat, ist diesem Glück näher als jemand, der Reichtum sucht."]
 karten2:
-  ethik-bentham-mill: ["Worin unterscheiden sich Bentham und Mill?", "Bentham misst Freude nur nach Menge (Dauer, Stärke …). Mill unterscheidet auch nach Qualität: Geistige Freuden zählen mehr."]
-  ethik-stoa: ["Worin besteht für die Stoa das gute Leben?", "Im Leben gemäß der Vernunft und der Natur. Was nicht in unserer Macht steht, soll uns gleichgültig sein."]
-  ethik-verantwortung: ["Was fordert Hans Jonas’ Prinzip Verantwortung?", "So zu handeln, dass die Folgen mit dauerhaftem menschlichem Leben auf der Erde vereinbar sind."]
-  ethik-hume: ["Was besagt Humes Gesetz?", "Aus dem, was ist, folgt nicht logisch, was sein soll."]
-  ethik-nutzen-kritik: ["Nenne zwei Einwände gegen den Utilitarismus.", "1. Einzelne könnten für das Glück der Mehrheit geopfert werden. 2. Folgen sind schwer vorherzusehen und Glück ist kaum messbar."]
-  ethik-schopenhauer: ["Worauf gründet Schopenhauer die Moral?", "Auf Mitleid, nicht auf Vernunft: Das Leid des anderen wird mir unmittelbar zum Motiv."]
-  ethik-diskurs: ["Wann ist eine Norm nach der Diskursethik gültig?", "Wenn alle Betroffenen ihr in einem fairen Gespräch zustimmen könnten (Habermas, Apel)."]
+  ethik-bentham-mill: ["Worin unterscheiden sich Bentham und Mill?", "Bentham misst Freude nur nach der Menge, etwa nach Stärke und Dauer. Ein Kinderspiel ist dann so viel wert wie ein Gedicht, wenn es gleich viel Freude macht. Mill hält manche Freuden für wertvoller: Lieber ein unzufriedener Sokrates als ein zufriedener Narr. Der Einwand: Braucht er dafür nicht einen zweiten Maßstab neben dem Glück?"]
+  ethik-stoa: ["Worin besteht für die Stoa das gute Leben?", "Im Leben gemäß der Vernunft, die zugleich die Ordnung der Natur ist. Gut ist nur der eigene Charakter. Gesundheit oder Geld darf man vorziehen, aber sie machen weder gut noch glücklich. Wer das verstanden hat, kann vom Unglück getroffen, aber nicht gebrochen werden."]
+  ethik-verantwortung: ["Was fordert Hans Jonas’ Prinzip Verantwortung?", "„Handle so, daß die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen Lebens auf Erden.“ Kant fragte, ob meine Regel ohne Widerspruch für alle gelten kann. Jonas fragt nach den wirklichen Folgen in der Zukunft. Neu ist, dass damit auch Menschen zählen, die noch gar nicht geboren sind."]
+  ethik-hume: ["Was besagt Humes Gesetz?", "Aus dem, was ist, folgt nicht logisch, was sein soll. „Menschen haben schon immer Kriege geführt“ beschreibt nur. Wer daraus schließt, Krieg sei in Ordnung, hat unbemerkt eine Wertung eingeschoben. Tatsachen bleiben für die Ethik wichtig, sie brauchen aber immer einen Satz dazu, der sagt, was wertvoll ist."]
+  ethik-nutzen-kritik: ["Nenne zwei Einwände gegen den Utilitarismus.", "Erstens könnten Einzelne für das Glück der Mehrheit geopfert werden, etwa ein Gesunder, dessen Organe fünf Kranke retten. Zweitens kennt niemand alle Folgen, und Glück lässt sich kaum messen. Auf den ersten Einwand antwortet der Regelutilitarismus: Eine Gesellschaft, in der so etwas erlaubt wäre, würde vor Angst unglücklich."]
+  ethik-schopenhauer: ["Worauf gründet Schopenhauer die Moral?", "Auf Mitleid. Wer aus Berechnung oder Angst vor Strafe hilft, denkt an sich. Erst wenn mich das Leid des anderen unmittelbar bewegt, handle ich moralisch. Vernunft kann erklären, aber nicht antreiben. Gegen Schopenhauer spricht, dass Mitleid ungerecht verteilt ist: Es trifft den Nahen eher als den Fernen."]
+  ethik-diskurs: ["Wann ist eine Norm nach der Diskursethik gültig?", "Wenn alle Betroffenen ihr in einem fairen Gespräch zustimmen könnten (Habermas, Apel). Fair heißt: Jeder darf reden, niemand wird gezwungen, nur das bessere Argument zählt. Anders als bei Kant prüfe ich nicht allein im Kopf, ob alle zustimmen könnten. Offen bleibt, wer für Tiere und künftige Generationen spricht."]
 ---
 
 ## Worum es geht
@@ -28,12 +28,12 @@ karten2:
 | die Folgen | Utilitarismus | Was nützt allen am meisten? |
 
 ::: {.callout-tip title="Deontologisch oder teleologisch?"}
-**Deontologisch** kommt von *deon*, das Gesollte: Die Handlung ist in sich richtig oder falsch. **Teleologisch** kommt von *telos*, das Ziel: Richtig ist, was zu einem guten Ziel führt. „Teleologisch“ heißt auch ein [Gottesbeweis](../gottesbeweise/index.qmd#der-teleologische-beweis), der von der Zweckmäßigkeit der Natur ausgeht. „Deontologisch“ gibt es dagegen nur in der Ethik.
+**Deontologisch** kommt von *deon*, das Gesollte: Die Handlung ist in sich richtig oder falsch. **Teleologisch** kommt von *telos*, das Ziel: Richtig ist, was zu einem guten Ziel führt. „Teleologisch“ heißt auch ein [Gottesbeweis](../gottesbeweise/index.qmd#der-teleologische-beweis), der von der Zweckmäßigkeit der Natur ausgeht. „Deontologisch“ verwendet man dagegen fast nur in der Ethik.
 :::
 
 ## Sokratik
 
-**Standpunkt:** Tugend ist Wissen. Niemand tut wissentlich Unrecht.
+**Standpunkt:** Jeder Mensch will, dass es ihm gut geht. Wer Unrecht tut, schadet aber nach Sokrates vor allem der eigenen Seele. Er kann also nicht wirklich verstanden haben, was gut ist. Daraus folgt der berühmte Satz: Tugend ist Wissen, und niemand tut wissentlich Unrecht. Besser wird man deshalb durch Nachdenken und Prüfen, nicht durch Strafe.
 
 **Vertreter:** [Sokrates](../personen/philosophie/sokrates.qmd)
 
@@ -47,7 +47,7 @@ karten2:
 
 ## Tugendethik
 
-**Standpunkt:** Gut handelt, wer einen guten Charakter ausgebildet hat. Ziel ist das gelingende Leben.
+**Standpunkt:** Keine Regel sagt dir in jeder Lage, was richtig ist. Es kommt darauf an, was für ein Mensch du geworden bist. Tugenden wie Mut oder Gerechtigkeit sind feste Haltungen, die man durch Übung erwirbt, ähnlich wie ein Instrument. Wer sie hat, erkennt das Richtige und tut es gern. Ziel ist die *Eudaimonia*, ein Leben, das im Ganzen gelingt.
 
 **Vertreter:** [Platon](../personen/philosophie/platon.qmd), [Aristoteles](../personen/philosophie/aristoteles.qmd), [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd), Alasdair MacIntyre, [Martha Nussbaum](../personen/philosophie/nussbaum.qmd)
 
@@ -82,7 +82,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 ## Deontologische Ethik
 
-**Standpunkt:** Eine Handlung ist richtig, wenn sie einer Pflicht entspricht, die für alle vernünftigen Wesen gilt. Die Folgen entscheiden nicht.
+**Standpunkt:** Folgen hängen auch vom Zufall ab. Wer helfen will und scheitert, hat deshalb nicht schlecht gehandelt. Darum schaut dieser Ansatz auf die Handlung selbst und auf den Grund, aus dem sie geschieht. Richtig ist nach Kant, was man als Regel für alle vernünftigen Wesen wollen kann. Manches, etwa einen Menschen bloß als Mittel zu benutzen, bleibt verboten, auch wenn es nützen würde.
 
 **Vertreter:** [Immanuel Kant](../personen/philosophie/kant.qmd), W. D. Ross; in veränderter Form [Rawls](../personen/philosophie/rawls.qmd) und Habermas
 
@@ -100,7 +100,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 ## Utilitarismus
 
-**Standpunkt:** Richtig ist, was das Glück aller Betroffenen insgesamt am meisten fördert.
+**Standpunkt:** Regeln sind kein Selbstzweck. Gut sind sie nur, wenn es den Lebewesen damit besser geht. Der Utilitarismus fragt deshalb, welche Handlung für alle Betroffenen zusammen am meisten Glück und am wenigsten Leid bringt. Jeder zählt dabei gleich viel, ob König oder Bettler, ich selbst oder ein Fremder. Das war um 1800 eine Kampfansage an Vorrechte und sinnlose Strafen.
 
 **Vertreter:** [Jeremy Bentham](../personen/philosophie/bentham.qmd), [John Stuart Mill](../personen/philosophie/mill.qmd), Henry Sidgwick, [Peter Singer](../personen/philosophie/singer.qmd)
 
@@ -120,7 +120,7 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 ## Mitleidsethik
 
-**Standpunkt:** Grundlage der Moral ist nicht Vernunft, sondern Mitleid.
+**Standpunkt:** Warum hilft jemand, obwohl er nichts davon hat? Vernünftige Gebote erklären das nach Schopenhauer nicht, denn sie bewegen niemanden. Nur im Mitleid wird das Leid des anderen so unmittelbar zu meinem Anliegen wie sonst mein eigenes. Allein solche Handlungen haben moralischen Wert. Alles andere geschieht am Ende aus Eigennutz.
 
 **Vertreter:** [Arthur Schopenhauer](../personen/philosophie/schopenhauer.qmd) (*Über die Grundlage der Moral*, 1840)
 
@@ -132,8 +132,8 @@ Zwei Antworten der Antike auf die Frage nach dem Glück:
 
 ## Verantwortungs- und Diskursethik
 
-- **[Hans Jonas](../personen/philosophie/jonas.qmd)** (*Das Prinzip Verantwortung*, 1979): Technik wirkt weit in die Zukunft. Deshalb sind wir auch für kommende Generationen und die Natur verantwortlich.
-- **[Jürgen Habermas](../personen/philosophie/habermas.qmd)** und **Karl-Otto Apel**: Gültig sind Normen, denen alle Betroffenen in einem fairen Gespräch zustimmen könnten.
+- **[Hans Jonas](../personen/philosophie/jonas.qmd)** (*Das Prinzip Verantwortung*, 1979): Frühere Ethik regelte, wie wir mit den Menschen um uns herum umgehen. Heute können Atommüll oder Klimawandel Menschen treffen, die erst in Jahrhunderten leben. Weil unsere Macht so weit reicht, muss auch unsere Verantwortung so weit reichen, bis zu den kommenden Generationen und zur Natur.
+- **[Jürgen Habermas](../personen/philosophie/habermas.qmd)** und **Karl-Otto Apel**: Ob eine Regel gerecht ist, kann niemand allein am Schreibtisch entscheiden. Wer ernsthaft argumentiert, setzt schon voraus, dass alle gleich zu Wort kommen und nur das bessere Argument zählt. Gültig sind deshalb die Normen, denen alle Betroffenen in einem solchen Gespräch zustimmen könnten.
 
 ::: {.mehr titel="Beispiele und Kritik, dazu Max Weber"}
 **Jonas** verlangt eine *Heuristik der Furcht*: Solange unklar ist, wie eine Technik wirkt, soll die schlechtere Prognose mehr zählen als die bessere. Man darf vieles aufs Spiel setzen, nur nicht die Menschheit. *Kritik:* Auch Nichtstun hat Folgen. Welche Furcht soll gelten, die vor Atomkraft oder die vor dem Klimawandel?
@@ -165,7 +165,7 @@ Ein Auto kann nicht mehr bremsen. Fährt es geradeaus, trifft es fünf Menschen,
 
 ## Fürsorgeethik
 
-**Standpunkt:** Moral beginnt nicht bei Regeln für Fremde, sondern bei der Sorge füreinander. Menschen sind aufeinander angewiesen.
+**Standpunkt:** Viele Ethiken stellen sich den Menschen als unabhängigen Erwachsenen vor, der mit anderen Verträge schließt. Aber jeder war einmal ein Kind, wird krank und alt. Menschen sind aufeinander angewiesen. Moral beginnt deshalb in Beziehungen und mit der Aufmerksamkeit dafür, was gerade dieser Mensch braucht. Gerechte Regeln allein sehen das leicht nicht.
 
 **Vertreterinnen:** Carol Gilligan (*Die andere Stimme*, 1982), Nel Noddings (*Caring*, 1984)
 
@@ -194,7 +194,7 @@ Der Unterschied zwischen *beschreiben* und *bewerten* hilft: Dass es verschieden
 
 ## Moralkritik
 
-**Standpunkt:** Moral ist nicht einfach gegeben, sondern hat eine Geschichte und dient bestimmten Interessen.
+**Standpunkt:** Andere Ethiken fragen, was gut ist. Die Moralkritik fragt, wer das festgelegt hat und wem es nützt. Werte sind für sie nicht vom Himmel gefallen, sie sind in Kämpfen entstanden. Wer Demut oder Gehorsam lobt, kann damit auch Macht sichern. Zu wissen, woher eine Moral kommt, macht frei, sie neu zu prüfen.
 
 **Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), [Karl Marx](../personen/philosophie/marx.qmd), [Michel Foucault](../personen/philosophie/foucault.qmd)
 

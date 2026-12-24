@@ -1,0 +1,105 @@
+---
+title: "Rosemary Radford Ruether"
+person:
+  id: ruether
+  bekanntheit: 3
+  nachname: Ruether
+  geboren: 1936
+  gestorben: 2022
+  lebensdaten: "1936–2022"
+  orte: "St. Paul (Minnesota), Washington, Evanston, Claremont"
+  epoche: moderne
+  richtungen: [feministische-theologie, befreiungstheologie]
+  kurz: "Was Frauen kleinmacht, kann nicht von Gott kommen. An diesem Maßstab prüft Ruether Bibel, Dogma und Kirche und sucht darin nach dem, was befreit."
+  abstract: "Über Jahrhunderte haben fast nur Männer aufgeschrieben, was als Erfahrung mit Gott gilt. Ruether fragt, was sich ändert, wenn auch die Erfahrung von Frauen zählt. Ihr Maßstab ist einfach und scharf: Was die volle Menschlichkeit von Frauen leugnet oder verkleinert, bringt keine Erlösung und kann nicht Gottes Wille sein. Anders als Mary Daly verlässt sie das Christentum deshalb nicht. Sie findet in der Bibel selbst eine Kraft, die es kritisiert, nämlich die Propheten und Jesus, die für Entrechtete eintreten und Religion angreifen, die Unrecht heiligt. Diese Kritik wendet sie auf die Kirche an. Wenn Gott nur Vater und Herr heißt, erscheint die Herrschaft von Männern göttlich. Wenn Christus nur als Mann zählt, wird fraglich, ob er auch Frauen erlöst. Ruether sieht dasselbe Muster überall, wo eine Gruppe sich über eine andere stellt: Mann über Frau, Christ über Jude, Mensch über Natur. Kritiker fragen, woher ihr Maßstab stammt und ob am Ende nicht die eigene Erfahrung über die Bibel entscheidet."
+  werke:
+    - titel: "Nächstenliebe und Brudermord"
+      jahr: "1974, dt. 1978"
+      inhalt: "Sucht die Wurzeln des Antisemitismus in der christlichen Theologie selbst, schon im Neuen Testament."
+    - titel: "Sexismus und die Rede von Gott"
+      jahr: "1983, dt. 1985"
+      inhalt: "Hauptwerk. Geht alle großen Themen der Glaubenslehre durch und fragt, was sie für Frauen bedeuten."
+    - titel: "Gaia und Gott"
+      jahr: "1992, dt. 1994"
+      inhalt: "Ökofeministische Theologie: Wie hängt die Herrschaft über Frauen mit der Herrschaft über die Erde zusammen?"
+  verwandt:
+    - {name: "Leonardo Boff", art: aehnlich, text: "Auch er beginnt bei den Unterdrückten und zählt später die Erde dazu."}
+    - {name: "Dorothee Sölle", art: aehnlich, text: "Beide misstrauen dem allmächtigen Herrschergott, weil er Unterwerfung lehrt."}
+    - {name: "Simone de Beauvoir", art: aehnlich, text: "Zeigt, wie die Frau zum *Anderen* gemacht wird. Ruether findet dasselbe in der Theologie."}
+    - {name: "Mary Daly", art: kritik, text: "Hält das Christentum für unheilbar männlich. Man könne es nicht reformieren, nur verlassen."}
+    - {name: "Elisabeth Schüssler Fiorenza", art: kritik, text: "Warnt davor, eine gute prophetische Tradition als Kern aus der Bibel herauszulösen. Auch die Propheten sprechen oft frauenfeindlich."}
+karten:
+  ruet-prinzip: ["Was ist Ruethers *kritisches Prinzip*?", "Maßstab ist die volle Menschlichkeit von Frauen. Was sie leugnet oder verkleinert, bringt keine Erlösung und spiegelt nicht Gottes Willen. Was sie fördert, ist heilig. Das Prinzip gilt nicht nur für Frauen: Eine Theologie, die irgendeine Gruppe zu Menschen zweiter Klasse macht, ist ebenso falsch."]
+  ruet-propheten: ["Warum bleibt Ruether bei der Bibel, obwohl sie von Männern geprägt ist?", "Weil die Bibel sich selbst kritisiert. Die Propheten greifen Könige und Priester an, die Arme ausbeuten, und Jesus stellt sich zu den Verachteten. Gott steht dort gegen eine Religion, die Unrecht heiligt. Diese Kritik war auf Frauen noch nicht angewandt. Ruether führt also etwas weiter, was in der Bibel angelegt ist."]
+  ruet-erloeser: ["Was meint die Frage: Kann ein männlicher Erlöser Frauen retten?", "Die Kirche begründete mit Jesu Mannsein, dass Frauen Christus nicht vertreten können. Ruether fragt zurück: Hat er dann auch nur die Männer erlöst? Ihre Antwort: Entscheidend ist nicht sein Geschlecht, sondern was er tat. Er verzichtete auf Vorrechte und wandte sich denen zu, die ganz unten standen."]
+karten2:
+  ruet-goettin: ["Warum schreibt Ruether *God/ess*?", "Das Kunstwort verbindet *God* und *Goddess*. Man kann es schreiben, aber kaum aussprechen. Es erinnert daran, dass Gott weder Mann noch Frau ist und jeder Name nur ein Bild bleibt. Einfach „Mutter“ statt „Vater“ zu sagen, genügt ihr nicht. Auch Elternbilder können Menschen klein halten."]
+  ruet-antijudaismus: ["Wie erklärt Ruether den christlichen Antijudaismus?", "Er kam nicht erst später von außen dazu. Er ist die Kehrseite des Bekenntnisses zu Christus: Weil die Kirche Jesus als erfüllte Verheißung verstand, galten Juden, die das anders sahen, als blind und verworfen. Ruether folgert, dass Christen auch über Christus anders reden müssen. Umstritten ist, ob diese Verbindung wirklich notwendig war."]
+  ruet-gaia: ["Was verbindet Feminismus und Ökologie bei Ruether?", "Frauen und Natur wurden ähnlich gedacht: als Körper und Stoff, über den der männliche Geist verfügt. Wer das eine rechtfertigt, übt das andere ein. Ruether nutzt dagegen zwei christliche Traditionen. Der *Bund* verpflichtet uns zu Recht und Schonung. Die *sakramentale* Sicht erkennt Gott im Lebendigen selbst."]
+  ruet-einwand: ["Was lässt sich gegen Ruethers Maßstab einwenden?", "Wenn die Erfahrung von Frauen entscheidet, was in der Bibel Gottes Wort ist, kann die Bibel dieser Erfahrung kaum noch widersprechen. Und wessen Erfahrung zählt? Schwarze Theologinnen kritisierten, dass weiße Akademikerinnen oft für alle sprachen. Ruether hält dagegen: Auch die alte Theologie beruhte auf Erfahrung, nur auf der von Männern."]
+---
+
+## Leben
+
+Ruether wurde 1936 in St. Paul in Minnesota geboren und wuchs katholisch auf. Sie studierte in Claremont in Kalifornien alte Geschichte und Theologie und schrieb ihre Doktorarbeit über den Kirchenvater Gregor von Nazianz. Sie kannte die Tradition also genau, die sie später kritisierte.
+
+Ab 1965 lehrte sie an der Howard University in Washington, einer Hochschule mit überwiegend schwarzen Studierenden, mitten in der Zeit der Bürgerrechtsbewegung. Von 1976 bis 2002 war sie Professorin in Evanston bei Chicago. Sie blieb ihr Leben lang katholisch und stritt offen mit ihrer Kirche, etwa über das Priesteramt für Frauen. Sie starb 2022.
+
+## Grundgedanken
+
+### Der Maßstab
+
+Woran erkennt man, ob eine religiöse Lehre stimmt? Die übliche Antwort lautet: an Bibel und Tradition. Ruether bemerkt, dass beides fast nur von Männern stammt. Auch Bibel und Tradition beruhen auf Erfahrungen, nur fehlt darin die Hälfte der Menschheit.
+
+Sie nennt deshalb ein *kritisches Prinzip*: Was die volle Menschlichkeit von Frauen fördert, kommt von Gott. Was sie leugnet, nicht. Thomas von Aquin übernahm von Aristoteles den Gedanken, die Frau sei ein misslungener Mann. An Ruethers Maßstab gemessen ist das kein kleiner Irrtum. Es ist eine falsche Aussage über Gottes Schöpfung.
+
+### Die Bibel gegen die Bibel
+
+Mary Daly zog daraus den Schluss, das Christentum zu verlassen. Ruether geht einen anderen Weg. In der Bibel stehen Sätze, die Frauen unterordnen. Es gibt dort aber auch die Propheten, die im Namen Gottes gegen Könige, Reiche und fromme Heuchelei auftreten. Jesus stellt sich in diese Reihe. Die Bibel enthält also selbst die Kraft, mit der man sie kritisieren kann.
+
+::: {.mehr titel="Genauer: Wie geht das praktisch?"}
+Ruether liest einen Text in zwei Schritten. Zuerst fragt sie, wem er nützt und wer darin fehlt. Danach fragt sie, was darin über die alten Verhältnisse hinausweist.
+
+**Beispiel:** Paulus schreibt, in Christus gelte weder Jude noch Grieche, weder Sklave noch Freier, nicht männlich und weiblich (Gal 3,28). Später heißt es im Namen des Paulus, eine Frau solle still zuhören (1 Tim 2,11). Beides steht in der Bibel. Ruether hält das Erste für die Mitte und das Zweite für eine Anpassung an die Umwelt.
+
+**Rückfrage:** Schüssler Fiorenza zweifelt, ob man eine reine, befreiende Linie so sauber herauslösen kann.
+:::
+
+### Gott und Christus neu benennen
+
+Wie wir Gott nennen, prägt, wen wir für gottähnlich halten. Ruether schreibt deshalb *God/ess*, ein Wort, das auf dem Papier funktioniert, sich aber kaum sprechen lässt. Es soll stören. Gott lässt sich in keinem Bild festhalten, auch nicht in dem der Mutter.
+
+Bei Christus fragt sie, ob ein männlicher Erlöser Frauen retten kann. Er kann es, wenn man auf sein Handeln schaut. Jesus verzichtet auf die Vorrechte, die ihm als Mann zustanden, und macht Diener zum Vorbild. Sein Mannsein hat für die Erlösung keine besondere Bedeutung.
+
+### Ein Muster mit vielen Gesichtern
+
+In *Nächstenliebe und Brudermord* zeigt Ruether, wie die Kirche sich selbst erklärte, indem sie das Judentum abwertete. In *Gaia und Gott* findet sie dieselbe Denkweise gegenüber der Natur. Immer wird die Welt in ein Oben und ein Unten geteilt: Geist über Körper, Mann über Frau, Mensch über Erde. Erlösung heißt für sie, dass diese Beziehungen heil werden, hier und nicht erst in einem Jenseits.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Erfahrung über Schrift?** Kritiker sehen die Bibel zum Material werden, aus dem man auswählt. Ruether antwortet, dass jede Auslegung auswählt und sie ihren Maßstab nur offenlegt.
+- **Wessen Erfahrung?** Womanistische Theologinnen, also schwarze Frauen in den USA, warfen dem weißen Feminismus vor, Rassismus zu übersehen. Ruether selbst hatte früh über beides geschrieben.
+- **Antijudaismus:** Ihr Buch von 1974 löste eine breite Debatte aus. Viele stimmen ihr in der Geschichte zu, bestreiten aber, dass jedes Bekenntnis zu Christus antijüdisch sein *muss*.
+- **Wirkung:** Sie gehört zu den Begründerinnen der [feministischen Theologie](../../denkrichtungen/theologie.qmd#befreiungs--und-feministische-theologie) und des christlichen Ökofeminismus.
+
+## Lückentext
+
+::: {.lueckentext extra="Dogmen|Gehorsam|Könige"}
+Ruethers Maßstab ist die volle [Menschlichkeit]{.luecke} von Frauen. In der Bibel knüpft sie an die [Propheten]{.luecke} an, die Unrecht kritisieren. An Jesus zählt nicht sein [Geschlecht]{.luecke}, sondern sein Handeln. Den christlichen [Antijudaismus]{.luecke} sieht sie als Kehrseite des Bekenntnisses zu Christus. In *Gaia und Gott* verbindet sie Feminismus und [Ökologie]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Rosemary Radford Ruether"}
+:::
+
+## Zum Weiterlesen
+
+- **Einführung:** Doris Strahm, *Aufbruch zu neuen Räumen. Eine Einführung in feministische Theologie*, Freiburg/Schweiz: Edition Exodus 1987
+- **Ausgabe:** *Sexismus und die Rede von Gott. Schritte zu einer anderen Theologie*, Gütersloh: Gütersloher Verlagshaus 1985
+- **Online:** [Rosemary Radford Ruether](https://people.bu.edu/wwildman/bce/mwt_themes_908_ruether.htm) in der Boston Collaborative Encyclopedia (englisch)

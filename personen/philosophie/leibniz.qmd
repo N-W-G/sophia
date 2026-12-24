@@ -10,8 +10,8 @@ person:
   orte: "Leipzig, Paris, Hannover"
   epoche: fruehe-neuzeit
   richtungen: [rationalismus]
-  kurz: "Nichts ist ohne Grund. Deshalb muss auch diese Welt einen haben: Gott hat die beste aller möglichen gewählt."
-  abstract: "Leibniz war Philosoph, Mathematiker, Jurist und Diplomat. Die Welt besteht für ihn aus unzähligen einfachen Einheiten, den *Monaden*. Jede spiegelt das Ganze auf ihre Weise. Alles hat einen zureichenden Grund. Mit dem Wort *Theodizee* gab er der Frage einen Namen, wie ein guter Gott das Übel zulassen kann. Seine Antwort: Diese Welt ist die beste, die möglich war."
+  kurz: "Nichts geschieht ohne Grund. Wenn ein vollkommener Gott die Welt gewählt hat, muss sie die beste mögliche sein, was nicht heißt, dass in ihr alles gut ist."
+  abstract: "Für Leibniz ist die Welt durch und durch vernünftig: Nichts geschieht, ohne dass es einen zureichenden Grund gibt, warum es so ist und nicht anders. Fragt man so nach der Welt im Ganzen, führt der Weg zu Gott, der sie unter allen möglichen ausgewählt hat. Da er allwissend, gut und mächtig ist, muss es die beste sein. Woher kommt dann das Übel? Leibniz gab dieser Frage den Namen *Theodizee*. Er leugnet das Leid nicht. Eine Welt ganz ohne Mangel wäre aber selbst Gott, und manches Gute, vor allem die Freiheit, gibt es nicht ohne die Möglichkeit des Bösen. Jede andere mögliche Welt wäre im Ganzen schlechter. Im Kleinsten besteht die Welt für ihn aus *Monaden*, unteilbaren seelenartigen Einheiten. Jede spiegelt das ganze Universum aus ihrer Sicht. Sie wirken nicht aufeinander, Gott hat sie von Anfang an aufeinander abgestimmt."
   werke:
     - titel: "Theodizee"
       jahr: "1710"
@@ -31,15 +31,15 @@ person:
     - {name: "Arthur Schopenhauer", art: kritik, text: "Hält unsere Welt für die schlechteste aller möglichen.", beleg: "*Die Welt als Wille und Vorstellung* II, Kapitel 46"}
     - {name: "Immanuel Kant", art: kritik, text: "Alle Versuche einer Theodizee seien gescheitert, weil unsere Vernunft dafür nicht reicht.", beleg: "*Über das Mißlingen aller philosophischen Versuche in der Theodizee*, 1791"}
 karten:
-  leib-theodizee: ["Was bedeutet Theodizee?", "Rechtfertigung Gottes angesichts des Übels in der Welt. Das Wort prägte Leibniz."]
-  leib-beste: ["Warum ist diese Welt nach Leibniz die beste mögliche?", "Gott kennt alle möglichen Welten, will das Beste und kann es schaffen. Also hat er die beste gewählt."]
-  leib-grund: ["Wie lautet der Satz vom zureichenden Grund?", "Nichts geschieht ohne einen Grund, warum es so ist und nicht anders."]
-  leib-monade: ["Was ist eine Monade?", "Eine einfache, unteilbare, seelenartige Einheit. Sie hat keine Fenster und spiegelt doch das ganze Universum."]
+  leib-theodizee: ["Was bedeutet Theodizee?", "Wörtlich „Gerechtigkeit Gottes“: der Versuch, Gott angesichts des Übels zu rechtfertigen. Wie passt es zusammen, dass Gott gut und allmächtig ist und es trotzdem Leid gibt? Das Wort prägte Leibniz, die Frage ist viel älter, sie steht schon im Buch Hiob. Kant hielt alle solchen Versuche für gescheitert."]
+  leib-beste: ["Warum ist diese Welt nach Leibniz die beste mögliche?", "Gott kennt alle möglichen Welten (allwissend), will die beste (gut) und kann sie schaffen (allmächtig). Hätte er eine schlechtere gewählt, fehlte ihm eins davon, oder er hätte ohne Grund gehandelt. Leibniz schließt also von Gott auf die Welt. Wer nicht schon an Gott glaubt, wird davon nicht überzeugt."]
+  leib-grund: ["Wie lautet der Satz vom zureichenden Grund?", "Nichts ist oder geschieht ohne einen Grund, warum es so ist und nicht anders, auch wenn wir ihn meist nicht kennen. Auf die Welt im Ganzen angewandt, führt der Satz zu der Frage: „Warum gibt es eher etwas als nichts?“ Der letzte Grund muss für Leibniz außerhalb der Welt liegen, in Gott."]
+  leib-monade: ["Was ist eine Monade?", "Eine einfache, unteilbare Einheit, aus der alles besteht. Ausgedehnt kann sie nicht sein, denn alles Ausgedehnte ist teilbar. Sie ist also eher wie eine Seele und nimmt wahr, dunkel oder bewusst. „Fenster“ hat sie nicht: Nichts wirkt von außen auf sie ein. Trotzdem spiegelt jede das ganze Universum aus ihrer Sicht."]
 karten2:
-  leib-uebel: ["Welche drei Arten von Übel unterscheidet Leibniz?", "Metaphysisches (Endlichkeit), physisches (Leiden) und moralisches Übel (Sünde)."]
-  leib-harmonie: ["Was ist die prästabilierte Harmonie?", "Körper und Geist wirken nicht aufeinander. Gott hat sie von Anfang an abgestimmt, wie zwei Uhren, die gleich gehen."]
-  leib-muehle: ["Was zeigt das Bild von der Mühle?", "Ginge man durch eine denkende Maschine wie durch eine Mühle, sähe man nur Teile, die sich stoßen, nie einen Gedanken."]
-  leib-optimist: ["Heißt „beste aller möglichen Welten“, dass alles gut ist?", "Nein. Es heißt nur, dass jede andere mögliche Welt insgesamt schlechter wäre."]
+  leib-uebel: ["Welche drei Arten von Übel unterscheidet Leibniz?", "*Metaphysisches Übel*: Alles Geschaffene ist begrenzt, sonst wäre es Gott. *Physisches*: Schmerz und Leid. *Moralisches*: die Sünde, der Missbrauch der Freiheit. Das erste ist unvermeidlich und macht die beiden anderen möglich. Gott *will* sie nicht, er *lässt sie zu*, weil sie zur besten Welt gehören."]
+  leib-harmonie: ["Was ist die prästabilierte Harmonie?", "Körper und Geist wirken nicht aufeinander, denn Monaden haben keine Fenster. Trotzdem hebt sich mein Arm, wenn ich es will. Leibniz vergleicht beide mit zwei Uhren, die so gut gebaut sind, dass sie immer gleich gehen. Gott hat alles im Voraus abgestimmt. So umgeht er das Problem, an dem Descartes scheiterte."]
+  leib-muehle: ["Was zeigt das Bild von der Mühle?", "Stell dir eine denkende Maschine vor, so groß wie eine Mühle. Wer hineingeht, sieht nur Teile, die einander stoßen, aber nirgends eine Wahrnehmung (*Monadologie*, § 17). Leibniz schließt: Aus Mechanik allein lässt sich Bewusstsein nicht erklären. Einwand: Vielleicht entsteht es erst aus dem Zusammenspiel der Teile."]
+  leib-optimist: ["Heißt „beste aller möglichen Welten“, dass alles gut ist?", "Nein. Es heißt nur, dass jede andere mögliche Welt im Ganzen schlechter wäre. Einzelnes Leid bleibt wirkliches Leid. Voltaire verspottete die These nach dem Erdbeben von Lissabon in *Candide*. Der schärfere Einwand lautet: Selbst wenn die Rechnung im Ganzen aufgeht, hilft sie dem nicht, der leidet."]
 ---
 
 ## Leben

@@ -9,8 +9,8 @@ person:
   orte: "Staat Song (China)"
   epoche: antike
   richtungen: [daoismus, skeptizismus]
-  kurz: "Bin ich ein Mensch, der vom Schmetterling träumt, oder ein Schmetterling, der träumt, ein Mensch zu sein?"
-  abstract: "Zhuangzi (auch Dschuang Dsi) ist nach Laozi der wichtigste Denker des Daoismus und einer der witzigsten Autoren der Philosophie. In kurzen Geschichten zeigt er, dass jeder die Welt von seinem Platz aus sieht. Was nützlich, schön oder richtig ist, hängt davon ab, wer fragt. Frei wird, wer sich nicht an einen Standpunkt klammert und seine Sache so übt, dass sie von selbst geht."
+  kurz: "Jeder sieht die Welt von seinem Platz aus und hält ihn leicht für den einzig richtigen. Frei wird, wer das bemerkt und sich an keinen Standpunkt klammert."
+  abstract: "Zu Zhuangzis Zeit stritten in China viele Schulen darüber, was richtig ist, und jede hielt die andere für falsch. Zhuangzi fragt: Wer soll das entscheiden? Jeder Schiedsrichter steht selbst irgendwo. Menschen schlafen im Trockenen, dem Schmerlenfisch gefällt es im Feuchten. Welcher von beiden kennt den richtigen Wohnort? Zhuangzi antwortet nicht mit einer weiteren Lehre, sondern mit Geschichten, oft mit Witz. Sie sollen unseren Griff lockern. Was wir groß, nützlich oder schön nennen, ist es nur von einem bestimmten Platz aus. Wer das einsieht, kann sich dem Lauf der Dinge, dem *Dao*, anpassen, statt ihn zu bekämpfen. Das ist kein Nichtstun. Der Koch, der den Ochsen zerlegt, hat jahrelang geübt, bis ihm die Arbeit mühelos gelingt. Zhuangzi gilt nach Laozi als wichtigster Denker des Daoismus. Das Buch mit seinem Namen stammt wohl nur zum Teil von ihm selbst. Man fragt ihn bis heute, ob nicht alles beliebig wird, wenn kein Standpunkt den Vorrang hat, auch bei Unrecht."
   werke:
     - titel: "Zhuangzi (Das wahre Buch vom südlichen Blütenland)"
       jahr: "4. bis 2. Jh. v. Chr."
@@ -22,13 +22,13 @@ person:
     - {name: "René Descartes", art: kritik, text: "Kennt denselben Zweifel am Traum, will ihn aber mit einer sicheren Wahrheit beenden."}
     - {name: "Konfuzius", art: kritik, text: "Tritt im Buch als Figur auf und muss sich oft belehren lassen."}
 karten:
-  zhua-traum: ["Was erzählt der Schmetterlingstraum?", "Zhuangzi träumt, ein Schmetterling zu sein. Beim Aufwachen weiß er nicht, wer hier wen geträumt hat."]
-  zhua-koch: ["Was lehrt die Geschichte vom Koch?", "Wer den natürlichen Linien folgt, arbeitet mühelos. Sein Messer wird nie stumpf."]
-  zhua-standpunkt: ["Was meint Zhuangzi mit den vielen Standpunkten?", "Nützlich, groß oder richtig ist etwas immer nur von einem bestimmten Platz aus."]
+  zhua-traum: ["Was erzählt der Schmetterlingstraum?", "Zhuangzi träumt, er sei ein Schmetterling, und weiß im Traum nichts von sich. Nach dem Aufwachen fragt er, ob er nun Zhuangzi ist, der vom Schmetterling geträumt hat, oder umgekehrt. Descartes sucht bei dieser Frage nach etwas Sicherem. Zhuangzi braucht das nicht. Er sieht darin die „Wandlung der Dinge“ und kann beides gelten lassen."]
+  zhua-koch: ["Was lehrt die Geschichte vom Koch?", "Koch Ding zerlegt einen Ochsen, ohne Gewalt anzuwenden. Sein Messer gleitet durch die Zwischenräume und ist nach neunzehn Jahren noch scharf. Am Anfang sah er den ganzen Ochsen, heute folgt er dem, was schon da ist. Das ist *Wuwei*, Handeln ohne Erzwingen. Der Fürst, der zuschaut, erkennt darin, wie man sein Leben pflegt."]
+  zhua-standpunkt: ["Was meint Zhuangzi mit den vielen Standpunkten?", "Dass „groß“, „nützlich“ oder „richtig“ immer von einem Platz aus gesagt wird. Schöne Frauen, die Menschen bewundern, schlagen Fische und Vögel in die Flucht. Zhuangzi folgert nicht, dass alle Urteile sinnlos sind. Er will, dass wir das eigene nicht für das einzige halten. Offen bleibt, wie man von hier aus Unrecht kritisieren kann."]
 karten2:
-  zhua-fische: ["Worum geht es bei der Freude der Fische?", "Ob man wissen kann, was ein anderer fühlt. Zhuangzi meint: Ich weiß es aus meiner eigenen Freude hier am Fluss."]
-  zhua-schildkroete: ["Warum lehnt Zhuangzi ein hohes Amt ab?", "Er will lieber wie eine lebende Schildkröte im Schlamm sein als eine tote, die im Tempel verehrt wird."]
-  zhua-baum: ["Wie kann Nutzlosigkeit nützen?", "Der krumme Baum taugt nicht als Bauholz. Deshalb wird er nicht gefällt und wird alt."]
+  zhua-fische: ["Worum geht es bei der Freude der Fische?", "Darum, ob man wissen kann, was ein anderer fühlt. Huizi wendet ein: Du bist kein Fisch, woher willst du ihre Freude kennen? Zhuangzi erwidert: Du bist nicht ich, woher weißt du, dass ich es nicht weiß? Damit trifft Huizis Zweifel ihn selbst. Am Ende sagt Zhuangzi, er wisse es von hier, am Ufer: aus dem Miterleben, nicht aus einem Beweis."]
+  zhua-schildkroete: ["Warum lehnt Zhuangzi ein hohes Amt ab?", "Boten bieten ihm die Regierung des Landes Chu an. Er fragt nach der heiligen Schildkröte, die dort tot im Tempel verehrt wird: Hätte sie nicht lieber ihren Schwanz durch den Schlamm gezogen und gelebt? Ehre kann die eigene Lebendigkeit kosten. Konfuzianer sehen das anders. Für sie soll gerade der Weise ein Amt übernehmen."]
+  zhua-baum: ["Wie kann Nutzlosigkeit nützen?", "Der Baum ist so krumm, dass kein Zimmermann ihn haben will. Darum fällt ihn niemand, er wird alt und spendet Schatten. Nutzlos ist er nur für die Pläne anderer, für ihn selbst ist genau das nützlich. Die Geschichte fragt zurück: Wer bestimmt eigentlich, wozu etwas gut sein soll, auch bei Menschen?"]
 ---
 
 ## Leben

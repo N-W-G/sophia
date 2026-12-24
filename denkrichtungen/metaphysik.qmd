@@ -2,13 +2,13 @@
 title: "Metaphysik"
 subtitle: "Was gibt es, und was ist es im Grunde?"
 karten:
-  meta-begriff: ["Womit beschäftigt sich die Metaphysik?", "Mit den Grundstrukturen der Wirklichkeit: Sein, Substanz, Ursache, Zeit, Freiheit, Gott. Die Lehre vom Seienden heißt Ontologie."]
-  meta-materialismus: ["Was behauptet der Materialismus?", "Alles Wirkliche ist materiell oder beruht auf Materiellem. Vertreter: Demokrit, La Mettrie, Marx."]
-  meta-idealismus: ["Was behauptet der Idealismus?", "Geist oder Ideen sind grundlegend, die materielle Welt hängt davon ab. Vertreter: Platon (Ideen), Berkeley, Hegel."]
+  meta-begriff: ["Womit beschäftigt sich die Metaphysik?", "Mit den Grundstrukturen der Wirklichkeit. Die Physik fragt, welche Ursache ein Ereignis hat. Die Metaphysik fragt, was eine Ursache überhaupt ist, was es heißt, dass etwas *ist*, und ob es Freiheit oder Gott gibt. Die Lehre vom Seienden heißt *Ontologie*. Messen lässt sich hier wenig, deshalb zweifeln Hume und Kant, wie viel man wissen kann."]
+  meta-materialismus: ["Was behauptet der Materialismus?", "Alles Wirkliche ist materiell oder entsteht aus Materiellem, auch das Denken. Vertreter sind Demokrit mit seinen Atomen und La Mettrie, der den Menschen als Maschine beschreibt. Marx wendet den Gedanken auf die Geschichte an. Schwer zu erklären bleibt, wie aus Materie ein Erleben wird, etwa der Geschmack von Schokolade."]
+  meta-idealismus: ["Was behauptet der Idealismus?", "Geist oder Ideen sind grundlegend, die materielle Welt hängt von ihnen ab. Bei Platon sind es ewige Urbilder, bei Berkeley das Wahrnehmen, bei Hegel ein Geist, der sich in der Geschichte entfaltet. Mit dem Alltagswort, nach dem ein Idealist hohe Ziele hat, hat das nichts zu tun."]
 karten2:
-  meta-universalien: ["Worum geht es im Universalienstreit?", "Ob Allgemeinbegriffe wie „Mensch“ wirklich existieren (Realismus) oder nur Namen sind (Nominalismus)."]
-  meta-substanzen: ["Wie viele Substanzen nehmen Descartes, Spinoza und Leibniz an?", "Descartes: Denkendes und Ausgedehntes (dazu Gott). Spinoza: nur eine, Gott oder die Natur. Leibniz: unendlich viele Monaden."]
-  meta-dialektik: ["Was ist Dialektik bei Hegel?", "Eine Bewegung durch Widersprüche: Eine Position erweist sich als einseitig und wird in einer umfassenderen *aufgehoben*."]
+  meta-universalien: ["Worum geht es im Universalienstreit?", "Um die Frage, ob es das Allgemeine gibt. Ich sehe Anna und Ben, aber nie „den Menschen“. Der *Realismus* sagt: Das Gemeinsame existiert wirklich. Der *Nominalismus* sagt: Es gibt nur Einzelne, „Mensch“ ist ein Zeichen für viele. Davon hing im Mittelalter auch ab, wie die ganze Menschheit in Christus erlöst sein kann."]
+  meta-substanzen: ["Wie viele Substanzen nehmen Descartes, Spinoza und Leibniz an?", "Substanz ist, was für sich bestehen kann. Descartes nennt Denkendes und Ausgedehntes, dazu Gott. Spinoza nimmt die Bestimmung ganz streng: Nur Gott oder die Natur besteht ganz aus sich, also gibt es nur eine. Leibniz sucht das Unteilbare und kommt auf unendlich viele *Monaden*. Kant sah in diesem Streit ein Zeichen, dass die Methode nicht stimmt."]
+  meta-dialektik: ["Was ist Dialektik bei Hegel?", "Eine Bewegung durch Widersprüche. Eine Position erweist sich als einseitig, ihr Gegenteil ebenso. In einer umfassenderen werden beide *aufgehoben*, und das heißt dreierlei: beendet, bewahrt und auf eine höhere Stufe gehoben. So ist die Blüte die Aufhebung der Knospe. Die Formel „These, Antithese, Synthese“ benutzt Hegel selbst dafür nicht."]
 ---
 
 ## Worum es geht
@@ -17,7 +17,7 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 
 ## Naturphilosophie der Vorsokratiker
 
-**Standpunkt:** Die Welt hat einen Grund, den man durch Nachdenken finden kann. Göttergeschichten reichen als Erklärung nicht.
+**Standpunkt:** Die Dinge entstehen, verändern sich und vergehen. Trotzdem ist die Welt kein Durcheinander. Die ersten Philosophen vermuten deshalb hinter dem Wechsel etwas Bleibendes, aus dem alles besteht oder nach dem sich alles richtet. Neu ist, dass sie dafür Gründe nennen, die andere prüfen und verwerfen können. Göttergeschichten genügen ihnen als Erklärung nicht mehr.
 
 **Vertreter:** Thales, Anaximander, Heraklit, Parmenides, Empedokles, Demokrit. Alle zusammen haben die Seite [Vorsokratiker](../personen/philosophie/vorsokratiker.qmd).
 
@@ -31,7 +31,7 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 
 ## Platonismus
 
-**Standpunkt:** Das eigentlich Wirkliche sind ewige, nur denkbare Ideen. Die sinnlichen Dinge haben an ihnen teil.
+**Standpunkt:** Schöne Dinge vergehen, aber was Schönheit ist, vergeht nicht mit ihnen. Für Platon ist das Bleibende das eigentlich Wirkliche: die *Ideen*, die man nicht sehen, nur denken kann. Die Dinge um uns sind wirklich, soweit sie an einer Idee teilhaben, so wie ein Abbild vom Urbild lebt. Erkennen heißt dann, vom Sichtbaren zum Denkbaren aufzusteigen.
 
 **Vertreter:** [Platon](../personen/philosophie/platon.qmd), Plotin (Neuplatonismus), [Augustinus](../personen/christentum/augustinus.qmd)
 
@@ -47,7 +47,7 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 
 ## Aristotelismus
 
-**Standpunkt:** Wirklich sind die einzelnen Dinge. Jedes besteht aus Stoff und Form; die Form ist im Ding, nicht jenseits davon.
+**Standpunkt:** Aristoteles fragt seinen Lehrer Platon: Was nützt eine Idee des Pferdes in einer anderen Welt, wenn wir dieses Pferd hier verstehen wollen? Wirklich sind für ihn zuerst die einzelnen Dinge. Jedes besteht aus einem Stoff und einer Form, die den Stoff zu etwas Bestimmtem macht. Diese Form steckt im Ding selbst. Veränderung heißt, dass etwas wird, was es der Möglichkeit nach schon war, wie aus der Eichel eine Eiche.
 
 **Vertreter:** [Aristoteles](../personen/philosophie/aristoteles.qmd), [Averroes](../personen/islam/averroes.qmd), [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd)
 
@@ -68,7 +68,7 @@ Metaphysik fragt nach dem, was hinter den einzelnen Erscheinungen liegt. Gibt es
 
 ## Islamische Philosophie
 
-**Standpunkt:** Vernunft und Offenbarung führen zur selben Wahrheit. Griechisches Denken lässt sich mit dem Islam verbinden.
+**Standpunkt:** Der Koran fordert dazu auf, über die Schöpfung nachzudenken. Viele Gelehrte schließen daraus, dass Philosophie erlaubt oder sogar geboten ist. Wahrheit kann der Wahrheit nicht widersprechen. Scheint ein Vers einem gültigen Beweis entgegenzustehen, muss man ihn bildlich verstehen, so Averroes. Streit gab es darüber, wo diese Freiheit endet, etwa bei der Frage, ob die Welt einen Anfang hat.
 
 **Vertreter:** al-Kindi, al-Farabi, Ibn Sina (Avicenna), [Averroes](../personen/islam/averroes.qmd) (Ibn Ruschd); Kritiker: al-Ghazali
 
@@ -103,7 +103,7 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 
 ## Materialismus
 
-**Standpunkt:** Alles ist Materie oder entsteht aus ihr, auch Denken und Fühlen.
+**Standpunkt:** Ein Schlag auf den Kopf kann das Bewusstsein auslöschen, Kaffee macht wach. Das Geistige hängt offenbar am Körper. Der Materialismus geht weiter und sagt: Alles Wirkliche ist Materie oder entsteht aus ihr, auch Denken und Fühlen. Wer die Welt erklären will, braucht daher keine Seelen oder Geister. Marx meint etwas Eigenes: Bei ihm geht es darum, wie Arbeit und Wirtschaft das Denken einer Zeit prägen.
 
 **Vertreter:** [Demokrit](../personen/philosophie/vorsokratiker.qmd), [Epikur](../personen/philosophie/epikur.qmd), La Mettrie, [Karl Marx](../personen/philosophie/marx.qmd) (*historischer* Materialismus)
 
@@ -119,7 +119,7 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 
 ## Idealismus
 
-**Standpunkt:** Geist oder Bewusstsein ist grundlegend.
+**Standpunkt:** Alles, was wir über die Welt wissen, wissen wir durch unser Bewusstsein. Eine Welt, die niemand denkt oder wahrnimmt, können wir uns gar nicht vorstellen, ohne sie dabei zu denken. Idealisten schließen daraus, dass Geist grundlegend ist und nicht die Materie. Bei Berkeley sind das einzelne wahrnehmende Geister und Gott. Bei Hegel ist es ein umfassender Geist, der sich in Natur und Geschichte entfaltet und sich darin selbst erkennt.
 
 **Vertreter:** George Berkeley, Fichte, Schelling, [Hegel](../personen/philosophie/hegel.qmd)
 
@@ -135,7 +135,7 @@ Bekannt ist *Ockhams Rasiermesser*: Nimm nicht mehr an, als du zur Erklärung br
 
 ## Rationalistische Systeme
 
-**Standpunkt:** Den Aufbau der Wirklichkeit kann man aus wenigen Grundsätzen ableiten.
+**Standpunkt:** Die Geometrie beginnt mit wenigen Grundsätzen und leitet daraus sichere Sätze ab. Könnte man so nicht auch die ganze Wirklichkeit begreifen? Das versuchen die großen Rationalisten. Ihr Ausgangspunkt ist der Begriff der *Substanz*, also dessen, was für sich bestehen kann. Je nachdem, wie streng sie ihn nehmen, kommen sie zu ganz verschiedenen Ergebnissen.
 
 | Person | Wie viele Substanzen? | Werk |
 |---|---|---|

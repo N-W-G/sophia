@@ -10,8 +10,8 @@ person:
   orte: "Köln, New York, Hamburg"
   epoche: moderne
   richtungen: [politische-theologie, moderne-theologie]
-  kurz: "Gott hat keine anderen Hände als unsere. Beten und politisch handeln gehören zusammen."
-  abstract: "Sölle war evangelische Theologin, Dichterin und Aktivistin. Nach Auschwitz kann sie an keinen Gott mehr glauben, der von oben alles lenkt. Gott ist auf uns angewiesen und leidet mit den Opfern. Glaube wird deshalb politisch: gegen Krieg, Armut und Unterdrückung. Zugleich suchte sie die Mystik. In Deutschland bekam sie nie einen ordentlichen Lehrstuhl."
+  kurz: "Gott lenkt die Welt nicht von oben. Er leidet mit den Opfern und wirkt durch Menschen, die sich davon bewegen lassen. Darum ist Glaube immer auch politisch."
+  abstract: "Sölle fragt, wie man nach Auschwitz noch einen Gott loben kann, der „alles so herrlich regieret“. Ein Allmächtiger, der zusieht, wäre grausam. Darum gibt sie das Bild vom himmlischen Herrscher auf. Es habe ohnehin vor allem Gehorsam gelehrt und den Mächtigen genützt. Gott ist für sie nicht über dem Leid, sondern in denen, die leiden. In *Stellvertretung* (1965) denkt sie Christus als den, der uns vor Gott vertritt und Gott unter uns. Ein Stellvertreter ersetzt niemanden, er hält den Platz frei. Christus wartet also darauf, dass wir selbst an diese Stelle treten. Gott hat sich damit von uns abhängig gemacht: Ohne Menschen, die lieben und handeln, kann er nicht wirken. Glaube wird so zum Widerstand gegen Krieg, Armut und Unterdrückung. Die Kraft dafür findet Sölle in der Mystik, der Erfahrung, mit Gott und allem Lebendigen verbunden zu sein."
   werke:
     - titel: "Stellvertretung"
       jahr: "1965"
@@ -29,13 +29,13 @@ person:
     - {name: "Jürgen Moltmann", art: kritik, text: "Wenn der Vater den Sohn opfert, bleibt Gott auf der Seite der Täter.", beleg: "gegen *Der gekreuzigte Gott* in *Leiden*, 1973"}
     - {name: "Helmut Gollwitzer", art: kritik, text: "Antwortete auf *Stellvertretung*: Nicht wir vertreten Gott, er vertritt sich selbst.", beleg: "*Von der Stellvertretung Gottes*, 1967"}
 karten:
-  soelle-haende: ["Was meint Sölle mit „Gott hat keine anderen Hände als unsere“?", "Gott greift nicht von oben ein. Er wirkt in der Welt durch Menschen, die lieben und handeln."]
-  soelle-allmacht: ["Warum gibt Sölle die Allmacht Gottes auf?", "Ein allmächtiger Gott, der Auschwitz zulässt, wäre ein Sadist. Gott war dort bei den Opfern."]
-  soelle-nachtgebet: ["Was war das Politische Nachtgebet?", "Gottesdienste in Köln ab 1968 mit Information, Gebet, Diskussion und Aufruf zum Handeln, etwa zum Vietnamkrieg."]
+  soelle-haende: ["Was meint Sölle mit „Gott hat keine anderen Hände als unsere“?", "Ein Satz aus der christlichen Tradition, oft Teresa von Avila zugeschrieben. Sölle nimmt ihn wörtlich: Gott greift nicht als stärkere Macht von außen ein. Seine Macht ist die Liebe, und die wirkt nur, wo Menschen sie tun. Gott braucht uns also so, wie wir ihn brauchen."]
+  soelle-allmacht: ["Warum gibt Sölle die Allmacht Gottes auf?", "Ein Gott, der Auschwitz verhindern konnte und es nicht tat, wäre ein Sadist. Dazu kommt ihre Kritik der Herrschaft: Wer Macht über alles anbetet, lernt Unterwerfung. Gott war nicht auf der Seite der Henker und nicht darüber, sondern bei den Opfern. Seine Macht ist keine Herrschaft, sie stärkt andere."]
+  soelle-nachtgebet: ["Was war das Politische Nachtgebet?", "Gottesdienste in Köln ab 1968. Auf Information über ein Unrecht, etwa den Vietnamkrieg, folgten Gebet, Diskussion und ein Aufruf zum Handeln. Dahinter steht die Überzeugung, dass man nicht für Opfer beten kann, ohne nach den Tätern zu fragen. Kritiker sahen darin eine politische Versammlung mit frommem Rahmen."]
 karten2:
-  soelle-mystik: ["Wie verbindet sie Mystik und Widerstand?", "Wer sich mit Gott und allem Lebendigen eins weiß, kann Unterdrückung nicht hinnehmen."]
-  soelle-gehorsam: ["Warum misstraut sie dem Gehorsam?", "Der Gehorsam, den die Kirche lehrte, half auch den Nationalsozialisten. Gott wolle keine Untertanen."]
-  soelle-einwand: ["Welchen Einwand gibt es gegen Sölles Gottesbild?", "Wenn alles an uns hängt, was bleibt den Toten? Und wozu dann noch von *Gott* reden?"]
+  soelle-mystik: ["Wie verbindet sie Mystik und Widerstand?", "Mystik ist für sie keine Flucht nach innen und nichts für Auserwählte. In Staunen, Liebe oder Musik erfährt sich der Mensch als verbunden mit Gott und allem Lebendigen und lässt sein kleines Ich los. Wer das erlebt hat, sieht, was der Verbundenheit widerspricht: Besitzgier und Gewalt. Widerstand folgt daraus."]
+  soelle-gehorsam: ["Warum misstraut sie dem Gehorsam?", "Christlicher Gehorsam galt lange als Tugend an sich, egal wem oder was man gehorcht. Nationalsozialisten konnten daran anknüpfen. Sölle setzt dagegen *Phantasie*: Jesus befolgte nicht Regeln, sondern sah, was ein Mensch jetzt braucht. Gott will Menschen, die mitdenken, keine Untertanen."]
+  soelle-einwand: ["Welchen Einwand gibt es gegen Sölles Gottesbild?", "Wenn Gott nur durch Menschen wirkt, bleibt offen, was die hoffen dürfen, denen niemand half, vor allem die Toten. Und wenn „Gott“ am Ende nur unser solidarisches Handeln meint, könnte man das Wort weglassen. Sölle hält daran fest, weil die Liebe uns ergreift und mehr ist als unser eigenes Werk."]
 ---
 
 ## Leben

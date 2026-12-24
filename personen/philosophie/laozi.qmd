@@ -9,8 +9,8 @@ person:
   orte: "China"
   epoche: antike
   richtungen: [daoismus]
-  kurz: "Nicht alles besser machen wollen. Wer dem Lauf der Dinge folgt, erreicht mehr als der, der drängt."
-  abstract: "Laozi (auch Laotse) heißt „Alter Meister“. Ob es ihn gab, ist ungewiss. Ihm wird das *Daodejing* zugeschrieben, ein schmales Buch aus 81 rätselhaften Kapiteln. Es spricht vom *Dao*, dem Weg, aus dem alles kommt und der sich nicht in Worte fassen lässt. Weise ist, wer *wuwei* übt, das Handeln ohne Zwang. Sein Bild dafür ist das Wasser: weich, bescheiden und am Ende stärker als Stein."
+  kurz: "Wer erzwingen will, stört oft, was von selbst gelungen wäre. Weise handelt, wer sich nach dem Lauf der Dinge richtet, so wie das Wasser."
+  abstract: "Das *Daodejing*, das Laozi zugeschrieben wird, beginnt mit einer Warnung: Der Weg, den man aussprechen kann, ist nicht der ewige Weg. Jeder Name grenzt etwas von anderem ab. Das *Dao* aber geht allen Unterschieden voraus, aus ihm kommt alles hervor. Darum beschreibt das Buch es nicht, sondern umkreist es in Bildern. Daraus folgt eine Lebenskunst. Wer an einer Pflanze zieht, damit sie schneller wächst, reißt sie aus. Ähnlich zerstören Ehrgeiz und ständiges Eingreifen, was sie schaffen wollen. *Wuwei*, das Nicht-Erzwingen, heißt nicht, die Hände in den Schoß zu legen. Es heißt, mit dem Lauf der Dinge zu handeln und nicht gegen ihn, wie das Wasser, das nachgibt und doch den Stein aushöhlt. Auch ein Herrscher soll wenig eingreifen. Das war Kritik an ehrgeizigen Fürsten und an einer Moral, die Güte erst predigen muss, weil sie verloren ist. Ob Laozi gelebt hat, ist ungewiss."
   werke:
     - titel: "Daodejing (Tao Te King)"
       jahr: "wohl 4. bis 3. Jh. v. Chr."
@@ -23,13 +23,13 @@ person:
     - {name: "Martin Heidegger", art: aehnlich, text: "Las das Buch und versuchte sich 1946 an einer Übersetzung."}
     - {name: "Konfuzius", art: kritik, text: "Bildung, Riten und Pflichten machen den Menschen gut, nicht das bloße Lassen."}
 karten:
-  lao-dao: ["Was ist das *Dao*?", "Der Weg: Ursprung und Lauf aller Dinge. Man kann es nicht richtig benennen."]
-  lao-wuwei: ["Was heißt *wuwei*?", "Nicht-Erzwingen: so handeln, dass man dem Lauf der Dinge folgt. Es heißt nicht Faulheit."]
-  lao-wasser: ["Wofür steht das Wasser?", "Es nützt allen, drängt sich nicht vor und besiegt trotzdem das Harte."]
+  lao-dao: ["Was ist das *Dao*?", "Wörtlich „Weg“: der Ursprung, aus dem alles hervorgeht, und zugleich der Lauf, dem alles folgt. Benennen lässt es sich nicht, weil jeder Name etwas abgrenzt, das Dao aber allen Unterschieden vorausliegt. Ein Gott, der will und befiehlt, ist es nicht: Es bringt alles hervor, ohne es zu beherrschen."]
+  lao-wuwei: ["Was heißt *wuwei*?", "Wörtlich „Nicht-Tun“, gemeint ist Nicht-Erzwingen: so handeln, dass man dem Lauf der Dinge folgt, statt ihm den eigenen Willen aufzudrücken. Ein guter Schwimmer kämpft nicht gegen die Strömung, er nutzt sie. Es ist also weder Faulheit noch Gleichgültigkeit, sondern sparsames, aufmerksames Handeln."]
+  lao-wasser: ["Wofür steht das Wasser?", "Es nützt allen, streitet nicht und sammelt sich an den niedrigen Orten, die andere meiden. Nichts ist weicher, und doch höhlt es das Harte aus (Kapitel 8 und 78). Es zeigt, dass Nachgiebigkeit eine Kraft ist und dass Größe keinen Vorrang beanspruchen muss."]
 karten2:
-  lao-leere: ["Was zeigt das Beispiel vom Gefäß?", "Der Ton macht das Gefäß, aber brauchbar ist es durch die Leere darin. Auch das Nichts hat einen Nutzen."]
-  lao-herrscher: ["Welcher Herrscher ist nach Laozi der beste?", "Der, von dem man kaum merkt, dass er da ist. Die Leute sagen: Das haben wir selbst getan."]
-  lao-person: ["Hat Laozi gelebt?", "Ungewiss. Das Buch ist wahrscheinlich über längere Zeit gewachsen und jünger als die Legende."]
+  lao-leere: ["Was zeigt das Beispiel vom Gefäß?", "Der Ton macht das Gefäß, brauchbar ist es aber durch die Leere darin. Ebenso dienen beim Rad die Nabe und beim Haus die Fenster und Türen (Kapitel 11). Wir achten nur auf das Vorhandene. Laozi zeigt: Was fehlt, Pausen, Stille, freier Raum, macht das Vorhandene erst nützlich."]
+  lao-herrscher: ["Welcher Herrscher ist nach Laozi der beste?", "Der, von dem man kaum merkt, dass er da ist. Danach kommt der geliebte, dann der gefürchtete, zuletzt der verachtete. Ist das Werk getan, sagen die Leute: „Wir sind von selber so“ (Kapitel 17). Gute Führung schafft also Raum, statt sich zu zeigen. Viele Verbote machen das Volk nur ärmer (Kapitel 57)."]
+  lao-person: ["Hat Laozi gelebt?", "Ungewiss, viele Forscher halten ihn für eine Legende. „Laozi“ heißt nur „Alter Meister“. Das Buch ist wohl über längere Zeit aus Sprüchen gewachsen, die ältesten gefundenen Teile stammen aus der Zeit um 300 v. Chr. Am Inhalt ändert das wenig, wohl aber daran, ob man eine einheitliche Lehre erwarten darf."]
 ---
 
 ## Leben

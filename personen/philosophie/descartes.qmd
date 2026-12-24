@@ -10,8 +10,8 @@ person:
   orte: "La Haye (Touraine), Niederlande, Stockholm"
   epoche: fruehe-neuzeit
   richtungen: [rationalismus]
-  kurz: "Zweifelt an allem, um etwas zu finden, woran man nicht zweifeln kann, und findet das eigene Denken."
-  abstract: "Descartes will das Wissen auf einen sicheren Grund stellen. Dazu zweifelt er methodisch an allem: an den Sinnen, an der Wachheit, sogar an der Mathematik. Unbezweifelbar bleibt, dass er denkt und also existiert. Von dort aus beweist er Gott und gewinnt die Welt zurück. Geist und Körper sind für ihn zwei verschiedene Substanzen. Wie sie zusammenwirken, ist bis heute eine Streitfrage."
+  kurz: "Wer an allem zweifelt, was sich bezweifeln lässt, stößt auf etwas Sicheres: dass er selbst denkt und also existiert. Von hier aus will Descartes alles Wissen neu aufbauen."
+  abstract: "Descartes merkt, dass vieles falsch war, was er einmal für sicher hielt. Statt einzelne Irrtümer zu verbessern, prüft er das Fundament und lässt nur gelten, woran sich überhaupt nicht zweifeln lässt. Die Sinne täuschen manchmal. Auch im Traum halte ich mich für wach. Sogar beim Rechnen könnte mich ein mächtiger Geist irreführen. Eines aber hält stand: Während ich zweifle, denke ich, und ohne mich gäbe es keinen Zweifel. „Ich bin, ich existiere“ ist also gewiss. Neu daran ist, dass die Philosophie beim denkenden Ich beginnt. Um von dort zur Welt zurückzukommen, braucht Descartes Gott: Ein vollkommener Gott würde nicht zulassen, dass ich mich irre, wo ich etwas klar und deutlich einsehe. Weil ich mich als denkend ohne Körper vorstellen kann, hält er Geist und Körper für zwei verschiedene Substanzen. Wie beide aufeinander wirken, ist bis heute umstritten."
   werke:
     - titel: "Meditationen über die Erste Philosophie"
       jahr: "1641"
@@ -35,18 +35,18 @@ person:
     - {name: "David Hume", art: kritik, text: "Findet in sich nur einzelne Eindrücke, aber kein Ich, das sie hat.", beleg: "*Traktat über die menschliche Natur* I 4,6"}
     - {name: "Immanuel Kant", art: kritik, text: "Aus „Ich denke“ folgt nicht, dass es eine Seele als eigenes Ding gibt.", beleg: "*Kritik der reinen Vernunft*, Paralogismen"}
 karten:
-  desc-zweifel: ["Wozu zweifelt Descartes?", "Als *Methode*. Er will alles Unsichere wegräumen, um etwas Unbezweifelbares zu finden. Er ist kein Skeptiker."]
-  desc-stufen: ["Welche drei Stufen hat der Zweifel?", "1. Die Sinne täuschen manchmal. 2. Vielleicht träume ich. 3. Vielleicht täuscht mich ein mächtiger böser Geist, sogar beim Rechnen."]
-  desc-cogito: ["Warum kann ich nicht bezweifeln, dass ich existiere?", "Wer zweifelt, denkt. Wer denkt, muss da sein. Selbst ein Betrüger könnte mich nur täuschen, wenn es mich gibt."]
-  desc-dualismus: ["Welche zwei Substanzen unterscheidet Descartes?", "Das Denkende (*res cogitans*), also den Geist, und das Ausgedehnte (*res extensa*), also den Körper."]
-  desc-wachs: ["Was zeigt das Beispiel vom Wachs?", "Am Feuer ändert sich alles, was die Sinne zeigen. Dass es dasselbe Wachs ist, erkennt der Verstand."]
+  desc-zweifel: ["Wozu zweifelt Descartes?", "Er zweifelt *methodisch*, der Zweifel ist sein Werkzeug. Alles, was sich auch nur bezweifeln lässt, behandelt er vorläufig wie falsch, um zu sehen, ob etwas übrig bleibt. Ein Skeptiker dagegen zweifelt, um beim Zweifel zu bleiben. Descartes sucht gerade das Unbezweifelbare, auf dem neues Wissen stehen kann."]
+  desc-stufen: ["Welche drei Stufen hat der Zweifel?", "1. *Sinne*: Sie täuschen manchmal, etwa bei Entferntem. 2. *Traum*: Auch dass ich hier sitze, könnte ich träumen. 3. *Böser Geist*: Ein mächtiger Betrüger könnte mich selbst bei 2 + 3 = 5 täuschen. Jede Stufe erfasst, was die vorige noch sicher ließ, zuletzt sogar die Mathematik."]
+  desc-cogito: ["Warum kann ich nicht bezweifeln, dass ich existiere?", "Wer daran zweifelt, denkt gerade, und wer denkt, muss da sein. Der Zweifel bestätigt also, was er angreift. Auch ein Betrüger könnte mich nur täuschen, wenn es mich gibt. Gewiss ist das aber nur, solange ich denke, und nur für mich als denkendes Wesen, noch nicht für meinen Körper."]
+  desc-dualismus: ["Welche zwei Substanzen unterscheidet Descartes?", "*Res cogitans*, das Denkende: der Geist, der denkt und keinen Raum einnimmt. *Res extensa*, das Ausgedehnte: der Körper, der Raum einnimmt und nicht denkt. Sein Grund: Ich kann mir mich klar ohne Körper vorstellen, aber nicht ohne Denken. Also seien es zwei Dinge, die auch getrennt bestehen könnten."]
+  desc-wachs: ["Was zeigt das Beispiel vom Wachs?", "Am Feuer verliert das Wachs Duft, Form und Härte, also alles, was die Sinne gezeigt haben. Trotzdem halten wir es für dasselbe Wachs. Das können wir nicht sehen, sondern nur mit dem Verstand erfassen. Selbst Körper erkennen wir also durch Denken, und unseren Geist kennen wir noch besser."]
 karten2:
-  desc-wechselwirkung: ["Welche Frage stellt Elisabeth von der Pfalz?", "Wie kann ein nicht ausgedehnter Geist einen Körper bewegen, wenn Bewegung durch Stoß entsteht?"]
-  desc-zirkel: ["Was ist der cartesische Zirkel?", "Dass klare Einsichten wahr sind, garantiert Gott. Dass es Gott gibt, weiß Descartes aber durch klare Einsichten."]
-  desc-regel: ["Wie lautet Descartes’ Wahrheitsregel?", "Wahr ist, was ich ganz klar und deutlich einsehe."]
-  desc-gott: ["Wie beweist Descartes Gott in der dritten Meditation?", "Ich habe die Idee eines unendlichen, vollkommenen Wesens. Ich bin endlich und kann sie nicht selbst hervorgebracht haben. Also stammt sie von Gott."]
-  desc-irrtum: ["Woher kommen Irrtümer, wenn Gott nicht täuscht?", "Der Wille reicht weiter als der Verstand. Wir urteilen über Dinge, die wir noch nicht klar erkannt haben."]
-  desc-tiere: ["Wie denkt Descartes über Tiere?", "Sie sind wie Automaten ohne Geist. Diese Ansicht wird heute stark kritisiert."]
+  desc-wechselwirkung: ["Welche Frage stellt Elisabeth von der Pfalz?", "Wie kann die Seele den Körper bewegen? Bewegt wird etwas durch Stoß, und dazu braucht es Berührung und Ausdehnung. Der Geist hat aber keine. Descartes nennt die Zirbeldrüse als *Ort* der Verbindung. Das erklärt aber nicht, *wie* etwas Unausgedehntes dort überhaupt wirken kann."]
+  desc-zirkel: ["Was ist der cartesische Zirkel?", "Dass klare und deutliche Einsichten wahr sind, verbürgt Gott. Dass es Gott gibt, weiß Descartes aber nur durch klare und deutliche Einsichten. Er setzt also voraus, was er beweisen will. Seine Antwort: Die Bürgschaft braucht man nur für frühere Einsichten, an die man sich bloß erinnert."]
+  desc-regel: ["Wie lautet Descartes’ Wahrheitsregel?", "Wahr ist, was ich ganz klar und deutlich einsehe. *Klar* ist, was dem Geist offen vor Augen steht, *deutlich*, was von allem anderen sauber getrennt ist. Muster dafür ist das „Ich denke“. Ob die Regel immer gilt, hängt daran, dass kein Betrüger mich täuscht. Deshalb braucht Descartes den Gottesbeweis."]
+  desc-gott: ["Wie beweist Descartes Gott in der dritten Meditation?", "Ich finde in mir die Idee eines unendlichen, vollkommenen Wesens. Eine Ursache muss mindestens so viel Wirklichkeit haben wie ihre Wirkung. Ich bin endlich und kann diese Idee also nicht selbst hervorgebracht haben. Sie muss von Gott stammen. Kritiker sagen, ich könnte sie bilden, indem ich Grenzen wegdenke."]
+  desc-irrtum: ["Woher kommen Irrtümer, wenn Gott nicht täuscht?", "Der Verstand ist begrenzt, der Wille reicht weiter: Zustimmen kann ich auch, wo ich noch gar nichts klar erkannt habe. Irrtum entsteht also, wenn ich vorschnell urteile. Schuld daran ist nicht Gott, sondern mein Gebrauch der Freiheit. Vermeiden kann ich ihn, indem ich mein Urteil zurückhalte."]
+  desc-tiere: ["Wie denkt Descartes über Tiere?", "Sie sind für ihn wie Automaten: Ihr Verhalten lässt sich aus dem Bau des Körpers erklären. Geist spricht er ihnen ab, vor allem weil sie nicht wirklich sprechen. Heute gilt das als widerlegt, denn viele Tiere empfinden nachweislich Schmerz. Die Ansicht diente lange als Freibrief, sie rücksichtslos zu behandeln."]
 ---
 
 ## Leben

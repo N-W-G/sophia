@@ -10,8 +10,8 @@ person:
   orte: "Meßkirch, Marburg, Freiburg"
   epoche: moderne
   richtungen: [existenzphilosophie, phaenomenologie]
-  kurz: "Fragt, was *Sein* überhaupt bedeutet, und beginnt bei uns: bei Wesen, die wissen, dass sie sterben."
-  abstract: "Heidegger gehört zu den einflussreichsten und umstrittensten Philosophen des 20. Jahrhunderts. In *Sein und Zeit* beschreibt er den Menschen als *Dasein*: Wir sind in eine Welt geworfen, gehen mit Dingen um und leben meist so, wie *man* eben lebt. Angst und der Gedanke an den eigenen Tod können uns zu uns selbst bringen. Später kritisiert er die Technik. 1933 trat er in die NSDAP ein. In seinen Notizheften stehen antisemitische Sätze."
+  kurz: "Was heißt es überhaupt, dass etwas *ist*? Heidegger beginnt beim Menschen, dem es um sein eigenes Sein geht, weil er weiß, dass er sterben wird."
+  abstract: "Die Philosophie untersucht seit jeher, was es alles gibt. Heidegger vermisst die Frage davor: Was heißt überhaupt „sein“? Er beginnt beim Menschen, denn nur er versteht so etwas wie Sein, und nur ihm geht es darum, wie er ist. Deshalb nennt er ihn *Dasein*. Dieses Dasein steht der Welt nicht wie ein Zuschauer gegenüber. Es geht immer schon mit Dingen um, die ihm etwas bedeuten. Seine Zeit, Familie und Lage hat es sich nicht ausgesucht (*Geworfenheit*), und doch muss es sein Leben selbst führen. Meist weicht es dem aus und lebt, wie *man* eben lebt. In der Angst, in der alles Vertraute seine Bedeutung verliert, und im Wissen, dass niemand ihm das Sterben abnehmen kann, wird es auf sich selbst gestoßen und kann *eigentlich* leben. Wofür man sich entscheiden soll, sagt Heidegger nicht. 1933 trat er in die NSDAP ein, und seine Notizhefte enthalten antisemitische Sätze. Ob das auch die Philosophie trifft, ist umstritten."
   werke:
     - titel: "Sein und Zeit"
       jahr: "1927"
@@ -30,15 +30,15 @@ person:
     - {name: "Theodor W. Adorno", art: kritik, text: "Spricht vom *Jargon der Eigentlichkeit*: große Worte, die nichts mehr begründen."}
     - {name: "Hans Jonas", art: kritik, text: "Ebenfalls Schüler. Fragt, warum diese Philosophie ihren Lehrer nicht vor 1933 bewahrt hat."}
 karten:
-  heid-dasein: ["Was meint Heidegger mit *Dasein*?", "Den Menschen, dem es um sein eigenes Sein geht und der sich dazu verhalten muss."]
-  heid-man: ["Was ist das *Man*?", "Die namenlose Allgemeinheit, nach der wir uns richten: Wir tun, was *man* tut."]
-  heid-tod: ["Was bewirkt der Gedanke an den eigenen Tod?", "Er zeigt, dass niemand mein Leben für mich führen kann. So kann ich *eigentlich* leben."]
-  heid-ns: ["Wie verhielt sich Heidegger im Nationalsozialismus?", "Er trat 1933 in die NSDAP ein und war bis 1934 Rektor in Freiburg. Später äußerte er sich kaum dazu."]
+  heid-dasein: ["Was meint Heidegger mit *Dasein*?", "Den Menschen, sofern er sich zu seinem eigenen Sein verhält. Ein Stein ist einfach da. Mir dagegen geht es darum, wer ich bin und werde. Heidegger vermeidet das Wort „Mensch“, um nicht gleich an Tier plus Vernunft oder an Geist plus Körper zu denken. Dasein ist immer schon in einer Welt."]
+  heid-man: ["Was ist das *Man*?", "Die namenlose Allgemeinheit, nach der wir uns richten: Man liest das, man regt sich darüber auf. Niemand hat es beschlossen, darum trägt auch niemand die Verantwortung. Das Man ist für Heidegger kein Vorwurf an andere, denn so leben wir zunächst alle. Es nimmt uns aber das eigene Leben ab."]
+  heid-tod: ["Was bewirkt der Gedanke an den eigenen Tod?", "Fast alles kann ein anderer für mich tun, nur nicht sterben. Der Tod ist deshalb ganz *mein* und zeigt mir, dass auch mein Leben niemand für mich führen kann. Wer sich dem stellt, statt mit „man stirbt eben“ auszuweichen, wird frei, seine begrenzten Möglichkeiten selbst zu ergreifen. Das heißt *eigentlich* leben."]
+  heid-ns: ["Wie verhielt sich Heidegger im Nationalsozialismus?", "Er wurde im April 1933 Rektor in Freiburg, trat am 1. Mai in die NSDAP ein und warb öffentlich für Hitler. 1934 gab er das Amt ab, Mitglied blieb er bis 1945. Ein klares Wort des Bedauerns hat er nie veröffentlicht. Die *Schwarzen Hefte* enthalten antisemitische Sätze. Wie weit das sein Denken betrifft, ist umstritten."]
 karten2:
-  heid-geworfen: ["Was heißt *Geworfenheit*?", "Wir finden uns in einer Zeit, Familie und Lage vor, die wir nicht gewählt haben."]
-  heid-hammer: ["Was zeigt das Beispiel vom Hammer?", "Dinge begegnen uns zuerst als brauchbar (*zuhanden*). Zum bloßen Gegenstand (*vorhanden*) werden sie oft erst, wenn sie versagen."]
-  heid-angst: ["Was unterscheidet Angst von Furcht bei Heidegger?", "Furcht gilt etwas Bestimmtem. In der Angst wird alles bedeutungslos, und ich stehe vor meinem Dasein selbst."]
-  heid-gestell: ["Was meint er mit dem *Gestell*?", "Das Wesen der modernen Technik: Alles erscheint als Vorrat, der verfügbar sein soll, am Ende auch der Mensch."]
+  heid-geworfen: ["Was heißt *Geworfenheit*?", "Wir finden uns immer schon vor: in dieser Zeit, Familie, Sprache und mit diesem Körper. Gewählt haben wir das nicht, trotzdem müssen wir es übernehmen. Geworfenheit ist nur die eine Seite. Die andere ist der *Entwurf*: Aus dem Vorgefundenen machen wir Möglichkeiten und legen uns auf manche fest."]
+  heid-hammer: ["Was zeigt das Beispiel vom Hammer?", "Beim Hämmern achte ich nicht auf den Hammer, sondern auf das Werk. Er ist *zuhanden*, also etwas, womit ich umgehe. Erst wenn er bricht, liegt da ein bloßes Ding mit Eigenschaften, etwas *Vorhandenes*. Das kehrt die übliche Ansicht um: Der Umgang kommt zuerst, das distanzierte Erkennen danach."]
+  heid-angst: ["Was unterscheidet Angst von Furcht bei Heidegger?", "*Furcht* gilt etwas Bestimmtem, etwa einem Hund. *Angst* hat keinen Gegenstand. In ihr verliert alles, woran ich mich sonst halte, seine Bedeutung. Dadurch werde ich vor mich selbst gebracht: Ich merke, dass ich frei bin und mein Leben selbst führen muss. Der Gedanke kommt von Kierkegaard."]
+  heid-gestell: ["Was meint er mit dem *Gestell*?", "Nicht die Geräte, sondern die Weise, wie moderne Technik uns die Welt zeigt: Alles erscheint als *Bestand*, der auf Abruf verfügbar sein soll. Der Fluss ist dann Wasserkraft, der Wald Holzvorrat, der Mensch „Humankapital“. Gefährlich ist, dass diese Sicht alle anderen verdrängt, etwa die der Kunst."]
 ---
 
 ## Leben

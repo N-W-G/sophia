@@ -10,8 +10,8 @@ person:
   orte: "Stuttgart, Jena, Berlin"
   epoche: 19-jahrhundert
   richtungen: [idealismus]
-  kurz: "Die Wirklichkeit ist ein vernünftiger Prozess, der sich durch Widersprüche weiterentwickelt."
-  abstract: "Hegel ist der wichtigste Vertreter des Deutschen Idealismus. Wahrheit ist für ihn kein fertiger Satz, sondern ein Weg. Jede einseitige Position führt auf ihren Gegensatz und wird in etwas Umfassenderem *aufgehoben* (Dialektik). So entwickelt sich auch die Geschichte, und zwar zu mehr Freiheit. Freiheit wird erst in Familie, Gesellschaft und Staat wirklich. Seine Schüler und Gegner prägten das ganze 19. Jahrhundert."
+  kurz: "Kein Standpunkt ist für sich allein wahr. Jeder treibt über sich hinaus zu seinem Gegensatz, und so entwickeln sich das Denken und die Geschichte zu mehr Freiheit."
+  abstract: "Kant hatte gelehrt, dass wir die Dinge nie so erkennen, wie sie an sich sind. Hegel nimmt diese Grenze nicht hin. Für ihn ist die Wirklichkeit selbst vernünftig, und das Denken gehört zu ihr. Allerdings ist die Wahrheit kein einzelner fertiger Satz. Jeder Standpunkt, den man ernsthaft zu Ende denkt, zeigt sich als einseitig und führt von selbst zu seinem Gegensatz. Beide werden dann in einer umfassenderen Einsicht *aufgehoben*: beendet, bewahrt und auf eine höhere Stufe gebracht. Diese Bewegung heißt *Dialektik*. Hegel findet sie auch in der Geschichte. Dort lernt der *Geist*, also die gemeinsame Vernunft der Menschen, allmählich, was er ist: frei. Bloß gedachte Freiheit bleibt aber leer. Wirklich wird sie erst in Einrichtungen, in denen Menschen einander anerkennen, also in Familie, Gesellschaft und einem vernünftigen Staat. Ob ein solches Ganzes das Leid der Einzelnen rechtfertigen darf, ist der schwerste Einwand gegen ihn."
   werke:
     - titel: "Phänomenologie des Geistes"
       jahr: "1807"
@@ -33,15 +33,15 @@ person:
     - {name: "Arthur Schopenhauer", art: kritik, text: "Hielt ihn für einen Scharlatan, der Unsinn in dunkle Worte kleidet."}
     - {name: "Karl Popper", art: kritik, text: "Wirft ihm vor, den Staat zu vergöttern und Gesetze der Geschichte zu erfinden.", beleg: "*Die offene Gesellschaft und ihre Feinde*, Bd. 2, 1945"}
 karten:
-  hegel-dialektik: ["Was ist Dialektik bei Hegel?", "Eine Bewegung: Eine Position zeigt sich als einseitig, schlägt in ihr Gegenteil um, und beide werden in etwas Umfassenderem aufgehoben."]
-  hegel-aufheben: ["Welche drei Bedeutungen hat *aufheben*?", "Beenden, bewahren und auf eine höhere Stufe heben."]
-  hegel-geschichte: ["Was ist für Hegel die Weltgeschichte?", "Der Fortschritt im Bewusstsein der Freiheit."]
-  hegel-knecht: ["Was geschieht zwischen Herr und Knecht?", "Der Herr wird vom Knecht abhängig. Der Knecht gewinnt durch seine Arbeit Selbstbewusstsein."]
+  hegel-dialektik: ["Was ist Dialektik bei Hegel?", "Die Bewegung, in der eine Position durch ihren eigenen Widerspruch über sich hinausgeht. Wer sie ernst nimmt, merkt, dass sie einseitig ist und auf ihr Gegenteil verweist. Beide werden in etwas Umfassenderem aufgehoben. Der Gegensatz kommt also nicht von außen dazu, er steckt schon in der ersten Position."]
+  hegel-aufheben: ["Welche drei Bedeutungen hat *aufheben*?", "Beenden (ein Gesetz aufheben), bewahren (einen Brief aufheben) und hochheben. Hegel nutzt, dass das deutsche Wort alles zugleich sagt. Was überwunden wird, verschwindet nicht, es lebt als Teil eines Größeren weiter, so wie die Knospe in Blüte und Frucht."]
+  hegel-geschichte: ["Was ist für Hegel die Weltgeschichte?", "Der „Fortschritt im Bewußtsein der Freiheit“. Zuerst weiß sich *einer* als frei, dann *einige*, zuletzt setzt sich durch, dass der Mensch *als Mensch* frei ist. Fortschritt meint also nicht Technik oder Glück, sondern dass Menschen begreifen, was sie sind. Hegels Blick auf andere Kulturen war dabei abwertend."]
+  hegel-knecht: ["Was geschieht zwischen Herr und Knecht?", "Beide wollen anerkannt werden und kämpfen. Der Unterlegene wird Knecht. Doch die Anerkennung durch jemanden, den er selbst nicht achtet, ist für den Herrn wertlos, und er wird vom Knecht abhängig. Der Knecht formt durch Arbeit die Welt und erkennt darin sich selbst. Echte Anerkennung gibt es also nur gegenseitig."]
 karten2:
-  hegel-sittlichkeit: ["Was ist Sittlichkeit im Unterschied zu Moralität?", "Moralität: das eigene Gewissen. Sittlichkeit: gelebte Werte in Familie, Gesellschaft und Staat."]
-  hegel-eule: ["Was meint das Bild von der Eule der Minerva?", "Philosophie versteht eine Zeit erst, wenn diese zu Ende geht. Sie kann keine Zukunft vorschreiben."]
-  hegel-wirklich: ["Heißt „Was wirklich ist, das ist vernünftig“, dass jeder Staat gut ist?", "Nein. *Wirklich* nennt Hegel nicht alles, was es gibt, sondern was seinem Begriff entspricht."]
-  hegel-tas: ["Stammt „These, Antithese, Synthese“ von Hegel?", "Als Merkformel nicht. Er beschreibt seine Methode so kaum. Sie ist eine spätere Vereinfachung."]
+  hegel-sittlichkeit: ["Was ist Sittlichkeit im Unterschied zu Moralität?", "*Moralität*: Der Einzelne prüft mit seinem Gewissen, was gut ist. Für sich allein bleibt das leer oder wird willkürlich. *Sittlichkeit*: Das Gute ist in Familie, bürgerlicher Gesellschaft und Staat schon gelebte Wirklichkeit, an der ich teilhabe. Hier erst bekommt Freiheit einen Inhalt."]
+  hegel-eule: ["Was meint das Bild von der Eule der Minerva?", "„Die Eule der Minerva beginnt erst mit der einbrechenden Dämmerung ihren Flug.“ Philosophie begreift eine Zeit, wenn sie sich vollendet hat. Sie sagt also nicht voraus und schreibt nicht vor, wie die Welt sein soll. Marx antwortet, es komme darauf an, sie zu verändern."]
+  hegel-wirklich: ["Heißt „Was wirklich ist, das ist vernünftig“, dass jeder Staat gut ist?", "Nein. *Wirklich* heißt bei Hegel nicht „vorhanden“, sondern: dem entsprechend, was eine Sache ihrem Begriff nach ist. Ein Unrechtsstaat besteht zwar, ist in diesem Sinn aber nicht voll wirklich. Trotzdem hat man in dem Satz oft eine Rechtfertigung des preußischen Staates gesehen."]
+  hegel-tas: ["Stammt „These, Antithese, Synthese“ von Hegel?", "Als Merkformel nicht. Hegel beschreibt sein Verfahren so nicht, verbreitet wurde das Schema durch spätere Darstellungen. Irreführend ist es, weil es klingt, als stelle man zwei Meinungen nebeneinander und suche die Mitte. Bei Hegel treibt der Widerspruch *in* der Sache selbst weiter."]
 ---
 
 ## Leben

@@ -2,18 +2,18 @@
 title: "Theologie und Religionskritik"
 subtitle: "Wie Christinnen und Christen über Gott nachdenken, und was dagegen eingewandt wird."
 karten:
-  theo-patristik: ["Was ist die Patristik?", "Die Theologie der Kirchenväter in den ersten Jahrhunderten (bis etwa 8. Jh.). Sie formuliert Grundlehren wie die Dreifaltigkeit. Wichtigster Vertreter im Westen: Augustinus."]
-  theo-scholastik: ["Was kennzeichnet die Scholastik?", "Glaubensfragen werden an Schulen und Universitäten mit Mitteln der Logik geklärt: Frage, Einwände, Antwort. Vertreter: Anselm von Canterbury, Thomas von Aquin."]
-  theo-feuerbach: ["Was besagt Feuerbachs Projektionsthese?", "Der Mensch überträgt sein eigenes Wesen und seine Wünsche auf ein Wesen außerhalb. Nicht Gott schuf den Menschen, sondern der Mensch Gott."]
-  theo-marx: ["Wie deutet Marx die Religion?", "Als „Opium des Volks“: Sie tröstet über elende Verhältnisse hinweg und ist zugleich ein Protest gegen sie."]
-  theo-theodizee: ["Was fragt die Theodizee?", "Wie kann ein allmächtiger, allwissender und guter Gott das Leid in der Welt zulassen? Der Begriff stammt von Leibniz (1710)."]
+  theo-patristik: ["Was ist die Patristik?", "Die Theologie der Kirchenväter in den ersten Jahrhunderten, etwa bis zum 8. Jahrhundert. Sie musste den Glauben nach außen verteidigen und nach innen klären: Ist Christus wirklich Gott? Dafür nutzte sie griechische Begriffe, etwa auf dem Konzil von Nizäa (325). Im Westen wurde Augustinus am wichtigsten."]
+  theo-scholastik: ["Was kennzeichnet die Scholastik?", "Sie klärt Glaubensfragen an Schulen und Universitäten mit den Mitteln der Logik. Typisch ist der Aufbau: Frage, Einwände, eigene Antwort, Erwiderung auf jeden Einwand. Dahinter steht das Vertrauen, dass Glaube und Vernunft sich nicht wirklich widersprechen. Vertreter sind Anselm von Canterbury und Thomas von Aquin."]
+  theo-feuerbach: ["Was besagt Feuerbachs Projektionsthese?", "Der Mensch überträgt sein eigenes Wesen auf ein Wesen außerhalb von sich. Was er an sich begrenzt erlebt, etwa Wissen, Güte und Liebe, denkt er sich dort unbegrenzt. Gott ist also ein Spiegel des Menschen. Feuerbach will diese Eigenschaften zurückholen: Je reicher der Mensch Gott macht, desto ärmer macht er sich selbst."]
+  theo-marx: ["Wie deutet Marx die Religion?", "Als „Opium des Volks“. Opium war damals ein Schmerzmittel: Religion lindert das Elend, beseitigt aber seine Ursache nicht. Zugleich nennt Marx sie einen Protest gegen das Elend, denn wer auf eine bessere Welt hofft, findet diese nicht gut. Darum will er nicht zuerst den Glauben bekämpfen, sondern die Verhältnisse, die ihn nötig machen."]
+  theo-theodizee: ["Was fragt die Theodizee?", "Wie passt das Leid in der Welt zu einem Gott, der allmächtig, allwissend und gut ist? Könnte er es verhindern und tut es nicht, scheint er nicht gut zu sein. Kann er es nicht, ist er nicht allmächtig. Das Wort prägte Leibniz (1710), es bedeutet Rechtfertigung Gottes. Im Buch Hiob gibt es die Frage schon viel früher."]
 karten2:
-  theo-dialektisch: ["Was betont die dialektische Theologie?", "Gott ist der ganz Andere. Der Mensch erkennt ihn nur, weil Gott sich offenbart, nicht durch Vernunft oder Kultur. Hauptvertreter: Karl Barth."]
-  theo-freud: ["Wie erklärt Freud Religion?", "Als Illusion, die einem Wunsch entspringt: der kindlichen Sehnsucht nach einem schützenden Vater (*Die Zukunft einer Illusion*, 1927)."]
-  theo-bonhoeffer: ["Was meint Bonhoeffer mit billiger und teurer Gnade?", "Billige Gnade vergibt ohne Folgen für das Leben. Teure Gnade ruft in die Nachfolge (*Nachfolge*, 1937)."]
-  theo-projektion-kritik: ["Was lässt sich gegen die Projektionsthese einwenden?", "Dass sich jemand etwas wünscht, beweist nicht, dass es das nicht gibt. Die Entstehung eines Glaubens entscheidet nicht über seine Wahrheit."]
-  theo-freier-wille: ["Wie antwortet die Verteidigung mit dem freien Willen auf die Theodizee, und was bleibt offen?", "Das Böse kommt von frei handelnden Geschöpfen. Offen bleibt das Leid durch Krankheiten und Naturkatastrophen."]
-  theo-jonas: ["Welche Folgerung zieht Hans Jonas aus Auschwitz für den Gottesbegriff?", "Gott kann nicht als allmächtig gedacht werden, wenn er gut und verstehbar bleiben soll."]
+  theo-dialektisch: ["Was betont die dialektische Theologie?", "Zwischen Gott und Mensch gibt es keinen Weg von unten nach oben. Weder Vernunft noch Kultur noch religiöses Gefühl führen zu Gott, er muss sich selbst zeigen. Anlass war der Erste Weltkrieg, den viele Theologen begrüßt hatten. *Dialektisch* heißt sie, weil sie von Gott nur in Ja und Nein zugleich sprechen kann. Hauptvertreter: Karl Barth."]
+  theo-freud: ["Wie erklärt Freud Religion?", "Als Illusion, also als Überzeugung, die aus einem starken Wunsch entsteht. Wie das Kind beim Vater Schutz sucht, sucht der Erwachsene ihn vor Natur und Tod bei einem himmlischen Vater (*Die Zukunft einer Illusion*, 1927). Eine Illusion muss nicht falsch sein. Ob es Gott gibt, ist damit also streng genommen nicht entschieden."]
+  theo-bonhoeffer: ["Was meint Bonhoeffer mit billiger und teurer Gnade?", "Billige Gnade ist Vergebung als bloße Lehre: Alles ist vergeben, also kann alles bleiben, wie es ist. Teure Gnade ruft in die Nachfolge Jesu und verändert das Leben (*Nachfolge*, 1937). Teuer ist sie, weil sie Gott das Leben seines Sohnes gekostet hat. Bonhoeffer will Luther nicht widersprechen, sondern dessen Missbrauch beenden."]
+  theo-projektion-kritik: ["Was lässt sich gegen die Projektionsthese einwenden?", "Dass sich jemand etwas wünscht, beweist nicht, dass es das nicht gibt. Der Durst erschafft kein Wasser, er widerlegt es aber auch nicht. Wie ein Glaube entsteht und ob er stimmt, sind zwei Fragen. Außerdem trifft der Verdacht auch die Gegenseite: Man kann sich ebenso wünschen, dass es keinen Gott gibt."]
+  theo-freier-wille: ["Wie antwortet die Verteidigung mit dem freien Willen auf die Theodizee, und was bleibt offen?", "Das Böse kommt von frei handelnden Geschöpfen. Gott lässt es zu, weil Liebe ohne Freiheit nicht möglich wäre. Offen bleibt das Leid, das niemand gewählt hat, etwa durch Krankheit oder Erdbeben. Und man kann fragen, ob die Freiheit des Täters wirklich so viel wert ist wie das Leben seines Opfers."]
+  theo-jonas: ["Welche Folgerung zieht Hans Jonas aus Auschwitz für den Gottesbegriff?", "Gott kann nicht zugleich allmächtig, gut und verstehbar sein. Weil Jonas die Güte und die Verstehbarkeit nicht aufgeben will, verzichtet er auf die Allmacht: Gott hat sich mit der Schöpfung seiner Macht begeben. In Auschwitz griff er nicht ein, weil er nicht konnte. Verantwortlich für die Welt sind nun wir."]
 ---
 
 ## Worum es geht
@@ -22,7 +22,7 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 
 ## Urchristentum
 
-**Standpunkt:** Jesus ist auferweckt worden, und in ihm hat Gott allen Menschen die Tür geöffnet.
+**Standpunkt:** Jesus wurde als Verbrecher gekreuzigt, und trotzdem nennen seine Anhänger ihn Messias. Möglich wird das durch eine Überzeugung: Gott hat ihn auferweckt und ihm damit recht gegeben. Für Paulus folgt daraus, dass die neue Zeit schon begonnen hat und der Zugang zu Gott allen offensteht. Wer nicht jüdisch ist, muss es dafür nicht erst werden.
 
 **Vertreter:** [Paulus](../personen/christentum/paulus.qmd), die Evangelisten
 
@@ -36,7 +36,7 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 
 ## Patristik
 
-**Standpunkt:** Der Glaube lässt sich mit Hilfe der griechischen Philosophie klären und verteidigen.
+**Standpunkt:** Die ersten Christen mussten gebildeten Griechen und Römern erklären, was sie glauben, und sich untereinander einigen, wer Jesus eigentlich ist. Die *Kirchenväter* nutzen dafür Begriffe der griechischen Philosophie wie *Wesen* und *Person*. Sie sind überzeugt, dass die Wahrheit, nach der die Philosophen suchen, in Christus sichtbar geworden ist.
 
 **Vertreter:** Origenes, Athanasius, [Augustinus](../personen/christentum/augustinus.qmd)
 
@@ -50,7 +50,7 @@ Theologie denkt den Glauben von innen her durch. Religionsphilosophie fragt von 
 
 ## Scholastik
 
-**Standpunkt:** Glaube und Vernunft passen zusammen. Der Glaube sucht das Verstehen.
+**Standpunkt:** Was man glaubt, will man auch verstehen. Anselm nennt das den „Glauben, der nach Einsicht sucht“. Weil Glaube und Vernunft beide von Gott kommen, können sie sich nach Ansicht vieler Scholastiker nicht wirklich widersprechen. Deshalb darf und soll man jede Lehre mit Einwänden prüfen. Manches, etwa die Dreifaltigkeit, kann die Vernunft aber nicht von sich aus finden.
 
 **Vertreter:** [Anselm von Canterbury](../personen/christentum/anselm.qmd), Petrus Abaelardus, Albertus Magnus, [Thomas von Aquin](../personen/christentum/thomas-von-aquin.qmd), Wilhelm von Ockham
 
@@ -72,7 +72,7 @@ Man muss die Gegenseite also erst so stark wie möglich machen. Als Übung für 
 
 ## Mystik
 
-**Standpunkt:** Gott ist unmittelbar in der Seele zu erfahren.
+**Standpunkt:** Über Gott Bescheid zu wissen, ist etwas anderes, als ihm zu begegnen. Mystikerinnen und Mystiker suchen diese Begegnung im eigenen Inneren. Dafür muss man leer werden: eigene Wünsche, Pläne und sogar die gewohnten Bilder von Gott loslassen. Weil diese Erfahrung alle Begriffe übersteigt, sprechen sie in Bildern und Gegensätzen, zum Beispiel von einer hellen Dunkelheit.
 
 **Vertreter:** [Hildegard von Bingen](../personen/christentum/hildegard.qmd), Mechthild von Magdeburg, [Meister Eckhart](../personen/christentum/eckhart.qmd)
 
@@ -88,9 +88,9 @@ Man muss die Gegenseite also erst so stark wie möglich machen. Als Übung für 
 
 ## Reformatorische Theologie
 
-**Standpunkt:** Allein die Schrift, allein die Gnade, allein der Glaube, allein Christus.
+**Standpunkt:** Wann bin ich gut genug für Gott? Luther kommt zu dem Schluss, dass die Frage falsch gestellt ist. Gott nimmt den Menschen an, bevor er etwas geleistet hat (*allein die Gnade*), und zwar um Christi willen (*allein Christus*). Der Mensch kann das nur vertrauend annehmen (*allein der Glaube*). Maßstab dafür ist die Bibel und nicht der Papst (*allein die Schrift*). Gute Werke folgen aus dem Glauben, sie verdienen nichts.
 
-**Vertreter:** [Martin Luther](../personen/christentum/luther.qmd), Philipp Melanchthon, Huldrych Zwingli, [Johannes Calvin](../personen/christentum/calvin.qmd)
+**Vertreter:** [Martin Luther](../personen/christentum/luther.qmd), Philipp Melanchthon, Ulrich (Huldrych) Zwingli, [Johannes Calvin](../personen/christentum/calvin.qmd)
 
 **In den Büchern:** Luther schreibt kurze deutsche Schriften für ein breites Publikum. Calvin fasst die Lehre in der *Institutio* systematisch zusammen.
 
@@ -105,16 +105,20 @@ Man muss die Gegenseite also erst so stark wie möglich machen. Als Übung für 
 ## Theologie seit der Aufklärung
 
 | Person | Standpunkt | Werk |
-|---|---|---|
-| [Friedrich Schleiermacher](../personen/christentum/schleiermacher.qmd) | Religion ist weder Wissen noch Moral. Früh: Anschauung und Gefühl des Universums. Später: das Gefühl schlechthinniger Abhängigkeit von Gott. | *Über die Religion* (1799), *Der christliche Glaube* (1821/22) |
-| [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd) | Glaube ist ein Wagnis des Einzelnen, kein Ergebnis eines Beweises. | *Furcht und Zittern* (1843) |
-| [Karl Barth](../personen/christentum/barth.qmd) | Gott ist der ganz Andere und wird nur durch Offenbarung erkannt. | *Der Römerbrief* (1919, neu 1922) |
-| [Rudolf Bultmann](../personen/christentum/bultmann.qmd) | Das Neue Testament muss entmythologisiert werden. | *Neues Testament und Mythologie* (1941) |
-| [Paul Tillich](../personen/christentum/tillich.qmd) | Gott ist das, was uns unbedingt angeht. | *Systematische Theologie* (1951–1963) |
-| [Dietrich Bonhoeffer](../personen/christentum/bonhoeffer.qmd) | Christsein heißt Nachfolge in der Welt. | *Nachfolge* (1937), *Widerstand und Ergebung* (postum 1951) |
-| [Karl Rahner](../personen/christentum/rahner.qmd) | Jeder Mensch ist auf Gott hin offen. | *Grundkurs des Glaubens* (1976) |
-| [Dorothee Sölle](../personen/christentum/soelle.qmd) | Gott leidet mit und braucht unser Handeln. | *Leiden* (1973) |
-| [Hans Küng](../personen/christentum/kueng.qmd) | Ohne Frieden zwischen Religionen kein Weltfrieden. | *Projekt Weltethos* (1990) |
+|-------|---------------|------|
+| [Friedrich Schleiermacher](../personen/christentum/schleiermacher.qmd) | Viele Gebildete hielten Religion um 1800 für überholt: Die Welt erklärt die Wissenschaft, und gut handeln kann man auch ohne Kirche. Schleiermacher antwortet, dass Religion gar nichts erklären und nichts vorschreiben will. Sie ist etwas Eigenes, nämlich die Erfahrung, Teil eines unendlichen Ganzen zu sein. Später sagt er es genauer: Ich habe mich nicht selbst gemacht und verdanke mein Dasein im Ganzen einem anderen. Dieses „Gefühl schlechthinniger Abhängigkeit“ meint er, wenn er von der Beziehung zu Gott spricht. | *Über die Religion* (1799), *Der christliche Glaube* (1821/22) |
+| [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd) | Christ zu sein, war in Dänemark selbstverständlich, man wurde einfach hineingeboren. Kierkegaard findet, dass man so gar nicht glaubt. Ob Gott in Jesus Mensch wurde, kann kein Beweis entscheiden. Wer glaubt, setzt sein Leben auf etwas, das unsicher bleibt, und das kann ihm niemand abnehmen. | *Furcht und Zittern* (1843) |
+| [Karl Barth](../personen/christentum/barth.qmd) | Wer Gott aus Gefühl, Kultur oder Natur ableitet, findet am Ende nur sich selbst. Barth erlebte das 1914, als seine Lehrer den Krieg im Namen Gottes guthießen. Gott ist kein gesteigerter Mensch, sondern steht uns gegenüber. Wissen können wir von ihm nur, weil er selbst sich zeigt, und zwar in Jesus Christus. | *Der Römerbrief* (1919, neu 1922) |
+| [Rudolf Bultmann](../personen/christentum/bultmann.qmd) | Die Bibel spricht von Himmel oben, Hölle unten und Dämonen dazwischen. So sieht heute niemand mehr die Welt. Bultmann will diese Bilder nicht streichen, sondern fragen, was sie über das Leben sagen. Der Kern ist ein Anruf: Du musst dich nicht selbst sichern, du darfst aus Gottes Gnade leben. Das nennt er Entmythologisierung. | *Neues Testament und Mythologie* (1941) |
+| [Paul Tillich](../personen/christentum/tillich.qmd) | Jeder Mensch hat etwas, das ihm über alles geht. Tillich nennt das den Glauben: ergriffen sein von dem, was uns unbedingt angeht. Macht jemand Geld oder Nation dazu, betet er etwas Begrenztes an und wird enttäuscht. Wirklich unbedingt ist nur Gott. Er ist kein Wesen neben anderen, sondern das „Sein-Selbst“, der Grund, aus dem alles da ist. | *Systematische Theologie* (1951–1963) |
+| [Dietrich Bonhoeffer](../personen/christentum/bonhoeffer.qmd) | Gnade ist ein Geschenk, aber kein Freibrief. Wer sich vergeben lässt und lebt wie vorher, macht sie „billig“. Im Widerstand gegen Hitler denkt Bonhoeffer weiter: Gott ist kein Lückenbüßer für das, was wir nicht erklären können. Er begegnet mitten im Leben, dort, wo jemand wie Jesus für andere da ist. | *Nachfolge* (1937), *Widerstand und Ergebung* (postum 1951) |
+| [Karl Rahner](../personen/christentum/rahner.qmd) | Wir fragen immer weiter, und keine Antwort beendet das Fragen. Für Rahner zeigt sich darin, dass der Mensch über alles Einzelne hinaus auf ein Geheimnis zielt, das wir Gott nennen. Gott ist also keine fremde Zutat zum Leben. Seine Gnade ist jedem schon angeboten, auch Menschen, die nie von Christus gehört haben. | *Grundkurs des Glaubens* (1976) |
+| [Dorothee Sölle](../personen/christentum/soelle.qmd) | Nach Auschwitz kann Sölle nicht mehr an einen Herrscher glauben, der alles lenkt und zusieht. Gott ist nicht aufseiten der Mächtigen, er leidet mit den Opfern. Ändern kann er die Welt nur mit uns zusammen. Beten und politisch handeln gehören für sie deshalb zusammen. | *Leiden* (1973) |
+| [Hans Küng](../personen/christentum/kueng.qmd) | Viele Konflikte werden mit Religion begründet. Küng schließt daraus: Kein Frieden unter den Nationen ohne Frieden unter den Religionen. Eine Einheitsreligion will er nicht. Er sucht, was sie im Handeln schon verbindet, etwa die Goldene Regel. Dieses gemeinsame Mindestmaß nennt er Weltethos. | *Projekt Weltethos* (1990) |
+| [Hans-Joachim Höhn](../personen/christentum/hoehn.qmd) | Die moderne Welt kommt ohne Gott aus: Naturwissenschaft, Recht und Moral brauchen ihn nicht. Höhn sieht darin keine Niederlage. Ein Gott, der nur Lücken füllt, wäre ersetzbar. Glaube heißt, sich mit Tod und Unrecht nicht abzufinden, auch wenn die Welt dafür keinen Grund liefert. | *Der fremde Gott* (2008) |
+| [Ulrich Körtner](../personen/christentum/koertner.qmd) | Das Evangelium sagt zuerst, dass Gott uns annimmt, und erst dann, was wir tun sollen. Wird daraus vor allem Moral, entsteht ein neuer Leistungsdruck. In der Politik zählen auch die Folgen, nicht nur die gute Absicht. | *Für die Vernunft* (2017), *Dogmatik* (2018) |
+| [Sigrid Brandt](../personen/christentum/brandt.qmd) | Das Wort *Opfer* meint erlittene Gewalt und freie Hingabe. Wer beides vermischt, macht aus Leid etwas Heiliges. Brandt versteht das Opfer als Erinnerung, die Gewalt sichtbar macht, statt sie zu rechtfertigen. | *Opfer als Gedächtnis* (2001) |
+| [Mirja Kutzer](../personen/christentum/kutzer.qmd) | Gedichte und Liebeslieder zeigen etwas über Gott, das kein Lehrsatz sagen kann. Wer Gott leidenschaftlich liebt wie Mechthild von Magdeburg, erfährt sich als verletzlich und auf andere angewiesen. | *Gott leidenschaftlich liebend* (2024) |
 
 ::: {.mehr titel="Der große Streit: Wo fängt Theologie an?"}
 **Der Grundkonflikt:** Kann man beim Menschen anfangen, um von Gott zu reden?
@@ -129,14 +133,17 @@ Barth übernimmt damit Feuerbachs Kritik und richtet sie gegen die *Religion*. D
 
 ## Befreiungs- und feministische Theologie
 
-**Standpunkt:** Theologie beginnt bei der Erfahrung derer, die unterdrückt werden.
+**Standpunkt:** Wer über Gott nachdenkt, tut das immer von einem bestimmten Platz aus. Lange war es der Platz gebildeter, meist weißer und wohlhabender Männer, und kaum jemand bemerkte es. Diese Theologien fragen, wie Gott, Sünde und Erlösung aussehen, wenn man bei den Armen, bei Schwarzen oder bei Frauen beginnt. Sünde ist dann nicht nur die Schuld Einzelner, sie steckt auch in ungerechten Verhältnissen.
 
 | Person | Standpunkt | Werk |
-|---|---|---|
-| Gustavo Gutiérrez | Gott steht auf der Seite der Armen. Rettung meint auch Befreiung aus Not. | *Theologie der Befreiung* (1971) |
-| James H. Cone | Der Gott der Bibel befreit die Unterdrückten, in den USA also die Schwarzen. | *A Black Theology of Liberation* (1970) |
-| Mary Daly | Ist Gott männlich, dann ist das Männliche Gott. | *Jenseits von Gottvater* (1973) |
-| Elisabeth Schüssler Fiorenza | Frauen prägten das frühe Christentum. Ihre Spuren wurden verwischt. | *Zu ihrem Gedächtnis* (1983) |
+|-------|---------------|------|
+| Gustavo Gutiérrez | Wie sagt man einem Hungernden, dass Gott ihn liebt? Armut ist für den peruanischen Priester kein Schicksal, sondern von Menschen gemachtes Unrecht. Rettung meint deshalb nicht nur die Seele, sondern auch Befreiung aus der Not. Theologie kommt als zweiter Schritt: Zuerst teilt man das Leben der Armen, dann denkt man darüber nach. | *Theologie der Befreiung* (1971) |
+| [Leonardo Boff](../personen/christentum/boff.qmd) | Gott ist selbst Gemeinschaft, in der keiner über den anderen herrscht. Eine Gesellschaft und eine Kirche, in der wenige befehlen, passen nicht zu ihm. Später zählt Boff auch die ausgebeutete Erde zu den Armen. | *Kirche: Charisma und Macht* (1981) |
+| James H. Cone | Weiße Theologen in den USA schrieben über die Liebe und schwiegen zum Rassismus. Für Cone verfehlen sie damit die Bibel, denn ihr Gott befreit Sklaven und wird selbst zum Opfer von Gewalt. Wer in den USA von diesem Gott spricht, muss ihn auf der Seite der Schwarzen suchen. „Schwarz“ steht dabei auch für alle, die unterdrückt werden. | *A Black Theology of Liberation* (1970) |
+| Mary Daly | „Wenn Gott männlich ist, muss das Männliche Gott sein.“ Daly meint: Wer Gott immer Vater, Herr und König nennt, lässt die Herrschaft von Männern heilig aussehen. Bilder von Gott sind also nie harmlos. Sie hielt das Christentum schließlich für nicht reformierbar und verließ es, anders als viele feministische Theologinnen. | *Jenseits von Gottvater* (1973) |
+| Elisabeth Schüssler Fiorenza | Die Bibel wurde von Männern aufgeschrieben und ausgelegt. Schüssler Fiorenza liest sie deshalb mit Verdacht: Wo Frauen fehlen, waren sie nicht unbedingt abwesend. Paulus grüßt Phöbe als Diakonin und Junia als Apostelin. Daraus schließt sie auf eine frühe Gemeinschaft von Gleichen, die später verdrängt wurde. | *Zu ihrem Gedächtnis* (1983) |
+| [Rosemary Radford Ruether](../personen/christentum/ruether.qmd) | Was die volle Menschlichkeit von Frauen leugnet, kann nicht von Gott kommen. Mit diesem Maßstab prüft sie die ganze Glaubenslehre. Anders als Daly bleibt sie im Christentum, denn schon die Propheten kritisieren eine Religion, die Unrecht heiligt. | *Sexismus und die Rede von Gott* (1983) |
+| [Karen Bray](../personen/christentum/bray.qmd) | Wer erschöpft oder traurig ist, soll sich schnell reparieren. Bray bleibt beim Karsamstag, an dem offen ist, ob Rettung kommt. Schlechte Stimmung verrät für sie etwas über eine kranke Welt. | *Grave Attending* (2020) |
 
 ::: {.mehr titel="Beispiel und Kritik"}
 **Beispiel:** Der Auszug aus Ägypten. Man kann ihn als Bild für die Erlösung der Seele lesen. In Lateinamerika lasen ihn Kleinbauern als das, was dort steht: Gott führt Sklaven in die Freiheit.
@@ -146,15 +153,15 @@ Barth übernimmt damit Feuerbachs Kritik und richtet sie gegen die *Religion*. D
 
 ## Religionskritik
 
-**Standpunkt:** Religion lässt sich aus menschlichen Bedürfnissen erklären.
+**Standpunkt:** Frühere Kritiker stritten darüber, ob es Gott gibt. Seit Feuerbach fragt man anders: Warum glauben Menschen überhaupt? Findet sich die Erklärung ganz im Menschen, in seiner Angst, seinen Wünschen oder seiner sozialen Lage, dann scheint Gott überflüssig zu werden. Der Glaube sagt demnach viel über uns und nichts über einen Gott.
 
 | Person | These | Werk |
-|---|---|---|
-| [Ludwig Feuerbach](../personen/philosophie/feuerbach.qmd) | Gott ist eine Projektion des Menschen. | *Das Wesen des Christentums* (1841) |
-| [Karl Marx](../personen/philosophie/marx.qmd) | Religion ist „Opium des Volks“. | *Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung* (1844) |
-| [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd) | Der Glaube an Gott ist unglaubwürdig und lebensfeindlich geworden. | *Die fröhliche Wissenschaft* (1882) |
-| [Sigmund Freud](../personen/philosophie/freud.qmd) | Religion ist eine Illusion aus kindlichen Wünschen. | *Die Zukunft einer Illusion* (1927) |
-| Richard Dawkins | Religion ist unvernünftig und schädlich. | *Der Gotteswahn* (2006) |
+|-------|---------------|------|
+| [Ludwig Feuerbach](../personen/philosophie/feuerbach.qmd) | Der Mensch erlebt sich als schwach und sterblich. Was ihm fehlt, denkt er sich in höchster Form und nennt es Gott: allwissend, gütig, ewig. In Wahrheit sind das die besten Eigenschaften der Menschheit. Feuerbach will sie dem Menschen zurückgeben, damit er sie lebt, statt sie anzubeten. | *Das Wesen des Christentums* (1841) |
+| [Karl Marx](../personen/philosophie/marx.qmd) | Marx fragt weiter als Feuerbach: Warum brauchen Menschen überhaupt einen solchen Trost? Weil ihre Lage trostlos ist. Religion lindert den Schmerz wie „Opium“ und ist zugleich ein Protest gegen das Elend. Sie zu widerlegen, reicht daher nicht. Man muss die Verhältnisse ändern, die sie nötig machen. | *Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung* (1844) |
+| [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd) | „Gott ist tot“ ist bei Nietzsche kein Jubelruf. Er stellt fest, dass der Glaube seine Kraft verloren hat, ohne dass die Menschen die Folgen begreifen: Mit Gott fällt auch der Halt für Moral und Wahrheit. Dem Christentum wirft er zugleich vor, das wirkliche Leben für ein Jenseits abgewertet zu haben. | *Die fröhliche Wissenschaft* (1882) |
+| [Sigmund Freud](../personen/philosophie/freud.qmd) | Das hilflose Kind sucht Schutz beim Vater. Der Erwachsene bleibt hilflos gegenüber Natur und Tod und überträgt den alten Wunsch auf einen himmlischen Vater. Illusion heißt bei Freud: aus einem Wunsch entstanden, nicht unbedingt falsch. Er hofft, dass die Menschheit lernt, ohne diesen Trost auszukommen. | *Die Zukunft einer Illusion* (1927) |
+| Richard Dawkins | Dawkins behandelt Gott wie eine Annahme der Naturwissenschaft und hält sie für sehr unwahrscheinlich. Komplexe Lebewesen erklärt die Evolution, ein Schöpfer müsste selbst noch komplexer sein. Dazu sieht er in Religion eine Quelle von Gewalt. Viele Theologen antworten, dass Gott für sie gar kein Ding ist, das man so prüfen könnte. | *Der Gotteswahn* (2006) |
 
 **Einwände:** Dass sich jemand etwas wünscht, beweist nicht, dass es das nicht gibt. [Hans Küng](../personen/christentum/kueng.qmd) erkennt die Kritik an falschen Gottesbildern an, bestreitet aber den Schluss auf den Atheismus.
 

@@ -1,0 +1,93 @@
+---
+title: "Mirja Kutzer"
+person:
+  id: kutzer
+  bekanntheit: 3
+  nachname: Kutzer
+  geboren: 1974
+  lebensdaten: "geboren 1974"
+  orte: "Weiden in der Oberpfalz, Wien, Köln, Kassel"
+  epoche: moderne
+  richtungen: [moderne-theologie, hermeneutik, mystik]
+  kurz: "Gedichte und Liebesgeschichten schmücken den Glauben nicht nur aus. In ihnen wird etwas über Gott und den Menschen sichtbar, das kein Lehrsatz sagen kann."
+  abstract: "Theologie arbeitet meist mit Begriffen und Lehrsätzen. Die Bibel dagegen erzählt, singt und klagt. Kutzer, die auch Literaturwissenschaft studiert hat, nimmt diesen Unterschied ernst. Ein Gedicht ist für sie keine hübsche Verpackung für eine Wahrheit, die man auch nüchtern sagen könnte. Es lässt etwas sehen, das es ohne diese Form nicht gäbe. Daher der Titel ihres ersten Buches: Etwas kann *in Wahrheit erfunden* sein. Besonders zeigt sie das an der Liebe. Im Mittelalter schrieben Bernhard von Clairvaux oder Mechthild von Magdeburg über Gott in der Sprache der Leidenschaft, mit Sehnsucht, Verlust und Verwundung. Ein Mensch, der so liebt, hat sich nicht im Griff. Er ist auf ein Gegenüber angewiesen, das er nicht festhalten kann. Die Liebe zu Gott heilt diese Verletzlichkeit nicht weg, sie legt sie erst offen. Damit widerspricht Kutzer dem Bild vom starken, unabhängigen Ich. Man kann fragen, woran sich dichterische Bilder noch prüfen lassen und wann sie in die Irre führen."
+  werke:
+    - titel: "In Wahrheit erfunden"
+      jahr: "2006"
+      inhalt: "Warum Dichtung ein Ort ist, an dem man theologisch etwas erkennen kann."
+    - titel: "Maria in Geschichte und Gegenwart"
+      jahr: "2022"
+      inhalt: "Mit Peter Walter. Wie das Bild Marias Frauen klein gemacht hat und wie es befreien kann."
+    - titel: "Gott leidenschaftlich liebend"
+      jahr: "2024"
+      inhalt: "Aus ihrer Habilitation. Untersucht, wie mittelalterliche Texte die Liebe zu Gott als Leidenschaft beschreiben."
+  verwandt:
+    - {name: "Meister Eckhart", art: aehnlich, text: "Auch er weiß, dass gewöhnliche Sätze über Gott versagen. Er rät aber, alle Bilder zu lassen, während Kutzer ihnen etwas zutraut."}
+    - {name: "Dorothee Sölle", art: aehnlich, text: "Schrieb selbst Gedichte und forderte eine Theologie, die auch dichtet."}
+    - {name: "Rosemary Radford Ruether", art: aehnlich, text: "Fragt ebenfalls, was Bilder von Gott und Maria mit Frauen machen."}
+    - {name: "Thomas von Aquin", art: kritik, text: "Bei ihm gilt Dichtung als unterste Art der Lehre. Bilder braucht die Bibel nur, weil wir über die Sinne lernen.", beleg: "vgl. *Summa theologiae* I, 1, 9"}
+karten:
+  kutzer-erfunden: ["Wie kann etwas „in Wahrheit erfunden“ sein?", "Eine Erzählung kann erfunden sein und trotzdem etwas Wahres zeigen. Den verlorenen Sohn hat es nie gegeben, und doch versteht man durch ihn, was Vergebung ist. Kutzer hält Dichtung deshalb für einen Ort der Erkenntnis. Sie bebildert keine fertige Lehre, sie macht etwas sichtbar, das anders nicht zu haben wäre."]
+  kutzer-liebe: ["Was zeigt die Sprache der Leidenschaft über die Liebe zu Gott?", "Dass Liebe den Menschen nicht zum Herrn seiner selbst macht. Mechthild von Magdeburg schreibt über Gott wie über einen Geliebten, der kommt und sich entzieht. Wer so liebt, ist verletzlich. Für Kutzer überwindet die Gottesliebe diese Zerbrechlichkeit nicht. Sie macht erst sichtbar, dass wir auf andere angewiesen sind."]
+karten2:
+  kutzer-system: ["Warum genügen Lehrsätze der Theologie nicht?", "Ein System will Widersprüche auflösen. Glaube, Liebe und Trauer sind aber oft widersprüchlich. Texte wie das Hohelied oder die Psalmen halten das aus: Sie loben und klagen im selben Atemzug. Kutzer liest solche Texte so, dass sie die fertigen Systeme aufbrechen. Überflüssig werden Begriffe dadurch nicht, denn auch Bilder muss man prüfen."]
+  kutzer-maria: ["Was ist am Bild Marias umstritten?", "Als reine, gehorsame Magd wurde Maria Frauen als Vorbild hingestellt, das keine erreichen kann, denn niemand ist zugleich Jungfrau und Mutter. Es gibt aber auch das Magnificat (Lk 1,46–55). Dort singt sie davon, dass Gott die Mächtigen vom Thron stürzt. Kutzer und Walter suchen nach solchen befreienden Zügen."]
+  kutzer-einwand: ["Welche Rückfrage stellt sich an eine Theologie der Dichtung?", "Bilder können auch täuschen und verführen, zum Beispiel in frommem Kitsch oder in Propaganda. Woran erkennt man, ob ein Gedicht etwas Wahres zeigt? Allein das Gefühl genügt kaum. Man kann fragen, ob es die Erfahrung vieler Menschen aufschließt, wen es übergeht und wie es sich zu Bibel und Vernunft verhält."]
+---
+
+## Leben
+
+Mirja Kutzer wurde 1974 in Weiden in der Oberpfalz geboren. Sie studierte katholische Theologie und Germanistik in Regensburg und Rom. Diese beiden Fächer verbindet sie seither. In Wien schrieb sie ihre Doktorarbeit darüber, was Dichtung mit Wahrheit zu tun hat.
+
+Nach Jahren in Wien und Köln wurde sie Professorin für Systematische Theologie in Kassel. Außerdem arbeitet sie für den österreichischen Rundfunk. Sie ist es also gewohnt, theologische Fragen so zu stellen, dass auch andere sie verstehen.
+
+## Grundgedanken
+
+### Dichtung als Erkenntnis
+
+„Das ist doch nur erfunden“, sagt man und meint: nicht wahr. Aber warum weinen wir dann über Romane? Ein guter Text kann uns etwas über Trauer zeigen, das in keinem Lehrbuch steht. Er informiert nicht, er lässt uns eine Lage von innen sehen.
+
+Für die Theologie ist das wichtig, denn ein großer Teil der Bibel ist Dichtung: Psalmen, Gleichnisse, das Buch Hiob. Lange behandelte man das als Schale, aus der man den Kern herauslösen muss. Kutzer widerspricht. Löst man bei einem Gleichnis die Lehre von der Erzählung, hat man danach weniger als vorher.
+
+### Leidenschaftlich lieben
+
+Wie redet man von der Liebe zu Gott? Man kann sie als ruhige, vernünftige Zustimmung beschreiben. Im 12. und 13. Jahrhundert klingen manche Texte anders. Bernhard von Clairvaux predigt über das Hohelied, ein Liebeslied der Bibel. Mechthild von Magdeburg lässt die Seele und Gott wie ein Liebespaar im höfischen Roman miteinander sprechen. Da gibt es Sehnsucht, Glück und Verlassenheit.
+
+Kutzer fragt, was für ein Mensch hier zum Vorschein kommt. Es ist keiner, der sich selbst genügt. Wer leidenschaftlich liebt, wird von etwas ergriffen, das er nicht steuert. Diese Zerbrechlichkeit verschwindet nicht, wenn die Liebe Gott gilt. Gerade dann tritt sie hervor.
+
+::: {.mehr titel="Genauer: Warum das heute wichtig ist"}
+In der Neuzeit gilt oft das selbstbestimmte Ich als Vorbild, das sich seine Beziehungen aussucht. Kutzer findet in den alten Texten ein anderes Bild: Ich werde erst durch andere zu dem, der ich bin, und bleibe dabei verletzlich.
+
+Das ist keine Aufforderung, sich alles gefallen zu lassen. Wer von Hingabe spricht, muss fragen, wer sich wem hingibt und ob er es frei tut. Gerade Frauen wurde Selbstaufgabe lange als Tugend empfohlen. Mechthild ist hier aufschlussreich: Als Frau ohne Amt spricht sie mit großer Freiheit von Gott und nimmt sich eine eigene Stimme.
+:::
+
+### Die Welt als Zeichen
+
+In neueren Arbeiten fragt Kutzer, wie Christen angesichts der ökologischen Krise von der Welt sprechen können. Ein *Sakrament* ist ein sichtbares Zeichen für Gottes Nähe, etwa Brot und Wein. Lässt sich die ganze Schöpfung so verstehen? Dann wäre ein Fluss mehr als ein Vorrat an Wasser. Hier berührt sich ihr Denken mit dem Ökofeminismus von [Ruether](ruether.qmd).
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Fehlt der Maßstab?** Wer Dichtung Erkenntnis zutraut, muss sagen, wie man gute von schlechten Bildern unterscheidet. Begriffe braucht man dafür weiterhin.
+- **Passt die Leidenschaft zu Gott?** Die klassische Theologie sagt, Gott selbst kenne keine Leidenschaften, weil er sich nicht verändert. Texte wie die von Mechthild sprechen anders. Beides zusammenzudenken, ist schwer.
+- **Wirkung:** Kutzer steht für eine Theologie, die mit Literatur- und Kulturwissenschaft zusammenarbeitet. Ihr großes Buch über die Gottesliebe ist noch neu, eine breite Diskussion darüber steht noch aus.
+
+## Lückentext
+
+::: {.lueckentext extra="Lehrsatz|Stärke|Gehorsam"}
+Für Kutzer ist [Dichtung]{.luecke} ein Ort, an dem man etwas über Gott erkennen kann. Mechthild von [Magdeburg]{.luecke} beschreibt die Gottesliebe in der Sprache der [Leidenschaft]{.luecke}. Darin zeigt sich, wie [zerbrechlich]{.luecke} der Mensch ist. Im Magnificat singt [Maria]{.luecke} davon, dass Gott die Mächtigen stürzt.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Mirja Kutzer"}
+:::
+
+## Zum Weiterlesen
+
+- **Einführung:** Peter Walter und Mirja Kutzer, *Maria in Geschichte und Gegenwart. Befreiende Perspektiven auf die Mutter Jesu*, Freiburg: Herder 2022
+- **Hauptwerk:** *Gott leidenschaftlich liebend. Analysen an den Schnittfeldern von Systematischer Theologie und Kulturwissenschaft*, Freiburg: Herder 2024

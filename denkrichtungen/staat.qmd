@@ -2,16 +2,16 @@
 title: "Staat und Gesellschaft"
 subtitle: "Was rechtfertigt Herrschaft, und was ist gerecht?"
 karten:
-  staat-kontraktualismus: ["Was ist Kontraktualismus?", "Herrschaft gilt als legitim, wenn freie und gleiche Menschen ihr in einem gedachten Vertrag zustimmen würden."]
-  staat-hobbes: ["Wie beschreibt Hobbes den Naturzustand, und was folgt daraus?", "Als Krieg aller gegen alle. Deshalb übertragen alle ihre Macht einem Souverän, der Sicherheit garantiert (*Leviathan*)."]
-  staat-locke: ["Welche Aufgabe hat der Staat bei Locke?", "Er schützt Leben, Freiheit und Eigentum. Verletzt er sie, dürfen die Bürger Widerstand leisten."]
-  staat-rousseau: ["Was ist der Gemeinwille (*volonté générale*) bei Rousseau?", "Der auf das Gemeinwohl gerichtete Wille des Volkes. Er ist nicht die Summe der Einzelinteressen (*volonté de tous*)."]
-  staat-rawls: ["Was ist der Schleier des Nichtwissens?", "Ein Gedankenexperiment von Rawls: Man wählt Regeln der Gesellschaft, ohne zu wissen, welche Stellung man darin hat."]
+  staat-kontraktualismus: ["Was ist Kontraktualismus?", "Herrschaft ist legitim, wenn freie und gleiche Menschen ihr in einem gedachten Vertrag zustimmen würden. Nicht Gott, Herkunft oder Stärke begründen sie, sondern Gründe, die jeder einsehen kann. Der Vertrag muss nie geschlossen worden sein. Er ist ein Prüfstein: Hätte ich vernünftigerweise Nein gesagt, ist die Ordnung nicht gerechtfertigt."]
+  staat-hobbes: ["Wie beschreibt Hobbes den Naturzustand, und was folgt daraus?", "Als Krieg aller gegen alle. Dafür müssen die Menschen nicht böse sein. Es genügt, dass alle etwa gleich stark sind, dasselbe wollen und einander nicht trauen können. Weil so niemand sicher lebt, übertragen alle ihre Macht auf einen Souverän (*Leviathan*). Locke fragt, wer uns dann vor diesem schützt."]
+  staat-locke: ["Welche Aufgabe hat der Staat bei Locke?", "Er soll Leben, Freiheit und Eigentum schützen. Diese Rechte hat jeder schon vor dem Staat. Es fehlt nur ein unparteiischer Richter, der sie durchsetzt. Die Regierung hat ihre Macht also geliehen. Missbraucht sie das Vertrauen, darf das Volk Widerstand leisten. Daran knüpfte die amerikanische Unabhängigkeitserklärung an."]
+  staat-rousseau: ["Was ist der Gemeinwille (*volonté générale*) bei Rousseau?", "Der Wille des Volkes, der auf das Wohl aller zielt. Er ist nicht die Summe der Einzelinteressen (*volonté de tous*). Jeder möchte wenig Steuern zahlen, und doch kann das gemeinsame Interesse gute Schulen verlangen. Wer dem Gemeinwillen folgt, gehorcht nach Rousseau sich selbst. Schwierig ist, wer im Streit sagt, was er will."]
+  staat-rawls: ["Was ist der Schleier des Nichtwissens?", "Ein Gedankenexperiment von Rawls. Man wählt die Grundregeln der Gesellschaft, ohne zu wissen, ob man darin reich oder arm, gesund oder krank sein wird. So kann niemand die Regeln auf seinen Vorteil zuschneiden. Aus Eigeninteresse wird Fairness, denn ich muss damit rechnen, selbst der Schwächste zu sein."]
 karten2:
-  staat-nussbaum: ["Was kritisiert Nussbaum an Vertragstheorien?", "Sie gehen von etwa gleich starken Partnern aus und übergehen Menschen mit Behinderung, Menschen in armen Ländern und Tiere. Maßstab sollen Grundfähigkeiten sein, die allen zustehen."]
-  staat-differenz: ["Wann sind Ungleichheiten nach Rawls gerecht?", "Wenn sie den am schlechtesten Gestellten am meisten nützen (Differenzprinzip) und Ämter allen offenstehen."]
-  staat-nozick: ["Was hält Nozick gegen Rawls?", "Wer Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen."]
-  staat-hume-vertrag: ["Was wendet Hume gegen die Vertragstheorie ein?", "Kaum ein Staat ist durch einen Vertrag entstanden, und niemand wurde je nach seiner Zustimmung gefragt."]
+  staat-nussbaum: ["Was kritisiert Nussbaum an Vertragstheorien?", "Sie stellen sich den Vertrag als Geschäft unter etwa gleich Starken vor, die alle davon profitieren. Wer wenig beitragen kann, kommt dann zu kurz: Menschen mit schweren Behinderungen, Menschen in armen Ländern, Tiere. Gerechtigkeit schulden wir ihnen aber nicht wegen eines Nutzens. Maßstab sollen Grundfähigkeiten sein, die allen zustehen."]
+  staat-differenz: ["Wann sind Ungleichheiten nach Rawls gerecht?", "Wenn sie den am schlechtesten Gestellten den größten Vorteil bringen (*Differenzprinzip*) und Ämter allen bei fairer Chancengleichheit offenstehen. Höhere Löhne sind also gerecht, wenn dadurch auch die Ärmsten besser leben als bei völliger Gleichheit. Rawls will keine Gleichheit um jeden Preis. Er verlangt, dass sich Ungleichheit vor den Schwächsten rechtfertigen lässt."]
+  staat-nozick: ["Was hält Nozick gegen Rawls?", "Wer Eigentum rechtmäßig erworben oder geschenkt bekommen hat, darf es behalten, egal wie ungleich das Ergebnis ist. Steuern zur Umverteilung kommen für Nozick Zwangsarbeit nahe. Der Staat soll nur vor Gewalt, Diebstahl und Betrug schützen. Offen bleibt, was bei Eigentum gilt, das vor langer Zeit durch Raub entstand."]
+  staat-hume-vertrag: ["Was wendet Hume gegen die Vertragstheorie ein?", "Kaum ein Staat ist durch einen Vertrag entstanden, fast alle beruhen auf Eroberung oder Gewohnheit. Auch eine stillschweigende Zustimmung lässt Hume nicht gelten. Wer schlafend auf ein Schiff gebracht wurde, stimmt dem Kapitän nicht zu, nur weil er nicht ins Meer springt. Wir gehorchen, weil eine Gesellschaft ohne Regierung nicht bestehen kann."]
 ---
 
 ## Worum es geht
@@ -20,7 +20,7 @@ Politische Philosophie fragt, warum Menschen überhaupt gehorchen sollen und wie
 
 ## Gemeinschaft als Ursprung
 
-**Standpunkt:** Der Staat ist etwas Natürliches. Nur in ihm kann der Mensch gut leben.
+**Standpunkt:** Niemand wächst allein auf. Sprache, Können und Gerechtigkeit lernen wir von anderen und mit anderen. Aristoteles nennt den Menschen deshalb von Natur aus ein politisches Lebewesen. Der Staat ist dann kein Vertrag, den Einzelne zu ihrem Vorteil schließen. Er ist die Gemeinschaft, in der ein gutes Leben überhaupt erst möglich wird, und muss seine Bürger auch zu guten Bürgern erziehen.
 
 **Vertreter:** [Platon](../personen/philosophie/platon.qmd) (*Politeia*), [Aristoteles](../personen/philosophie/aristoteles.qmd) (*Politik*); in der Gegenwart der Kommunitarismus (Michael Sandel, Charles Taylor)
 
@@ -34,7 +34,7 @@ Politische Philosophie fragt, warum Menschen überhaupt gehorchen sollen und wie
 
 ## Vertragstheorien
 
-**Standpunkt:** Der Staat ist ein Werk von Menschen und braucht ihre Zustimmung. Der *Naturzustand* ist ein Gedankenexperiment: Wie wäre es ohne Staat?
+**Standpunkt:** Wenn alle Menschen frei und gleich sind, warum darf dann einer dem anderen befehlen? Weder Gott noch die Natur haben Könige eingesetzt, sagen die Vertragstheorien. Der Staat ist ein Werk von Menschen, und rechtmäßig ist er nur, wenn vernünftige Menschen ihm zustimmen könnten. Um das zu prüfen, denkt man ihn weg: Was würde im *Naturzustand* fehlen? Von der Antwort hängt ab, wie viel Macht der Staat bekommt.
 
 | | [Hobbes](../personen/philosophie/hobbes.qmd) | [Locke](../personen/philosophie/locke.qmd) | Rousseau |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Aufklärung
 
-**Standpunkt:** Jeder soll selbst denken. Autoritäten müssen sich vor der Vernunft rechtfertigen.
+**Standpunkt:** Lange galt etwas als wahr, weil die Kirche, der König oder ein altes Buch es sagte. Die Aufklärung verlangt Gründe. Kant nennt sie den Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit: Der Verstand fehlt uns nicht, nur der Mut, ihn ohne fremde Leitung zu gebrauchen. Damit das gelingt, braucht es Öffentlichkeit, also die Freiheit, laut zu widersprechen.
 
 **Vertreter:** Voltaire, Montesquieu (Gewaltenteilung, *Vom Geist der Gesetze*, 1748), Lessing, Moses Mendelssohn, [Immanuel Kant](../personen/philosophie/kant.qmd)
 
@@ -73,7 +73,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Liberalismus
 
-**Standpunkt:** Die Freiheit des Einzelnen kommt zuerst. Der Staat muss jede Einschränkung begründen.
+**Standpunkt:** Menschen haben verschiedene Vorstellungen vom guten Leben, und keine davon darf der Staat allen aufzwingen. Die Freiheit des Einzelnen kommt deshalb zuerst. Begründen muss sich nicht, wer frei sein will, sondern wer die Freiheit einschränkt. Grundrechte, geteilte Gewalten und Gesetze schützen dabei auch vor der Mehrheit, denn auch sie kann unterdrücken.
 
 **Vertreter:** [John Locke](../personen/philosophie/locke.qmd), Wilhelm von Humboldt, [John Stuart Mill](../personen/philosophie/mill.qmd), Isaiah Berlin
 
@@ -89,7 +89,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Marxismus
 
-**Standpunkt:** Geschichte ist eine Geschichte von Klassenkämpfen. Der Kapitalismus entfremdet Menschen von ihrer Arbeit.
+**Standpunkt:** Wer verstehen will, wie eine Gesellschaft denkt, muss sehen, wie sie arbeitet und wem Land, Maschinen und Fabriken gehören. Zwischen Besitzenden und denen, die für sie arbeiten, besteht ein Gegensatz. Er treibt nach Marx die Geschichte voran. Im Kapitalismus verkaufen Menschen ihre Arbeitskraft, und das Ergebnis tritt ihnen als fremde Macht gegenüber. Diese *Entfremdung* lässt sich nur überwinden, wenn sich das Eigentum ändert.
 
 **Vertreter:** [Karl Marx](../personen/philosophie/marx.qmd), Friedrich Engels
 
@@ -107,7 +107,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Kritische Theorie
 
-**Standpunkt:** Philosophie soll die Gesellschaft nicht nur beschreiben, sondern zeigen, wo sie Menschen unfrei macht.
+**Standpunkt:** Warum wehren sich Menschen nicht, obwohl es ihnen besser gehen könnte? Marx hatte eine Revolution erwartet, stattdessen kam in Deutschland der Faschismus. Die Kritische Theorie sucht den Grund auch in Kultur, Familie und Denken: Unfreiheit wirkt am stärksten, wenn man sie für normal hält. Philosophie soll die Gesellschaft deshalb nicht nur beschreiben. Sie soll zeigen, wo sie hinter dem zurückbleibt, was möglich wäre.
 
 **Vertreter:** Max Horkheimer, [Theodor W. Adorno](../personen/philosophie/adorno.qmd), Herbert Marcuse, [Jürgen Habermas](../personen/philosophie/habermas.qmd), Axel Honneth
 
@@ -123,7 +123,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Machtkritik
 
-**Standpunkt:** Macht sitzt nicht nur im Parlament. Sie steckt in Schulen, Kliniken, Wörtern und Gewohnheiten und bestimmt, was als normal gilt.
+**Standpunkt:** Bei Macht denken wir an Verbote und an Menschen, die sie besitzen. Foucault schaut auf das, was unauffällig wirkt: Noten, Akten, Untersuchungen, Stundenpläne. In Schulen, Kliniken und Gefängnissen entsteht so ein Wissen darüber, wer *normal* ist und wer nicht. Macht unterdrückt dann nicht nur, sie formt uns. Am Ende überwachen wir uns selbst.
 
 **Vertreter:** [Michel Foucault](../personen/philosophie/foucault.qmd), Judith Butler
 
@@ -139,7 +139,7 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Politische Theorie
 
-**Standpunkt:** Politik ist mehr als Verwalten und Herrschen. Sie geschieht, wo Menschen öffentlich miteinander reden und handeln.
+**Standpunkt:** Die totalitären Staaten wollten Menschen austauschbar machen. Arendt setzt dagegen, dass jeder Mensch verschieden ist und mit jedem etwas Neues beginnen kann. Politik entsteht, wo diese Verschiedenen öffentlich miteinander reden und handeln. Sie ist deshalb mehr als Verwalten oder Herrschen. Macht hat niemand allein. Sie entsteht, wenn Menschen gemeinsam handeln, und verschwindet, wenn sie auseinandergehen.
 
 **Vertreterin:** [Hannah Arendt](../personen/philosophie/arendt.qmd)
 
@@ -153,9 +153,9 @@ Auszüge aus Rousseau gehören zum [NRW-Abitur 2029](../quellen.qmd). **Kritik:*
 
 ## Gerechtigkeit heute
 
-- **[John Rawls](../personen/philosophie/rawls.qmd)** (*Eine Theorie der Gerechtigkeit*, 1971): Hinter dem *Schleier des Nichtwissens* würden wir gleiche Grundfreiheiten wählen. Ungleichheiten sind nur erlaubt, wenn sie den Schwächsten nützen.
-- **[Robert Nozick](../personen/philosophie/nozick.qmd)** (*Anarchie, Staat, Utopia*, 1974): Wer sein Eigentum rechtmäßig erworben hat, dem darf der Staat es nicht zur Umverteilung nehmen.
-- **[Martha Nussbaum](../personen/philosophie/nussbaum.qmd)** (*Die Grenzen der Gerechtigkeit*, 2006): Gerecht ist eine Gesellschaft, die allen ein Mindestmaß an Fähigkeiten sichert. Auszüge gehören zum NRW-Abitur 2029.
+- **[John Rawls](../personen/philosophie/rawls.qmd)** (*Eine Theorie der Gerechtigkeit*, 1971): Gerecht sind die Regeln, die wir wählen würden, wenn niemand seine eigene Stellung kennt. Hinter diesem *Schleier des Nichtwissens* würden wir gleiche Grundfreiheiten sichern. Ungleichheiten ließen wir nur zu, wenn alle faire Chancen haben und auch die Schwächsten davon profitieren.
+- **[Robert Nozick](../personen/philosophie/nozick.qmd)** (*Anarchie, Staat, Utopia*, 1974): Man darf nicht nur auf das Ergebnis schauen, sondern muss fragen, wie es zustande kam. Wer sein Eigentum ohne Betrug und Zwang erworben hat, hat ein Recht darauf. Nimmt der Staat davon etwas, um es umzuverteilen, zwingt er ihn nach Nozick, für andere zu arbeiten.
+- **[Martha Nussbaum](../personen/philosophie/nussbaum.qmd)** (*Die Grenzen der Gerechtigkeit*, 2006): Gleich viel Geld hilft nicht jedem gleich viel, zum Beispiel jemandem im Rollstuhl vor einer Treppe. Man muss fragen, was Menschen wirklich tun und sein können. Gerecht ist eine Gesellschaft erst, wenn sie allen ein Mindestmaß an solchen Fähigkeiten sichert, auch denen, die nichts zurückgeben können. Auszüge gehören zum NRW-Abitur 2029.
 
 ::: {.mehr titel="Torte, Basketball und Fähigkeiten"}
 **Das Gedankenexperiment:** Ihr teilt eine Torte, und wer schneidet, bekommt das letzte Stück. Er wird gerecht schneiden. So wirkt der *Schleier des Nichtwissens*: Weil ich auch der Ärmste sein könnte, sorge ich vor.

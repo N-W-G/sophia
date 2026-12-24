@@ -9,8 +9,8 @@ person:
   orte: "Athen, Rom, Nikopolis"
   epoche: antike
   richtungen: [stoa]
-  kurz: "Unterscheide, was du ändern kannst und was nicht. Glücklich macht allein ein vernünftiger, guter Charakter."
-  abstract: "Die Stoa ist eine Philosophenschule, die Zenon von Kition um 300 v. Chr. in Athen gründete. Ausgebaut hat sie vor allem Chrysipp. Bekannt sind heute drei Stoiker der römischen Kaiserzeit: der Politiker Seneca, der ehemalige Sklave Epiktet und der Kaiser Mark Aurel. Nur die Tugend ist gut, alles andere ist gleichgültig. Die Welt wird von einer Vernunft gelenkt, dem *Logos*. Weil alle Menschen an ihr teilhaben, sind alle Bürger einer gemeinsamen Welt."
+  kurz: "Du kannst nicht bestimmen, was dir geschieht, wohl aber, wie du darüber urteilst und was du tust. Darin, und nicht in Besitz oder Glück, liegt das gute Leben."
+  abstract: "Wer sein Glück an Gesundheit, Geld oder Ansehen hängt, kann es jeden Tag verlieren. Die Stoiker suchen deshalb etwas, das uns niemand nehmen kann, und finden es in der eigenen Haltung. Ein Unfall steht nicht in unserer Macht, unser Urteil darüber schon. Wirklich gut ist allein die *Tugend*, also ein vernünftiger, gerechter Charakter. Gesundheit darf man vorziehen, glücklich macht sie nicht. Dahinter steht ein Bild der Welt: Alles ist von einer göttlichen Vernunft durchzogen, dem *Logos*. Nach der Natur zu leben, heißt deshalb, nach der Vernunft zu leben. Weil alle Menschen an ihr teilhaben, sind sie Bürger einer gemeinsamen Welt, ob Sklave oder Kaiser. Gegründet hat die Schule Zenon von Kition um 300 v. Chr. in Athen, Chrysipp baute sie aus. Am bekanntesten sind heute Seneca, Epiktet und Mark Aurel. Gegen sie spricht, dass Trauer um einen geliebten Menschen kein Denkfehler ist und dass man manches Unrecht ändern muss, statt es zu ertragen."
   werke:
     - titel: "Epiktet: Handbüchlein der Moral"
       jahr: "um 125"
@@ -30,15 +30,15 @@ person:
     - {name: "Epikur", art: kritik, text: "Sucht ebenfalls Seelenruhe, aber durch Lust und Rückzug statt durch Pflicht."}
     - {name: "Augustinus", art: kritik, text: "Niemand macht sich aus eigener Kraft glücklich, dazu braucht es Gnade."}
 karten:
-  stoa-macht: ["Was unterscheidet Epiktet als Erstes?", "Was in unserer Macht steht (Urteile, Wünsche, Handeln) und was nicht (Körper, Besitz, Ruf, Tod)."]
-  stoa-urteil: ["Was beunruhigt nach Epiktet die Menschen?", "Nicht die Dinge selbst, sondern ihre Urteile über die Dinge."]
-  stoa-gut: ["Was ist für die Stoiker allein gut?", "Die Tugend. Gesundheit und Reichtum darf man vorziehen, zum Glück braucht man sie nicht."]
-  stoa-drei: ["Welche drei Stoiker der römischen Kaiserzeit sollte man kennen?", "Seneca (Politiker), Epiktet (ehemaliger Sklave), Mark Aurel (Kaiser)."]
+  stoa-macht: ["Was unterscheidet Epiktet als Erstes?", "Was in unserer Macht steht und was nicht. In unserer Macht stehen Urteil, Streben und Handeln, nicht aber Körper, Besitz, Ruf und Tod. Wer das Zweite erzwingen will, wird unglücklich. Für eine Prüfung kann ich lernen, über die Note entscheiden andere. Epiktet will also nicht, dass wir aufgeben, sondern dass wir uns auf das Richtige richten."]
+  stoa-urteil: ["Was beunruhigt nach Epiktet die Menschen?", "Nicht die Dinge selbst, sondern ihre Urteile über die Dinge. Dieselbe Kritik verletzt den einen und hilft dem anderen, je nachdem, was er darüber denkt. Weil Urteile sich prüfen lassen, kann man an der eigenen Unruhe arbeiten. Darauf beruft sich heute die kognitive Verhaltenstherapie. Sie leugnet damit nicht, dass Schlimmes geschieht."]
+  stoa-gut: ["Was ist für die Stoiker allein gut?", "Die Tugend, also ein vernünftiger und gerechter Charakter. Gut ist nur, was immer nützt. Reichtum kann auch schaden, wenn ein schlechter Mensch ihn hat. Gesundheit und Geld heißen deshalb *gleichgültig*, dürfen aber vorgezogen werden. Aristoteles sah das anders: Ein Mindestmaß an äußeren Gütern gehöre zum Glück dazu."]
+  stoa-drei: ["Welche drei Stoiker der römischen Kaiserzeit sollte man kennen?", "Seneca, den Politiker und Erzieher Neros, Epiktet, den freigelassenen Sklaven, und Mark Aurel, den Kaiser. Dass drei Menschen aus so verschiedenen Lagen dieselbe Lehre vertreten, passt zu ihr: Auf Rang und Besitz kommt es nicht an. Bei Seneca fragte man schon in der Antike, wie sein großer Reichtum dazu passt."]
 karten2:
-  stoa-apatheia: ["Was heißt *Apatheia* in der Stoa?", "Freiheit von Leidenschaften, die auf falschen Urteilen beruhen. Nicht Gefühllosigkeit."]
-  stoa-kosmos: ["Was bedeutet Kosmopolitismus bei den Stoikern?", "Alle Menschen haben Anteil an der Vernunft und sind deshalb Bürger *einer* Welt."]
-  stoa-schicksal: ["Glauben die Stoiker an ein Schicksal?", "Ja, alles folgt aus Ursachen. Frei ist, wie wir uns dazu stellen."]
-  stoa-kritik: ["Nenne einen Einwand gegen die Stoa.", "Wer Unrecht innerlich hinnimmt, ändert es vielleicht nicht. Und Trauer um Freunde ist nicht bloß ein Denkfehler."]
+  stoa-apatheia: ["Was heißt *Apatheia* in der Stoa?", "Freiheit von Leidenschaften, die auf falschen Urteilen beruhen, etwa von Jähzorn, Gier oder Todesangst. Gefühllos wird der Weise dadurch nicht. Er kennt gute Regungen wie Freude, Vorsicht und wohlwollendes Wollen. Das heutige Wort *Apathie*, also Teilnahmslosigkeit, bedeutet daher fast das Gegenteil, denn Stoiker sollen sich für die Gemeinschaft einsetzen."]
+  stoa-kosmos: ["Was bedeutet Kosmopolitismus bei den Stoikern?", "Dass alle Menschen Bürger *einer* Welt sind, weil alle an der Vernunft teilhaben. Herkunft und Stand entscheiden nicht darüber, wie viel jemand wert ist. Seneca fordert deshalb, Sklaven als Menschen zu behandeln. Die Sklaverei selbst griff er nicht an. Der Gedanke wirkte weiter bis zu Kants Weltbürgertum und zu den Menschenrechten."]
+  stoa-schicksal: ["Glauben die Stoiker an ein Schicksal?", "Ja. Alles folgt aus Ursachen, und diese Ordnung ist vernünftig. Warum dann noch handeln? Chrysipp antwortet: Unser Handeln gehört selbst zu den Ursachen. Wer krank ist, wird vielleicht gerade dadurch gesund, dass er zum Arzt geht. Wie eine Walze rollt, wenn man sie anstößt, liegt auch an ihrer Form. So kommt es auch auf unseren Charakter an."]
+  stoa-kritik: ["Nenne einen Einwand gegen die Stoa.", "Wer Unrecht innerlich hinnimmt, ändert es vielleicht nicht, obwohl er könnte. Und Trauer um einen Freund ist kein Denkfehler, sondern zeigt, dass er uns wichtig war. Stoiker antworten auf das Erste: Gerechtes Handeln ist Pflicht, nur der Erfolg liegt nicht bei uns. Der zweite Einwand trifft sie härter."]
 ---
 
 ## Wer sie waren

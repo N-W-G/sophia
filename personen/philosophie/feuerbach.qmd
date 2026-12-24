@@ -10,8 +10,8 @@ person:
   orte: "Landshut, Berlin, Bruckberg, Nürnberg"
   epoche: 19-jahrhundert
   richtungen: [religionskritik, materialismus]
-  kurz: "Der Mensch hat sich Gott nach seinem eigenen Bild gemacht. Wer Gott verstehen will, muss den Menschen verstehen."
-  abstract: "Feuerbach begann als Schüler Hegels und wurde zum bekanntesten Religionskritiker seiner Zeit. In Gott verehrt der Mensch, was er selbst ist oder sein möchte: Vernunft, Güte, Liebe, unbegrenztes Leben. Er überträgt sein Wesen nach außen und macht sich dabei klein (*Projektion*). Diese Kräfte soll er zurückholen. Aus Theologie wird Anthropologie, aus der Liebe zu Gott die Liebe zum Menschen."
+  kurz: "Was der Mensch in Gott verehrt, ist sein eigenes Wesen, das er für ein fremdes hält. Wer das durchschaut, kann den Menschen lieben, statt Gott."
+  abstract: "Was sagen Menschen, wenn sie von Gott sprechen? Er ist weise, gerecht und liebt. Feuerbach fällt auf, dass wir all das nur vom Menschen kennen. Als Einzelner bin ich darin begrenzt, die Menschheit als Ganze ist es nicht. Weil der Mensch das spürt, denkt er sich diese Eigenschaften ohne Grenzen und verlegt sie in ein Wesen außer sich. Er merkt nicht, dass er darin sich selbst begegnet. Das nennt man *Projektion*. Sie ist kein harmloser Irrtum, denn sie hat einen Preis: Was der Mensch Gott zuschreibt, spricht er sich selbst ab. Je reicher Gott, desto ärmer der Mensch. Feuerbach will den Inhalt der Religion deshalb nicht einfach verwerfen, sondern zurückholen. Dass Liebe göttlich ist, bleibt wahr, auch ohne einen Gott, der sie befiehlt. Aus der Lehre von Gott wird die Lehre vom Menschen, der nur im Verhältnis von Ich und Du ganz Mensch ist."
   werke:
     - titel: "Das Wesen des Christentums"
       jahr: "1841"
@@ -31,17 +31,17 @@ person:
     - {name: "Karl Barth", art: kritik, text: "Gibt ihm bei der *Religion* recht. Der Gott der Offenbarung sei aber gerade kein Wunschbild."}
     - {name: "Hans Küng", art: kritik, text: "Aus dem Wunsch nach Gott folgt weder, dass es ihn gibt, noch, dass es ihn nicht gibt.", beleg: "*Existiert Gott?*, 1978"}
 karten:
-  feuer-projektion: ["Was besagt die Projektionsthese?", "Der Mensch überträgt sein eigenes Wesen und seine Wünsche auf ein Wesen außerhalb und verehrt es als Gott."]
-  feuer-satz: ["Welchen Satz der Bibel kehrt Feuerbach um?", "Nicht Gott schuf den Menschen nach seinem Bild, sondern der Mensch schuf Gott nach seinem Bild (vgl. Gen 1,27)."]
-  feuer-arm: ["Warum macht Religion den Menschen nach Feuerbach arm?", "Alles Gute schreibt er Gott zu und sich selbst nur Schwäche. Je größer Gott, desto kleiner der Mensch."]
-  feuer-anthropologie: ["Was ist nach Feuerbach das Geheimnis der Theologie?", "Die Anthropologie: Aussagen über Gott sind in Wahrheit Aussagen über den Menschen."]
-  feuer-ziel: ["Was soll an die Stelle der Religion treten?", "Die Liebe zum Menschen. Aus „Gott ist die Liebe“ wird „Die Liebe ist göttlich“."]
+  feuer-projektion: ["Was besagt die Projektionsthese?", "Der Mensch löst sein eigenes Wesen, also Vernunft, Liebe und Wille, von seinen Grenzen und stellt es sich als selbstständiges Wesen gegenüber. Dieses verehrt er als Gott, ohne zu merken, dass es sein eigenes Bild ist. Das Wort „Projektion“ hat sich erst später dafür eingebürgert."]
+  feuer-satz: ["Welchen Satz der Bibel kehrt Feuerbach um?", "Gen 1,27: Gott schuf den Menschen nach seinem Bild. Feuerbach kehrt das um: Der Mensch schuf Gott nach seinem Bild. Deshalb verraten Gottesbilder etwas über die Menschen, die sie haben: über ihre Werte, ihre Zeit und ihre Wünsche."]
+  feuer-arm: ["Warum macht Religion den Menschen nach Feuerbach arm?", "„Um Gott zu bereichern, muß der Mensch arm werden.“ Güte, Kraft und Weisheit gehören dem Menschen. Schreibt er sie Gott zu, bleibt für ihn selbst nur Schwäche und Sünde, und er erbittet als Gnade zurück, was sein Eigenes ist. Die Projektion entfremdet ihn also von sich selbst."]
+  feuer-anthropologie: ["Was ist nach Feuerbach das Geheimnis der Theologie?", "Die Anthropologie, die Lehre vom Menschen. Sätze über Gott bleiben sinnvoll, sobald man sie richtig liest: „Gott ist barmherzig“ heißt, dass Barmherzigkeit für den Menschen etwas Höchstes ist. Feuerbach will Theologie also nicht nur widerlegen, sondern *übersetzen*."]
+  feuer-ziel: ["Was soll an die Stelle der Religion treten?", "Die Liebe zum Menschen. Im Satz „Gott ist die Liebe“ ist Gott das Subjekt, die Liebe nur eine Eigenschaft. Feuerbach tauscht beides: „Die Liebe ist göttlich.“ Sie ist aus sich selbst heilig und braucht keinen Gott, der sie befiehlt. So steht niemand mehr außerhalb, nur weil er anders glaubt."]
 karten2:
-  feuer-stufen: ["In welchen drei Schritten läuft die Projektion ab?", "1. Der Mensch erlebt seine Grenzen und wünscht sich mehr. 2. Er denkt sich ein Wesen ohne diese Grenzen. 3. Er vergisst, dass es sein Gedanke ist, und unterwirft sich ihm."]
-  feuer-gattung: ["Warum sind göttliche Eigenschaften für Feuerbach nicht einfach erfunden?", "Sie gehören der *Gattung* Mensch: Alle zusammen wissen und können immer mehr. Dem Einzelnen fehlen sie, deshalb sucht er sie bei Gott."]
-  feuer-einwand: ["Nenne den logischen Haupteinwand.", "Aus der Entstehung eines Glaubens folgt nichts über seine Wahrheit. Dass Gott den Wünschen entspricht, schließt nicht aus, dass es ihn gibt."]
-  feuer-unbequem: ["Welche biblische Beobachtung spricht gegen ein bloßes Wunschbild?", "Der Gott der Bibel fordert, widerspricht und richtet. Ein gekreuzigter Gott ist kein naheliegender Wunsch."]
-  feuer-atheist: ["Warum sah Feuerbach sich nicht nur als Verneiner?", "Er verneint Gott, um den Menschen zu bejahen. Aus Gottesfreunden sollen Menschenfreunde werden."]
+  feuer-stufen: ["In welchen drei Schritten läuft die Projektion ab?", "1. Der Mensch erlebt, dass er begrenzt ist, und ahnt zugleich, was Menschsein ohne diese Grenzen wäre. 2. Er stellt sich ein Wesen vor, das all das ganz besitzt. 3. Er vergisst, dass es seine Vorstellung ist, und tritt ihm als armer, abhängiger Mensch gegenüber."]
+  feuer-gattung: ["Warum sind göttliche Eigenschaften für Feuerbach nicht einfach erfunden?", "Sie gehören der *Gattung*, der Menschheit im Ganzen: Alle zusammen wissen und können immer mehr, und sie sterben nicht mit dem Einzelnen. Der spürt, dass er dahinter zurückbleibt, und sucht das Fehlende bei Gott. Falsch ist also nicht der Inhalt, sondern der Ort, an den er ihn verlegt."]
+  feuer-einwand: ["Nenne den logischen Haupteinwand.", "Aus der *Entstehung* eines Glaubens folgt nichts über seine *Wahrheit*. Dass Gott unseren Wünschen entspricht, macht ihn verdächtig, schließt ihn aber nicht aus. Auch für Wasser haben wir einen Durst. Feuerbach zeigt, wie Glaube ohne Gott entstehen *könnte*, nicht dass er so entstanden ist."]
+  feuer-unbequem: ["Welche biblische Beobachtung spricht gegen ein bloßes Wunschbild?", "Der Gott der Bibel fordert, widerspricht und richtet, und die Propheten wehren sich gegen ihren Auftrag. Dass Gott am Kreuz stirbt, war für Zeitgenossen eine Torheit (1 Kor 1,23). Feuerbach könnte antworten: Auch darin zeigt sich ein Wunsch, nämlich dass Gott mit uns leidet."]
+  feuer-atheist: ["Warum sah Feuerbach sich nicht nur als Verneiner?", "Er verneint Gott, um den Menschen zu bejahen. Aus Gottesfreunden sollen Menschenfreunde werden, aus Betern Arbeiter, aus Kandidaten des Jenseits Studenten des Diesseits. Was Menschen an Hoffnung und Kraft auf den Himmel richten, soll dem Leben hier zugutekommen."]
 ---
 
 ## Leben

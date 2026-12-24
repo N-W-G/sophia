@@ -10,8 +10,8 @@ person:
   orte: "Wiefelstede, Marburg"
   epoche: moderne
   richtungen: [moderne-theologie, existenzphilosophie]
-  kurz: "Die Bibel spricht in Bildern eines alten Weltbilds. Man muss sie nicht streichen, sondern fragen, was sie über unser Leben sagen."
-  abstract: "Bultmann war Professor für Neues Testament in Marburg. Er fordert die *Entmythologisierung*: Das Neue Testament rechnet mit Himmel, Hölle, Geistern und Wundern, heutige Menschen nicht. Deshalb legt er die Texte *existenzial* aus, also als Aussagen darüber, wie ich mich selbst verstehe. Entscheidend ist nicht, was damals geschah, sondern die Verkündigung, die mich heute trifft."
+  kurz: "Das Neue Testament spricht in Bildern eines vergangenen Weltbilds. Bultmann streicht sie nicht, sondern fragt, wie ein Mensch sich in ihnen selbst versteht."
+  abstract: "Himmel, Hölle, Dämonen und Wunder gehören zu einem Weltbild, das heute niemand mehr teilt. Muss man es annehmen, um Christ zu sein? Bultmann sagt Nein. Der *Mythos* will gar nicht die Welt erklären. In ihm drückt der Mensch aus, dass er nicht Herr seines Lebens ist. Darum soll man ihn weder wörtlich nehmen noch streichen, sondern *existential* auslegen: Welches Verständnis meines eigenen Lebens bietet mir der Text an? Diese Auslegung nennt er *Entmythologisierung*. Mit Begriffen Heideggers findet er zwei Möglichkeiten. Der Mensch ohne Glauben sucht Sicherheit in dem, worüber er verfügt, und verfällt so der Vergangenheit und der Angst. Der Glaubende gibt diese Sicherheit auf und lebt aus dem, was Gott ihm schenkt. Dazu kommt er nicht durch Nachdenken, sondern durch die Verkündigung (*Kerygma*). In ihr trifft ihn das Kreuz als Gottes Gericht und Befreiung, hier und heute."
   werke:
     - titel: "Neues Testament und Mythologie"
       jahr: "Vortrag 1941"
@@ -29,14 +29,14 @@ person:
     - {name: "Karl Barth", art: kritik, text: "Gott müsse sagen dürfen, was er will, auch wenn es nicht in unser Selbstverständnis passt.", beleg: "*Rudolf Bultmann. Ein Versuch, ihn zu verstehen*, 1952"}
     - {name: "Dorothee Sölle", art: kritik, text: "Übernimmt seine Frage, will aber nicht nur den Einzelnen, sondern auch die Gesellschaft befreien."}
 karten:
-  bultm-entmyth: ["Was ist Entmythologisierung?", "Mythische Aussagen der Bibel nicht streichen, sondern auslegen: Was sagen sie über das Leben des Menschen vor Gott?"]
-  bultm-weltbild: ["Welches Weltbild hat das Neue Testament nach Bultmann?", "Drei Stockwerke: Himmel oben, Erde in der Mitte, Hölle unten, mit Engeln und Dämonen, die eingreifen."]
-  bultm-kerygma: ["Was ist das *Kerygma*?", "Die Verkündigung, die mich anredet und zur Entscheidung ruft."]
-  bultm-auferstehung: ["Wie versteht Bultmann die Auferstehung?", "Nicht als feststellbares Ereignis, sondern als Glauben daran, dass das Kreuz Heil bedeutet. Jesus sei *ins Kerygma auferstanden*."]
+  bultm-entmyth: ["Was ist Entmythologisierung?", "Eine Methode der Auslegung, kein Streichen. Der Mythos redet vom Jenseitigen, als wäre es ein Stück Diesseits, etwa ein Ort über den Wolken. Man soll fragen, welches Verständnis des menschlichen Lebens sich darin ausspricht. Übrig bleibt die Frage, vor die mich der Text stellt."]
+  bultm-weltbild: ["Welches Weltbild hat das Neue Testament nach Bultmann?", "Ein mythisches mit drei Stockwerken: oben der Himmel, in der Mitte die Erde, unten die Hölle. Götter, Engel und Dämonen greifen in Natur und Seele ein. Bultmann hält das nicht für christlich, sondern für die allgemeine Vorstellung der Zeit. Deshalb gehört es auch nicht zum Glauben."]
+  bultm-kerygma: ["Was ist das *Kerygma*?", "Griechisch für Verkündigung. Gemeint ist kein Bericht über Vergangenes, sondern eine Anrede: Sie sagt mir Kreuz und Auferstehung als Gottes Tat *für mich* zu und verlangt eine Entscheidung. Erst in diesem Hören ereignet sich nach Bultmann Heil."]
+  bultm-auferstehung: ["Wie versteht Bultmann die Auferstehung?", "Nicht als feststellbares Ereignis der Geschichte, denn ein beglaubigtes Wunder könnte keinen Glauben begründen. Auferstehung drückt aus, dass das Kreuz Gottes rettende Tat ist. Christus begegnet im Wort der Predigt. Der Formel, Jesus sei „ins Kerygma auferstanden“, stimmte er 1960 zu, wenn man sie richtig verstehe: Er ist in der Verkündigung wirklich gegenwärtig."]
 karten2:
-  bultm-existenzial: ["Was fragt die existenziale Interpretation?", "Welches Verständnis meines eigenen Daseins mir der Text anbietet."]
-  bultm-einwand: ["Nenne einen Einwand gegen Bultmann.", "Der Glaube wird zur Sache des Einzelnen im Augenblick. Geschichte, Gemeinschaft und der wirkliche Jesus drohen zu verschwinden."]
-  bultm-kaesemann: ["Was hielt sein Schüler Ernst Käsemann dagegen?", "Man muss nach dem historischen Jesus fragen, sonst weiß man nicht, *wen* man verkündigt."]
+  bultm-existenzial: ["Was fragt die existenziale Interpretation?", "Sie fragt nicht zuerst, was damals geschah, sondern welche Möglichkeit zu leben der Text mir eröffnet. Paulus’ Wort „Fleisch“ meint dann nicht den Körper, sondern ein Leben, das sich auf Verfügbares verlässt. „Glaube“ heißt, diese Sicherheit loszulassen."]
+  bultm-einwand: ["Nenne einen Einwand gegen Bultmann.", "Der Glaube schrumpft auf die Entscheidung des Einzelnen im Augenblick. Geschichte, Gemeinschaft, Natur und politische Verhältnisse geraten aus dem Blick. Außerdem bleibt unklar, warum Bultmann das „Handeln Gottes“ selbst nicht auch für Mythos hält."]
+  bultm-kaesemann: ["Was hielt sein Schüler Ernst Käsemann dagegen?", "Das Kerygma verkündigt keinen beliebigen Christus, sondern den irdischen Jesus. Wer nichts über ihn wissen will, kann nicht mehr prüfen, ob die Verkündigung zu ihm passt. Dann wird Christus selbst zum Mythos. Mit diesem Vortrag von 1953 begann die neue Frage nach dem historischen Jesus."]
 ---
 
 ## Leben
@@ -63,7 +63,7 @@ Liberale Theologen hatten die Wunder einfach gestrichen und nur die Moral behalt
 |---|---|
 | Der Teufel verführt. | Das Böse ist mächtiger als mein guter Wille. |
 | Jesus kommt auf den Wolken wieder. | Mein Leben steht jetzt vor einer Entscheidung. |
-| Christus ist auferstanden. | Ich kann aus Vertrauen leben statt aus Angst. |
+| Christus ist auferstanden. | Das Kreuz ist nicht das Ende, sondern Gottes Zusage an mich. Darum muss ich mein Leben nicht selbst sichern. |
 
 ::: {.mehr titel="Genauer: Glaube und Sicherheit"}
 Wer Wunder als Beweise braucht, sucht Sicherheit und nicht Gott. Bultmann sieht sich darin als Schüler Luthers: So wie gute Werke niemanden retten, so auch kein gesichertes Wissen. Glauben heißt, sich selbst loszulassen und offen für die Zukunft zu werden.

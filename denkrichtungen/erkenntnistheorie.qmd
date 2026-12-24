@@ -2,16 +2,16 @@
 title: "Erkenntnistheorie"
 subtitle: "Was können wir wissen, und woher?"
 karten:
-  erk-rationalismus: ["Was behauptet der Rationalismus?", "Sicheres Wissen stammt aus der Vernunft, nicht aus den Sinnen. Vertreter: Descartes, Spinoza, Leibniz."]
-  erk-empirismus: ["Was behauptet der Empirismus?", "Alle Erkenntnis beginnt mit der Erfahrung; der Geist ist anfangs leer. Vertreter: Locke, Berkeley, Hume."]
-  erk-cogito: ["Wie kommt Descartes zu einer ersten Gewissheit?", "Durch methodischen Zweifel: Er bezweifelt alles. Sicher bleibt, dass er denkt und deshalb existiert (*cogito, ergo sum*)."]
-  erk-falsifikation: ["Was fordert Poppers Falsifikationismus?", "Wissenschaftliche Sätze müssen an der Erfahrung scheitern können. Man kann sie nie beweisen, nur widerlegen oder vorläufig bewähren."]
+  erk-rationalismus: ["Was behauptet der Rationalismus?", "Sicheres Wissen stammt aus der Vernunft, nicht aus den Sinnen. Vorbild ist die Mathematik: Dass die Winkelsumme im ebenen Dreieck 180 Grad beträgt, weiß man durch Beweis und nicht durch Nachmessen. Grundbegriffe gelten als angeboren. Vertreter: Descartes, Spinoza, Leibniz. Empiristen fragen, warum Kinder davon dann nichts wissen."]
+  erk-empirismus: ["Was behauptet der Empirismus?", "Alle Erkenntnis beginnt mit der Erfahrung, der Geist ist anfangs leer. Wie eine Ananas schmeckt, weiß nur, wer sie gekostet hat. Vertreter: Locke, Berkeley, Hume. Hume denkt den Ansatz zu Ende: Auch von einer notwendigen Ursache haben wir keinen Eindruck. So stellt der Empirismus am Ende sogar Naturgesetze infrage."]
+  erk-cogito: ["Wie kommt Descartes zu einer ersten Gewissheit?", "Er bezweifelt absichtlich alles, was sich bezweifeln lässt: die Sinne, die Außenwelt, sogar die Mathematik, denn ein böser Geist könnte ihn täuschen. Aber wer getäuscht wird, der denkt, und wer denkt, muss da sein. *Cogito, ergo sum*. Sicher ist damit nur das denkende Ich, noch nicht der Körper und nicht die Welt."]
+  erk-falsifikation: ["Was fordert Poppers Falsifikationismus?", "Wissenschaftliche Sätze müssen an der Erfahrung scheitern können. Eine Theorie, die zu jedem Ergebnis passt, sagt nichts. Beweisen kann man sie nie, sie bewährt sich nur, solange strenge Tests sie nicht widerlegen. Kuhn wendet ein, dass Forschende bei einem Widerspruch meist zuerst den Versuch bezweifeln und nicht die Theorie."]
 karten2:
-  erk-induktion: ["Was ist das Induktionsproblem?", "Aus noch so vielen Einzelfällen folgt nicht logisch ein allgemeines Gesetz (Hume). Wir erwarten Regelmäßigkeit aus Gewohnheit."]
-  erk-paradigma: ["Was ist ein Paradigma bei Thomas Kuhn?", "Das gemeinsame Muster aus Theorien, Methoden und Beispielen, in dem Forschung stattfindet. In Revolutionen löst eines das andere ab."]
-  erk-feyerabend: ["Was meint Feyerabend mit „Anything goes“?", "Es gibt keine Methode, die für alle Fälle gilt. Fortschritt entstand oft durch Regelbruch (*Wider den Methodenzwang*)."]
-  erk-skepsis: ["Wozu dient der Zweifel bei den antiken Skeptikern, wozu bei Descartes?", "Skeptiker: Er führt zur Enthaltung vom Urteil und zur Seelenruhe. Descartes: Er ist ein Mittel, um Gewissheit zu finden."]
-  erk-konsens: ["Woran bindet Habermas die Wahrheit?", "An Verständigung: Als wahr darf gelten, worauf sich alle in einem herrschaftsfreien Gespräch einigen könnten."]
+  erk-induktion: ["Was ist das Induktionsproblem?", "Aus noch so vielen Einzelfällen folgt nicht logisch ein allgemeines Gesetz. Dass die Sonne bisher jeden Tag aufging, beweist nicht, dass sie es morgen tut. Wer sagt „Das hat sich doch immer bewährt“, setzt schon voraus, was er zeigen will. Nach Hume erwarten wir Regelmäßigkeit aus Gewohnheit, nicht aus Einsicht."]
+  erk-paradigma: ["Was ist ein Paradigma bei Thomas Kuhn?", "Das gemeinsame Muster aus Theorien, Methoden und Musterbeispielen, in dem eine Forschergruppe arbeitet. Es legt auch fest, welche Fragen überhaupt sinnvoll sind. Häufen sich ungelöste Probleme, kann eine Revolution es ablösen, etwa als sich das Bild der Erde als Planet durchsetzte. Umstritten ist, ob man dann noch von Fortschritt zur Wahrheit sprechen kann."]
+  erk-feyerabend: ["Was meint Feyerabend mit „Anything goes“?", "Dass es keine Methode gibt, die in allen Fällen gilt. Galilei vertrat die Bewegung der Erde, obwohl viele Beobachtungen damals dagegen sprachen, und hatte damit Erfolg. „Anything goes“ ist deshalb keine Einladung zur Beliebigkeit. Der Satz bleibt übrig, wenn jemand unbedingt *eine* Regel für die ganze Geschichte der Wissenschaft haben will."]
+  erk-skepsis: ["Wozu dient der Zweifel bei den antiken Skeptikern, wozu bei Descartes?", "Bei den antiken Skeptikern ist er ein Ziel für das Leben: Wer nicht mehr entscheiden muss, was wahr ist, findet Seelenruhe. Bei Descartes ist er ein Werkzeug auf Zeit. Er zweifelt an allem, um zu finden, was jedem Zweifel standhält. Der eine Zweifel will bleiben, der andere will sich überflüssig machen."]
+  erk-konsens: ["Woran bindet Habermas die Wahrheit?", "An Verständigung: Als wahr darf gelten, worauf sich alle in einem Gespräch ohne Zwang einigen könnten. Gemeint ist keine tatsächliche Mehrheit, denn die kann irren. Später schränkte Habermas das selbst ein: Auch eine bestens begründete Meinung kann falsch sein, denn die Welt richtet sich nicht nach unserer Einigung."]
 ---
 
 ## Worum es geht
@@ -20,7 +20,7 @@ Erkenntnistheorie untersucht Quellen, Reichweite und Grenzen des Wissens. Der Ha
 
 ## Skeptizismus
 
-**Standpunkt:** Sicheres Wissen ist nicht erreichbar oder zumindest nicht nachweisbar.
+**Standpunkt:** Zu fast jeder Behauptung gibt es eine Gegenbehauptung, die ähnlich gut begründet ist. Honig schmeckt dem Gesunden süß und dem Kranken bitter. Wer von beiden schmeckt richtig? Der Skeptizismus hält sicheres Wissen deshalb für nicht erreichbar oder jedenfalls nicht für nachweisbar. Die antiken Skeptiker empfahlen, sich des Urteils zu enthalten, und fanden darin Ruhe.
 
 **Vertreter:** Pyrrhon, Sextus Empiricus, teilweise [David Hume](../personen/philosophie/hume.qmd)
 
@@ -40,7 +40,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 ## Rationalismus
 
-**Standpunkt:** Verlässliches Wissen stammt aus der Vernunft. Manche Einsichten sind angeboren.
+**Standpunkt:** Die Sinne täuschen uns, zum Beispiel, wenn ein gerader Stab im Wasser geknickt aussieht. Mathematische Sätze gelten dagegen immer, ohne dass jemand nachmessen muss. Daran nehmen Rationalisten Maß: Verlässliches Wissen stammt aus der Vernunft. Ihre Grundbegriffe können wir nicht erst durch Beobachtung gelernt haben, sie müssen in uns angelegt sein.
 
 **Vertreter:** [René Descartes](../personen/philosophie/descartes.qmd), [Baruch de Spinoza](../personen/philosophie/spinoza.qmd), [Gottfried Wilhelm Leibniz](../personen/philosophie/leibniz.qmd)
 
@@ -54,7 +54,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 ## Empirismus
 
-**Standpunkt:** Der Geist ist bei der Geburt ein unbeschriebenes Blatt. Alles Wissen beginnt mit Erfahrung.
+**Standpunkt:** Woher sollte ein Kind etwas wissen, das es nie gesehen, gehört oder gespürt hat? Für Empiristen ist der Geist zu Beginn wie ein unbeschriebenes Blatt. Erst die Erfahrung schreibt darauf, und auch die schwierigsten Begriffe sind aus einfachen Eindrücken zusammengesetzt. Wer prüfen will, ob ein Begriff etwas taugt, fragt also: Aus welcher Erfahrung stammt er?
 
 **Vertreter:** [John Locke](../personen/philosophie/locke.qmd), George Berkeley, David Hume
 
@@ -70,7 +70,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 ## Transzendentalphilosophie
 
-**Standpunkt:** Erfahrung liefert den Stoff, der Verstand die Form. Wir erkennen die Dinge, wie sie uns erscheinen.
+**Standpunkt:** Rationalisten und Empiristen haben beide zur Hälfte recht. Ohne Sinne hätten wir keinen Stoff, ohne Verstand nur ein Durcheinander von Eindrücken. Kant kehrt die Blickrichtung um: Nicht unser Erkennen richtet sich nach den Dingen, die Dinge richten sich als Erscheinungen nach unserem Erkennen. Raum, Zeit und Ursache bringen wir mit. Deshalb können wir einiges vor aller Erfahrung wissen, aber nichts darüber, wie die Dinge an sich sind.
 
 **Vertreter:** [Immanuel Kant](../personen/philosophie/kant.qmd)
 
@@ -84,7 +84,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 ## Phänomenologie
 
-**Standpunkt:** Zurück zu den Sachen selbst: Man soll genau beschreiben, *wie* uns etwas gegeben ist, bevor man es erklärt.
+**Standpunkt:** Die Physik erklärt einen Ton als Schwingung der Luft. Was es heißt, eine Melodie zu *hören*, sagt sie damit nicht. Die Phänomenologie will zuerst genau beschreiben, wie uns etwas gegeben ist, bevor man es erklärt. „Zu den Sachen selbst“ lautet ihr Leitwort. Sie untersucht nicht Dinge ohne uns, sondern wie Dinge für jemanden erscheinen.
 
 **Vertreter:** Edmund Husserl, [Martin Heidegger](../personen/philosophie/heidegger.qmd), Edith Stein, Maurice Merleau-Ponty
 
@@ -100,7 +100,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 ## Pragmatismus
 
-**Standpunkt:** Was ein Gedanke bedeutet, zeigt sich an seinen praktischen Folgen. Wahr ist, was sich dauerhaft bewährt.
+**Standpunkt:** Manche Streitfragen drehen sich endlos im Kreis. Der Pragmatismus rät, zu prüfen, welchen Unterschied es praktisch macht, wenn die eine oder die andere Seite recht hat. Macht es keinen, ist der Streit leer. Denken ist für ihn kein Spiegel der Welt, sondern ein Werkzeug, um mit ihr zurechtzukommen. Wahr nennen wir, was sich dabei auf Dauer bewährt.
 
 **Vertreter:** Charles Sanders Peirce, William James, John Dewey, Richard Rorty
 
@@ -114,7 +114,7 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 
 ## Sprachphilosophie
 
-**Standpunkt:** Viele philosophische Probleme entstehen, weil wir unsere Sprache missverstehen. Also muss man zuerst die Sprache klären.
+**Standpunkt:** „Niemand ist im Zimmer“ sieht aus wie „Peter ist im Zimmer“, aber *Niemand* ist keine Person. Solche Ähnlichkeiten verführen uns, auch wenn wir nach *dem Nichts* oder *der Zeit* fragen. Die Sprachphilosophie will deshalb zuerst klären, wie Sätze funktionieren und was Wörter bedeuten. Manches alte Rätsel löst sich dann auf, anderes lässt sich erst jetzt genau stellen.
 
 **Vertreter:** Gottlob Frege, Bertrand Russell, [Ludwig Wittgenstein](../personen/philosophie/wittgenstein.qmd), John L. Austin
 
@@ -131,10 +131,10 @@ Das kannten schon die antiken Skeptiker. Hans Albert nannte es 1968 *Münchhause
 ## Wissenschaftstheorie
 
 | Person | Standpunkt | Werk |
-|---|---|---|
-| [Karl Popper](../personen/philosophie/popper.qmd) | Theorien lassen sich nur widerlegen, nie beweisen. | *Logik der Forschung* (1934) |
-| [Thomas S. Kuhn](../personen/philosophie/kuhn.qmd) | Wissenschaft verläuft in Paradigmen und Revolutionen. | *Die Struktur wissenschaftlicher Revolutionen* (1962) |
-| [Paul Feyerabend](../personen/philosophie/feyerabend.qmd) | Keine Methode gilt immer. | *Wider den Methodenzwang* (1975) |
+|-------|---------------|------|
+| [Karl Popper](../personen/philosophie/popper.qmd) | Eine Theorie behauptet etwas für alle Fälle, beobachten können wir aber nur einige. Beweisen lässt sie sich daher nie. Ein einziger Gegenfall kann sie jedoch widerlegen. Wissenschaftlich ist deshalb, was scheitern könnte. Fortschritt entsteht, wenn man mutig vermutet und dann ernsthaft nach Fehlern sucht. | *Logik der Forschung* (1934) |
+| [Thomas S. Kuhn](../personen/philosophie/kuhn.qmd) | Forschende stellen ihre Grundlagen selten infrage. Meist lösen sie Rätsel innerhalb eines gemeinsamen Musters, des Paradigmas. Erst wenn sich Unerklärtes häuft, kommt es zur Krise und schließlich zum Umbruch. Danach sieht man die Welt anders. Der Wechsel lässt sich nicht allein mit Beweisen erzwingen. | *Die Struktur wissenschaftlicher Revolutionen* (1962) |
+| [Paul Feyerabend](../personen/philosophie/feyerabend.qmd) | Hätten sich Forscher wie Galilei an die Regeln ihrer Zeit gehalten, wären sie nicht weitergekommen. Jede noch so gute Regel musste irgendwann gebrochen werden. Feyerabend fordert deshalb, viele Ansätze nebeneinander zuzulassen. Auch die Wissenschaft soll sich nicht zur einzigen Wahrheit erklären. | *Wider den Methodenzwang* (1975) |
 
 Feyerabend zeigt am Beispiel Galileis, dass die Wissenschaft vorankam, *weil* jemand gegen die Regeln verstieß. Die Kapitel 1, 2, 3 und 5 gehören im Leistungskurs zum NRW-Abitur 2029.
 
@@ -150,7 +150,7 @@ Feyerabend zeigt am Beispiel Galileis, dass die Wissenschaft vorankam, *weil* je
 
 ## Hermeneutik und Diskurs
 
-**Standpunkt:** Geistes- und Sozialwissenschaften erklären nicht nur, sie *verstehen*. Verstehen geschieht immer von einem eigenen Standort aus.
+**Standpunkt:** Warum ein Stein fällt, kann man mit einem Gesetz erklären. Warum jemand einen Abschiedsbrief schreibt, muss man *verstehen*. Darum geht es in der *Hermeneutik*, der Lehre vom Verstehen. Niemand versteht dabei von einem neutralen Punkt aus. Jeder bringt seine Zeit, seine Sprache und seine Erwartungen mit, und gerade ein guter Text kann sie verändern.
 
 **Vertreter:** Wilhelm Dilthey, Hans-Georg Gadamer (*Wahrheit und Methode*, 1960), [Jürgen Habermas](../personen/philosophie/habermas.qmd)
 

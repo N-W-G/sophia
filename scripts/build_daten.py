@@ -98,6 +98,9 @@ for pfad in [q for b in BEREICHE for q in sorted((WURZEL / "personen" / b).glob(
     p = meta.get("person")
     if not p:
         continue
+    # Kein Geburtsjahr veröffentlicht: Der Zeitstrahl beginnt dann mit dem ersten belegten Jahr (aktiv_ab)
+    if "aktiv_ab" in p:
+        p.setdefault("geboren", p["aktiv_ab"])
     fehlt = [f for f in PFLICHT if f not in p]
     if fehlt:
         fehler.append(f"{quelle}: es fehlt {', '.join(fehlt)}")

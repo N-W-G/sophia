@@ -2,16 +2,16 @@
 title: "Anthropologie"
 subtitle: "Was ist der Mensch?"
 karten:
-  anthro-dualismus: ["Was ist das Leib-Seele-Problem?", "Die Frage, wie Bewusstsein und Körper zusammenhängen. Der Dualismus nimmt zwei Substanzen an und muss erklären, wie sie aufeinander wirken."]
-  anthro-gehlen: ["Was meint Gehlen mit „Mängelwesen“?", "Dem Menschen fehlen Instinkte und Spezialorgane. Er gleicht das durch Handeln, Kultur und Institutionen aus."]
-  anthro-sartre: ["Was bedeutet „Die Existenz geht der Essenz voraus“?", "Der Mensch ist zuerst da und macht sich dann durch seine Entscheidungen zu dem, was er ist. Es gibt keine vorgegebene Natur (Sartre)."]
-  anthro-kompatibilismus: ["Was behauptet der Kompatibilismus?", "Freiheit und Determinismus sind vereinbar: Frei ist, wer tut, was er selbst will, auch wenn dieser Wille Ursachen hat."]
+  anthro-dualismus: ["Was ist das Leib-Seele-Problem?", "Die Frage, wie Bewusstsein und Körper zusammenhängen. Trete ich auf einen Nagel, spüre ich Schmerz, will ich winken, hebt sich der Arm. Für den Dualismus sind Geist und Körper zwei verschiedene Substanzen. Dann ist unklar, wie sie aufeinander wirken. Der Materialismus vermeidet das, muss aber erklären, warum Vorgänge im Gehirn sich nach etwas anfühlen."]
+  anthro-gehlen: ["Was meint Gehlen mit „Mängelwesen“?", "Verglichen mit Tieren fehlen dem Menschen Fell, Waffen und sichere Instinkte. Er wäre in der Natur verloren, wenn er sich nicht handelnd eine eigene Welt schüfe: Werkzeug, Sprache, Recht. Institutionen entlasten ihn, weil er nicht alles neu entscheiden muss. Kritisch ist, dass Gehlen daraus ableitet, der Mensch brauche vor allem feste Ordnung."]
+  anthro-sartre: ["Was bedeutet „Die Existenz geht der Essenz voraus“?", "Der Mensch ist zuerst da und macht sich dann durch sein Handeln zu dem, was er ist. Beim Werkzeug steht der Zweck vorher fest, beim Menschen nicht, denn für Sartre gibt es keinen Gott, der ihn geplant hat. Niemand kann sich also auf seine Natur herausreden."]
+  anthro-kompatibilismus: ["Was behauptet der Kompatibilismus?", "Freiheit und Determinismus passen zusammen. Frei bin ich, wenn ich tue, was ich selbst will, und mich niemand zwingt. Dass mein Wille Ursachen hat, etwa meinen Charakter, macht ihn nicht zu einem fremden. Kritiker fragen: Kann ich etwas dafür, wenn ich gar nicht anders wollen konnte?"]
 karten2:
-  anthro-plessner: ["Was ist exzentrische Positionalität bei Plessner?", "Der Mensch lebt nicht nur aus seiner Mitte heraus wie das Tier, sondern kann sich von außen betrachten."]
-  anthro-freiheit: ["Warum ist der Mensch nach Sartre „zur Freiheit verurteilt“?", "Er hat sich nicht selbst geschaffen, ist aber für alles verantwortlich, was er tut. Auch nicht zu wählen, ist eine Wahl."]
-  anthro-searle: ["Was soll Searles chinesisches Zimmer zeigen?", "Wer Zeichen nur nach Regeln verarbeitet, versteht sie nicht. Ein Programm allein hat also noch keinen Geist."]
-  anthro-scheler: ["Was bedeutet Weltoffenheit bei Max Scheler?", "Der Mensch ist nicht an Triebe und eine feste Umwelt gebunden. Durch den Geist kann er Dinge sachlich betrachten."]
-  anthro-beauvoir: ["Was meint de Beauvoir mit „Man kommt nicht als Frau zur Welt, man wird es“?", "Was als weiblich gilt, ist nicht naturgegeben, sondern wird durch Erziehung und Gesellschaft gemacht."]
+  anthro-plessner: ["Was ist exzentrische Positionalität bei Plessner?", "Das Tier lebt aus seiner Mitte heraus. Der Mensch tut das auch, kann aber zugleich neben sich stehen und sich zusehen. Deshalb schämt er sich, spielt Rollen und plant sein Leben. Weil er nie ganz mit sich eins ist, braucht er Kultur. Künstliches gehört also zu seiner Natur."]
+  anthro-freiheit: ["Warum ist der Mensch nach Sartre „zur Freiheit verurteilt“?", "Er hat sich nicht selbst geschaffen und die Freiheit nicht gewählt. Trotzdem ist er für alles verantwortlich, was er tut. Auch wer nichts entscheidet, entscheidet: Er lässt andere oder den Zufall bestimmen. Verurteilt ist er, weil es aus dieser Lage keinen Ausgang gibt."]
+  anthro-searle: ["Was soll Searles chinesisches Zimmer zeigen?", "Dass Zeichen zu verarbeiten noch kein Verstehen ist. Ein Mann ordnet chinesische Zeichen nach einem Regelbuch und gibt perfekte Antworten, ohne ein Wort zu verstehen. Genau das tut nach Searle ein Computerprogramm. Es hat Regeln, aber keine Bedeutung. Gegner antworten: Vielleicht versteht nicht der Mann, sondern das ganze System."]
+  anthro-scheler: ["Was bedeutet Weltoffenheit bei Max Scheler?", "Ein Tier ist an seine Umwelt gebunden: Es bemerkt, was es fressen kann oder fürchten muss. Der Mensch kann von seinen Trieben Abstand nehmen und fragen, was ein Ding an sich ist. Ein hungriger Mensch kann fasten. Scheler nennt ihn deshalb den „Neinsagenkönner“. Den Grund dafür sieht er im Geist, nicht in höherer Intelligenz."]
+  anthro-beauvoir: ["Was meint de Beauvoir mit „Man kommt nicht als Frau zur Welt, man wird es“?", "Dass der Körper nicht festlegt, was eine Frau sein soll. Was als weiblich gilt, etwa Sanftheit oder Verzicht, lernen Mädchen durch Erziehung, Vorbilder und Erwartungen. Der Mann gilt dabei als das Normale, die Frau als das Andere. Weil das gemacht ist, kann man es ändern. Biologische Unterschiede leugnet de Beauvoir nicht."]
 ---
 
 ## Worum es geht
@@ -21,12 +21,12 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 ## Klassische Bestimmungen
 
 | Person | Der Mensch ist … | Werk |
-|---|---|---|
-| [Aristoteles](../personen/philosophie/aristoteles.qmd) | ein vernunftbegabtes Gemeinschaftswesen | *Politik*, *Nikomachische Ethik* |
-| [Augustinus](../personen/christentum/augustinus.qmd) | auf Gott hin geschaffen und durch die Sünde verletzt | *Bekenntnisse* |
-| [Thomas Hobbes](../personen/philosophie/hobbes.qmd) | von Eigennutz und Furcht bestimmt | *Leviathan* (1651) |
-| [Jean-Jacques Rousseau](../personen/philosophie/rousseau.qmd) | von Natur gut, durch Gesellschaft verdorben | *Diskurs über die Ungleichheit* (1755) |
-| [Kant](../personen/philosophie/kant.qmd) | Naturwesen und zugleich freies Vernunftwesen | *Grundlegung* (1785) |
+|-------|---------------|------|
+| [Aristoteles](../personen/philosophie/aristoteles.qmd) | ein Wesen, das Sprache und Vernunft hat und deshalb mit anderen darüber reden kann, was gerecht ist. Allein könnte es gar nicht werden, was es ist. Der Mensch gehört darum von Natur aus in eine Gemeinschaft. | *Politik*, *Nikomachische Ethik* |
+| [Augustinus](../personen/christentum/augustinus.qmd) | ein Suchender. Er ist auf Gott hin geschaffen und bleibt unruhig, solange er sein Glück in anderem sucht. Weil sein Wille durch die Sünde verletzt ist, tut er oft nicht, was er eigentlich will, und braucht Gnade. | *Bekenntnisse* |
+| [Thomas Hobbes](../personen/philosophie/hobbes.qmd) | ein Wesen, das sich erhalten will und den Tod fürchtet. Böse ist er deshalb nicht. Ohne Staat muss aber jeder mit dem Angriff der anderen rechnen, und aus Vorsicht wird Krieg. | *Leviathan* (1651) |
+| [Jean-Jacques Rousseau](../personen/philosophie/rousseau.qmd) | von Natur aus friedlich, mit einem Sinn für sich selbst und Mitleid für andere. Erst das Leben im Vergleich mit anderen und das Eigentum machen ihn neidisch, eitel und abhängig. | *Diskurs über die Ungleichheit* (1755) |
+| [Kant](../personen/philosophie/kant.qmd) | ein Bürger zweier Welten. Als Naturwesen folgt er Trieben und Ursachen. Als Vernunftwesen kann er sich selbst ein Gesetz geben und danach handeln. Darauf beruht seine Würde. | *Grundlegung* (1785) |
 
 ::: {.mehr titel="Hobbes und Rousseau im Vergleich"}
 **Hobbes oder Rousseau?** Beide denken sich den Staat weg und fragen, was übrig bleibt. Hobbes hatte den Bürgerkrieg vor Augen und sieht Misstrauen: Auch wer friedlich ist, muss vorbeugend zuschlagen. Rousseau wirft ihm vor, den Menschen seiner Zeit in den Naturzustand zurückversetzt zu haben. Neid und Stolz entstünden erst, wenn Menschen sich vergleichen.
@@ -54,11 +54,11 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 ## Philosophische Anthropologie
 
-**Standpunkt:** Was den Menschen ausmacht, zeigt der Vergleich mit dem Tier.
+**Standpunkt:** Um 1920 wussten Biologie, Psychologie und Geschichte viel über den Menschen, aber niemand konnte sagen, was er im Ganzen ist. Die philosophische Anthropologie will dieses Wissen zusammenführen. Sie beginnt nicht bei Gott oder der reinen Vernunft, sondern beim Lebewesen Mensch und vergleicht es mit Pflanze und Tier.
 
-- **Max Scheler** (*Die Stellung des Menschen im Kosmos*, 1928): Der Mensch hat Geist und ist deshalb weltoffen.
-- **[Helmuth Plessner](../personen/philosophie/plessner.qmd)** (*Die Stufen des Organischen und der Mensch*, 1928): Der Mensch kann neben sich treten.
-- **[Arnold Gehlen](../personen/philosophie/gehlen.qmd)** (*Der Mensch*, 1940): Das Mängelwesen braucht Kultur und feste Institutionen. Gehlen war Mitglied der NSDAP; sein Lob der Institutionen wird auch deshalb kritisch gelesen.
+- **Max Scheler** (*Die Stellung des Menschen im Kosmos*, 1928): Ein Tier lebt in seiner Umwelt und bemerkt, was für seine Triebe wichtig ist. Der Mensch kann zu seinen Trieben Nein sagen und eine Sache um ihrer selbst willen betrachten. Diese Fähigkeit nennt Scheler Geist, und durch sie ist der Mensch *weltoffen*.
+- **[Helmuth Plessner](../personen/philosophie/plessner.qmd)** (*Die Stufen des Organischen und der Mensch*, 1928): Auch das Tier lebt aus einer Mitte, der Mensch weiß aber zusätzlich davon. Er kann neben sich treten und sich zusehen. Deshalb lebt er nicht einfach, er muss sein Leben führen.
+- **[Arnold Gehlen](../personen/philosophie/gehlen.qmd)** (*Der Mensch*, 1940): Dem Menschen fehlen Fell, Klauen und sichere Instinkte. In der bloßen Natur könnte dieses *Mängelwesen* nicht überleben. Es baut sich deshalb eine zweite Natur, die Kultur, und braucht feste Institutionen, die sein Verhalten verlässlich machen. Gehlen war Mitglied der NSDAP; sein Lob der Institutionen wird auch deshalb kritisch gelesen.
 
 ::: {.mehr titel="Beispiel und Kritik"}
 **Beispiel:** Ein Fohlen steht kurz nach der Geburt. Ein Menschenkind braucht etwa ein Jahr. Für Gehlen ist das der Schlüssel: Der Mensch kommt unfertig zur Welt und muss sich seine Umwelt erst bauen. Institutionen wie Ehe, Recht und Sitte *entlasten* ihn, weil er nicht alles jedes Mal neu entscheiden muss.
@@ -70,7 +70,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 ## Lebensphilosophie
 
-**Standpunkt:** Das Leben geht dem Denken voraus und lässt sich nicht vollständig in Begriffe fassen.
+**Standpunkt:** Begriffe halten fest, das Leben bewegt sich. Wer eine Melodie in einzelne Töne zerlegt, hört sie nicht mehr. So geht es nach Ansicht der Lebensphilosophie dem Verstand mit dem Leben überhaupt. Er ist selbst nur ein Teil davon und kann es deshalb nie ganz fassen. Erleben, Wille und Geschichte sind ursprünglicher als jede Theorie.
 
 **Vertreter:** [Friedrich Nietzsche](../personen/philosophie/nietzsche.qmd), Wilhelm Dilthey, Henri Bergson
 
@@ -84,7 +84,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 ## Existenzphilosophie
 
-**Standpunkt:** Der Mensch hat kein festes Wesen. Er muss wählen, wer er sein will.
+**Standpunkt:** Allgemeine Sätze über *den* Menschen sagen mir noch nicht, wie ich leben soll. Niemand kann an meiner Stelle entscheiden, lieben oder sterben. Die Existenzphilosophie beginnt deshalb beim Einzelnen, der sein Leben selbst übernehmen muss. Angst, Schuld und Tod gehören für sie nicht an den Rand. Sie zeigen, dass uns kein festes Wesen die Entscheidung abnimmt.
 
 **Vertreter:** [Søren Kierkegaard](../personen/philosophie/kierkegaard.qmd), [Martin Heidegger](../personen/philosophie/heidegger.qmd), [Karl Jaspers](../personen/philosophie/jaspers.qmd), [Jean-Paul Sartre](../personen/philosophie/sartre.qmd), [Simone de Beauvoir](../personen/philosophie/beauvoir.qmd), [Albert Camus](../personen/philosophie/camus.qmd)
 
@@ -102,7 +102,7 @@ Ist der Mensch ein besonderes Tier, ein denkendes Ding, ein Geschöpf Gottes ode
 
 ## Dialogphilosophie
 
-**Standpunkt:** Der Mensch wird erst durch andere zum Ich.
+**Standpunkt:** Descartes beginnt beim einsamen Ich, das denkt. Aber kein Kind sagt zuerst „Ich“. Es wird angesprochen, bevor es sprechen kann. Für die Dialogphilosophie steht deshalb am Anfang die Beziehung: Der Mensch wird erst am Du zum Ich. Den anderen kenne ich nicht schon, wenn ich viel über ihn weiß, sondern wenn ich ihm antworte.
 
 **Vertreter:** [Martin Buber](../personen/judentum/buber.qmd), Franz Rosenzweig, [Emmanuel Levinas](../personen/judentum/levinas.qmd)
 

@@ -48,3 +48,5 @@ dialogphilosophie: {name: "Dialogphilosophie", seite: "denkrichtungen/anthropolo
 machtkritik: {name: "Machtkritik", seite: "denkrichtungen/staat.html#machtkritik"}
 islamische-philosophie: {name: "Islamische Philosophie", seite: "denkrichtungen/metaphysik.html#islamische-philosophie"}
 urchristentum: {name: "Urchristentum", seite: "denkrichtungen/theologie.html#urchristentum"}
+befreiungstheologie: {name: "Befreiungstheologie", seite: "denkrichtungen/theologie.html#befreiungs--und-feministische-theologie"}
+feministische-theologie: {name: "Feministische Theologie", seite: "denkrichtungen/theologie.html#befreiungs--und-feministische-theologie"}

@@ -10,8 +10,8 @@ person:
   orte: "Welluck (Oberpfalz), Münster"
   epoche: moderne
   richtungen: [politische-theologie]
-  kurz: "Wer von Gott redet, darf den Leidenden nicht den Rücken zukehren."
-  abstract: "Metz war katholischer Priester und lehrte in Münster. Er begründete die *neue Politische Theologie*. Glaube ist für ihn keine Privatsache, denn er erinnert an einen Gekreuzigten und damit an alle Opfer der Geschichte. Nach Auschwitz kann man nicht weiter Theologie treiben, als wäre nichts geschehen. Das Leid soll man nicht wegerklären. Man soll es im Gedächtnis behalten und Gott danach fragen."
+  kurz: "Der christliche Glaube erinnert an einen Gekreuzigten. Darum darf niemand von Gott reden, der an den Opfern der Geschichte vorbeisieht."
+  abstract: "Metz wirft der Theologie vor, den Glauben zur Privatsache des Einzelnen gemacht zu haben. Seine *neue Politische Theologie* hält dagegen: Im Zentrum des Christentums steht die Erinnerung an Leiden, Tod und Auferweckung Jesu (*memoria passionis*). Sie ist *gefährlich*, weil sie die Geschichte vom Opfer her erzählt und nicht vom Sieger. Wer sich so erinnert, kann nicht hinnehmen, dass andere Leidende vergessen werden, auch die Toten nicht. Am schärfsten stellt sich das nach Auschwitz. Theologie, die danach unverändert weiterredet, hat für Metz ihre Glaubwürdigkeit verloren. Den Sinn des Leidens zu erklären, lehnt er ab, denn jede Erklärung würde sich mit dem Geschehenen versöhnen. Stattdessen soll die Frage an Gott selbst offen gehalten werden, als Klage und als Erwartung, dass er noch antwortet. Praktisch heißt das *Compassion*: fremdes Leid wahrnehmen und sich davon in Anspruch nehmen lassen."
   werke:
     - titel: "Zur Theologie der Welt"
       jahr: "1968"
@@ -29,14 +29,14 @@ person:
     - {name: "Theodor W. Adorno", art: aehnlich, text: "Von der Kritischen Theorie lernt er, dass Denken das Leid zur Sprache bringen muss."}
     - {name: "Gottfried Wilhelm Leibniz", art: kritik, text: "Die beste aller möglichen Welten: genau so darf man das Leid nach Metz nicht rechtfertigen."}
 karten:
-  metz-politisch: ["Was meint Metz mit Politischer Theologie?", "Der Glaube ist keine Privatsache. Er muss sich fragen lassen, was er für die Leidenden in der Gesellschaft bedeutet."]
-  metz-gefaehrlich: ["Was ist eine *gefährliche Erinnerung*?", "Die Erinnerung an Leid und Scheitern, vor allem an das Kreuz. Gefährlich ist sie, weil sie die Gegenwart in Frage stellt."]
-  metz-unterbrechung: ["Wie lautet Metz’ kürzeste Definition von Religion?", "Unterbrechung."]
-  metz-theodizee: ["Wie geht Metz mit der Theodizeefrage um?", "Er beantwortet sie nicht. Man soll sie wachhalten und an Gott richten."]
+  metz-politisch: ["Was meint Metz mit Politischer Theologie?", "Keine Parteipolitik und keine christliche Begründung des Staates, wie sie Carl Schmitt mit dem Wort verband. Metz will die Theologie aus dem Privaten holen: Was die Botschaft bedeutet, zeigt sich erst in Geschichte und Gesellschaft. Der Glaube wird so zur Kritik an Verhältnissen, die Opfer hervorbringen."]
+  metz-gefaehrlich: ["Was ist eine *gefährliche Erinnerung*?", "Die Erinnerung an unabgegoltenes Leid, zuerst an das Kreuz Jesu. Sie beruhigt nicht wie Nostalgie, sondern stellt die Gegenwart in Frage: Was die Sieger für selbstverständlich halten, hat Opfer gekostet. Und sie enthält ein Versprechen, das noch aussteht, auch für die Toten."]
+  metz-unterbrechung: ["Wie lautet Metz’ kürzeste Definition von Religion?", "„Unterbrechung.“ Metz richtet sich gegen die Vorstellung, die Zeit laufe einfach endlos weiter und jedes Leid gehe im Fortschritt auf. Religion hält dieses Weitermachen an. Sie besteht darauf, dass die Zeit befristet ist und dass nichts und niemand einfach überholt ist."]
+  metz-theodizee: ["Wie geht Metz mit der Theodizeefrage um?", "Er lehnt Antworten ab, die das Leid einordnen oder rechtfertigen. Die Frage gehört an Gott selbst gerichtet, wie bei Hiob und in den Psalmen. Metz nennt das *Leiden an Gott* und *Gottvermissen*. So bleibt die Frage offen, ist aber nicht hoffnungslos, denn wer klagt, rechnet noch mit einer Antwort."]
 karten2:
-  metz-compassion: ["Was meint *Compassion*?", "Mitleidenschaft: das Leid anderer wahrnehmen und sich davon bewegen lassen, auch das der Feinde. Daraus entstanden Sozialpraktika an Schulen."]
-  metz-autoritaet: ["Welche Autorität erkennen nach Metz alle Religionen und auch die Vernunft an?", "Die Autorität der Leidenden."]
-  metz-rahner: ["Was kritisiert er an seinem Lehrer Rahner?", "Er redet vom Menschen allgemein. Es fehlt die wirkliche Geschichte mit ihren Katastrophen."]
+  metz-compassion: ["Was meint *Compassion*?", "Keine bloße Rührung, sondern die Wahrnehmung fremden Leids, die zum Handeln verpflichtet. Metz sieht darin das, was das Christentum der Welt schuldet. Jesu erster Blick habe dem Leid der anderen gegolten, nicht ihrer Sünde. Der Maßstab ist streng: Er schließt das Leid der Feinde ein."]
+  metz-autoritaet: ["Welche Autorität erkennen nach Metz alle Religionen und auch die Vernunft an?", "Die Autorität der Leidenden. Wer leidet, hat keine Macht, etwas zu erzwingen. Trotzdem verpflichtet sein Leid jeden, bevor man über Religion oder Begründungen einig ist. Darin sieht Metz einen Maßstab, der in einer Welt vieler Religionen für alle gelten kann."]
+  metz-rahner: ["Was kritisiert er an seinem Lehrer Rahner?", "Rahner fragt nach *dem* Menschen und findet in ihm eine Offenheit für Gott. Metz hält das für zu geschichtslos: Einen Menschen an sich gibt es nicht, nur Menschen in bestimmten Verhältnissen, Täter und Opfer. Die Katastrophen der Geschichte, vor allem Auschwitz, kämen in diesem Ansatz nicht vor."]
 ---
 
 ## Leben

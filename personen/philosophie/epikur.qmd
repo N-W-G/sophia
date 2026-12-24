@@ -9,8 +9,8 @@ person:
   orte: "Samos, Athen"
   epoche: antike
   richtungen: [hedonismus, materialismus]
-  kurz: "Das Ziel des Lebens ist Lust. Gemeint ist aber nicht Luxus, sondern ein Leben ohne Schmerz und ohne Angst."
-  abstract: "Epikur gründete in Athen eine Schule in einem Garten. Philosophie soll nach ihm heilen: von der Angst vor den Göttern, vor dem Tod und vor dem Schmerz. Höchstes Gut ist die Lust, verstanden als Freiheit von Schmerz und als Seelenruhe (*Ataraxie*). Wer seine Wünsche prüft und wenig braucht, ist am sichersten glücklich. Freundschaft ist wichtiger als Reichtum und Macht."
+  kurz: "Ziel des Lebens ist die Lust. Epikur versteht darunter, frei von Schmerz und Angst zu sein, und dafür braucht man wenig."
+  abstract: "Warum sind Menschen unglücklich, obwohl das Nötige leicht zu bekommen ist? Epikur sieht den Grund in falschen Meinungen. Wir fürchten Götter, die sich gar nicht um uns kümmern, und einen Tod, den wir nie erleben werden: Solange wir da sind, ist er nicht da, und wenn er da ist, sind wir nicht mehr. Und wir jagen Dingen nach, von denen es nie genug gibt, etwa Ruhm und Reichtum. Philosophie soll wie eine Medizin wirken und diese Meinungen heilen. Gut ist für Epikur allein die Lust. Ihr Höchstmaß ist aber schon erreicht, wenn der Körper ohne Schmerz und die Seele ohne Unruhe ist (*Ataraxie*). Mehr Luxus bringt nur Abwechslung, keine größere Freude. Wer seine Wünsche prüft und mit wenig zufrieden ist, macht sich vom Zufall unabhängig. Am meisten zum Glück trägt die Freundschaft bei."
   werke:
     - titel: "Brief an Menoikeus"
       jahr: "um 300 v. Chr."
@@ -30,17 +30,17 @@ person:
     - {name: "Aristoteles", art: kritik, text: "Glück ist Tätigkeit nach der Vernunft. Lust begleitet sie, ist aber nicht das Ziel."}
     - {name: "Immanuel Kant", art: kritik, text: "Wer das Glück zum Maßstab macht, verfehlt das Moralische. Dieses verlangt Pflicht ohne Rücksicht auf Lust."}
 karten:
-  epikur-lust: ["Was meint Epikur mit Lust?", "Vor allem keinen Schmerz im Körper und keine Unruhe in der Seele. Nicht: möglichst viel Genuss."]
-  epikur-ataraxie: ["Was ist *Ataraxie*?", "Seelenruhe, wörtlich Unerschütterlichkeit: ein Zustand ohne Angst und Aufregung."]
-  epikur-tod: ["Warum geht der Tod uns nach Epikur nichts an?", "Gut und schlecht ist nur, was man empfindet. Solange wir da sind, ist der Tod nicht da. Ist er da, empfinden wir nichts mehr."]
-  epikur-wuensche: ["Welche drei Arten von Wünschen unterscheidet Epikur?", "Natürlich und notwendig (Essen, Schutz), natürlich und nicht notwendig (feines Essen), weder natürlich noch notwendig (Ruhm, Macht)."]
-  epikur-garten: ["Was war an Epikurs Schule ungewöhnlich?", "Im Garten (*Kepos*) lebten Freunde zusammen, darunter auch Frauen und Sklaven."]
+  epikur-lust: ["Was meint Epikur mit Lust?", "Keinen Schmerz im Körper und keine Unruhe in der Seele. Lust ist für ihn weniger ein Kick als ein Zustand, in dem nichts fehlt. Wer satt und ohne Angst ist, hat das Höchstmaß schon erreicht. Danach lässt sich Lust nur noch abwechseln, nicht mehr steigern."]
+  epikur-ataraxie: ["Was ist *Ataraxie*?", "Wörtlich „Unerschütterlichkeit“: Seelenruhe, ein Zustand ohne Angst und Aufregung. Man erreicht sie, indem man die falschen Meinungen über Götter, Tod und das eigene Begehren ablegt. Epikur sucht sie durch Einsicht und einfaches Leben, die Stoiker suchen ihre Ruhe durch Tugend."]
+  epikur-tod: ["Warum geht der Tod uns nach Epikur nichts an?", "Gut und schlecht ist nur, was man empfindet. Solange wir da sind, ist der Tod nicht da. Ist er da, empfinden wir nichts mehr. Er trifft also weder die Lebenden noch die Toten. Das richtet sich gegen die Angst vor dem *Totsein*, nicht gegen die vor dem Sterben."]
+  epikur-wuensche: ["Welche drei Arten von Wünschen unterscheidet Epikur?", "*Natürlich und notwendig* sind Essen, Schutz und Freunde: Sie sind leicht zu erfüllen. *Natürlich, nicht notwendig* ist feines Essen: Man darf es genießen, soll aber nicht daran hängen. *Weder noch* sind Ruhm und Macht: Sie beruhen auf leerer Meinung und haben keine Grenze, also machen sie nie zufrieden."]
+  epikur-garten: ["Was war an Epikurs Schule ungewöhnlich?", "Im Garten (*Kepos*) lebten Freunde zusammen, darunter Frauen und Sklaven. Philosophie war dort kein Unterrichtsfach für künftige Politiker, sondern eine gemeinsame Lebensweise. Das passt zur Lehre: Um glücklich zu werden, braucht man keinen Rang, sondern Einsicht und Freunde."]
 karten2:
-  epikur-goetter: ["Leugnet Epikur die Götter?", "Nein. Sie sind selig und kümmern sich nicht um uns. Deshalb muss man sie nicht fürchten."]
-  epikur-rechnen: ["Soll man nach Epikur jede Lust wählen?", "Nein. Man rechnet ab: Manche Lust bringt später mehr Schmerz, mancher Schmerz später mehr Lust."]
-  epikur-hedonismus: ["Unterschied zwischen Epikur und dem heutigen Wort „Hedonist“?", "Heute denkt man an Party und Konsum. Epikur lobt Brot, Wasser und Freunde."]
-  epikur-nagel: ["Was wendet Thomas Nagel gegen Epikurs Satz über den Tod ein?", "Der Tod kann ein Übel sein, auch wenn man ihn nicht spürt, weil er einem etwas *nimmt*, nämlich weiteres Leben."]
-  epikur-politik: ["Welchen Rat gibt Epikur zur Politik?", "Sich möglichst herauszuhalten und im Verborgenen zu leben. Politik bringt Unruhe."]
+  epikur-goetter: ["Leugnet Epikur die Götter?", "Nein. Es gibt sie, und sie sind vollkommen glücklich. Gerade deshalb kümmern sie sich nicht um uns, denn Zorn und Gunst wären Zeichen von Unruhe. Sie strafen und belohnen also nicht. Man kann sie als Vorbild verehren, fürchten muss man sie nicht."]
+  epikur-rechnen: ["Soll man nach Epikur jede Lust wählen?", "Nein. Jede Lust ist als solche gut, trotzdem ist nicht jede zu wählen. Klugheit wägt die Folgen ab: Manche Lust bringt später größeren Schmerz, mancher Schmerz später größere Lust, etwa eine bittere Medizin. Darum nennt Epikur die Klugheit den Anfang aller Tugenden."]
+  epikur-hedonismus: ["Unterschied zwischen Epikur und dem heutigen Wort „Hedonist“?", "Heute meint das Wort jemanden, der möglichst viel und starken Genuss sucht. Epikur hält das für den sicheren Weg ins Unglück, denn solche Wünsche wachsen mit. Ihm genügen Brot, Wasser und Freunde. Hedonist ist er trotzdem, weil allein die Lust für ihn um ihrer selbst willen gut ist."]
+  epikur-nagel: ["Was wendet Thomas Nagel gegen Epikurs Satz über den Tod ein?", "Etwas kann schlecht für mich sein, ohne dass ich es spüre, etwa ein Betrug, den ich nie bemerke. So ist es auch mit dem Tod: Er ist kein schlimmer *Zustand*, aber er nimmt mir das Gute, das ich noch erlebt hätte. Nagel greift also Epikurs erste Voraussetzung an, dass nur Empfundenes zählt."]
+  epikur-politik: ["Welchen Rat gibt Epikur zur Politik?", "Sich möglichst herauszuhalten: „Lebe im Verborgenen.“ Wer Macht sucht, macht sich von anderen abhängig und lebt in Sorge. Sicherheit geben eher Freunde. Kritiker wie Plutarch fragen, was aus dem Gemeinwesen wird, wenn alle so denken. Der Garten lebte ja selbst vom Schutz der Stadt."]
 ---
 
 ## Leben

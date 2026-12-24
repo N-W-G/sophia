@@ -10,8 +10,8 @@ person:
   orte: "Florenz"
   epoche: fruehe-neuzeit
   richtungen: [politische-theorie]
-  kurz: "Beschreibt, wie Politik wirklich funktioniert, und nicht, wie sie sein sollte."
-  abstract: "Machiavelli war Diplomat der Republik Florenz. In *Der Fürst* fragt er, wie man Macht gewinnt und behält. Ein Herrscher muss notfalls auch Böses tun können. Damit trennt er Politik und Moral, was ihm einen schlechten Ruf einbrachte. In den *Discorsi* zeigt er sich als Freund der Republik. Viele sehen in ihm den Begründer der modernen Politikwissenschaft."
+  kurz: "Wer einen Staat erhalten will, muss Politik sehen, wie sie ist. Dazu gehört für ihn, dass ein Herrscher im Notfall auch gegen die Moral handeln können muss."
+  abstract: "Bücher für Herrscher empfahlen seit jeher Güte und Treue. Machiavelli hatte als Diplomat erlebt, dass gute Absichten einen Staat ruinieren können. Er fragt deshalb nicht, wie Politik sein *soll*, sondern wie sie *ist*: Womit haben sich Herrscher wirklich gehalten? Sein Ergebnis: Wer unter vielen, die nicht gut sind, immer gut sein will, geht unter, und mit ihm oft das Gemeinwesen. Ein Fürst muss darum lernen, auch nicht gut zu sein, wenn die Not es verlangt, stark wie ein Löwe und listig wie ein Fuchs. Machiavelli nennt das Böse dabei nicht gut. Er sagt, dass Politik eigene Zwänge hat. Vieles hängt vom Glück (*Fortuna*) ab, doch wer entschlossen und klug handelt (*Virtù*), kann vorbauen. Neben dem *Fürsten* schrieb er die *Discorsi*. Dort zeigt er sich als Freund der Republik, in der Gesetze und Bürgersinn die Freiheit sichern."
   werke:
     - titel: "Der Fürst (Il Principe)"
       jahr: "1513, gedruckt 1532"
@@ -28,15 +28,15 @@ person:
     - {name: "Immanuel Kant", art: kritik, text: "Wahre Politik könne keinen Schritt tun, ohne vorher der Moral gehuldigt zu haben.", beleg: "*Zum ewigen Frieden*, Anhang I"}
     - {name: "Thomas Morus", art: kritik, text: "Schrieb fast gleichzeitig *Utopia*, den Entwurf eines idealen Staates."}
 karten:
-  machi-neu: ["Was ist neu an Machiavellis Blick auf die Politik?", "Er beschreibt die wirkliche Politik, nicht einen idealen Staat, und misst Handlungen am Erfolg für den Staat."]
-  machi-furcht: ["Soll ein Fürst geliebt oder gefürchtet werden?", "Am besten beides. Geht das nicht, ist Furcht sicherer. Hass muss er vermeiden."]
-  machi-fuchs: ["Wofür stehen Fuchs und Löwe?", "Für List und Stärke. Der Fuchs erkennt die Fallen, der Löwe schreckt die Wölfe ab."]
-  machi-virtu: ["Was sind *Virtù* und *Fortuna*?", "*Virtù*: Tüchtigkeit und Tatkraft. *Fortuna*: das unberechenbare Glück, dem man vorbauen kann wie einem Fluss mit Dämmen."]
+  machi-neu: ["Was ist neu an Machiavellis Blick auf die Politik?", "Er folgt der „wirklichen Wahrheit der Sache“ und nicht einem Idealbild. Gefragt wird, was Herrschaft tatsächlich erhält, nicht was eine gute Herrschaft wäre. Damit löst er Politik als eigenes Gebiet mit eigenen Regeln von Ethik und Religion ab. Darum gilt er als Begründer der modernen Politikwissenschaft."]
+  machi-furcht: ["Soll ein Fürst geliebt oder gefürchtet werden?", "Am besten beides. Geht das nicht, ist Furcht sicherer, denn Liebe hängt vom Willen der anderen ab und reißt, sobald es ihnen nützt. Furcht hängt von ihm selbst ab. *Gehasst* werden darf er nicht: Er soll Besitz und Familien seiner Bürger unangetastet lassen. Willkürliche Grausamkeit ist also auch unklug."]
+  machi-fuchs: ["Wofür stehen Fuchs und Löwe?", "Für List und Stärke. Der Löwe vertreibt die Wölfe, tappt aber in Fallen. Der Fuchs erkennt die Fallen, kann sich aber gegen Wölfe nicht wehren. Ein Fürst braucht beides und muss zudem gütig und treu *erscheinen*, weil die meisten nach dem Schein urteilen. Verträge muss er nach Machiavelli nicht immer halten."]
+  machi-virtu: ["Was sind *Virtù* und *Fortuna*?", "*Fortuna*: das unberechenbare Schicksal, das etwa die Hälfte unserer Taten bestimmt. Es gleicht einem reißenden Fluss. *Virtù*: Tatkraft, Klugheit und Mut, im rechten Moment das Nötige zu tun, also rechtzeitig Dämme zu bauen. Mit christlicher Tugend hat das Wort wenig zu tun."]
 karten2:
-  machi-republik: ["Was spricht dagegen, in ihm nur einen Lehrer der Tyrannen zu sehen?", "In den *Discorsi* lobt er die Republik. Er diente ihr selbst und wurde dafür gefoltert."]
-  machi-machiav: ["Was meint man heute mit „machiavellistisch“?", "Rücksichtslos auf Macht aus. Das gibt nur einen Teil seines Denkens wieder."]
-  machi-zweck: ["Steht „Der Zweck heiligt die Mittel“ bei Machiavelli?", "Nicht in dieser Form. Er schreibt, dass man bei Fürsten auf den Erfolg sieht (Kapitel 18)."]
-  machi-weber: ["Welches Problem Machiavellis greift Max Weber auf?", "Dass Politik mit Gewalt zu tun hat und wer sie betreibt, mit reiner Gesinnung nicht auskommt."]
+  machi-republik: ["Was spricht dagegen, in ihm nur einen Lehrer der Tyrannen zu sehen?", "In den *Discorsi* lobt er die römische Republik, in der Gesetze und sogar der Streit zwischen Volk und Adel die Freiheit schützen. Er diente selbst vierzehn Jahre der Republik Florenz und wurde nach ihrem Ende gefoltert. *Der Fürst* fragt nach der Rettung in einer Notlage, nicht nach der besten Staatsform."]
+  machi-machiav: ["Was meint man heute mit „machiavellistisch“?", "Rücksichtslos und verschlagen auf eigene Macht aus. Das trifft ihn nur zum Teil: Gewalt und Täuschung rechtfertigt er mit dem Bestand des Staates, nicht mit dem Vorteil des Einzelnen, und sinnlose Grausamkeit lehnt er ab. Richtig ist, dass er keine moralische Grenze nennt, die der Herrscher nie überschreiten dürfte."]
+  machi-zweck: ["Steht „Der Zweck heiligt die Mittel“ bei Machiavelli?", "Nicht in dieser Form. In Kapitel 18 schreibt er, dass man bei Taten der Fürsten auf den Erfolg sieht und die Mittel dann für ehrenvoll gelten. Das beschreibt, wie die Menge *urteilt*. Zugleich nutzt er es als Rat. Die bekannte Formel macht daraus eine allgemeine Moralregel, die er nicht aufstellt."]
+  machi-weber: ["Welches Problem Machiavellis greift Max Weber auf?", "Dass zur Politik Gewalt gehört und gute Absichten schlimme Folgen haben können. Weber unterscheidet deshalb Gesinnungs- und Verantwortungsethik: Der Politiker muss für die Folgen einstehen. Anders als Machiavelli hält er fest, dass er dabei schuldig werden kann und das nicht wegreden darf."]
 ---
 
 ## Leben

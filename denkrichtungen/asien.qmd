@@ -2,13 +2,13 @@
 title: "Philosophie aus China und Indien"
 subtitle: "Philosophie begann nicht nur in Griechenland: Konfuzianismus, Daoismus und Buddhismus."
 karten:
-  asi-konfuz: ["Was ist das Ziel des Konfuzianismus?", "Eine gute Ordnung durch Menschen, die an sich arbeiten: Menschlichkeit (*ren*), gelebte Formen (*li*) und Vorbilder."]
-  asi-dao: ["Was heißt *Dao* und was heißt *wuwei*?", "*Dao* ist der Weg, aus dem alles kommt. *Wuwei* heißt handeln, ohne etwas zu erzwingen."]
-  asi-buddh: ["Was ist der Kern des Buddhismus?", "Leid entsteht durch Festhalten. Wer loslässt, wird frei. Der Weg dahin ist der Achtfache Pfad."]
+  asi-konfuz: ["Was ist das Ziel des Konfuzianismus?", "Eine gute Ordnung durch Menschen, die an sich arbeiten. *Ren* ist Menschlichkeit, also Zuwendung zu anderen. *Li* sind die gelebten Formen, vom Gruß bis zur Trauerfeier, in denen sich Menschlichkeit einübt. Eine Form ohne innere Haltung ist leer. Regieren soll, wer Vorbild ist, denn Strafen allein machen niemanden gut."]
+  asi-dao: ["Was heißt *Dao* und was heißt *wuwei*?", "*Dao* ist der Weg, aus dem alles kommt und dem alles folgt. Ganz in Worte fassen lässt er sich nicht. *Wuwei* heißt handeln, ohne etwas zu erzwingen. Wer am Halm zieht, damit der Reis schneller wächst, zerstört ihn. Gemeint ist also keine Faulheit, sondern ein Tun, das zur Sache passt."]
+  asi-buddh: ["Was ist der Kern des Buddhismus?", "Leid entsteht, weil wir an Vergänglichem festhalten, auch an einem festen Ich. Lässt dieses Festhalten nach, endet das Leid. Der Weg dahin ist der Achtfache Pfad: Einsicht, gutes Handeln und Übung des Geistes gehören zusammen. Gleichgültig soll man dabei nicht werden. Mitgefühl mit allen Wesen gehört zum Ziel."]
 karten2:
-  asi-streit: ["Worüber streiten Konfuzianer und Daoisten?", "Konfuzianer: Der Mensch wird durch Bildung und Formen gut. Daoisten: Zu viele Regeln verderben das Natürliche."]
-  asi-natur: ["Wie sehen Mengzi und Xunzi die Natur des Menschen?", "Mengzi: Sie ist im Kern gut und muss gepflegt werden. Xunzi: Sie ist eigennützig und muss geformt werden."]
-  asi-schulen: ["Was unterscheidet Theravada und Mahayana?", "Theravada hält sich an die ältesten Lehrreden. Im Mahayana will der *Bodhisattva* nicht nur sich selbst, sondern alle Wesen befreien."]
+  asi-streit: ["Worüber streiten Konfuzianer und Daoisten?", "Darüber, ob Kultur den Menschen besser macht. Konfuzianer sagen: Erst durch Bildung, Formen und Vorbilder wird er gut. Daoisten sagen: Zu viele Regeln verderben das Natürliche. Wo dauernd von Menschlichkeit gesprochen wird, ist sie schon verloren gegangen. Beide suchen Harmonie, die einen in der Gesellschaft, die anderen im Lauf der Natur."]
+  asi-natur: ["Wie sehen Mengzi und Xunzi die Natur des Menschen?", "Mengzi: Sie ist im Kern gut. Wer ein Kind am Brunnenrand sieht, erschrickt sofort. Dieser Keim muss gepflegt werden. Xunzi: Von Natur aus suchen wir den eigenen Vorteil, Gutsein muss wie krummes Holz erst gerade gebogen werden. Beide halten Erziehung für nötig, der eine zum Entfalten, der andere zum Umformen."]
+  asi-schulen: ["Was unterscheidet Theravada und Mahayana?", "*Theravada* hält sich an die ältesten Lehrreden. Ideal ist, wer selbst das Erwachen erreicht. Im *Mahayana* ist es der *Bodhisattva*, der aus Mitgefühl alle Wesen befreien will. Dazu kommt die Lehre von der Leerheit aller Dinge. Verbreitet ist Theravada etwa in Thailand, Mahayana in China und Japan."]
 ---
 
 ## Worum es geht
@@ -25,7 +25,7 @@ Von *asiatischem Denken* zu sprechen, wäre zu grob. China und Indien haben ganz
 
 ## Konfuzianismus
 
-**Standpunkt:** Der Mensch wird durch Bildung, Übung und gute Beziehungen zum Menschen. Wer führen will, muss Vorbild sein.
+**Standpunkt:** Konfuzius lebte in einer Zeit, in der die alte Ordnung zerfiel. Mit Gesetzen und Strafen allein lässt sie sich für ihn nicht retten, denn dann meiden Menschen nur die Strafe. Sie müssen selbst gut werden wollen. Das lernt man in Beziehungen, zuerst in der Familie, durch Bildung und durch gelebte Formen wie Gruß und Trauer. Wer führen will, muss es vormachen.
 
 **Vertreter:** [Konfuzius](../personen/philosophie/konfuzius.qmd), Mengzi (Menzius), Xunzi, Zhu Xi
 
@@ -41,7 +41,7 @@ Von *asiatischem Denken* zu sprechen, wäre zu grob. China und Indien haben ganz
 
 ## Daoismus
 
-**Standpunkt:** Alles folgt einem Weg, dem *Dao*. Wer nicht dagegen ankämpft, lebt leichter und erreicht mehr.
+**Standpunkt:** Wasser ist weich und höhlt doch den Stein. Für Daoisten zeigt sich darin, wie die Welt läuft. Alles entsteht und vergeht aus einem Weg, dem *Dao*, den man nicht ganz in Worte fassen kann. Menschen stören ihn, wenn sie alles nach Plänen, Regeln und Ehrgeiz ordnen wollen. Wer nichts erzwingt und den richtigen Augenblick nutzt, erreicht mehr und lebt freier.
 
 **Vertreter:** [Laozi](../personen/philosophie/laozi.qmd), [Zhuangzi](../personen/philosophie/zhuangzi.qmd)
 
@@ -57,7 +57,7 @@ Von *asiatischem Denken* zu sprechen, wäre zu grob. China und Indien haben ganz
 
 ## Buddhismus
 
-**Standpunkt:** Leben ist mit Leid verbunden, weil wir an Vergänglichem hängen. Durch Einsicht und Übung kann man davon frei werden.
+**Standpunkt:** Auch das Schöne tut weh, weil es vergeht und wir es festhalten wollen. Dahinter steckt für den Buddha ein Irrtum: Wir glauben an ein festes Ich, das etwas dauerhaft besitzen könnte. In Wirklichkeit ist alles im Wandel, auch wir selbst. Wer das nicht nur weiß, sondern durch Übung wirklich einsieht, hört auf, sich festzuklammern. Damit endet das Leid, und Mitgefühl mit allen Wesen wird möglich.
 
 **Vertreter:** [Buddha](../personen/buddhismus/buddha.qmd), [Nagarjuna](../personen/buddhismus/nagarjuna.qmd), in Japan Dogen, heute der Dalai Lama
 

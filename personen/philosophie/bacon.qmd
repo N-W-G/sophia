@@ -10,8 +10,8 @@ person:
   orte: "London"
   epoche: fruehe-neuzeit
   richtungen: [empirismus, wissenschaftstheorie]
-  kurz: "Wissen soll nützen. Dazu muss man erst die eigenen Vorurteile erkennen und dann die Natur geordnet befragen."
-  abstract: "Bacon war Jurist und Lordkanzler von England. Er wollte die Wissenschaft von Grund auf erneuern. Statt alte Bücher auszulegen, soll sie beobachten und Versuche machen. Ihr Ziel ist, das Leben der Menschen zu verbessern. Zuvor muss der Verstand seine Trugbilder loswerden, die vier *Idole*. Bacon gilt als Wegbereiter des Empirismus und der modernen Forschung."
+  kurz: "Der Verstand verzerrt, was er sieht. Erst wer seine Trugbilder kennt und die Natur geordnet befragt, gewinnt ein Wissen, das den Menschen nützt."
+  abstract: "Bacon findet, die Wissenschaft seiner Zeit trete auf der Stelle: Sie legt Aristoteles aus, statt die Natur zu untersuchen. Seine Erneuerung beginnt beim Forschenden selbst. Unser Verstand ist kein glatter Spiegel. Er sieht zu schnell Ordnung, hängt an Gewohntem und lässt sich von Wörtern und großen Namen täuschen. Bacon ordnet diese Fehler in vier *Idole* (Trugbilder). Wer sie kennt, kann die Natur richtig befragen, und zwar durch *Induktion*: Man sammelt Fälle, in denen etwas auftritt, und solche, in denen es fehlt. So schließt man Schritt für Schritt aus, was nicht die Ursache sein kann. Das unterscheidet sie von der voreiligen Verallgemeinerung aus wenigen Beispielen. Wer Ursachen kennt, kann etwas bewirken, darum fallen Wissen und Macht zusammen. Gemeint ist die Macht, Not zu lindern. Sie verlangt, der Natur zuerst zu gehorchen, also ihre Gesetze zu lernen."
   werke:
     - titel: "Novum Organum"
       jahr: "1620"
@@ -27,14 +27,14 @@ person:
     - {name: "Karl Popper", art: kritik, text: "Niemand beobachtet ohne Vermutung. Am Anfang steht nicht die Sammlung, sondern das Problem."}
     - {name: "Hans Jonas", art: kritik, text: "Sieht im Programm, die Natur zu beherrschen, den Ursprung der heutigen Gefahren."}
 karten:
-  bacon-idole: ["Welche vier Idole nennt Bacon?", "Stamm (menschliche Natur), Höhle (persönliche Prägung), Markt (Sprache), Theater (überlieferte Lehren)."]
-  bacon-macht: ["Was meint „Wissen ist Macht“?", "Wer die Ursachen kennt, kann etwas bewirken. Es geht um Können, nicht um Herrschaft über Menschen."]
-  bacon-gehorsam: ["Wie besiegt man nach Bacon die Natur?", "Indem man ihr gehorcht, also ihre Gesetze kennt und nutzt."]
-  bacon-induktion: ["Was ist Induktion?", "Der Schluss von beobachteten Einzelfällen auf eine allgemeine Regel."]
+  bacon-idole: ["Welche vier Idole nennt Bacon?", "*Stamm*: Täuschungen, die in der menschlichen Natur liegen, etwa überall Ordnung zu sehen. *Höhle*: persönliche Prägung und Vorlieben. *Markt*: Verwirrung durch Wörter, die nichts Wirkliches bezeichnen oder unklar sind. *Theater*: überlieferte Lehrgebäude, die man wie ein Schauspiel übernimmt. Bacon will sie erkennen, um sie auszuschalten."]
+  bacon-macht: ["Was meint „Wissen ist Macht“?", "Wer eine Ursache kennt, kann die Wirkung herbeiführen oder verhindern. Darum fallen Wissen und Können zusammen. Bacon denkt an Medizin, Ernten und Erfindungen, die das Leben erleichtern, nicht an Herrschaft über Menschen. Die Kurzform „Wissen ist Macht“ lässt weg, dass man der Natur dafür zuerst gehorchen muss."]
+  bacon-gehorsam: ["Wie besiegt man nach Bacon die Natur?", "Indem man ihr gehorcht. Niemand kann ihre Gesetze brechen, man kann sie nur kennen und für sich arbeiten lassen. Wer fliegen will, muss den Auftrieb nutzen, nicht leugnen. Macht über die Natur beginnt also mit dem genauen Hinsehen."]
+  bacon-induktion: ["Was ist Induktion?", "Der Schluss vom Einzelnen auf das Allgemeine. Bloßes Aufzählen („alle bisherigen Schwäne waren weiß“) nennt Bacon kindisch, denn ein Gegenbeispiel wirft es um. Seine Induktion vergleicht Fälle und *schließt aus*, was als Ursache nicht infrage kommt. Übrig bleibt, was allen Prüfungen standhält."]
 karten2:
-  bacon-tabellen: ["Wie soll man nach Bacon eine Ursache finden?", "Fälle sammeln, in denen etwas auftritt, in denen es fehlt und in denen es stärker oder schwächer ist, und dann vergleichen."]
-  bacon-biene: ["Was sollen Ameise, Spinne und Biene zeigen?", "Die Ameise sammelt nur, die Spinne spinnt alles aus sich selbst. Die Biene sammelt *und* verarbeitet. So soll Forschung sein."]
-  bacon-kritik: ["Was wendet Popper gegen Bacon ein?", "Beobachtung ist immer von Vermutungen geleitet, und aus Einzelfällen folgt kein sicheres Gesetz."]
+  bacon-tabellen: ["Wie soll man nach Bacon eine Ursache finden?", "Mit drei Tafeln: Fälle, in denen die Eigenschaft auftritt, ähnliche Fälle, in denen sie fehlt, und Fälle, in denen sie stärker oder schwächer ist. Ursache kann nur sein, was immer mit ihr kommt, fehlt und sich ändert. Bacon führt das an der Wärme vor und findet: Sie ist eine Art Bewegung."]
+  bacon-biene: ["Was sollen Ameise, Spinne und Biene zeigen?", "Die Ameise sammelt nur, wie jemand, der Tatsachen anhäuft. Die Spinne spinnt alles aus sich selbst, wie ein Denker, der nie nachsieht. Die Biene sammelt *und* verarbeitet. So soll Forschung sein: Erfahrung und Verstand arbeiten zusammen. Bacon wird deshalb zu Unrecht oft als bloßer Tatsachensammler dargestellt."]
+  bacon-kritik: ["Was wendet Popper gegen Bacon ein?", "Es gibt kein Beobachten ohne Vermutung, sonst wüsste man gar nicht, *was* man sammeln soll. Am Anfang steht nach Popper ein Problem, dann eine kühne Hypothese, die man zu widerlegen versucht. Außerdem folgt aus noch so vielen Fällen kein sicheres Gesetz."]
 ---
 
 ## Leben

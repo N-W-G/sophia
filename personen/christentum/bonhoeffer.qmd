@@ -10,8 +10,8 @@ person:
   orte: "Breslau, Berlin, Finkenwalde, Flossenbürg"
   epoche: moderne
   richtungen: [dialektische-theologie]
-  kurz: "Glaube heißt Nachfolge, auch wenn es das Leben kostet. Kirche ist nur Kirche, wenn sie für andere da ist."
-  abstract: "Bonhoeffer war lutherischer Pfarrer und Theologe. Früh stellte er sich gegen den Nationalsozialismus und die Verfolgung der Juden. Er leitete ein illegales Predigerseminar und schloss sich später dem Widerstand an. Billige Gnade, sagt er, vergibt ohne Folgen, teure Gnade ruft in die Nachfolge. In der Haft dachte er darüber nach, wie man in einer Welt ohne Religion von Gott reden kann. Kurz vor Kriegsende wurde er ermordet."
+  kurz: "Gnade ist ein Geschenk, das ein ganzes Leben fordert. Gott begegnet nicht als Helfer am Rand des Lebens, sondern in Christus, der für andere da ist."
+  abstract: "Bonhoeffer sah eine Kirche, die Vergebung zusagte und zum Unrecht schwieg. Das nennt er *billige Gnade*: Sie spricht die Sünde gerecht, ohne den Sünder zu verändern. *Teure Gnade* ruft in die Nachfolge. Sie kann das Leben kosten und schenkt es gerade so. Früh trat er deshalb für die verfolgten Juden ein und schloss sich später dem Widerstand an. In der *Ethik* zeigt er, dass verantwortliches Handeln manchmal nur um den Preis eigener Schuld möglich ist. Im Gefängnis fragt er, wer Christus für Menschen ist, die ohne Religion leben. Die Welt ist mündig geworden und erklärt sich selbst. Gott soll deshalb kein *Lückenbüßer* für das sein, was wir noch nicht wissen oder können. In Christus lässt er sich aus der Welt ans Kreuz drängen, und gerade in dieser Ohnmacht ist er bei uns. Christsein heißt dann, an Gottes Leiden in der Welt teilzunehmen und für andere da zu sein. Am 9. April 1945 wurde Bonhoeffer ermordet."
   werke:
     - titel: "Nachfolge"
       jahr: "1937"
@@ -33,17 +33,17 @@ person:
     - {name: "Friedrich Nietzsche", art: kritik, text: "Bonhoeffer las ihn genau. Gegen ihn zeigt er, dass Christsein kein Nein zum Leben ist."}
     - {name: "Immanuel Kant", art: kritik, text: "Dass man nicht einmal einen Mörder belügen darf, hält Bonhoeffer für einen Irrtum: Ein reines Gewissen darf nicht wichtiger sein als der Freund."}
 karten:
-  bonh-gnade: ["Was unterscheidet billige von teurer Gnade?", "Billige Gnade ist Vergebung ohne Umkehr und ohne Folgen. Teure Gnade ruft in die Nachfolge und kostet etwas, weil sie Gott seinen Sohn gekostet hat."]
-  bonh-kirche: ["Wann ist Kirche nach Bonhoeffer Kirche?", "Nur wenn sie für andere da ist."]
-  bonh-rad: ["Welche drei Möglichkeiten hat die Kirche 1933 gegenüber dem Staat?", "Ihn fragen, ob er rechtmäßig handelt. Den Opfern helfen, auch wenn sie nicht zur Gemeinde gehören. Dem Rad selbst in die Speichen fallen."]
-  bonh-ohnmacht: ["Wie hilft Gott nach Bonhoeffer?", "Nicht durch seine Allmacht, sondern durch seine Schwäche und sein Leiden: Er ist bei den Menschen am Kreuz."]
-  bonh-tod: ["Wie starb Bonhoeffer?", "Am 9. April 1945 wurde er im KZ Flossenbürg gehängt, wenige Wochen vor Kriegsende."]
+  bonh-gnade: ["Was unterscheidet billige von teurer Gnade?", "Billige Gnade ist Vergebung als allgemeine Wahrheit: Die Sünde wird gerechtfertigt, und der Mensch bleibt, wie er ist. Teure Gnade rechtfertigt den *Sünder* und ruft ihn in die Nachfolge. Teuer ist sie, weil sie das Leben kosten kann und Gott seinen Sohn gekostet hat. Gnade ist sie, weil sie das Leben so erst schenkt."]
+  bonh-kirche: ["Wann ist Kirche nach Bonhoeffer Kirche?", "„Die Kirche ist nur Kirche, wenn sie für andere da ist“ (Entwurf von 1944). Der Grund liegt in Christus, dem „Menschen für andere“. Eine Kirche, die nur um ihren eigenen Bestand kämpft, kann niemandem mehr ein versöhnendes Wort sagen."]
+  bonh-rad: ["Welche drei Möglichkeiten hat die Kirche 1933 gegenüber dem Staat?", "Erstens den Staat fragen, ob sein Handeln noch das eines rechtmäßigen Staates ist. Zweitens den Opfern dienen, auch wenn sie nicht zur Gemeinde gehören. Drittens nicht nur die Opfer unter dem Rad verbinden, sondern dem Rad selbst in die Speichen fallen, also unmittelbar politisch handeln (*Die Kirche vor der Judenfrage*)."]
+  bonh-ohnmacht: ["Wie hilft Gott nach Bonhoeffer?", "Nicht als Allmächtiger, der von außen eingreift und Lücken füllt. Gott lässt sich in Christus aus der Welt ans Kreuz drängen. „Nur der leidende Gott kann helfen“ (Brief vom 16. Juli 1944): Er teilt die Ohnmacht der Menschen und ruft sie, für andere da zu sein."]
+  bonh-tod: ["Wie starb Bonhoeffer?", "Am 9. April 1945 wurde er im KZ Flossenbürg gehängt, wenige Wochen vor Kriegsende. Er hatte zum Kreis des Widerstands gegen Hitler gehört. Das passt zu seinem Denken: Wer Verantwortung übernimmt, kann nicht rein bleiben wollen und muss bereit sein, Schuld und Folgen zu tragen."]
 karten2:
-  bonh-schuld: ["Was bedeutet Schuldübernahme bei Bonhoeffer?", "Wer verantwortlich handelt, kann schuldig werden, etwa beim Tyrannenmord. Er soll das nicht wegreden, sondern tragen und auf Gottes Vergebung hoffen."]
-  bonh-muendig: ["Was meint er mit der mündigen Welt?", "Die Menschen erklären und regeln die Welt ohne Gott. Das soll die Kirche nicht beklagen, sondern anerkennen."]
-  bonh-luecke: ["Was kritisiert er am Lückenbüßer-Gott?", "Gott werde nur dort eingesetzt, wo das Wissen oder die Kraft endet. So wird er immer weiter zurückgedrängt. Man soll ihn in der Mitte des Lebens finden."]
-  bonh-vorletzt: ["Was meint er mit Letztem und Vorletztem?", "Das Letzte ist Gottes Rechtfertigung. Das Vorletzte ist das irdische Leben. Es ist nicht gleichgültig: Hungernde brauchen Brot, damit sie das Wort hören können."]
-  bonh-esgibt: ["Was meint „Einen Gott, den ‚es gibt‘, gibt es nicht“?", "Gott ist kein Gegenstand, den man wie andere feststellen kann. Er begegnet nur in der Beziehung."]
+  bonh-schuld: ["Was bedeutet Schuldübernahme bei Bonhoeffer?", "Wer verantwortlich handelt, kann in Lagen kommen, in denen jeder Weg schuldig macht, etwa beim Tyrannenmord. Er soll die Schuld dann um des Nächsten willen auf sich nehmen. Rechtfertigen darf er sich nicht selbst, er bleibt auf Gottes Vergebung angewiesen. Wer nur sein Gewissen rein halten will, lässt die Opfer im Stich."]
+  bonh-muendig: ["Was meint er mit der mündigen Welt?", "In Wissenschaft, Politik und Moral kommen Menschen ohne die „Arbeitshypothese Gott“ aus. Bonhoeffer sieht darin keinen Abfall, den man rückgängig machen müsste. Die Kirche soll den Menschen ihre Stärke nicht ausreden, um ihnen dann Gott als Hilfe anzubieten."]
+  bonh-luecke: ["Was kritisiert er am Lückenbüßer-Gott?", "Gott dient dann nur zur Erklärung dessen, was wir noch nicht wissen, oder als Trost, wo wir nicht weiterkommen. Mit jedem Fortschritt wird er weiter an den Rand gedrängt. Bonhoeffer will Gott in der Mitte des Lebens finden: im Erkannten, in Gesundheit, Kraft und Glück."]
+  bonh-vorletzt: ["Was meint er mit Letztem und Vorletztem?", "Das Letzte ist Gottes Rechtfertigung des Menschen. Alles, was ihr vorausgeht, ist das Vorletzte: Brot, Recht, Gemeinschaft. Es rettet nicht, hat aber eigenes Gewicht, denn es bereitet dem Letzten den Weg. Wer einen Hungernden hungern lässt, erschwert ihm auch den Glauben."]
+  bonh-esgibt: ["Was meint „Einen Gott, den ‚es gibt‘, gibt es nicht“?", "Was es „gibt“, ist ein Gegenstand neben anderen, den man feststellen kann. So ist Gott nicht da. Der Satz stammt aus der Habilitationsschrift *Akt und Sein*: Gott „ist“ im Bezug zur Person, er begegnet also nur dem, den er anspricht."]
 ---
 
 ## Leben

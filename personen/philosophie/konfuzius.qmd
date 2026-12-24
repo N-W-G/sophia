@@ -9,8 +9,8 @@ person:
   orte: "Qufu im Staat Lu (China)"
   epoche: antike
   richtungen: [konfuzianismus, tugendethik]
-  kurz: "Eine gute Gesellschaft entsteht nicht durch Strafen, sondern durch Menschen, die an sich arbeiten."
-  abstract: "Konfuzius (chinesisch *Kong Fuzi*, Meister Kong) lebte in einer Zeit, in der die alte Ordnung Chinas zerfiel. Er wollte sie erneuern, aber nicht mit Gewalt. Wer Menschlichkeit (*ren*) übt und die Formen des Umgangs (*li*) achtet, wird zum *Edlen*, ganz gleich, woher er kommt. Das beginnt in der Familie und endet beim Herrscher. Seine Schüler sammelten seine Worte in den *Gesprächen*. Sie prägten Ostasien mehr als zweitausend Jahre."
+  kurz: "Eine gute Ordnung lässt sich nicht erzwingen. Sie wächst aus Menschen, die sich bilden, einander achten und ihre Rolle wirklich ausfüllen."
+  abstract: "Konfuzius lebte, als die alte Ordnung Chinas in Kriegen zerfiel. Strengere Gesetze hielt er nicht für die Lösung: Wer nur Strafe fürchtet, lernt, sich nicht erwischen zu lassen. Eine Gesellschaft wird erst gut, wenn die Menschen gut werden, und das kann man üben. Das Ziel heißt *ren*, Mitmenschlichkeit: sich in andere versetzen und ihnen nicht antun, was man selbst nicht will. Gelernt wird es zuerst in der Familie, durch Achtung vor den Eltern, und von dort weitet es sich aus. Eine sichtbare Form gibt ihm *li*, die Riten und Umgangsformen vom Opfer bis zum Gruß. Ohne Gefühl sind sie leer, ohne sie bleibt das Gefühl ungeformt. Wer sich so bildet, ist ein *Edler*, gleich welcher Herkunft. Auch der Herrscher regiert vor allem durch sein Vorbild. Aufgeschrieben haben das seine Schüler in den *Gesprächen*. Kritiker sehen darin auch eine Begründung für Unterordnung."
   werke:
     - titel: "Gespräche (Lunyu)"
       jahr: "nach seinem Tod gesammelt"
@@ -23,14 +23,14 @@ person:
     - {name: "Zhuangzi", art: kritik, text: "Macht sich in vielen Geschichten über Riten und Ämter lustig."}
     - {name: "Mozi", art: kritik, text: "Man soll alle Menschen gleich lieben und nicht die eigene Familie bevorzugen."}
 karten:
-  konf-regel: ["Wie lautet die Goldene Regel bei Konfuzius?", "„Was du selbst nicht wünschest, tu nicht an andern.“ (*Gespräche* XV, 23)"]
-  konf-ren: ["Was bedeutet *ren*?", "Menschlichkeit, Mitmenschlichkeit. Konfuzius erklärt sie auch einfach als Menschenliebe."]
-  konf-li: ["Was bedeutet *li*?", "Riten und gute Umgangsformen, vom Opfer bis zum Gruß. Sie formen den Charakter."]
-  konf-edler: ["Wer ist der *Edle* (*junzi*)?", "Ein Mensch, der sich gebildet hat und anständig handelt. Es kommt nicht auf die Geburt an."]
+  konf-regel: ["Wie lautet die Goldene Regel bei Konfuzius?", "„Was du selbst nicht wünschest, tu nicht an andern.“ (*Gespräche* XV, 23) Maßstab bin nicht ich mit meinen Wünschen, sondern die Übung, mich in den anderen zu versetzen. Die Regel ist verneinend: Sie verlangt Rücksicht, ohne anderen das eigene Glück aufzudrängen. Mt 7,12 sagt es positiv."]
+  konf-ren: ["Was bedeutet *ren*?", "Mitmenschlichkeit, die Grundhaltung aller anderen Tugenden. Das Schriftzeichen verbindet „Mensch“ und „zwei“: Menschlich wird man im Verhältnis zu anderen. Konfuzius erklärt sie als Menschenliebe. Sie ist kein bloßes Gefühl, sondern muss ein Leben lang geübt werden."]
+  konf-li: ["Was bedeutet *li*?", "Riten und Umgangsformen, vom Ahnenopfer bis zum Gruß. Sie drücken Achtung aus und wirken zurück: Wer eine Geste oft und aufmerksam übt, wird achtsamer. So formen sie den Charakter und ordnen das Zusammenleben ohne Zwang. Ohne die richtige Haltung sind sie leer."]
+  konf-edler: ["Wer ist der *Edle* (*junzi*)?", "*Junzi* hieß ursprünglich „Fürstensohn“. Konfuzius gibt dem Wort einen neuen Sinn: Edel ist, wer sich bildet und anständig handelt, nicht wer hoch geboren ist. Der Edle fordert von sich selbst, der Gemeine von den anderen. Das war in einer Adelsgesellschaft eine Herausforderung."]
 karten2:
-  konf-familie: ["Warum ist die Familie so wichtig?", "Achtung und Liebe lernt man zuerst gegenüber Eltern und Geschwistern (*xiao*, Kindespflicht)."]
-  konf-herrscher: ["Wie soll ein Herrscher regieren?", "Durch sein Vorbild. Gesetze und Strafen allein erzeugen nur Ausweichen, keine Scham."]
-  konf-lernen: ["Wie gehören Lernen und Denken zusammen?", "Lernen ohne Denken ist nichtig, Denken ohne Lernen ist ermüdend. (*Gespräche* II, 15)"]
+  konf-familie: ["Warum ist die Familie so wichtig?", "Achtung und Liebe lernt man zuerst gegenüber Eltern und Geschwistern (*xiao*, Kindespflicht). Von dort weiten sie sich aus auf Nachbarn, Staat und alle Menschen. Eine Liebe, die bei allen gleich beginnt, hielten seine Anhänger für unrealistisch. Mozi widersprach: Gerade die Bevorzugung der eigenen Leute führe zu Streit."]
+  konf-herrscher: ["Wie soll ein Herrscher regieren?", "Durch sein Vorbild. Gesetze und Strafen allein bewirken, dass die Leute ausweichen, ohne sich zu schämen. Leitet man sie durch Tugend und Riten, entwickeln sie ein eigenes Gefühl für das Richtige (*Gespräche* II, 3). Der Herrscher muss also zuerst sich selbst in Ordnung bringen."]
+  konf-lernen: ["Wie gehören Lernen und Denken zusammen?", "„Lernen und nicht denken ist nichtig. Denken und nicht lernen ist ermüdend.“ (*Gespräche* II, 15) Wer nur übernimmt, versteht nichts. Wer nur grübelt, kennt die Erfahrungen anderer nicht und dreht sich im Kreis. Bildung heißt für Konfuzius, Überliefertes selbst zu durchdenken und danach zu leben."]
 ---
 
 ## Leben

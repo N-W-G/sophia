@@ -10,8 +10,8 @@ person:
   orte: "Oldenburg, Heidelberg, Basel"
   epoche: moderne
   richtungen: [existenzphilosophie]
-  kurz: "In Grenzsituationen wie Tod und Schuld hilft kein Trick mehr. Dort zeigt sich, wer du bist."
-  abstract: "Jaspers war zuerst Psychiater und wurde dann Philosoph. Ihn interessierte, was die Wissenschaft nicht erklären kann: die *Existenz*, das also, was jemand aus sich macht. In Grenzsituationen wird sie spürbar. Allein findet man sie nicht, man braucht das offene Gespräch. In der NS-Zeit hielt er zu seiner jüdischen Frau und verlor sein Amt. Nach dem Krieg fragte er als einer der Ersten, worin die Schuld der Deutschen bestand."
+  kurz: "Tod, Leid und Schuld lassen sich nicht wegplanen. Wer sich solchen Grenzsituationen stellt, kann erfahren, wer er eigentlich ist, allerdings nicht ohne andere."
+  abstract: "Als Psychiater lernte Jaspers, dass man an einem Menschen vieles erklären kann, aber nie alles. Was sich jeder Erklärung entzieht, nennt er *Existenz*: das, was jemand in Freiheit aus sich macht. Man bekommt sie nicht zu fassen wie einen Gegenstand, sie zeigt sich in *Grenzsituationen*. Tod, Leiden, Kampf und Schuld gehören zu jedem Leben, und keine Planung schafft sie fort. Meist verdecken wir das. Wer es zulässt, verliert seine gewohnten Sicherheiten und kann gerade daran er selbst werden. Allein gelingt das nicht: Wahrheit entsteht für Jaspers, wo Menschen einander offen und ohne Willen zum Sieg in Frage stellen (*liebender Kampf*). Auch auf Gott, den er lieber *Transzendenz* nennt, gibt es keinen Beweis, nur Zeichen, die man deuten muss. 1946 wandte er diese Klarheit auf Deutschland an und unterschied vier Arten von Schuld, die nicht vermischt werden dürfen."
   werke:
     - titel: "Allgemeine Psychopathologie"
       jahr: "1913"
@@ -35,14 +35,14 @@ person:
     - {name: "Martin Heidegger", art: kritik, text: "Einst ein Freund. Die Freundschaft zerbrach an Heideggers Einsatz für den Nationalsozialismus."}
     - {name: "Rudolf Bultmann", art: kritik, text: "Stritt mit ihm über die Entmythologisierung. Jaspers wollte den Mythos als Chiffre behalten.", beleg: "*Die Frage der Entmythologisierung*, 1954"}
 karten:
-  jasp-grenz: ["Was sind Grenzsituationen?", "Lagen, denen niemand ausweichen kann: Tod, Leiden, Kampf und Schuld. In ihnen kann man zu sich selbst finden."]
-  jasp-kommunikation: ["Welche Rolle spielt das Gespräch bei Jaspers?", "Ich werde nur ich selbst zusammen mit anderen. Wahrheit entsteht in offener Kommunikation."]
-  jasp-schuld: ["Welche vier Begriffe von Schuld unterscheidet Jaspers?", "Kriminelle, politische, moralische und metaphysische Schuld."]
-  jasp-achse: ["Was ist die Achsenzeit?", "Die Zeit etwa von 800 bis 200 v. Chr. In China, Indien, Israel und Griechenland begannen Menschen unabhängig voneinander, grundsätzlich nachzudenken."]
+  jasp-grenz: ["Was sind Grenzsituationen?", "Lagen, die zum Menschsein gehören und die niemand abschaffen kann: Tod, Leiden, Kampf und Schuld. An ihnen scheitert jedes Planen, wie an einer Wand. Ändern kann sich nur, wie ich mich dazu verhalte. Wer ihnen nicht ausweicht, kann dadurch zu sich selbst finden. Garantiert ist das nicht."]
+  jasp-kommunikation: ["Welche Rolle spielt das Gespräch bei Jaspers?", "Ich werde nur ich selbst, wenn ein anderer mir als er selbst begegnet. Allein kann ich mir alles einreden. Im *liebenden Kampf* fragen beide rückhaltlos, aber keiner will siegen. Wahrheit ist für Jaspers deshalb kein Besitz, sondern etwas, das zwischen Menschen entsteht."]
+  jasp-schuld: ["Welche vier Begriffe von Schuld unterscheidet Jaspers?", "*Kriminelle*: Verstoß gegen Gesetze, es urteilt das Gericht. *Politische*: Bürger haften für ihren Staat. *Moralische*: was ich selbst getan oder mitgemacht habe, es urteilt mein Gewissen. *Metaphysische*: dass ich Unrecht neben mir geschehen ließ, es urteilt Gott allein. Wer sie vermischt, klagt entweder alle an oder niemanden."]
+  jasp-achse: ["Was ist die Achsenzeit?", "Die Zeit etwa von 800 bis 200 v. Chr. In China, Indien, Persien, Israel und Griechenland begannen Menschen unabhängig voneinander, nach dem Ganzen und nach sich selbst zu fragen, statt nur Mythen weiterzugeben. Jaspers will damit zeigen, dass die Menschheit eine gemeinsame geistige Grundlage hat, nicht nur eine europäische."]
 karten2:
-  jasp-metaphysisch: ["Was ist metaphysische Schuld?", "Dass ich weiterlebe, während neben mir Unrecht geschieht, ohne alles getan zu haben, um es zu verhindern."]
-  jasp-kollektiv: ["Gibt es für Jaspers eine Kollektivschuld?", "Nur politisch: Alle Bürger haften für ihren Staat. Kriminell oder moralisch schuldig sind immer nur Einzelne."]
-  jasp-chiffre: ["Was ist eine Chiffre?", "Ein Zeichen, in dem etwas aufscheint, das größer ist als die Welt, etwa Natur, Kunst oder Mythos. Es ist kein Beweis."]
+  jasp-metaphysisch: ["Was ist metaphysische Schuld?", "Dass ich weiterlebe, obwohl neben mir Menschen ermordet wurden, und nicht mein Leben eingesetzt habe. Kein Gericht kann das bestrafen, und moralisch verlangen lässt es sich nicht, wenn es nichts genützt hätte. Trotzdem bleibt etwas, das mich betrifft, weil ich mit jedem Menschen verbunden bin."]
+  jasp-kollektiv: ["Gibt es für Jaspers eine Kollektivschuld?", "Nur politisch: Alle Staatsbürger *haften* für die Folgen dessen, was ihr Staat getan hat. Verbrecher oder moralisch schuldig ist aber immer nur ein Einzelner, nie ein Volk. Damit weist Jaspers zwei Ausreden zurück: „Alle Deutschen sind Verbrecher“ und „Ich hatte damit nichts zu tun“."]
+  jasp-chiffre: ["Was ist eine Chiffre?", "Etwas in der Welt, das für einen Menschen auf das hin durchsichtig wird, was größer ist als sie, etwa Natur, Kunst oder ein Mythos. Es ist kein Beweis und lässt sich nicht in klare Sätze übersetzen. Darum widersprach Jaspers Bultmann: Wer den Mythos entmythologisiert, nimmt ihm seine Sprache."]
 ---
 
 ## Leben

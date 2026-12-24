@@ -10,8 +10,8 @@ person:
   orte: "Paris"
   epoche: moderne
   richtungen: [existenzphilosophie]
-  kurz: "Man kommt nicht als Frau zur Welt, man wird es. Was Frauen angeblich von Natur sind, hat die Gesellschaft aus ihnen gemacht."
-  abstract: "Beauvoir verbindet Existenzphilosophie und Feminismus. In *Das andere Geschlecht* zeigt sie, wie Frauen zu den *Anderen* gemacht werden: Der Mann gilt als der Mensch, die Frau als Abweichung. Das ist kein Schicksal, sondern Geschichte, und lässt sich ändern. In ihrer Ethik ist meine Freiheit an die der anderen gebunden."
+  kurz: "Was als Wesen der Frau gilt, ist nicht Natur, sondern Ergebnis einer Geschichte, in der der Mann sich als Maßstab setzte. Frei wird niemand allein."
+  abstract: "Warum gilt der Mann als „der Mensch“ und die Frau als Sonderfall? Beauvoir antwortet mit der Existenzphilosophie: Kein Mensch hat ein fertiges Wesen, er entwirft sich selbst. Zugleich ist jeder in einer *Situation*, die andere mitgeschaffen haben. In der Geschichte haben Männer sich als das Wesentliche gesetzt und die Frau als *die Andere* bestimmt. Gewöhnlich sind Menschen füreinander wechselseitig „die anderen“, hier fehlt diese Gegenseitigkeit. Erziehung, Mythen und Abhängigkeit machen aus einem Mädchen dann das, was man für ihre Natur ausgibt. „Man kommt nicht als Frau zur Welt, man wird es.“ Körperliche Unterschiede leugnet Beauvoir nicht. Sie begründen aber kein Schicksal. Weil diese Ordnung gemacht ist, lässt sie sich ändern, durch eigene Arbeit und gemeinsames Handeln. Auch ihre Ethik folgt daraus: Meine Entwürfe brauchen eine Welt, in der andere frei darauf antworten. Wer Freiheit will, muss also die Freiheit aller wollen."
   werke:
     - titel: "Das andere Geschlecht"
       jahr: "1949"
@@ -30,14 +30,14 @@ person:
     - {name: "Sigmund Freud", art: kritik, text: "Er misst die Frau am Mann. Beauvoir hält dagegen: So wird das Männliche zur Norm."}
     - {name: "Judith Butler", art: kritik, text: "Geht weiter: Auch das biologische Geschlecht verstehen wir nur durch kulturelle Deutung.", beleg: "*Das Unbehagen der Geschlechter*, 1990"}
 karten:
-  beauv-satz: ["Was meint „Man kommt nicht als Frau zur Welt, man wird es“?", "Biologie legt nicht fest, was es heißt, eine Frau zu sein. Rollen entstehen durch Erziehung und Gesellschaft."]
-  beauv-andere: ["Was heißt: Die Frau ist die *Andere*?", "Der Mann gilt als Normalfall des Menschen, die Frau wird nur im Vergleich zu ihm bestimmt."]
-  beauv-freiheit: ["Warum muss ich die Freiheit anderer wollen?", "Meine Pläne haben nur in einer Welt freier Menschen Sinn und Zukunft."]
-  beauv-lage: ["Was fügt Beauvoir Sartres Freiheit hinzu?", "Die *Situation*: Wer unterdrückt ist, dem sind viele Möglichkeiten wirklich versperrt."]
+  beauv-satz: ["Was meint „Man kommt nicht als Frau zur Welt, man wird es“?", "Kein biologisches, seelisches oder wirtschaftliches Schicksal legt fest, was eine Frau ist. Körperliche Unterschiede gibt es, ihre *Bedeutung* erhalten sie aber erst in einer Gesellschaft. Erziehung und Erwartungen formen ein Leben, das danach als „weibliche Natur“ gilt. Was geworden ist, kann auch anders werden."]
+  beauv-andere: ["Was heißt: Die Frau ist die *Andere*?", "Der Mann setzt sich als Subjekt und Maßstab, die Frau wird nur im Bezug auf ihn bestimmt. Anders ist das sonst, wenn sich zwei Gruppen fremd sind: Dann ist jede für die andere „die andere“. Hier ist diese Gegenseitigkeit verloren gegangen, und viele Frauen haben die fremde Sicht auf sich übernommen."]
+  beauv-freiheit: ["Warum muss ich die Freiheit anderer wollen?", "Was ich entwerfe, bleibt leer, wenn niemand es frei aufnehmen, fortsetzen oder ablehnen kann. Aus Sklaven oder Untergebenen kommt nur ein Echo. Darum schadet Unterdrückung auch der Freiheit dessen, der unterdrückt. „Sich frei wollen heißt auch die anderen frei wollen.“"]
+  beauv-lage: ["Was fügt Beauvoir Sartres Freiheit hinzu?", "Die *Situation*. Beim frühen Sartre ist auch der Gefangene frei, weil er sich zu seiner Lage verhalten kann. Beauvoir unterscheidet diese grundsätzliche Freiheit von den wirklichen Möglichkeiten, sie zu gebrauchen. Wer in Unwissenheit und Abhängigkeit gehalten wird, dem fehlen sie. Das ist dann kein eigenes Versagen, sondern Unterdrückung."]
 karten2:
-  beauv-sexgender: ["Welche spätere Unterscheidung bereitet sie vor?", "Die von biologischem Geschlecht (*sex*) und sozialem Geschlecht (*gender*)."]
-  beauv-immanenz: ["Was meinen Transzendenz und Immanenz bei Beauvoir?", "Transzendenz: sich Ziele setzen und die Welt gestalten. Immanenz: auf Wiederholung festgelegt sein, etwa im Haushalt."]
-  beauv-mittaeter: ["Sind Frauen bei Beauvoir nur Opfer?", "Nein. Manche richten sich in der Abhängigkeit ein, weil Freiheit anstrengend ist. Schuld ist trotzdem zuerst die Ordnung."]
+  beauv-sexgender: ["Welche spätere Unterscheidung bereitet sie vor?", "Die von biologischem Geschlecht (*sex*) und sozialem Geschlecht (*gender*). Dass Körper verschieden sind, legt noch nicht fest, wer kocht und wer regiert. De Beauvoir benutzt die beiden Wörter selbst nicht. Judith Butler fragt später weiter, ob nicht auch unser Blick auf den Körper schon von der Gesellschaft geprägt ist."]
+  beauv-immanenz: ["Was meinen Transzendenz und Immanenz bei Beauvoir?", "*Transzendenz*: über das Gegebene hinausgehen, sich Ziele setzen, die Welt gestalten. *Immanenz*: im Gleichen verharren, etwa in Hausarbeit, die jeden Tag von vorn beginnt. Jeder Mensch hat an beidem teil. Unrecht ist, dass Frauen auf die Immanenz festgelegt wurden, während Männer die Transzendenz für sich beanspruchten."]
+  beauv-mittaeter: ["Sind Frauen bei Beauvoir nur Opfer?", "Nein. Die Abhängigkeit bietet auch Vorteile: Schutz, Versorgung und die Bequemlichkeit, sein Leben nicht selbst verantworten zu müssen. Wer sich darin einrichtet, weicht der eigenen Freiheit aus. Beauvoir spricht das offen aus, ohne die Schuld umzukehren, denn geschaffen und gewollt ist diese Ordnung vor allem von denen, die von ihr profitieren."]
 ---
 
 ## Leben

@@ -1,0 +1,109 @@
+---
+title: "Leonardo Boff"
+person:
+  id: boff
+  bekanntheit: 2
+  nachname: Boff
+  geboren: 1938
+  lebensdaten: "geboren 1938"
+  orte: "Concórdia, München, Petrópolis"
+  epoche: moderne
+  richtungen: [befreiungstheologie, politische-theologie]
+  kurz: "Wer von Gottes Liebe spricht, darf zur Armut nicht schweigen. Erlösung beginnt dort, wo Menschen und am Ende auch die Erde aus der Ausbeutung befreit werden."
+  abstract: "In Lateinamerika waren die meisten Menschen getauft, und die meisten waren arm. Boff fragt, wie beides zusammenpasst. Armut ist für ihn kein Schicksal. Sie wird gemacht, also ist sie Sünde, die in Verhältnissen steckt und nicht nur in einzelnen Menschen. Gott steht in der Bibel auf der Seite der Unterdrückten, darum muss auch die Theologie bei ihnen anfangen. Sie soll die Lage zuerst genau ansehen, sie dann im Licht des Evangeliums beurteilen und schließlich handeln. Von hier aus denkt Boff auch über Gott nach. Vater, Sohn und Geist leben als Gemeinschaft, in der keiner über den anderen herrscht. Eine Kirche oder Gesellschaft, in der wenige befehlen und viele gehorchen, passt nicht zu diesem Gott. Weil er das auf die eigene Kirche anwandte, verbot ihm der Vatikan 1985 für fast ein Jahr das öffentliche Reden. Später erweiterte er seinen Gedanken: Auch die Erde gehört zu den Armen, die man ausbeutet. Kritiker fragen, ob hier das Reich Gottes zu einem politischen Ziel wird."
+  werke:
+    - titel: "Die Neuentdeckung der Kirche"
+      jahr: "1977, dt. 1980"
+      inhalt: "Beschreibt die Basisgemeinden in Lateinamerika. Kirche entsteht hier von unten, wo Arme gemeinsam die Bibel lesen und handeln."
+    - titel: "Kirche: Charisma und Macht"
+      jahr: "1981, dt. 1985"
+      inhalt: "Wendet die Befreiungstheologie auf die eigene Kirche an und kritisiert, wie sie Macht ausübt. Das Buch führte zum Verfahren in Rom."
+    - titel: "Kleine Trinitätslehre"
+      jahr: "dt. 1990"
+      inhalt: "Leicht lesbare Fassung seiner Gotteslehre: Der dreieinige Gott ist Gemeinschaft."
+    - titel: "Schrei der Erde – Schrei der Armen"
+      jahr: "1995, dt. 2002"
+      inhalt: "Verbindet Umwelt und Gerechtigkeit: Dieselbe Denkweise beutet Menschen und Natur aus."
+  verwandt:
+    - {name: "Karl Rahner", art: aehnlich, text: "Boff hörte ihn in München. Von ihm hat er den Gedanken, dass Gottes Gnade überall in der Welt wirkt."}
+    - {name: "Jürgen Moltmann", art: aehnlich, text: "Auch er versteht die Dreieinigkeit als Gemeinschaft ohne Herrschaft."}
+    - {name: "Rosemary Radford Ruether", art: aehnlich, text: "Beide sehen die Ausbeutung von Menschen und Natur als ein und dasselbe Problem."}
+    - {name: "Joseph Ratzinger", art: kritik, text: "Leitete die Glaubenskongregation, die Boffs Aussagen zu Kirche, Dogma und kirchlicher Macht für gefährlich hielt.", beleg: "Notifikation vom 11. März 1985"}
+    - {name: "Clodovis Boff", art: kritik, text: "Sein Bruder und früherer Mitstreiter wirft der Befreiungstheologie vor, den Armen an die Stelle Christi zu setzen.", beleg: "Aufsatz von 2007"}
+karten:
+  boff-armut: ["Warum ist Armut für Boff ein Thema der Theologie?", "Weil sie nicht einfach da ist, sondern gemacht wird: durch niedrige Löhne, ungerechten Landbesitz und Abhängigkeit. Boff nennt solche Verhältnisse *strukturelle Sünde*. Wer nur für die Seele des Armen betet, übergeht, was Gott in der Bibel tut. Er führt Sklaven aus Ägypten in die Freiheit."]
+  boff-methode: ["In welchen drei Schritten arbeitet die Befreiungstheologie?", "*Sehen, urteilen, handeln*. Zuerst fragt sie mithilfe der Sozialwissenschaften, warum Menschen arm sind. Dann liest sie diese Lage im Licht der Bibel. Zuletzt überlegt sie, was zu tun ist. Voraus geht der Einsatz für die Armen selbst. Über Befreiung kann man nicht nachdenken, ohne daran beteiligt zu sein."]
+  boff-oekologie: ["Was meint Boff mit dem „Schrei der Erde“ und dem „Schrei der Armen“?", "Beide haben dieselbe Ursache: ein Denken, das Menschen und Natur nur als Material für Gewinn behandelt. Wird Regenwald gerodet, verlieren zuerst die Ärmsten ihr Leben und ihr Land. Umweltschutz ohne Gerechtigkeit greift deshalb zu kurz. Papst Franziskus verbindet beides 2015 in *Laudato si’* auf ganz ähnliche Weise."]
+karten2:
+  boff-trinitaet: ["Was hat die Dreieinigkeit bei Boff mit Politik zu tun?", "Gott ist kein einsamer Herrscher, sondern Gemeinschaft: Vater, Sohn und Geist sind verschieden, gleich und ganz füreinander da. Darin sieht Boff ein Vorbild für Kirche und Gesellschaft. Kritiker wenden ein, dass man leicht das eigene Ideal in Gott hineinliest und es dann wieder aus ihm ableitet."]
+  boff-basis: ["Was sind Basisgemeinden?", "Kleine Gruppen meist armer Menschen, die gemeinsam die Bibel lesen, feiern und sich gegen Unrecht wehren, oft ohne eigenen Priester. Für Boff entsteht Kirche hier neu von unten. Ämter hält er nicht für überflüssig. Sie sollen aber den Gaben aller dienen und nicht über sie verfügen."]
+  boff-rom: ["Warum geriet Boff in Konflikt mit dem Vatikan?", "In *Kirche: Charisma und Macht* wandte er die Kritik an ungerechter Macht auf die Kirche selbst an. Die Glaubenskongregation beanstandete 1985 vier Punkte: seine Sicht der Kirche, des Dogmas, der kirchlichen Macht und des Prophetentums. Er musste fast ein Jahr schweigen. 1992 verließ er Orden und Priesteramt."]
+  boff-einwand: ["Was wird gegen die Befreiungstheologie eingewandt?", "Der Vatikan warnte 1984, sie übernehme marxistische Begriffe wie den Klassenkampf und mache aus Erlösung ein politisches Programm. Boff antwortet, Marx sei für ihn ein Werkzeug, um Armut zu verstehen, kein Ersatz für den Glauben. Offen bleibt, was man hoffen darf, wenn die Befreiung in der Geschichte scheitert."]
+---
+
+## Leben
+
+Boff wurde 1938 im Süden Brasiliens geboren, in einer Familie italienischer Einwanderer. Er trat in den Franziskanerorden ein, wurde 1964 Priester und ging zum Studium nach München. Zu seinen Lehrern gehörte [Karl Rahner](rahner.qmd). Einer der Gutachter seiner Doktorarbeit war Joseph Ratzinger, der spätere Papst Benedikt XVI.
+
+1970 kehrte er zurück und lehrte in Petrópolis bei Rio de Janeiro. In Brasilien herrschte das Militär, und die Theologie aus den Münchner Hörsälen passte nicht zu dem, was er in den Armenvierteln sah. 1985 verhängte der Vatikan ein Redeverbot über ihn, das erst 1986 aufgehoben wurde. Als eine neue Maßregelung drohte, verließ er 1992 den Orden und das Priesteramt. Danach lehrte er in Rio de Janeiro Ethik. 2001 bekam er den Alternativen Nobelpreis.
+
+## Grundgedanken
+
+### Bei den Armen anfangen
+
+Wie sagt man einem Hungernden, dass Gott ihn liebt? Man könnte ihn auf den Himmel vertrösten. Boff hält das für Verrat am Evangelium, denn Jesus sagt nicht nur etwas über das Jenseits. Er heilt, macht satt und holt Ausgeschlossene zurück. Rettung betrifft also den ganzen Menschen.
+
+Daraus folgt die *Option für die Armen*. Sie heißt nicht, dass Gott Reiche nicht liebt. Eltern lieben alle ihre Kinder, kümmern sich aber zuerst um das kranke. Theologie muss deshalb fragen, *warum* Menschen arm sind. Wer nur Almosen gibt, macht den Armen zum Empfänger. Boff will, dass Arme selbst handeln und ihre Lage verändern.
+
+::: {.mehr titel="Genauer: Was heißt Befreiung?"}
+Boff und andere Befreiungstheologen unterscheiden drei Ebenen, die zusammengehören:
+
+- **politisch:** Befreiung aus Unterdrückung und Not,
+- **menschlich:** die Freiheit, das eigene Leben und die Geschichte zu gestalten,
+- **im Glauben:** Befreiung von der Sünde, die alle Unterdrückung im Innersten antreibt.
+
+Das Reich Gottes geht in keiner gerechten Gesellschaft ganz auf. Jede wirkliche Befreiung ist aber schon ein Stück davon.
+:::
+
+### Gott als Gemeinschaft
+
+Viele stellen sich Gott wie einen Monarchen vor: einer oben, alle anderen unten. Der christliche Glaube sagt etwas anderes. Vater, Sohn und Geist sind verschieden und doch eins, weil sie ganz füreinander da sind. Am Anfang steht nicht der Einzelne, sondern die Gemeinschaft.
+
+Das bleibt für Boff nicht im Himmel. Wenn der Mensch Gottes Ebenbild ist, dann ist er es in Beziehungen, die niemanden unterwerfen. Eine Gesellschaft mit wenigen Reichen und vielen Rechtlosen widerspricht Gott also nicht nur moralisch. Sie widerspricht dem, was Gott *ist*.
+
+### Die Kirche von unten
+
+Dasselbe gilt für die Kirche. Boff erlebte Gemeinden, zu denen nur selten ein Priester kam. Die Menschen lasen die Bibel selbst und organisierten Hilfe. Hier sah er den Geist am Werk. Ein Amt ist für ihn eine Gabe unter vielen und soll die anderen zusammenführen. Wo es alle Entscheidungen an sich zieht, ahmt die Kirche nach, was sie draußen kritisiert.
+
+### Auch die Erde ist arm
+
+Seit den neunziger Jahren rückt die Umwelt in die Mitte. Boff sieht dieselbe Haltung am Werk: Wer Menschen als Arbeitskraft verbraucht, verbraucht auch Wälder und Flüsse. Dagegen setzt er eine Haltung der Sorge. Alles hängt mit allem zusammen, und Gott ist in allem gegenwärtig, ohne mit der Welt dasselbe zu sein.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Zu viel Marx?** Der Vatikan warnte 1984 vor Teilen der Befreiungstheologie, weil sie den Klassenkampf übernehme. Boff entgegnet: Mit Marx kann man Armut erklären, ohne an ihn zu glauben.
+- **Politik statt Erlösung?** Sein Bruder Clodovis meint heute, die Befreiungstheologie habe Christus durch den Armen ersetzt. Dagegen spricht Mt 25: Christus begegnet gerade in den Geringsten.
+- **Gott als Vorbild für die Gesellschaft?** Kritiker warnen, dass wir über Gottes Inneres zu wenig wissen, um daraus eine Verfassung abzuleiten.
+- **Wirkung:** Die *vorrangige Option für die Armen* steht heute in der katholischen Soziallehre. In *Laudato si’* spricht Papst Franziskus vom Schrei der Erde und vom Schrei der Armen.
+
+## Lückentext
+
+::: {.lueckentext extra="Reichen|Einsamkeit|Seelen"}
+Für Boff ist Armut kein Schicksal, sondern [strukturelle]{.luecke} Sünde. Die Kirche braucht deshalb eine vorrangige [Option]{.luecke} für die Armen. Sein Vorbild für Kirche und Gesellschaft ist Gott als [Gemeinschaft]{.luecke}. In den [Basisgemeinden]{.luecke} sah er Kirche von unten entstehen. Später verband er den Schrei der Armen mit dem Schrei der [Erde]{.luecke}.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Leonardo Boff"}
+:::
+
+## Zum Weiterlesen
+
+- **Einführung:** Leonardo und Clodovis Boff, *Wie treibt man Theologie der Befreiung?*, Düsseldorf: Patmos 1986
+- **Ausgabe:** *Kirche: Charisma und Macht*, Gütersloh: Gütersloher Verlagshaus 2009
+- **Online:** [Notifikation der Glaubenskongregation von 1985](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19850311_notif-boff_ge.html), die Gegenseite im Wortlaut

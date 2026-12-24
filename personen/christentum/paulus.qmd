@@ -9,8 +9,8 @@ person:
   orte: "Tarsus, Damaskus, Korinth, Rom"
   epoche: antike
   richtungen: [urchristentum]
-  kurz: "Vor Gott zählt nicht, was du leistest oder woher du kommst. Es zählt das Vertrauen."
-  abstract: "Paulus war Jude und Pharisäer und verfolgte zuerst die Anhänger Jesu. Dann wurde er ihr wichtigster Missionar. Er brachte den Glauben an Jesus zu Menschen, die keine Juden waren, und verlangte von ihnen weder Beschneidung noch Speisegebote. Seine Briefe sind die ältesten Texte des Neuen Testaments, älter als die Evangelien. Fast alle großen Theologen nach ihm haben sich an ihnen abgearbeitet."
+  kurz: "Gott nimmt Menschen an, weil sie auf Christus vertrauen, nicht wegen Herkunft oder Gesetz. Darum stehen Juden und Nichtjuden gleich vor ihm."
+  abstract: "Paulus verfolgte als gesetzestreuer Pharisäer die Anhänger Jesu, bis er überzeugt war: Gott hat gerade diesen Gekreuzigten auferweckt. Damit musste er alles neu denken. Wenn Gott in Christus rettet, kann die Zugehörigkeit zu ihm nicht mehr davon abhängen, ob jemand das jüdische Gesetz hält. Vor Gott sind alle schuldig geworden, Juden wie Nichtjuden, und alle werden auf demselben Weg gerecht: durch das Vertrauen auf Christus. Nichtjuden müssen deshalb nicht erst Juden werden, um dazuzugehören. In der Gemeinde zählen Herkunft, Stand und Geschlecht nicht mehr als Rang, sie ist *ein* Leib mit vielen Gliedern. Sein Leben soll der Getaufte aus dem Geist führen, dessen wichtigste Frucht die Liebe ist. Israel bleibt trotzdem Gottes erwähltes Volk. Paulus entwickelt das in Briefen an konkrete Gemeinden. Sie sind die ältesten Schriften des Neuen Testaments."
   werke:
     - titel: "Erster Brief an die Thessalonicher"
       jahr: "um 50"
@@ -30,15 +30,15 @@ person:
     - {name: "Karl Barth", art: aehnlich, text: "Beginnt mit seiner Auslegung des Römerbriefs eine neue Theologie."}
     - {name: "Friedrich Nietzsche", art: kritik, text: "Wirft ihm vor, aus dem Leben Jesu eine Lehre von Schuld und Jenseits gemacht zu haben.", beleg: "*Der Antichrist*, § 42"}
 karten:
-  paul-wer: ["Wer war Paulus?", "Ein jüdischer Pharisäer aus Tarsus. Er verfolgte erst die Christen und wurde dann ihr wichtigster Missionar unter Nichtjuden."]
-  paul-briefe: ["Warum sind die Briefe des Paulus so wichtig?", "Sie sind die ältesten Schriften des Neuen Testaments, entstanden etwa 50 bis 60 n. Chr. Sieben gelten sicher als echt."]
-  paul-rechtfertigung: ["Was meint Paulus mit Rechtfertigung?", "Gott nimmt den Menschen an, weil er vertraut, nicht weil er das Gesetz erfüllt (Röm 3,28)."]
-  paul-gleich: ["Was sagt Gal 3,28?", "In Christus zählen die Unterschiede zwischen Jude und Grieche, Sklave und Freiem, Mann und Frau nicht mehr."]
+  paul-wer: ["Wer war Paulus?", "Ein jüdischer Pharisäer aus Tarsus. Er verfolgte erst die Christen und wurde nach einer Erscheinung des Auferstandenen ihr wichtigster Missionar unter Nichtjuden. Eine neue Religion wollte er nicht gründen. Er blieb Jude und war überzeugt, dass der Gott Israels jetzt auch die anderen Völker ruft."]
+  paul-briefe: ["Warum sind die Briefe des Paulus so wichtig?", "Sie sind die ältesten Schriften des Neuen Testaments, entstanden etwa 50 bis 60 n. Chr., also vor den Evangelien. Sieben gelten sicher als echt. Es sind Antworten auf bestimmte Fragen und Streitfälle. Man muss deshalb immer mitdenken, was in der Gemeinde gerade los war."]
+  paul-rechtfertigung: ["Was meint Paulus mit Rechtfertigung?", "Gott spricht den Menschen gerecht und nimmt ihn in die Gemeinschaft mit sich auf. Grund ist nicht die Erfüllung des Gesetzes, sondern Christus, auf den der Mensch vertraut (Röm 3,21–28). Da alle gesündigt haben, gibt es für Juden und Nichtjuden nur diesen einen Weg."]
+  paul-gleich: ["Was sagt Gal 3,28?", "In Christus ist „nicht Jude noch Grieche, nicht Sklave noch Freier, nicht Mann und Frau“. Die Unterschiede verschwinden nicht, sie begründen aber vor Gott und in der Gemeinde keinen Vorrang mehr. Wie weit das auch die gesellschaftliche Ordnung ändern soll, lässt Paulus offen."]
 karten2:
-  paul-konzil: ["Worum ging es beim Apostelkonzil?", "Ob Nichtjuden sich beschneiden lassen müssen, um Christen zu werden. Paulus setzte durch: Nein."]
-  paul-neu: ["Wie lesen viele Forscher heute die „Werke des Gesetzes“?", "Eher als Zeichen jüdischer Zugehörigkeit (Beschneidung, Speisegebote) und nicht als Versuch, sich den Himmel zu verdienen."]
-  paul-israel: ["Was sagt Paulus in Röm 9–11 über Israel?", "Gott hat sein Volk nicht verstoßen. Die Erwählung bleibt."]
-  paul-frauen: ["Warum ist sein Bild der Frau umstritten?", "Er nennt Frauen als Mitarbeiterinnen und Junia unter den Aposteln. In 1 Kor 14 sollen Frauen aber schweigen. Viele halten das für einen späteren Zusatz."]
+  paul-konzil: ["Worum ging es beim Apostelkonzil?", "Ob Nichtjuden sich beschneiden lassen und das Gesetz halten müssen, um zu Christus zu gehören. In Jerusalem (um 48) einigte man sich: Nein. Paulus geht zu den Nichtjuden, Petrus zu den Juden (Gal 2,1–10). Das öffnete den Weg zu einer Gemeinschaft über Israel hinaus."]
+  paul-neu: ["Wie lesen viele Forscher heute die „Werke des Gesetzes“?", "Als Kennzeichen jüdischer Zugehörigkeit, vor allem Beschneidung, Speisegebote und Sabbat. Paulus kritisiert dann nicht, dass Juden sich den Himmel verdienen wollten, sondern dass diese Zeichen Nichtjuden ausschließen. Vertreter dieser *New Perspective* sind E. P. Sanders und James D. G. Dunn. Andere halten an Luthers Lesart fest."]
+  paul-israel: ["Was sagt Paulus in Röm 9–11 über Israel?", "Gott hat sein Volk nicht verstoßen (Röm 11,1). Seine Gaben und seine Berufung bereut er nicht (11,29). Die nichtjüdischen Christen sind wie wilde Zweige in den Ölbaum Israel eingepfropft: Die Wurzel trägt sie, nicht umgekehrt. Am Ende, hofft Paulus, wird ganz Israel gerettet."]
+  paul-frauen: ["Warum ist sein Bild der Frau umstritten?", "Er nennt Frauen als Mitarbeiterinnen und Junia unter den Aposteln. In Christus gelte nicht männlich und weiblich (Gal 3,28). In 1 Kor 14 sollen Frauen aber schweigen. Viele halten das für einen späteren Zusatz, weil Paulus kurz vorher voraussetzt, dass Frauen im Gottesdienst beten und prophetisch reden (1 Kor 11,5)."]
 ---
 
 ## Leben

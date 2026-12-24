@@ -10,8 +10,8 @@ person:
   orte: "Starzeddel, Frankfurt am Main, New York, Chicago"
   epoche: moderne
   richtungen: [moderne-theologie, existenzphilosophie]
-  kurz: "Gott ist das, was dich unbedingt angeht. Jeder Mensch hat so etwas, die Frage ist nur, was."
-  abstract: "Tillich wollte zwischen Kirche und moderner Welt vermitteln. Theologie muss für ihn auf Fragen antworten, die Menschen wirklich haben: Angst, Schuld, Sinnlosigkeit. Gott ist kein Wesen irgendwo über den Wolken, sondern der Grund, aus dem alles lebt. Reden kann man von ihm nur in Symbolen. 1933 entließen ihn die Nationalsozialisten. In den USA wurde er einer der bekanntesten Theologen des Jahrhunderts."
+  kurz: "Glaube heißt, von etwas unbedingt ergriffen zu sein. Tragen kann das nur Gott, der kein Wesen neben anderen ist, sondern der Grund von allem, was ist."
+  abstract: "Tillich will die christliche Botschaft Menschen erschließen, denen ihre Sprache fremd geworden ist. Darum beginnt er bei Fragen, die zum Dasein gehören: Angst vor dem Tod, Schuld, Sinnlosigkeit. Die Theologie soll zeigen, wie die Botschaft darauf antwortet (*Methode der Korrelation*). Glaube ist für ihn kein Fürwahrhalten von Sätzen. Er ist das Ergriffensein von dem, „was uns unbedingt angeht“, also was über Sinn und Sein unseres Lebens entscheidet. Hängt jemand sein Herz so an Erfolg oder Nation, macht er Endliches zum Götzen, und es zerbricht. Unbedingt ist nur Gott. Darum darf man ihn nicht als höchstes Wesen neben anderen denken, sonst wäre er selbst endlich. Er ist das *Sein-Selbst*, der Grund und die Kraft in allem, was ist. Reden lässt sich von ihm fast nur in *Symbolen*. Wer sich trotz Schuld und Zweifel von diesem Grund angenommen weiß, findet den *Mut zum Sein*."
   werke:
     - titel: "Die sozialistische Entscheidung"
       jahr: "1933"
@@ -29,14 +29,14 @@ person:
     - {name: "Karl Barth", art: kritik, text: "Gott antwortet nicht auf unsere Fragen. Er stellt sie erst."}
     - {name: "Ludwig Feuerbach", art: kritik, text: "Wenn Gott mein höchstes Anliegen ist, dann rede ich doch nur von mir."}
 karten:
-  till-unbedingt: ["Was ist für Tillich der Gegenstand der Theologie?", "Das, was uns unbedingt angeht: was über unser Sein oder Nichtsein entscheidet."]
-  till-goetze: ["Was ist nach Tillich ein Götze?", "Etwas Vorläufiges, das man behandelt, als wäre es unbedingt: etwa Erfolg oder die Nation."]
-  till-korrelation: ["Was ist die Methode der Korrelation?", "Die Philosophie arbeitet die Fragen des Menschen heraus. Die Theologie bezieht die christliche Botschaft als Antwort darauf."]
-  till-symbol: ["Was unterscheidet ein Symbol von einem Zeichen?", "Ein Zeichen verweist nur. Ein Symbol hat teil an dem, was es zeigt, und öffnet etwas, das sich anders nicht sagen lässt."]
+  till-unbedingt: ["Was ist für Tillich der Gegenstand der Theologie?", "„Das, was uns unbedingt angeht“: was über unser Sein oder Nichtsein entscheidet, also darüber, ob unser Leben im Ganzen Sinn hat. Es fordert den ganzen Menschen und duldet keinen Vorbehalt. Damit beschreibt Tillich die Haltung des Glaubens. Ob ihr Inhalt wirklich unbedingt ist, muss man eigens prüfen."]
+  till-goetze: ["Was ist nach Tillich ein Götze?", "Etwas Endliches, das mit unbedingtem Anspruch auftritt, etwa Erfolg, Nation oder auch die Kirche. Es verlangt alles und kann nicht halten, was es verspricht. Bricht es zusammen, reißt es den Menschen mit. Am Nationalsozialismus hatte Tillich gesehen, wie zerstörerisch das ist."]
+  till-korrelation: ["Was ist die Methode der Korrelation?", "Die Philosophie arbeitet die Fragen heraus, die in der menschlichen Existenz liegen. Die Theologie legt die Botschaft so aus, dass sie als Antwort darauf verständlich wird. Beide hängen voneinander ab, sind aber nicht dasselbe: Die *Form* der Antwort richtet sich nach der Frage, ihr *Inhalt* kommt aus der Offenbarung."]
+  till-symbol: ["Was unterscheidet ein Symbol von einem Zeichen?", "Beide weisen über sich hinaus. Ein Zeichen ist verabredet und austauschbar, etwa ein Verkehrsschild. Ein Symbol hat teil an dem, wofür es steht, und erschließt eine Wirklichkeit, die sonst verborgen bliebe. Man kann es nicht erfinden oder ersetzen, es entsteht und stirbt. „Nur ein Symbol“ ist für Tillich deshalb ein Missverständnis."]
 karten2:
-  till-sein: ["Warum sagt Tillich, Gott sei nicht *ein* Wesen?", "Dann wäre er nur ein Ding neben anderen. Er ist das Sein-Selbst, der Grund von allem."]
-  till-angst: ["Welche drei Formen der Angst nennt er?", "Vor Schicksal und Tod, vor Schuld und Verdammung, vor Leere und Sinnlosigkeit."]
-  till-kritik: ["Was wirft man der Korrelation vor?", "Die Fragen bestimmen schon, welche Antwort passt. Dann hört man nichts Neues mehr."]
+  till-sein: ["Warum sagt Tillich, Gott sei nicht *ein* Wesen?", "Ein Wesen, und sei es das höchste, stünde neben anderen und wäre durch sie begrenzt. Dann wäre Gott endlich und nicht Gott. Er ist das *Sein-Selbst*: der Grund und die Macht, durch die alles ist. Darum sagt Tillich sogar, Gott „existiere“ nicht so, wie Dinge existieren."]
+  till-angst: ["Welche drei Formen der Angst nennt er?", "Die Angst vor Schicksal und Tod, vor Schuld und Verdammung, vor Leere und Sinnlosigkeit. In jeder droht das Nichtsein, einmal dem Leben, einmal der sittlichen Person, einmal dem Sinn. Sie sind keine Krankheit und lassen sich nicht beseitigen. Mut nimmt sie in sich auf. In der Moderne überwiegt nach Tillich die dritte."]
+  till-kritik: ["Was wirft man der Korrelation vor?", "Wenn die Antwort nur zu Wort kommt, soweit sie auf unsere Fragen passt, bestimmen wir mit, was Gott sagen darf. Barths Schule hält dagegen, dass Gottes Wort unsere Fragen selbst in Frage stellt. Tillich betont, dass der Inhalt der Antwort nicht aus der Frage stammt."]
 ---
 
 ## Leben

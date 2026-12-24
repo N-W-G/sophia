@@ -10,8 +10,8 @@ person:
   orte: "Poitiers, Paris"
   epoche: moderne
   richtungen: [machtkritik, moralkritik]
-  kurz: "Macht sitzt nicht nur oben. Sie steckt in Schulen, Akten und Regeln und formt, wer wir sind."
-  abstract: "Foucault untersuchte, wie Gesellschaften bestimmen, was als verrückt, kriminell oder normal gilt. Dafür ging er in Archive und las Krankenakten, Gefängnisordnungen und alte Lehrbücher. Sein Ergebnis: Macht verbietet nicht nur, sie bringt auch etwas hervor, zum Beispiel Wissen, Gewohnheiten und unser Bild von uns selbst. Was uns selbstverständlich vorkommt, ist geworden. Also könnte es auch anders sein."
+  kurz: "Macht verbietet nicht nur, sie bringt auch etwas hervor: Wissen, Gewohnheiten und das Bild, das wir von uns selbst haben. Was als normal gilt, ist geworden und könnte anders sein."
+  abstract: "Wer entscheidet, was verrückt, kriminell oder normal ist? Foucault sucht die Antwort nicht in Theorien, sondern in Archiven: in Krankenakten, Gefängnisordnungen und Lehrbüchern. Dort zeigt sich, dass die Grenzen in jeder Zeit anders verliefen, obwohl sie jedes Mal selbstverständlich wirkten. Er schließt daraus auf eine Macht, die man leicht übersieht. Sie sitzt nicht nur beim König oder beim Staat und sagt nicht nur Nein. Sie steckt in Beziehungen und Einrichtungen, etwa in Schule, Klinik oder Kaserne, wo Menschen beobachtet, geprüft und verglichen werden. Dabei entsteht *Wissen* über sie, und dieses Wissen lenkt sie wieder. Am Ende messen sie sich selbst an der Norm und überwachen sich selbst. Selbst unser Ich ist davon mitgeformt. Hoffnungslos ist das nicht: Wo Macht ist, da ist auch Widerstand. Und wer weiß, wie etwas geworden ist, sieht, dass es auch anders sein könnte."
   werke:
     - titel: "Wahnsinn und Gesellschaft"
       jahr: "1961"
@@ -32,15 +32,15 @@ person:
     - {name: "Jürgen Habermas", art: kritik, text: "Wenn alles Macht ist, womit begründet Foucault dann seine Kritik?", beleg: "*Der philosophische Diskurs der Moderne*, 1985"}
     - {name: "Karl Marx", art: kritik, text: "Macht hängt an Eigentum und Klasse. Foucault findet sie überall, auch dort, wo es nicht um Geld geht."}
 karten:
-  fouc-macht: ["Was ist neu an Foucaults Begriff der Macht?", "Macht ist kein Besitz der Mächtigen. Sie steckt in Beziehungen überall, und sie bringt etwas hervor, statt nur zu verbieten."]
-  fouc-panopticon: ["Was ist das Panopticon?", "Ein Gefängnisentwurf von Bentham: Vom Turm sieht man alle Zellen, aber die Gefangenen sehen nicht, ob jemand schaut. Also überwachen sie sich selbst."]
-  fouc-disziplin: ["Was heißt Disziplin bei Foucault?", "Übung, Zeitplan, Beobachtung und Prüfung machen Körper nützlich und fügsam, in Kaserne, Fabrik, Klinik und Schule."]
-  fouc-wissen: ["Wie hängen Macht und Wissen zusammen?", "Wer beobachtet und prüft, erzeugt Wissen über Menschen. Dieses Wissen gibt wieder Macht über sie."]
+  fouc-macht: ["Was ist neu an Foucaults Begriff der Macht?", "Gewöhnlich denkt man Macht als Besitz: Einer hat sie, die anderen nicht, und sie verbietet. Foucault beschreibt sie als Netz von Beziehungen, das alle durchzieht. Vor allem ist sie *produktiv*: Sie erzeugt Wissen, Fähigkeiten und Vorstellungen davon, wer wir sind. Gerade deshalb bemerkt man sie kaum."]
+  fouc-panopticon: ["Was ist das Panopticon?", "Benthams Entwurf für ein Rundgefängnis: Vom Turm sieht man alle Zellen, die Gefangenen sehen aber nicht, ob jemand schaut. Weil sie jederzeit beobachtet werden *könnten*, überwachen sie sich selbst. Für Foucault ist das ein Bild der modernen Gesellschaft: Die Macht muss nicht mehr eingreifen, sie wirkt von innen."]
+  fouc-disziplin: ["Was heißt Disziplin bei Foucault?", "Eine Technik, die Menschen formt, ohne Gewalt zu brauchen: feste Plätze, Zeitpläne, Übungen, Beobachtung und Prüfung. Sie macht Körper zugleich fähiger und fügsamer. Entstanden ist sie in Kasernen, Klöstern, Fabriken und Schulen. Sie löst die alte Macht ab, die sich in öffentlichen Strafen zeigte."]
+  fouc-wissen: ["Wie hängen Macht und Wissen zusammen?", "Sie bringen einander hervor. Wer beobachtet, prüft und Akten anlegt, gewinnt Wissen über Menschen, etwa als Patient oder Schüler. Dieses Wissen legt fest, was normal ist und wie man sie behandelt. Das heißt nicht, dass Wissen bloß erfunden wäre, wohl aber, dass es nie außerhalb von Machtverhältnissen entsteht."]
 karten2:
-  fouc-diskurs: ["Was ist ein Diskurs bei Foucault?", "Die Regeln, nach denen in einer Zeit über etwas geredet werden kann und wer als glaubwürdig gilt."]
-  fouc-normal: ["Was meint Normalisierung?", "Menschen werden an einem Durchschnitt gemessen. Abweichungen gelten als Fehler, die man korrigieren muss."]
-  fouc-widerstand: ["Ist man der Macht bei Foucault ausgeliefert?", "Nein. Wo es Macht gibt, gibt es auch Widerstand. Er kommt aber nicht von außen."]
-  fouc-habermas: ["Was wendet Habermas ein?", "Foucault kritisiert Macht, sagt aber nicht, nach welchem Maßstab. Ohne ihn fehlt der Grund, warum man sich wehren soll."]
+  fouc-diskurs: ["Was ist ein Diskurs bei Foucault?", "Nicht einfach ein Gespräch, sondern die Regeln, nach denen in einer Zeit über etwas geredet wird: was überhaupt sagbar ist, wer als Fachmann gilt und was als wahr zählt. Ein Diskurs *beschreibt* seinen Gegenstand nicht nur, er bringt ihn mit hervor, zum Beispiel „den Wahnsinnigen“ als Fall für die Medizin."]
+  fouc-normal: ["Was meint Normalisierung?", "Menschen werden an einer Norm gemessen und danach geordnet: über- oder unterdurchschnittlich, gesund oder gestört. Wer abweicht, hat kein Gesetz gebrochen, gilt aber als jemand, den man korrigieren muss. So wirkt die Norm auch dort, wo nichts verboten ist, etwa bei Noten oder Körpermaßen."]
+  fouc-widerstand: ["Ist man der Macht bei Foucault ausgeliefert?", "Nein. Macht wirkt nur auf Menschen, die auch anders handeln könnten, darum gehört Widerstand immer dazu. Er kommt aber nicht von einem reinen Ort außerhalb, sondern aus den Verhältnissen selbst. So wurde aus der abwertenden Bezeichnung „homosexuell“ ein Name, unter dem Betroffene Rechte forderten."]
+  fouc-habermas: ["Was wendet Habermas ein?", "Foucault schreibt so, dass man sich über die Macht empört. Wenn aber *jedes* Wissen und jede Norm Ausdruck von Macht ist, dann auch seine eigene Kritik. Woher nimmt er den Maßstab, nach dem manche Macht schlecht ist? Foucault will keine Norm vorgeben, sondern Spielräume zeigen. Ob das reicht, ist umstritten."]
 ---
 
 ## Leben

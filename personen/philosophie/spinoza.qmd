@@ -10,8 +10,8 @@ person:
   orte: "Amsterdam, Den Haag"
   epoche: fruehe-neuzeit
   richtungen: [rationalismus]
-  kurz: "Gott ist die Natur selbst, und alles geschieht notwendig. Frei wird, wer das versteht."
-  abstract: "Spinoza wurde mit 23 Jahren aus der jüdischen Gemeinde Amsterdams ausgeschlossen. In seiner *Ethik* beweist er seine Lehre wie in der Geometrie. Es gibt nur eine Substanz: Gott oder die Natur. Alles Einzelne ist eine Erscheinungsform davon. Einen freien Willen gibt es nicht. Trotzdem können wir freier werden, wenn wir unsere Gefühle und ihre Ursachen verstehen."
+  kurz: "Es gibt nichts außerhalb der einen Wirklichkeit, und die nennt Spinoza Gott oder Natur. Alles darin geschieht notwendig. Frei wird, wer versteht, was ihn bestimmt."
+  abstract: "Viele stellen sich Gott wie einen König vor, der die Welt erschafft, sie lenkt und sich über Menschen ärgert. Spinoza hält das für ein Bild, das wir nach uns selbst gemacht haben. Er geht von einem strengen Begriff aus: *Substanz* ist, was ganz aus sich selbst besteht und nichts anderes braucht. Das kann nur eines sein, das Ganze der Wirklichkeit. Er nennt es *Gott oder die Natur*. Alles Einzelne, auch du, ist eine Weise, in der sich dieses Ganze zeigt, so wie eine Welle zum Meer gehört. Dann folgt aber alles aus Ursachen, auch unser Wollen. Für frei halten wir uns nur, weil wir unsere Wünsche kennen, nicht aber ihre Ursachen. Trotzdem gibt es Freiheit: Wer begreift, warum er wütend ist, wird von der Wut weniger beherrscht. Mit 23 Jahren schloss die jüdische Gemeinde Amsterdams Spinoza aus. Viele hielten ihn für einen Gottesleugner. Andere fragen, wozu man jemanden noch loben oder tadeln soll, wenn alles notwendig ist."
   werke:
     - titel: "Ethik, nach geometrischer Methode dargelegt"
       jahr: "1677, nach seinem Tod"
@@ -27,15 +27,15 @@ person:
     - {name: "Gottfried Wilhelm Leibniz", art: kritik, text: "Setzt gegen die eine Substanz unendlich viele einzelne und verteidigt einen Gott, der wählt."}
     - {name: "Immanuel Kant", art: kritik, text: "Ohne Freiheit gibt es keine Moral. Und Gott lässt sich nicht beweisen."}
 karten:
-  spin-gott: ["Was bedeutet *Deus sive Natura*?", "Gott oder die Natur: Gott steht nicht außerhalb der Welt, er ist das Ganze der Wirklichkeit."]
-  spin-substanz: ["Wie viele Substanzen gibt es bei Spinoza?", "Nur eine. Alles Einzelne ist eine Weise (*Modus*), in der sie sich zeigt."]
-  spin-wille: ["Warum halten wir uns nach Spinoza für frei?", "Weil wir unsere Wünsche kennen, aber nicht ihre Ursachen."]
-  spin-freiheit: ["Wie wird man nach Spinoza freier?", "Indem man seine Gefühle und ihre Ursachen versteht. Dann beherrschen sie einen weniger."]
+  spin-gott: ["Was bedeutet *Deus sive Natura*?", "„Gott oder die Natur“: zwei Namen für dieselbe Sache. Gott steht nicht wie ein Baumeister außerhalb der Welt, er ist die eine Wirklichkeit, aus der alles folgt. Er hat keine Absichten, belohnt nicht und straft nicht. Mit *Natur* meint Spinoza mehr als Wälder und Tiere, nämlich auch die hervorbringende Kraft in allem."]
+  spin-substanz: ["Wie viele Substanzen gibt es bei Spinoza?", "Nur eine. Substanz ist, was aus sich selbst besteht und nur durch sich selbst begriffen wird. Gäbe es zwei, würden sie einander begrenzen, und keine wäre mehr ganz unabhängig. Alles Einzelne ist deshalb eine Weise (*Modus*) dieser einen Substanz. Descartes dagegen hatte neben Gott auch Geist und Körper Substanzen genannt."]
+  spin-wille: ["Warum halten wir uns nach Spinoza für frei?", "Weil wir unsere Wünsche kennen, aber nicht ihre Ursachen. In einem Brief vergleicht Spinoza uns mit einem geworfenen Stein: Hätte er Bewusstsein, würde er glauben, er fliege, weil er es will. Ebenso meint der Betrunkene, er rede aus freiem Entschluss. Das Gefühl, frei zu sein, beweist also noch nichts."]
+  spin-freiheit: ["Wie wird man nach Spinoza freier?", "Indem man seine Gefühle und ihre Ursachen versteht. Ein Gefühl, das ich klar begreife, treibt mich nicht mehr blind an, sondern ich handle aus Einsicht. Frei heißt bei Spinoza nicht „ohne Ursache“, sondern „aus der eigenen Natur heraus“. Freiheit und Notwendigkeit schließen sich deshalb für ihn nicht aus."]
 karten2:
-  spin-attribute: ["Wie löst Spinoza das Leib-Seele-Problem?", "Denken und Ausdehnung sind zwei Seiten derselben Sache. Geist und Körper wirken nicht aufeinander, sie laufen parallel."]
-  spin-stufen: ["Welche drei Stufen der Erkenntnis unterscheidet er?", "Vorstellung (*imaginatio*), Vernunft (*ratio*) und anschauendes Wissen (*scientia intuitiva*)."]
-  spin-conatus: ["Was ist der *Conatus*?", "Das Streben jedes Dings, in seinem Sein zu bleiben."]
-  spin-atheist: ["War Spinoza Atheist?", "Seine Zeitgenossen sagten Ja, weil sein Gott keine Person ist. Novalis nannte ihn dagegen einen gotttrunkenen Menschen."]
+  spin-attribute: ["Wie löst Spinoza das Leib-Seele-Problem?", "Denken und Ausdehnung sind zwei Seiten, von denen aus wir dieselbe Wirklichkeit erfassen. Mein Schmerz und der Vorgang im Körper sind also nicht zwei Dinge, die aufeinander wirken, sondern eines, zweifach beschrieben. So entfällt Descartes’ Frage, wie ein Geist einen Körper bewegt. Offen bleibt, warum sich eine Sache auf zwei so verschiedene Weisen zeigt."]
+  spin-stufen: ["Welche drei Stufen der Erkenntnis unterscheidet er?", "*Vorstellung* (*imaginatio*) kommt aus Sinnen und Hörensagen und ist oft verworren. *Vernunft* (*ratio*) erkennt allgemeine Gesetze und Zusammenhänge. *Anschauendes Wissen* (*scientia intuitiva*) begreift das Einzelne mit einem Blick aus dem Ganzen, also aus Gott. Aus dieser dritten Stufe entsteht das höchste Glück, das Spinoza die geistige Liebe zu Gott nennt."]
+  spin-conatus: ["Was ist der *Conatus*?", "Das Streben jedes Dings, in seinem Sein zu bleiben. Beim Menschen heißt es, wenn es bewusst ist, Begierde. Freude erleben wir, wenn unsere Kraft wächst, Trauer, wenn sie sinkt. Deshalb kehrt Spinoza eine gewohnte Meinung um: Wir streben nicht nach etwas, weil es gut ist, sondern nennen es gut, weil wir danach streben."]
+  spin-atheist: ["War Spinoza Atheist?", "Seine Zeitgenossen sagten Ja: Ein Gott, der nicht liebt, nicht hört und keine Wunder tut, sei keiner. Spinoza wies den Vorwurf zurück. Novalis nannte ihn sogar einen „gotttrunkenen Menschen“, weil bei ihm alles in Gott ist. Die Antwort hängt also davon ab, ob zu Gott gehört, eine Person zu sein."]
 ---
 
 ## Leben

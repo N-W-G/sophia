@@ -10,8 +10,8 @@ person:
   orte: "Sursee, Tübingen"
   epoche: moderne
   richtungen: [moderne-theologie, religionskritik]
-  kurz: "Kein Frieden unter den Nationen ohne Frieden unter den Religionen. Dafür gibt es gemeinsame Werte: ein Weltethos."
-  abstract: "Küng war katholischer Priester und Professor in Tübingen. Er stritt für Reformen und bezweifelte die Unfehlbarkeit des Papstes. 1979 entzog ihm Rom die Lehrerlaubnis. In *Existiert Gott?* setzt er sich mit Feuerbach, Marx, Nietzsche und Freud auseinander: Beweisen lässt sich Gott nicht, aber das Vertrauen auf ihn ist vernünftig. Später suchte er nach Werten, die alle Religionen teilen."
+  kurz: "Gott lässt sich nicht beweisen, aber das Vertrauen auf ihn lässt sich vor der Vernunft verantworten. Und ohne Frieden zwischen den Religionen bleibt auch die Welt ohne Frieden."
+  abstract: "Küng will zeigen, dass man heute mit gutem Verstandesgewissen glauben kann. Darum nimmt er die Religionskritik ernst: Feuerbach, Marx und Freud erklären, *wie* Religion entstehen und missbraucht werden kann. Dass es Gott nicht gibt, haben sie damit nicht gezeigt, denn auch einem Wunsch kann etwas Wirkliches entsprechen. Beweisen lässt sich Gott allerdings ebenso wenig. Jeder muss sich zur fraglichen Wirklichkeit verhalten, mit Vertrauen oder Misstrauen. Wer an Gott glaubt, kann nach Küng angeben, worin sein Vertrauen gründet. Dieselbe Prüfung verlangt er von der Kirche. Weil er die Unfehlbarkeit des Papstes bestritt, entzog ihm Rom 1979 die Lehrerlaubnis. Später fragte er, was Menschen verschiedener Religionen verbindet. In ihren Traditionen fand er gemeinsame Maßstäbe wie die Goldene Regel. Dieses *Weltethos* soll keine Religion ersetzen, sondern ein Zusammenleben in Frieden ermöglichen."
   werke:
     - titel: "Unfehlbar? Eine Anfrage"
       jahr: "1970"
@@ -31,14 +31,14 @@ person:
     - {name: "Ludwig Feuerbach", art: kritik, text: "Küng: Dass wir uns Gott wünschen, spricht weder für noch gegen ihn."}
     - {name: "Joseph Ratzinger", art: kritik, text: "Früher Kollege in Tübingen, später Papst Benedikt XVI. Er warnte vor einem Glauben ohne verbindliche Lehre."}
 karten:
-  kueng-weltethos: ["Was ist das Weltethos?", "Ein Grundbestand gemeinsamer Werte aller Religionen, dem auch Nichtreligiöse zustimmen können. Keine neue Einheitsreligion."]
-  kueng-frieden: ["Wie hängen für Küng Religionen und Weltfrieden zusammen?", "Kein Frieden unter den Nationen ohne Frieden unter den Religionen, und keiner unter den Religionen ohne Dialog."]
-  kueng-entzug: ["Was geschah 1979?", "Rom entzog Küng die kirchliche Lehrerlaubnis, vor allem wegen seiner Kritik an der Unfehlbarkeit des Papstes."]
-  kueng-projektion: ["Was antwortet Küng auf Feuerbachs Projektionsthese?", "Der Wunsch nach Gott beweist nicht, dass es ihn gibt, aber auch nicht das Gegenteil. Einem Wunsch kann etwas Wirkliches entsprechen."]
+  kueng-weltethos: ["Was ist das Weltethos?", "Ein Grundkonsens über Werte, Maßstäbe und Haltungen, der sich in den Traditionen der Religionen schon findet, etwa in der Goldenen Regel. Er muss nicht erfunden, nur bewusst gemacht werden. Jede Religion begründet ihn auf ihre Weise, und auch Nichtglaubende können ihn teilen. Eine Einheitsreligion ist nicht gemeint."]
+  kueng-frieden: ["Wie hängen für Küng Religionen und Weltfrieden zusammen?", "In drei Schritten: Kein Frieden unter den Nationen ohne Frieden unter den Religionen. Kein Frieden unter den Religionen ohne Dialog. Kein Dialog ohne Grundlagenforschung in den Religionen. Religionen können Konflikte aufladen, aber auch entschärfen. Darum sind sie für Küng ein politischer Faktor."]
+  kueng-entzug: ["Was geschah 1979?", "Rom entzog ihm die *missio canonica*, die kirchliche Lehrerlaubnis. Er hatte in *Unfehlbar?* (1970) bestritten, dass Lehrsätze des Papstes von vornherein irrtumsfrei sein können. Die Kirche werde trotz einzelner Irrtümer in der Wahrheit gehalten. Priester und Professor in Tübingen blieb er, nun außerhalb der theologischen Fakultät."]
+  kueng-projektion: ["Was antwortet Küng auf Feuerbachs Projektionsthese?", "Feuerbach beschreibt etwas Richtiges: In Gottesbilder fließen Wünsche ein. Daraus folgt aber nichts über Gottes Existenz. Etwas existiert nicht, *weil* ich es wünsche. Es ist aber auch nicht deshalb unwirklich. Der Atheismus ist damit so wenig bewiesen wie der Glaube."]
 karten2:
-  kueng-grundvertrauen: ["Was ist Grundvertrauen?", "Das Ja zur Wirklichkeit trotz aller Fraglichkeit. Der Glaube an Gott gibt diesem Vertrauen nach Küng einen Grund."]
-  kueng-weisungen: ["Welche vier Weisungen nennt die Erklärung von 1993?", "Gewaltlosigkeit und Ehrfurcht vor dem Leben, Solidarität und gerechte Wirtschaft, Toleranz und Wahrhaftigkeit, Gleichberechtigung von Mann und Frau."]
-  kueng-kritik: ["Was wendet man gegen das Weltethos ein?", "Die Werte sind so allgemein, dass jeder zustimmt. Bei der Auslegung beginnt der Streit erst."]
+  kueng-grundvertrauen: ["Was ist Grundvertrauen?", "Eine Grundentscheidung, zur Wirklichkeit trotz ihrer Fraglichkeit Ja zu sagen. Sie ist nicht beweisbar, zeigt ihre Vernünftigkeit aber im Vollzug, so wie Schwimmen im Schwimmen. Auch Atheisten können so leben. Der Gottesglaube nennt nach Küng den Grund, warum dieses Vertrauen berechtigt ist."]
+  kueng-weisungen: ["Welche vier Weisungen nennt die Erklärung von 1993?", "Verpflichtung auf eine Kultur 1. der Gewaltlosigkeit und der Ehrfurcht vor allem Leben, 2. der Solidarität und einer gerechten Wirtschaftsordnung, 3. der Toleranz und eines Lebens in Wahrhaftigkeit, 4. der Gleichberechtigung und Partnerschaft von Mann und Frau. 2018 kam als fünfte die Nachhaltigkeit und Sorge für die Erde dazu."]
+  kueng-kritik: ["Was wendet man gegen das Weltethos ein?", "Je allgemeiner die Werte, desto leichter die Zustimmung, und desto weniger helfen sie im Streitfall, etwa bei Sterbehilfe oder Krieg. Andere fürchten, Religion werde auf Moral verkürzt. Küng würde antworten: Ohne ausgesprochene gemeinsame Grundlage lässt sich über Streitfälle nicht einmal reden."]
 ---
 
 ## Leben

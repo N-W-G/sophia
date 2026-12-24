@@ -11,8 +11,8 @@ person:
   orte: "Wien, Lemberg, Heppenheim, Jerusalem"
   epoche: moderne
   richtungen: [dialogphilosophie]
-  kurz: "Ich werde erst ich selbst, wenn ich einem anderen wirklich begegne."
-  abstract: "Buber war jüdischer Religionsphilosoph, Bibelübersetzer und Erzähler. Er unterscheidet zwei Arten, der Welt gegenüberzutreten. Im *Ich-Es* benutze, ordne und beobachte ich. Im *Ich-Du* begegne ich jemandem ganz. Beides braucht man, aber nur in der Begegnung wird man Mensch. In jedem Du klingt für ihn das *ewige Du* an, also Gott. Sein kleines Buch *Ich und Du* wirkt bis in Pädagogik und Therapie."
+  kurz: "Der Mensch wird erst in der Beziehung er selbst. Wo ich einem anderen als Du begegne und ihn nicht nur benutze oder einordne, klingt für Buber Gott an."
+  abstract: "Buber geht davon aus, dass es kein Ich für sich allein gibt. Der Mensch steht immer schon in einer Haltung zur Welt, und davon gibt es zwei. Im *Ich-Es* mache ich etwas zum Gegenstand: Ich beobachte, ordne ein, benutze. Das ist lebensnotwendig, denn ohne diese Haltung gäbe es weder Wissenschaft noch Technik. Im *Ich-Du* wende ich mich mit meinem ganzen Wesen einem Gegenüber zu, das ich nicht mehr einordne. Solche Begegnung lässt sich nicht herstellen, und jedes Du wird wieder zum Es. Doch nur in ihr wird der Mensch zum Ich. Der Geist liegt darum nicht *im* Einzelnen, sondern *zwischen* den Menschen. In jedem Du wird für Buber das *ewige Du* mit angesprochen, Gott, der nie zum Gegenstand werden kann. Man kann zu ihm reden, aber eigentlich nicht über ihn. Zu finden ist er nicht abseits der Welt, sondern in ihr."
   werke:
     - titel: "Ich und Du"
       jahr: "1923"
@@ -33,14 +33,14 @@ person:
     - {name: "Emmanuel Levinas", art: kritik, text: "Die Begegnung ist nicht gegenseitig. Der andere steht über mir und fordert mich."}
     - {name: "Martin Heidegger", art: kritik, text: "Bei ihm ist der Mensch am Ende allein vor seinem Tod, hält Buber ihm vor."}
 karten:
-  bub-grundworte: ["Welche zwei Grundworte unterscheidet Buber?", "*Ich-Du* (Begegnung) und *Ich-Es* (benutzen, beobachten, ordnen)."]
-  bub-begegnung: ["Wie lautet Bubers bekanntester Satz?", "„Alles wirkliche Leben ist Begegnung.“"]
-  bub-ewig: ["Was ist das ewige Du?", "Gott. Er kann nie zum Es werden, also nie zum Gegenstand. Er wird in jeder echten Begegnung mit angesprochen."]
-  bub-es: ["Ist die Es-Welt für Buber schlecht?", "Nein. Ohne sie kann man nicht leben. Wer aber *nur* in ihr lebt, verfehlt das Menschsein."]
+  bub-grundworte: ["Welche zwei Grundworte unterscheidet Buber?", "*Ich-Du* und *Ich-Es*. Es sind zwei Haltungen, nicht zwei Arten von Dingen: Denselben Menschen kann ich als Fall behandeln oder ihm begegnen. Auch das Ich ist jeweils ein anderes. Im Ich-Es steht es abgegrenzt und erfährt etwas, im Ich-Du ist es mit seinem ganzen Wesen beteiligt."]
+  bub-begegnung: ["Wie lautet Bubers bekanntester Satz?", "„Alles wirkliche Leben ist Begegnung.“ Gemeint ist kein bloßes Treffen. In der Begegnung steht mir jemand ohne Zweck und Vorurteil gegenüber, und beide werden dabei verändert. Ich kann mich dafür öffnen, erzwingen kann ich sie nicht. Buber spricht deshalb von *Gnade*."]
+  bub-ewig: ["Was ist das ewige Du?", "Gott. Jedes menschliche Du wird irgendwann wieder zum Es, über das ich nachdenke. Beim ewigen Du ist das unmöglich: Wer Gott zum Gegenstand macht, hat ihn schon verfehlt. „Die verlängerten Linien der Beziehungen schneiden sich im ewigen Du“, in jeder echten Begegnung wird er mit angesprochen."]
+  bub-es: ["Ist die Es-Welt für Buber schlecht?", "Nein. „Ohne Es kann der Mensch nicht leben. Aber wer mit ihm allein lebt, ist nicht der Mensch.“ Erfahren, Planen und Gebrauchen sind notwendig. Gefährlich wird es, wenn die Es-Welt alles bestimmt, wenn also auch Menschen nur noch Mittel, Nummern oder Fälle sind."]
 karten2:
-  bub-ich: ["Was heißt: „Der Mensch wird am Du zum Ich“?", "Das Ich ist nicht zuerst fertig da und sucht dann Kontakt. Es entsteht in der Beziehung, schon beim Säugling."]
-  bub-finsternis: ["Was meint Gottesfinsternis?", "Gott ist nicht tot. Etwas hat sich zwischen uns und ihn geschoben, vor allem das Denken in Ich-Es."]
-  bub-politik: ["Wofür trat Buber in Palästina ein?", "Für eine Verständigung zwischen Juden und Arabern in einem gemeinsamen Staat."]
+  bub-ich: ["Was heißt: „Der Mensch wird am Du zum Ich“?", "Das Ich ist nicht zuerst fertig da und nimmt dann Beziehungen auf. „Im Anfang ist die Beziehung.“ Schon das Kind wird erst dadurch zu jemandem, dass es angesprochen wird und antwortet. Wer ich bin, zeigt sich also am Gegenüber und bleibt an Begegnungen gebunden."]
+  bub-finsternis: ["Was meint Gottesfinsternis?", "Buber antwortet auf Nietzsches „Gott ist tot“. Bei einer Sonnenfinsternis ist die Sonne nicht verschwunden, es steht etwas zwischen ihr und uns. So ist es mit Gott: Das übermächtig gewordene Ich-Es, das alles zum Gegenstand macht, verstellt ihn. Eine Finsternis kann aber auch wieder vorübergehen."]
+  bub-politik: ["Wofür trat Buber in Palästina ein?", "Für eine Verständigung zwischen Juden und Arabern in einem gemeinsamen Staat mit gleichen Rechten. Das folgt aus seinem Denken: Auch ein Volk kann ein anderes als *Es* behandeln, das im Weg steht, oder als *Du*, mit dem man spricht. Durchgesetzt hat sich Buber nicht. 1948 kam es zum Krieg."]
 ---
 
 ## Leben

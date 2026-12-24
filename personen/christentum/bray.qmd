@@ -1,0 +1,92 @@
+---
+title: "Karen Bray"
+person:
+  id: bray
+  bekanntheit: 3
+  nachname: Bray
+  aktiv_ab: 2016
+  lebensdaten: "Promotion 2016, Geburtsjahr nicht veröffentlicht"
+  orte: "New York, Madison (New Jersey), Macon (Georgia)"
+  epoche: moderne
+  richtungen: [politische-theologie, feministische-theologie]
+  kurz: "Wer erschöpft, traurig oder zu langsam ist, gilt schnell als kaputt und soll sich reparieren. Bray fragt, was gerade diese Menschen über eine kranke Welt wissen."
+  abstract: "Unsere Gesellschaft verspricht eine Art Erlösung: Arbeite an dir, sei flexibel, produktiv und gut gelaunt, dann wird alles gut. Wer nicht mithält, ist demnach selbst schuld. Karen Bray nennt diese Menschen die *Unerlösten*. Gemeint sind Depressive, Erschöpfte und Behinderte, alle, die als zu langsam oder zu schwierig gelten. Sie kritisiert auch eine Theologie, die ihnen zu schnell mit Ostern kommt. Zwischen Karfreitag und Ostersonntag liegt der Karsamstag, ein Tag, an dem Jesus tot ist und niemand weiß, ob noch etwas kommt. Viele Menschen leben an diesem Tag. Bray rät, dort zu bleiben und genau hinzuhören. *Grave attending* nennt sie das: sich vom Gewicht dessen, was ist, nach unten ziehen lassen und die Trauer ernst nehmen. Schlechte Stimmung ist dann kein privater Fehler, sie zeigt, dass mit den Verhältnissen etwas nicht stimmt. Daraus soll gemeinsame Sorge entstehen statt Selbstoptimierung. Kritiker fragen, woher bei so viel Klage die Kraft kommt, etwas zu verändern."
+  werke:
+    - titel: "Religion, Emotion, Sensation"
+      jahr: "2019, engl."
+      inhalt: "Sammelband, hg. mit Stephen D. Moore. Was haben Gefühle und Stimmungen mit Religion und Macht zu tun?"
+    - titel: "Grave Attending"
+      jahr: "2020, engl."
+      inhalt: "Hauptwerk, nicht übersetzt. Politische Theologie für alle, die nicht funktionieren wollen oder können."
+  verwandt:
+    - {name: "Dorothee Sölle", art: aehnlich, text: "Auch sie nimmt Leid ernst, ohne es zu verklären oder schnell wegzuerklären."}
+    - {name: "Johann Baptist Metz", art: aehnlich, text: "Warnt ebenfalls vor einem Glauben, der die Leidenden zu rasch mit Ostern tröstet."}
+    - {name: "Michel Foucault", art: aehnlich, text: "Zeigt, wie eine Gesellschaft festlegt, wer als normal und wer als verrückt gilt."}
+    - {name: "Jürgen Moltmann", art: kritik, text: "Er denkt vom Ostermorgen her, denn erst die Hoffnung macht für ihn Widerstand möglich. Bray bleibt länger beim Karsamstag."}
+karten:
+  bray-unerloest: ["Wen meint Bray mit den *Unerlösten*?", "Menschen, die als zu langsam, zu traurig, zu verrückt oder zu unproduktiv gelten. Die Gesellschaft verspricht ihnen Heilung, wenn sie sich nur genug anstrengen. Bray dreht den Blick um: Vielleicht muss nicht der Erschöpfte repariert werden, sondern die Welt, die ihn erschöpft. *Unerlöst* ist bei ihr deshalb kein Schimpfwort."]
+  bray-karsamstag: ["Warum ist der Karsamstag für Bray so wichtig?", "Weil an ihm offen ist, ob die Erlösung kommt. Am Freitag starb Jesus, vom Sonntag weiß noch niemand. Viele Menschen leben dauernd in dieser Lage, zum Beispiel mit einer Krankheit, die nicht vergeht. Wer ihnen sofort mit Ostern antwortet, hört nicht zu. Bei ihnen zu bleiben, ist für Bray selbst schon etwas Heiliges."]
+karten2:
+  bray-attending: ["Was bedeutet *Grave Attending*?", "Ein Wortspiel: *grave* heißt Grab und auch ernst, *to attend* heißt beachten und bei jemandem sein. Gemeint ist, sich vom Gewicht dessen, was ist, nach unten ziehen zu lassen, statt darüber hinwegzugehen. Dazu gehört auch, auf das zu hören, was hätte sein können und zerstört wurde. Aus dieser Aufmerksamkeit soll Solidarität wachsen."]
+  bray-neoliberal: ["Inwiefern ist der Neoliberalismus für Bray eine Erlösungslehre?", "Er verspricht Heil durch Leistung: Sei produktiv, flexibel und glücklich, dann bist du gerettet. Wer scheitert, trägt die Schuld allein. Das ähnelt einer strengen Religion ohne Gnade. Bray fragt, ob nicht auch die christliche Rede von Erlösung dabei mitwirkt, wenn sie nur Menschen feiert, die alles überwunden haben."]
+  bray-einwand: ["Welcher Einwand liegt gegen Bray nahe?", "Wer beim Schmerz bleibt, könnte darin stecken bleiben. Veränderung braucht auch Hoffnung und Mut. Und manche Kranke wünschen sich nichts mehr, als gesund zu werden. Bray lehnt Hilfe aber nicht ab. Sie wehrt sich dagegen, dass Menschen erst dann etwas zählen, wenn es ihnen wieder gut geht."]
+---
+
+## Leben
+
+Karen Bray ist eine Theologin aus den USA. Sie studierte in New York, an der Harvard Divinity School und an der Drew University in New Jersey, wo sie 2016 promovierte. Danach lehrte sie Religion und Philosophie am Wesleyan College in Georgia, einer Hochschule für Frauen. Ein Geburtsjahr hat sie, soweit zu finden, nicht veröffentlicht.
+
+2020 erschien ihr erstes eigenes Buch, *Grave Attending*. Es verbindet Theologie mit Forschungen zu Gefühlen, Behinderung und Geschlecht. Eine deutsche Übersetzung gibt es bisher nicht. Zitate und Fachwörter sind hier deshalb aus dem Englischen übertragen.
+
+## Grundgedanken
+
+### Erlösung durch Leistung?
+
+Ein Ratgeber verspricht, dass du in dreißig Tagen ausgeglichen, fit und erfolgreich wirst. Klappt es nicht, hast du dich nicht genug bemüht. Bray sieht darin mehr als schlechte Werbung. Es ist eine Erlösungslehre: Hier das kaputte Leben, dort das heile, dazwischen deine Anstrengung.
+
+Diese Lehre passt zu einer Wirtschaft, in der Menschen vor allem funktionieren sollen. Sie macht aus einem Problem vieler ein Versagen Einzelner. Wer unter unsicherer Arbeit und Schulden depressiv wird, soll an sich arbeiten, und an den Verhältnissen ändert sich nichts.
+
+### Am Karsamstag
+
+Auch das Christentum erzählt oft eine schnelle Geschichte: Kreuz, dann Auferstehung, alles gut. Dazwischen liegt aber ein ganzer Tag. Am Karsamstag ist Jesus tot. Seine Freunde trauern und wissen nicht, dass etwas folgt.
+
+Bray hält sich bei diesem Tag auf, weil viele Menschen ihn kennen. Ein Trauma ist nicht vorbei, nur weil es zeitlich zurückliegt. Eine schwere Depression endet nicht nach Plan. Wer so lebt, braucht jemanden, der bleibt, und keine Erklärung, warum am Ende alles gut wird.
+
+::: {.mehr titel="Genauer: Woher Bray das hat"}
+Den Karsamstag hat die Theologin Shelly Rambo in *Spirit and Trauma* (2010) für Menschen mit traumatischen Erfahrungen neu gedeutet. Daran knüpft Bray an.
+
+Dazu kommt die *Affekttheorie*. Sie untersucht, wie Gefühle zwischen Menschen und in Gesellschaften wirken. Sara Ahmed zeigt zum Beispiel, wie das Glück zur Pflicht wird: Wer am Esstisch auf Unrecht hinweist, gilt als jemand, der die Stimmung verdirbt. Nicht das Unrecht stört dann, sondern der Mensch, der es ausspricht.
+:::
+
+### Stimmungen ernst nehmen
+
+Wut, Trauer und Müdigkeit gelten meist als privat. Bray fragt, was sie über die Welt verraten. Wenn viele erschöpft sind, liegt das kaum an lauter einzelnen Schwächen. Schlechte Stimmung kann eine Form von Wissen sein, sogar von Widerstand: Jemand weigert sich, so zu tun, als wäre alles in Ordnung.
+
+Dafür prägt sie den Ausdruck *grave attending*. Man lässt sich vom Gewicht des Wirklichen herabziehen und achtet auf das, was verloren ging. Das Ziel ist kein einsames Grübeln. Menschen sollen füreinander sorgen, ohne dass jemand dafür zuerst geheilt sein muss.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Wo bleibt die Hoffnung?** Nach [Moltmann](moltmann.qmd) kann nur Widerstand leisten, wer mehr erwartet als das, was ist. Bray antwortet darauf, dass eine zu schnelle Hoffnung die Leidenden übergeht.
+- **Wird Krankheit verklärt?** Depression ist nicht nur Protest, sie tut weh und braucht oft Behandlung. Brays Kritik richtet sich gegen den Zwang zum Funktionieren und nicht gegen Hilfe.
+- **Wirkung:** Ihr Buch wird im englischen Sprachraum diskutiert, wo sich Theologie mit Forschung zu Behinderung und Gefühlen verbindet. In Deutschland ist es noch wenig bekannt.
+
+## Lückentext
+
+::: {.lueckentext extra="Ostersonntag|Gesundheit|Schuld"}
+Bray nennt Menschen, die nicht funktionieren, die [Unerlösten]{.luecke}. Der [Karsamstag]{.luecke} ist für sie der Tag, an dem noch offen ist, ob Rettung kommt. Sie kritisiert das Versprechen, man werde durch [Leistung]{.luecke} heil. Schlechte [Stimmung]{.luecke} kann zeigen, dass mit der Welt etwas nicht stimmt. Daraus soll gemeinsame [Sorge]{.luecke} entstehen.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Karen Bray"}
+:::
+
+## Zum Weiterlesen
+
+- **Hauptwerk:** *Grave Attending. A Political Theology for the Unredeemed*, New York: Fordham University Press 2020 (englisch)
+- **Online:** [Karen Bray](https://www.westarinstitute.org/karen-bray/) beim Westar Institute (englisch)

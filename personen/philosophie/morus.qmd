@@ -10,8 +10,8 @@ person:
   orte: "London"
   epoche: fruehe-neuzeit
   richtungen: [politische-theorie]
-  kurz: "Erfindet eine Insel ohne Privateigentum und hält damit seiner eigenen Zeit den Spiegel vor."
-  abstract: "Morus (englisch Thomas More) war Jurist, Humanist und Lordkanzler von England. In *Utopia* beschreibt ein Reisender einen Staat, in dem allen alles gehört und jeder nur sechs Stunden arbeitet. Das Wort *Utopie* kommt von diesem Buch. Ob Morus das ernst meinte, ist umstritten. Weil er den König nicht als Oberhaupt der Kirche anerkennen wollte, wurde er hingerichtet. Die katholische Kirche verehrt ihn als Heiligen."
+  kurz: "Mit der erfundenen Insel Utopia zeigt Morus, dass Armut und Diebstahl nicht natürlich sind, sondern aus der Ordnung seiner Zeit entstehen. Ob er so leben wollte, lässt er offen."
+  abstract: "In England hängt man Diebe, und trotzdem wird gestohlen. Im ersten Teil von *Utopia* fragt der Reisende Raphael nach der Ursache: Grundherren zäunen das Land für ihre Schafe ein, die Bauern verlieren alles und müssen stehlen. Wer sie dann bestraft, bestraft, was er selbst verursacht hat. Solange es Privateigentum gibt, sagt Raphael, bleibt das so. Der zweite Teil stellt dem eine Insel gegenüber, auf der allen alles gehört. Niemand hungert, sechs Stunden Arbeit genügen, Gold ist verachtet, und verschiedene Religionen leben nebeneinander. Doch diese Ordnung hat ihren Preis: strenge Aufsicht, kaum Privatheit und Sklaven. Das Wort *Utopia* heißt „Nicht-Ort“, und die Figur Morus widerspricht am Ende. Das Buch ist also eher ein Spiegel als ein Bauplan. Morus selbst wurde Lordkanzler und starb, weil er den König nicht als Oberhaupt der Kirche anerkannte."
   werke:
     - titel: "Utopia"
       jahr: "1516"
@@ -25,14 +25,14 @@ person:
     - {name: "John Locke", art: kritik, text: "Eigentum entsteht durch Arbeit und ist ein natürliches Recht."}
     - {name: "Karl Popper", art: kritik, text: "Wer eine vollkommene Gesellschaft plant, endet leicht bei Zwang. Besser sind kleine Verbesserungen."}
 karten:
-  morus-wort: ["Was bedeutet *Utopia*?", "Nicht-Ort (griechisch *ou* und *topos*). Es klingt auch wie *Eutopia*, guter Ort."]
-  morus-eigentum: ["Was ist in Utopia anders als in England?", "Es gibt kein Privateigentum und kein Geld. Alle arbeiten sechs Stunden und bekommen, was sie brauchen."]
-  morus-schafe: ["Was meint Morus mit den Schafen, die Menschen fressen?", "Adlige und Äbte machten Äcker zu Weiden, weil Wolle mehr einbrachte. Bauern verloren Land und Arbeit."]
-  morus-tod: ["Warum wurde Morus hingerichtet?", "Er verweigerte den Eid, der den König zum Oberhaupt der Kirche in England machte."]
+  morus-wort: ["Was bedeutet *Utopia*?", "„Nicht-Ort“ (griechisch *ou* und *topos*). Es klingt auch wie *Eutopia*, „guter Ort“. Das Wortspiel gehört zur Aussage: Der gute Ort ist einer, den es nicht gibt. Er dient dazu, die eigene Wirklichkeit mit fremden Augen zu sehen. Die ganze Gattung heißt nach diesem Buch."]
+  morus-eigentum: ["Was ist in Utopia anders als in England?", "Es gibt weder Privateigentum noch Geld. Alle arbeiten sechs Stunden und bekommen aus Lagern, was sie brauchen. Das reicht, weil niemand untätig ist und niemand Luxus herstellt. Dahinter steht Raphaels These: Not und Verbrechen kommen nicht aus schlechten Menschen, sondern aus einer schlechten Verteilung."]
+  morus-schafe: ["Was meint Morus mit den Schafen, die Menschen fressen?", "Adlige und Äbte machten Äcker zu Weiden, weil Wolle mehr einbrachte. Die Bauern verloren Land und Arbeit und stahlen aus Not. Darauf stand der Galgen. Morus zeigt damit, dass Strafe nichts hilft, wo die Ordnung selbst die Diebe hervorbringt. Das Bild ist also eine Kritik an den Ursachen."]
+  morus-tod: ["Warum wurde Morus hingerichtet?", "Er verweigerte den Eid auf die neue Ordnung, die Heinrich VIII. zum Oberhaupt der Kirche in England machte. Über seine Gründe schwieg er, um sich nicht selbst zu belasten. Verurteilt wurde er trotzdem wegen Hochverrats. Er berief sich auf sein Gewissen, ließ aber selbst Anhänger der Reformation verfolgen."]
 karten2:
-  morus-religion: ["Wie geht Utopia mit Religion um?", "Niemand soll wegen seiner Religion bestraft werden. Wer Seele und Vorsehung leugnet, darf aber kein Amt haben."]
-  morus-schatten: ["Nenne Schattenseiten von Utopia.", "Sklaven, Reisen nur mit Erlaubnis, strenge Aufsicht und Unterordnung der Frauen."]
-  morus-ernst: ["Meinte Morus Utopia ernst?", "Umstritten. Der Erzähler heißt *Hythlodeus*, etwa „Schwätzer“, und die Figur Morus widerspricht ihm am Ende."]
+  morus-religion: ["Wie geht Utopia mit Religion um?", "Verschiedene Religionen leben nebeneinander, werben darf man nur mit Gründen, nicht mit Gewalt. Zwang mache nur Heuchler. Eine Grenze gibt es: Wer Vorsehung und Unsterblichkeit leugnet, bekommt kein Amt, weil man ihm keine Treue zu Gesetzen zutraut. Der spätere Ketzerverfolger Morus hielt sich daran nicht."]
+  morus-schatten: ["Nenne Schattenseiten von Utopia.", "Es gibt Sklaven, Reisen braucht eine Erlaubnis, alle leben unter den Augen der anderen, und Frauen sind den Männern untergeordnet. Gleichheit wird also mit Freiheit bezahlt. Man kann das als blinden Fleck des Autors lesen oder als Hinweis, dass auch die beste Ordnung ihren Preis hat."]
+  morus-ernst: ["Meinte Morus Utopia ernst?", "Umstritten. *Dagegen* spricht, dass der Erzähler Hythlodaeus heißt, etwa „Possenreißer“, dass die Figur Morus widerspricht und dass manches nicht zu einem Katholiken passt. *Dafür* spricht die Schärfe der Kritik an England. Am ehesten ist es ein Gedankenversuch, der zum Urteilen zwingt."]
 ---
 
 ## Leben

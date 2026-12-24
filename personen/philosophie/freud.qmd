@@ -10,8 +10,8 @@ person:
   orte: "Freiberg (Mähren), Wien, London"
   epoche: moderne
   richtungen: [religionskritik]
-  kurz: "Das Ich ist nicht Herr im eigenen Haus. Vieles, was wir tun und glauben, auch die Religion, kommt aus unbewussten Wünschen."
-  abstract: "Freud war Arzt und begründete die Psychoanalyse. Unser Verhalten wird stark von Unbewusstem bestimmt. Die Seele beschreibt er als Zusammenspiel von Es, Ich und Über-Ich. Das Gewissen entsteht aus verinnerlichten Geboten der Eltern. Religion deutet er als Illusion: Der erwachsene Mensch wünscht sich angesichts seiner Hilflosigkeit wieder einen starken Vater. Vieles an seiner Lehre gilt heute als überholt, die Fragen bleiben."
+  kurz: "Ein großer Teil dessen, was uns lenkt, ist uns nicht bewusst. Auch die Religion erklärt Freud aus einem Wunsch: dem des hilflosen Menschen nach einem schützenden Vater."
+  abstract: "Freud behandelte Menschen, die unter Beschwerden litten, für die sich keine körperliche Ursache fand. Seine Erklärung: Wünsche, die wir nicht ertragen, verdrängen wir, aber sie wirken *unbewusst* weiter und zeigen sich in Träumen, Versprechern und Krankheiten. Das bewusste Ich ist deshalb „nicht Herr im eigenen Haus“. Es muss vermitteln zwischen dem *Es*, den Trieben, dem *Über-Ich*, den verinnerlichten Geboten der Eltern, und der Wirklichkeit. Auch das Gewissen ist für Freud also etwas Erworbenes. Von hier aus deutet er die Religion. Als Kind hilflos, fanden wir Schutz beim Vater. Erwachsene bleiben Natur und Tod gegenüber hilflos und schaffen sich darum einen mächtigeren Vater im Himmel. Er nennt das eine *Illusion*, einen Glauben, der aus einem Wunsch lebt. Falsch muss er deshalb nicht sein, das räumt Freud selbst ein. Vieles an seiner Lehre gilt heute als nicht belegt, die Einsicht in das Unbewusste ist geblieben."
   werke:
     - titel: "Die Traumdeutung"
       jahr: "1899 (datiert 1900)"
@@ -37,17 +37,17 @@ person:
     - {name: "Jean-Paul Sartre", art: kritik, text: "Bestreitet das Unbewusste. Wer sich darauf beruft, belügt sich selbst und drückt sich vor der Verantwortung.", beleg: "*Das Sein und das Nichts*, 1943"}
     - {name: "Immanuel Kant", art: kritik, text: "Das Gewissen ist für ihn die Stimme der Vernunft, nicht die der Eltern."}
 karten:
-  freud-instanzen: ["Was sind Es, Ich und Über-Ich?", "Es: Triebe und Wünsche. Über-Ich: verinnerlichte Gebote und Ideale. Ich: vermittelt zwischen beiden und der Wirklichkeit."]
-  freud-illusion: ["Was versteht Freud unter einer Illusion?", "Einen Glauben, der aus einem Wunsch entsteht. Er muss nicht falsch sein, aber er kümmert sich nicht um Beweise."]
-  freud-vater: ["Wie entsteht nach Freud der Glaube an Gott?", "Das Kind fühlt sich hilflos und findet Schutz beim Vater. Der Erwachsene bleibt hilflos und schafft sich einen mächtigeren Vater."]
-  freud-gewissen: ["Woher kommt nach Freud das Gewissen?", "Aus dem Über-Ich: Das Kind macht die Verbote der Eltern zu seinen eigenen."]
-  freud-haus: ["Was meint Freud mit „nicht Herr im eigenen Haus“?", "Das bewusste Ich steuert nur einen Teil von dem, was in uns vorgeht."]
+  freud-instanzen: ["Was sind Es, Ich und Über-Ich?", "*Es*: Triebe und Wünsche, die sofort befriedigt werden wollen. *Über-Ich*: die verinnerlichten Gebote und Ideale, vor allem der Eltern. *Ich*: muss beide mit der Wirklichkeit vereinbaren und wehrt ab, was es nicht erträgt. Auch Ich und Über-Ich arbeiten zum Teil unbewusst. Es sind Kräfte, keine Orte im Gehirn."]
+  freud-illusion: ["Was versteht Freud unter einer Illusion?", "Einen Glauben, bei dem ein Wunsch das Hauptmotiv ist und der auf Beweise verzichtet. Vom *Irrtum* unterscheidet er sich, weil er auch wahr sein kann: Ein Bürgermädchen kann hoffen, dass ein Prinz es heiratet, und manchmal geschieht das. „Illusion“ sagt also etwas über den *Grund* des Glaubens, nicht über seine Falschheit."]
+  freud-vater: ["Wie entsteht nach Freud der Glaube an Gott?", "Das Kind ist hilflos und findet Schutz beim Vater, den es liebt und fürchtet. Der Erwachsene merkt, dass er gegenüber Natur, Schicksal und Tod hilflos *bleibt*. Er schafft sich einen Gott nach dem Muster dieses Vaters: mächtig, schützend und fordernd. Religion hält den Menschen damit nach Freud in einer kindlichen Haltung."]
+  freud-gewissen: ["Woher kommt nach Freud das Gewissen?", "Aus dem Über-Ich. Zuerst fürchtet das Kind nur Strafe und den Verlust der Liebe. Dann nimmt es die Stimme der Eltern in sich auf. Nun genügt schon der *Wunsch*, um sich schuldig zu fühlen, denn vor dem Über-Ich lässt sich nichts verbergen. Das Gewissen ist also erworben und kein Zeichen Gottes."]
+  freud-haus: ["Was meint Freud mit „nicht Herr im eigenen Haus“?", "Das bewusste Ich hält sich für den Bestimmer, erfährt aber nur einen Teil dessen, was in der Seele vorgeht. Unsere Gründe sind oft nachträgliche Erklärungen. Wichtig ist die Folge: Freiheit ist nicht einfach da, sie muss wachsen, indem Unbewusstes bewusst wird. „Wo Es war, soll Ich werden.“"]
 karten2:
-  freud-kraenkungen: ["Welche drei Kränkungen der Menschheit nennt Freud?", "Kopernikus: Die Erde ist nicht der Mittelpunkt. Darwin: Der Mensch stammt vom Tier ab. Psychoanalyse: Das Ich ist nicht Herr im eigenen Haus."]
-  freud-neurose: ["Womit vergleicht Freud die Religion?", "Mit einer Zwangsneurose der Menschheit, wie sie Kinder durchmachen und meist überwinden."]
-  freud-ersatz: ["Was soll nach Freud an die Stelle der Religion treten?", "Vernunft und Wissenschaft. Moral soll man mit ihrem Nutzen für das Zusammenleben begründen, nicht mit Gott."]
-  freud-einwand: ["Wie lautet der wichtigste theologische Einwand?", "Dass ein Glaube einem Wunsch entspricht, sagt nichts darüber, ob er wahr ist. Freud räumt das selbst ein."]
-  freud-gewissenkritik: ["Was spricht dagegen, das Gewissen nur als Über-Ich zu sehen?", "Es kann sich auch *gegen* die Eltern und die Gesellschaft richten, etwa im Widerstand."]
+  freud-kraenkungen: ["Welche drei Kränkungen der Menschheit nennt Freud?", "*Kosmologisch* (Kopernikus): Die Erde ist nicht der Mittelpunkt. *Biologisch* (Darwin): Der Mensch steht nicht über den Tieren, er stammt von ihnen ab. *Psychologisch* (Freud selbst): Das Ich ist nicht einmal Herr im eigenen Haus. Jedes Mal verliert der Mensch eine Sonderstellung, die er sich zugeschrieben hatte."]
+  freud-neurose: ["Womit vergleicht Freud die Religion?", "Mit einer allgemein menschlichen Zwangsneurose. Wie das zwanghafte Kind bannt auch der Fromme Angst und Schuld durch Regeln und Rituale. Kinder wachsen meist darüber hinaus, und das erwartet Freud auch von der Menschheit. Einwand: Aus einer Ähnlichkeit folgt noch keine Krankheit."]
+  freud-ersatz: ["Was soll nach Freud an die Stelle der Religion treten?", "„Erziehung zur Realität“: Vernunft und Wissenschaft. Moral soll man damit begründen, dass Zusammenleben sie braucht. Beruht das Tötungsverbot nur auf Gott, fällt es mit dem Glauben. Der Pfarrer Oskar Pfister hielt dagegen, Freuds Vertrauen in die Wissenschaft sei selbst eine Illusion."]
+  freud-einwand: ["Wie lautet der wichtigste theologische Einwand?", "Aus dem Wunsch folgt nichts über die Wahrheit. Ein Glaube kann tröstlich *und* wahr sein, das räumt Freud selbst ein. Außerdem tröstet Religion nicht nur, sie fordert auch. Und das Argument lässt sich umdrehen: Auch die Ablehnung Gottes kann aus einem Konflikt mit dem Vater kommen."]
+  freud-gewissenkritik: ["Was spricht dagegen, das Gewissen nur als Über-Ich zu sehen?", "Menschen haben sich aus Gewissensgründen gerade *gegen* das gestellt, was Eltern und Gesellschaft sie gelehrt hatten, etwa im Widerstand gegen Hitler. Ein bloß verinnerlichtes Gebot könnte das nicht. Man unterscheidet deshalb zwischen dem Über-Ich, das nachspricht, und einem reifen Gewissen, das prüft."]
 ---
 
 ## Leben

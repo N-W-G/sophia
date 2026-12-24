@@ -10,8 +10,8 @@ person:
   orte: "Frankfurt am Main, New York, Los Angeles"
   epoche: moderne
   richtungen: [kritische-theorie]
-  kurz: "Fragt, warum die Aufklärung in Barbarei umschlagen konnte, und misstraut einer Gesellschaft, die alles gleich macht."
-  abstract: "Adorno war mit Max Horkheimer der Kopf der *Frankfurter Schule*. Im Exil schrieben beide die *Dialektik der Aufklärung*: Eine Vernunft, die nur noch beherrschen will, wird selbst zum Mythos. Unterhaltung aus der Fabrik nennt er *Kulturindustrie*. Nach Auschwitz lautet die erste Forderung an die Erziehung, dass es sich nicht wiederholt."
+  kurz: "Eine Vernunft, die nur noch beherrschen will, schlägt in Barbarei um. Denken muss deshalb festhalten, was sich keinem System fügt, vor allem das Leid."
+  abstract: "Warum versinkt die Menschheit in Barbarei, obwohl sie so viel weiß wie nie zuvor? Adorno und Max Horkheimer antworten in der *Dialektik der Aufklärung*: weil Aufklärung von Anfang an auch Herrschaft war. Um die Furcht vor der Natur zu verlieren, machte der Mensch sie zum Material. Diesen Umgang wandte er dann auf andere und auf sich selbst an. Übrig bleibt eine *instrumentelle Vernunft*, die jedes Mittel berechnet, aber nach keinem Zweck mehr fragt. Auch Kunst wird zur Ware, die Menschen ans Mitmachen gewöhnt (*Kulturindustrie*). Aufgeben will Adorno die Vernunft trotzdem nicht. Sie soll sich selbst kritisieren. In der *Negativen Dialektik* geht es um das, was in keinem Begriff aufgeht, das *Nichtidentische*: Kein Mensch ist nur der Fall, unter den man ihn einordnet. Wo das vergessen wird, wird Vernichtung denkbar. Darum steht für ihn über jeder Erziehung die Forderung, dass Auschwitz sich nicht wiederholt."
   werke:
     - titel: "Dialektik der Aufklärung"
       jahr: "1944/47, mit Max Horkheimer"
@@ -33,15 +33,15 @@ person:
     - {name: "Karl Popper", art: kritik, text: "Gegner im Positivismusstreit: Kritik brauche prüfbare Sätze und klare Sprache."}
     - {name: "Martin Heidegger", art: kritik, text: "Adorno nennt dessen Sprache *Jargon der Eigentlichkeit*."}
 karten:
-  adorno-dialektik: ["Was ist die These der *Dialektik der Aufklärung*?", "Aufklärung sollte von Angst und Mythos befreien. Wird Vernunft bloß zum Werkzeug der Herrschaft, schlägt sie selbst in Mythos und Barbarei um."]
-  adorno-kultur: ["Was kritisiert Adorno an der Kulturindustrie?", "Filme und Musik werden wie Waren hergestellt. Sie liefern immer dasselbe und gewöhnen ans Mitmachen."]
-  adorno-auschwitz: ["Was ist nach Adorno die erste Forderung an die Erziehung?", "Dass Auschwitz nicht noch einmal sei."]
-  adorno-falsch: ["Was meint „Es gibt kein richtiges Leben im falschen“?", "In einer ungerechten Gesellschaft kann niemand privat ganz gut leben. Jeder ist verstrickt."]
+  adorno-dialektik: ["Was ist die These der *Dialektik der Aufklärung*?", "„Schon der Mythos ist Aufklärung, und: Aufklärung schlägt in Mythologie zurück.“ Der Mythos wollte die Welt bereits erklären und beherrschen. Die Aufklärung setzt das fort. Wird Vernunft dabei zum bloßen Werkzeug der Herrschaft, unterwirft sie auch den Menschen und wird so blind und zwingend wie das Schicksal, das sie abschaffen wollte."]
+  adorno-kultur: ["Was kritisiert Adorno an der Kulturindustrie?", "Kulturindustrie stellt Filme und Musik wie Waren her. Sie verspricht Abwechslung und liefert nach festen Mustern immer dasselbe. Sie bedient Bedürfnisse, die sie selbst erzeugt, und gewöhnt an die bestehende Ordnung. Das Wort ersetzt „Massenkultur“, weil diese Kultur nicht aus den Massen kommt, sondern für sie gemacht wird."]
+  adorno-auschwitz: ["Was ist nach Adorno die erste Forderung an die Erziehung?", "„Daß Auschwitz nicht noch einmal sei.“ Sie geht allen anderen Zielen voraus und braucht keine Begründung. Erziehung soll deshalb zur Selbstreflexion befähigen, zur Kraft, nicht mitzumachen. Gefährlich sind blinde Einordnung in Kollektive und *Kälte*, die Gleichgültigkeit gegenüber dem Schicksal anderer."]
+  adorno-falsch: ["Was meint „Es gibt kein richtiges Leben im falschen“?", "Ist die Gesellschaft im Ganzen auf Unrecht gebaut, kann sich niemand durch ein anständiges Privatleben herausnehmen. Selbst Wohnen oder Schenken ist davon geprägt. Der Satz ist keine Ausrede: Man soll diese Verstrickung erkennen und versuchen, möglichst wenig mitzumachen."]
 karten2:
-  adorno-instrument: ["Was ist instrumentelle Vernunft?", "Vernunft, die nur noch Mittel berechnet und nicht mehr fragt, ob die Zwecke vernünftig sind."]
-  adorno-nichtident: ["Was ist das *Nichtidentische*?", "Das, was an einer Sache oder einem Menschen in keinem Begriff aufgeht."]
-  adorno-imperativ: ["Welchen neuen kategorischen Imperativ nennt Adorno?", "So zu denken und zu handeln, dass Auschwitz sich nicht wiederhole und nichts Ähnliches geschehe."]
-  adorno-odysseus: ["Wofür steht Odysseus am Mast?", "Er hört die Sirenen, kann ihnen aber nicht folgen. Um die Natur zu beherrschen, muss er sich selbst fesseln."]
+  adorno-instrument: ["Was ist instrumentelle Vernunft?", "Sie berechnet, *wie* ein Ziel am besten zu erreichen ist, prüft aber nicht mehr, ob das Ziel selbst vernünftig ist. So kann sie jedem Zweck dienen, auch dem Massenmord. Dagegen steht eine Vernunft, die nach einem menschenwürdigen Leben fragt."]
+  adorno-nichtident: ["Was ist das *Nichtidentische*?", "Jeder Begriff ordnet Verschiedenes unter ein Gemeinsames und lässt dabei etwas weg. Was so nicht aufgeht, nennt Adorno das *Nichtidentische*. Philosophie soll es nicht für unwichtig erklären. Sie soll mit Begriffen über den Begriff hinausgelangen, also dem Einzelnen gerecht werden, ohne es einzuordnen."]
+  adorno-imperativ: ["Welchen neuen kategorischen Imperativ nennt Adorno?", "Hitler habe den Menschen einen neuen kategorischen Imperativ aufgezwungen: ihr Denken und Handeln so einzurichten, „daß Auschwitz nicht sich wiederhole, nichts Ähnliches geschehe“. Anders als bei Kant kommt er nicht aus reiner Vernunft, sondern aus dem Abscheu vor dem Leid. Ihn erst begründen zu wollen, hält Adorno für Frevel."]
+  adorno-odysseus: ["Wofür steht Odysseus am Mast?", "Für den Preis der Naturbeherrschung. Um die Sirenen zu hören und zu überleben, fesselt er sich selbst. Er darf dem Glück nicht folgen, das er vernimmt. Die Ruderer mit verstopften Ohren arbeiten und erfahren gar nichts davon. Herrschaft über die Natur verlangt also Herrschaft über sich selbst und über andere."]
 ---
 
 ## Leben

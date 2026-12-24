@@ -10,8 +10,8 @@ person:
   orte: "Cincinnati, Harvard, Princeton, Boston"
   epoche: moderne
   richtungen: [wissenschaftstheorie]
-  kurz: "Wissenschaft wächst nicht einfach Stück für Stück. Von Zeit zu Zeit wechselt sie ihr ganzes Weltbild."
-  abstract: "Kuhn war Physiker und Wissenschaftshistoriker. Forschung folgt meist einem *Paradigma*, also gemeinsamen Vorbildern und Grundannahmen. Häufen sich Fälle, die nicht passen, kommt es zur Krise und manchmal zur *Revolution*. Danach sieht man die Welt anders. Das Wort *Paradigmenwechsel* stammt von hier. Umstritten ist, ob es dann noch Fortschritt zur Wahrheit gibt."
+  kurz: "Forschung arbeitet meist innerhalb eines Rahmens, den sie nicht in Frage stellt. In einer Revolution wechselt sie ihn, und danach sieht sie dieselben Dinge anders."
+  abstract: "In Lehrbüchern sieht es aus, als wachse Wissen Stein für Stein. Kuhn findet in der Geschichte etwas anderes. Forschende teilen ein *Paradigma*: vorbildliche Lösungen und Grundannahmen, die festlegen, welche Fragen sinnvoll sind. In dieser *normalen Wissenschaft* lösen sie Rätsel und kommen gerade deshalb voran, weil sie den Rahmen nicht ständig anzweifeln. Manches passt aber nicht. Häufen sich solche *Anomalien*, gerät der Rahmen in eine Krise. Gibt es dann eine überzeugende Alternative, kommt es zur *Revolution*. Danach bedeuten selbst gleiche Wörter etwas anderes, wie „Masse“ bei Newton und Einstein. Darum fehlt ein neutraler Maßstab, der den Streit zwingend entscheidet (*Inkommensurabilität*). Kritiker lasen das so, als sei jede Theorie gleich gut. Kuhn wies das zurück: Spätere Theorien lösen mehr Rätsel. Nur dass sie sich *der Wahrheit* nähern, lasse sich nicht sagen."
   werke:
     - titel: "Die Struktur wissenschaftlicher Revolutionen"
       jahr: "1962, erweitert 1970"
@@ -25,14 +25,14 @@ person:
     - {name: "Karl Popper", art: kritik, text: "Forscher, die ihr Paradigma nicht in Frage stellen, seien schlecht ausgebildet.", beleg: "in *Kritik und Erkenntnisfortschritt*, 1970"}
     - {name: "Imre Lakatos", art: kritik, text: "Bei Kuhn klinge der Wechsel wie Massenpsychologie. Er sucht vernünftige Maßstäbe dafür.", beleg: "in *Kritik und Erkenntnisfortschritt*, 1970"}
 karten:
-  kuhn-paradigma: ["Was ist ein Paradigma?", "Was eine Gruppe von Forschenden teilt: Grundannahmen, Methoden und vorbildliche Lösungen."]
-  kuhn-ablauf: ["In welchen Schritten verläuft Wissenschaft nach Kuhn?", "Normale Wissenschaft, Anomalien, Krise, Revolution, neue normale Wissenschaft."]
-  kuhn-normal: ["Was tun Forschende in der normalen Wissenschaft?", "Sie lösen Rätsel innerhalb des Paradigmas, ohne es selbst in Frage zu stellen."]
-  kuhn-popper: ["Was hält Kuhn gegen Popper?", "Einzelne Widersprüche führen nicht dazu, dass man eine Theorie aufgibt. Das geschieht erst in einer Krise und wenn es eine Alternative gibt."]
+  kuhn-paradigma: ["Was ist ein Paradigma?", "Das, was eine Gruppe von Forschenden teilt: im engeren Sinn eine vorbildliche Lösung, an der man lernt, wie Probleme zu lösen sind, im weiteren Sinn auch Grundannahmen, Methoden und Werte. Es bestimmt, welche Fragen sinnvoll sind und was als Antwort zählt. Heute wird das Wort oft viel lockerer gebraucht."]
+  kuhn-ablauf: ["In welchen Schritten verläuft Wissenschaft nach Kuhn?", "Normale Wissenschaft → Anomalien (etwas passt nicht) → Krise (das Vertrauen in den Rahmen schwindet) → Revolution (ein neues Paradigma setzt sich durch) → neue normale Wissenschaft. Beispiel: vom Weltbild mit der Erde in der Mitte zu Kopernikus. Fortschritt verläuft also nicht gleichmäßig, sondern mit Brüchen."]
+  kuhn-normal: ["Was tun Forschende in der normalen Wissenschaft?", "Sie lösen Rätsel innerhalb des Paradigmas. Misslingt es, zweifelt man zuerst am Forscher und nicht am Rahmen. Das ist kein Fehler: Nur wer sich auf Grundlagen verlässt, kann in die Tiefe gehen, und nur wer genaue Erwartungen hat, bemerkt Abweichungen. Popper hielt diese Haltung für gefährlich."]
+  kuhn-popper: ["Was hält Kuhn gegen Popper?", "Popper meint, ein Widerspruch zur Erfahrung widerlegt eine Theorie. Kuhn zeigt an der Geschichte, dass es *immer* ungelöste Widersprüche gab und man die Theorie trotzdem behielt. Aufgegeben wird sie erst, wenn eine Krise da ist *und* eine Alternative bereitsteht. Sonst stünde man ganz ohne Rahmen da."]
 karten2:
-  kuhn-inkommen: ["Was heißt *inkommensurabel*?", "Zwei Paradigmen haben kein gemeinsames Maß. Dieselben Wörter bedeuten Verschiedenes."]
-  kuhn-relativ: ["Welcher Vorwurf wird Kuhn gemacht?", "Relativismus: Dann wäre keine Theorie besser als die andere. Kuhn wies das zurück und nannte Maßstäbe wie Genauigkeit und Reichweite."]
-  kuhn-hase: ["Wozu benutzt Kuhn Kippbilder wie Hase und Ente?", "Um zu zeigen: Die Daten bleiben gleich, aber man sieht etwas anderes."]
+  kuhn-inkommen: ["Was heißt *inkommensurabel*?", "Ohne gemeinsames Maß. Anhänger verschiedener Paradigmen gebrauchen dieselben Wörter anders, stellen andere Fragen und wenden andere Maßstäbe an. Kein neutraler Test kann den Streit sofort entscheiden. *Unvergleichbar* heißt das nicht: Man kann die andere Sprache lernen und Gründe abwägen, nur nichts zwingend beweisen."]
+  kuhn-relativ: ["Welcher Vorwurf wird Kuhn gemacht?", "Relativismus: Wenn es keinen neutralen Maßstab gibt, scheint der Wechsel Geschmackssache zu sein. Kuhn verweist auf gemeinsame Werte wie Genauigkeit, Einfachheit, Reichweite und Fruchtbarkeit. Sie sind gute Gründe, erzwingen aber nicht bei allen dieselbe Entscheidung, denn man kann sie verschieden gewichten."]
+  kuhn-hase: ["Wozu benutzt Kuhn Kippbilder wie Hase und Ente?", "Die Linien bleiben gleich, aber man sieht erst eine Ente, dann einen Hasen. So verändert ein neues Paradigma nicht die Daten, wohl aber, *als was* man sie sieht: Wo Aristoteles einen gehemmten Fall sah, sah Galilei ein Pendel. Anders als beim Kippbild kann der Forscher nicht einfach hin- und herwechseln."]
 ---
 
 ## Leben

@@ -9,8 +9,8 @@ person:
   orte: "Erfurt, Paris, Köln"
   epoche: mittelalter
   richtungen: [mystik, scholastik]
-  kurz: "Lass alles los, auch dein Bild von Gott. Dann wird Gott in deiner Seele geboren."
-  abstract: "Eckhart war Dominikaner, Professor in Paris und ein berühmter Prediger. Er sprach als einer der Ersten auf Deutsch über schwierige Theologie und prägte dafür neue Wörter. Im Grund der Seele ist der Mensch Gott näher als sich selbst. Um das zu erfahren, muss er *gelassen* werden, also Besitz, Wünsche und Vorstellungen loslassen. Der Papst verurteilte nach seinem Tod mehrere seiner Sätze."
+  kurz: "Wer sich selbst und sogar sein Bild von Gott loslässt, wird leer. In diese Leere hinein schenkt sich Gott, und der Mensch lebt aus ihm, ohne nach dem Warum zu fragen."
+  abstract: "Eckhart predigte auf Deutsch, was sonst nur Gelehrte auf Latein besprachen. Sein Grundgedanke: Gott ist dem Menschen nicht fern, er ist ihm im *Grund der Seele* näher als dieser sich selbst. Spüren wir davon nichts, liegt es daran, dass wir voll sind von uns: von Wünschen, Besitz, frommen Leistungen und Vorstellungen. Selbst Gott wird dabei zum Mittel, wenn wir ihn nur suchen, damit er hilft. Darum soll der Mensch *lassen*, was er hat und was er sich vorstellt. Diese Haltung heißt *Abgeschiedenheit* oder *Gelassenheit*. Wo sie gelingt, geschieht die *Gottesgeburt*: Der Vater bringt im Menschen denselben Sohn hervor, den er in Ewigkeit hervorbringt. Ein solcher Mensch flieht nicht aus der Welt. Er tut das Gute *ohne Warum*, wie das Leben, das um seiner selbst willen lebt. 1329, nach seinem Tod, verurteilte der Papst eine Reihe seiner Sätze."
   werke:
     - titel: "Deutsche Predigten"
       jahr: "um 1300–1326"
@@ -28,14 +28,14 @@ person:
     - {name: "Martin Heidegger", art: aehnlich, text: "Greift sein Wort *Gelassenheit* auf, wenn er über Technik spricht."}
     - {name: "Karl Barth", art: kritik, text: "Zwischen Gott und Mensch liegt ein unendlicher Abstand. In uns selbst finden wir Gott nicht."}
 karten:
-  eckh-gelassen: ["Was bedeutet Gelassenheit bei Eckhart?", "Sich selbst, seine Wünsche und seine Bilder von Gott loslassen."]
-  eckh-geburt: ["Was meint er mit der Geburt Gottes in der Seele?", "Weihnachten ist nicht nur damals geschehen. Gott will in jedem Menschen zur Welt kommen."]
-  eckh-warum: ["Was heißt *ohne Warum* leben?", "Das Gute um seiner selbst willen tun, nicht für Lohn oder aus Angst."]
+  eckh-gelassen: ["Was bedeutet Gelassenheit bei Eckhart?", "Sich selbst lassen: den Eigenwillen, das Festhalten an Dingen und sogar an der eigenen Frömmigkeit und am Bild von Gott. Es geht nicht darum, nichts mehr zu besitzen, sondern an nichts zu hängen. Nur wer leer ist, kann empfangen. Mit unserem Wort für „ruhig bleiben“ hat das wenig zu tun."]
+  eckh-geburt: ["Was meint er mit der Geburt Gottes in der Seele?", "Gott bringt seinen Sohn nicht nur in der Ewigkeit und einmal in Bethlehem hervor, sondern auch in der Seele, die leer geworden ist. Der Mensch wird dadurch selbst Kind Gottes, aus Gnade und nicht von Natur. Eckhart fragt: Was nützt es mir, dass diese Geburt geschieht, wenn sie nicht in mir geschieht?"]
+  eckh-warum: ["Was heißt *ohne Warum* leben?", "Das Gute um seiner selbst willen tun. Wer etwas dafür erwartet, Lohn, Himmel oder inneren Frieden, treibt mit Gott Handel. Eckharts Vergleich: Fragte man das Leben, warum es lebt, würde es sagen: Ich lebe, um zu leben. So handelt, wer in Gott gegründet ist."]
 karten2:
-  eckh-grund: ["Was ist der Seelengrund?", "Das Innerste der Seele, in dem Gott immer gegenwärtig ist. Eckhart nennt es auch Fünklein."]
-  eckh-marta: ["Warum stellt Eckhart Marta über Maria?", "Maria lauscht noch. Marta ist schon so reif, dass sie mitten in der Arbeit bei Gott ist."]
-  eckh-gottheit: ["Was unterscheidet Eckhart mit Gott und Gottheit?", "*Gott* ist, wie er den Geschöpfen begegnet. Die *Gottheit* ist das Eine jenseits aller Namen und Bilder."]
-  eckh-prozess: ["Wie ging der Prozess gegen ihn aus?", "Er starb vor dem Urteil. 1329 verurteilte Papst Johannes XXII. eine Reihe seiner Sätze."]
+  eckh-grund: ["Was ist der Seelengrund?", "Das Innerste der Seele, das tiefer liegt als Denken, Fühlen und Wollen. Hier kommt kein Bild hinein, hier wirkt nur Gott. Eckhart nennt es auch *Fünklein* oder *Bürglein*. Er sagt sogar, Gottes Grund und der Grund der Seele seien *ein* Grund. Das machte ihn verdächtig."]
+  eckh-marta: ["Warum stellt Eckhart Marta über Maria?", "In Lk 10 lobt Jesus Maria, die zuhört. Eckhart liest gegen den Strich: Maria sitzt noch im Genuss und muss erst lernen. Marta ist reifer. Sie steht mitten in den Sorgen, ohne dass die Sorgen *in* ihr stehen. Vollkommen ist, wer in der Arbeit mit Gott eins bleibt."]
+  eckh-gottheit: ["Was unterscheidet Eckhart mit Gott und Gottheit?", "*Gott* heißt er im Gegenüber zu den Geschöpfen, als Schöpfer, Vater, Herr. Die *Gottheit* ist der namenlose, einfache Grund davor, über den sich nichts sagen lässt. Darum kann Eckhart bitten, Gott möge ihn „Gottes quitt“ machen: frei von allen Vorstellungen, die ihn verstellen."]
+  eckh-prozess: ["Wie ging der Prozess gegen ihn aus?", "Er starb vor dem Urteil. 1329 verurteilte Papst Johannes XXII. eine Reihe seiner Sätze. Anstößig war vor allem, dass Eckhart die Seele so eng mit Gott verband, dass der Unterschied zwischen Schöpfer und Geschöpf zu verschwinden schien. Eckhart erklärte, er könne irren, aber kein Ketzer sein, denn dazu gehöre der Wille."]
 ---
 
 ## Leben

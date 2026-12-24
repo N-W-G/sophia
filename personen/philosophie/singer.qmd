@@ -9,8 +9,8 @@ person:
   orte: "Melbourne, Oxford, Princeton"
   epoche: moderne
   richtungen: [utilitarismus, angewandte-ethik]
-  kurz: "Gleiches Leid zählt gleich, egal wen es trifft: ob Mensch oder Tier, ob nah oder fern."
-  abstract: "Singer ist der bekannteste lebende Utilitarist. Alle Wesen, die leiden können, haben Interessen, die gleich zu berücksichtigen sind. Wer Tiere nur wegen ihrer Art benachteiligt, handelt wie ein Rassist (*Speziesismus*). Wohlhabende sind verpflichtet, Armen zu helfen. Sehr umstritten sind seine Ansichten über schwer behinderte Neugeborene."
+  kurz: "Schmerz ist für jeden schlimm, der ihn spürt. Deshalb zählt gleiches Leid gleich, ob es einen Menschen oder ein Tier trifft, einen Nachbarn oder jemanden am anderen Ende der Welt."
+  abstract: "Rassismus ist falsch, weil er die Interessen mancher Menschen wegen eines unwichtigen Merkmals geringer achtet. Singer fragt: Warum soll dann die Zugehörigkeit zu einer Art ein guter Grund sein? Ein Schwein leidet unter Schmerz ebenso wie ein Mensch. Wer ein Interesse nur deshalb übergeht, weil es einem Tier gehört, handelt für Singer *speziesistisch*. Gleiche Interessen müssen gleich zählen. Das heißt nicht, dass alle gleich behandelt werden, denn ein Schwein hat kein Interesse an einem Wahlrecht. Als Utilitarist zieht Singer daraus weitreichende Folgen. Auch Entfernung ist kein Grund, Hilfe zu verweigern. Wer ein ertrinkendes Kind aus dem Teich ziehen muss, muss auch fernen Kindern helfen, wenn es ihn wenig kostet. Am heftigsten umstritten ist sein Begriff der *Person*: Ein volles Lebensinteresse schreibt er nur Wesen zu, die sich ihrer selbst bewusst sind. Behindertenverbände und viele Philosophen werfen ihm vor, damit die gleiche Würde aller Menschen aufzugeben."
   werke:
     - titel: "Hunger, Wohlstand und Moral"
       jahr: "1972"
@@ -28,14 +28,14 @@ person:
     - {name: "Immanuel Kant", art: kritik, text: "Jeder Mensch hat Würde, unabhängig von seinen Fähigkeiten."}
     - {name: "Martha Nussbaum", art: kritik, text: "Tiere brauchen mehr als Freiheit von Leid, nämlich ein Leben nach ihrer Art."}
 karten:
-  singer-spezies: ["Was ist Speziesismus?", "Die Benachteiligung eines Wesens nur deshalb, weil es zu einer anderen Art gehört."]
-  singer-interessen: ["Was fordert das Prinzip der gleichen Interessenabwägung?", "Gleiche Interessen zählen gleich, egal wessen es sind. Nicht: Alle werden gleich behandelt."]
-  singer-teich: ["Was soll das Kind im Teich zeigen?", "Kannst du Schlimmes ohne vergleichbares Opfer verhindern, musst du es tun, auch bei Menschen in der Ferne."]
-  singer-leiden: ["Welche Eigenschaft macht ein Wesen moralisch wichtig?", "Dass es leiden und Freude empfinden kann."]
+  singer-spezies: ["Was ist Speziesismus?", "Die geringere Achtung eines Interesses nur deshalb, weil es einem Wesen anderer Art gehört. Singer bildet das Wort wie *Rassismus* und *Sexismus*. Wer Versuche an Schimpansen erlaubt, an Menschen mit gleichen geistigen Fähigkeiten aber nie, muss dafür einen Grund nennen können. „Das sind eben Menschen“ genügt ihm nicht. Gegner halten genau das für einen guten Grund."]
+  singer-interessen: ["Was fordert das Prinzip der gleichen Interessenabwägung?", "Ein Interesse zählt so viel, wie es für den Betroffenen wiegt, egal wer dieser ist. Gleiche Behandlung folgt daraus nicht. Hat ein Verletzter starke Schmerzen und ein anderer schwache, bekommt der erste mehr Schmerzmittel, damit beide gleich ernst genommen werden. Das Prinzip gilt für alle Wesen, die überhaupt Interessen haben, also auch für Tiere."]
+  singer-teich: ["Was soll das Kind im Teich zeigen?", "Dass Helfen Pflicht ist und nicht bloß nett. Für ein ertrinkendes Kind würdest du schmutzige Kleider in Kauf nehmen. Nach Singer gilt allgemein: Kannst du etwas Schlimmes verhindern, ohne etwas vergleichbar Wichtiges zu opfern, musst du es tun. Entfernung ändert daran nichts. Kritiker fragen, wo eine solche Pflicht aufhört."]
+  singer-leiden: ["Welche Eigenschaft macht ein Wesen moralisch wichtig?", "Dass es leiden und Freude empfinden kann. Singer beruft sich auf Bentham: Die Frage ist nicht, ob Tiere denken oder sprechen, sondern ob sie leiden können. Einem Stein ist es gleich, ob man ihn tritt, einer Maus nicht. Empfinden ist damit die Schwelle, ab der ein Wesen überhaupt Interessen hat."]
 karten2:
-  singer-person: ["Was versteht Singer unter einer Person?", "Ein Wesen mit Selbstbewusstsein und Wünschen für die Zukunft. Danach sind manche Tiere Personen und manche Menschen nicht."]
-  singer-kritikwuerde: ["Was ist der wichtigste Einwand gegen seinen Personenbegriff?", "Er macht das Lebensrecht von Fähigkeiten abhängig. Säuglinge und schwer behinderte Menschen verlieren so ihren Schutz."]
-  singer-altruismus: ["Was ist effektiver Altruismus?", "Die Bewegung, mit Geld und Zeit nachweisbar möglichst viel Gutes zu bewirken. Singer hat sie angeregt."]
+  singer-person: ["Was versteht Singer unter einer Person?", "Ein Wesen, das sich seiner selbst bewusst ist und Wünsche für die Zukunft hat. *Person* und *Mensch* bedeuten bei Singer also nicht dasselbe. Menschenaffen können Personen sein, Neugeborene sind es noch nicht. Der Tod nimmt einer Person mehr, weil er ihre Pläne zerstört. Dahinter steht Lockes Begriff der Person."]
+  singer-kritikwuerde: ["Was ist der wichtigste Einwand gegen seinen Personenbegriff?", "Er macht den vollen Schutz des Lebens von Fähigkeiten abhängig. Neugeborene und Menschen mit schwerer geistiger Behinderung hätten dann ein schwächeres Recht auf Leben. Wer dagegen von der Menschenwürde ausgeht, sagt: Sie kommt jedem Menschen zu und muss nicht durch Leistungen verdient werden. Singer antwortet, dieser Vorrang der eigenen Art sei gerade das, was man begründen müsste."]
+  singer-altruismus: ["Was ist effektiver Altruismus?", "Die Bewegung, die mit Geld und Zeit nachweisbar möglichst viel Gutes bewirken will. Statt nach Gefühl zu spenden, vergleicht man: Wie viele Leben rettet derselbe Betrag bei verschiedenen Organisationen? Singers Texte haben sie angeregt. Kritiker bemängeln, dass Messbares bevorzugt wird und die politischen Ursachen der Armut aus dem Blick geraten."]
 ---
 
 ## Leben

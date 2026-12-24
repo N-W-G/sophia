@@ -10,8 +10,8 @@ person:
   orte: "Freiburg, Innsbruck, München, Münster"
   epoche: moderne
   richtungen: [moderne-theologie]
-  kurz: "Jeder Mensch ist auf Gott hin offen, auch wenn er es nicht weiß. Schon diese Offenheit ist von Gnade geprägt."
-  abstract: "Rahner war Jesuit und einer der einflussreichsten katholischen Theologen des 20. Jahrhunderts. Er beginnt beim Menschen: Wer fragt und hofft, geht immer schon über alles Endliche hinaus. Dieses Woraufhin nennt er das *heilige Geheimnis*. Weil Gottes Gnade allen angeboten ist, können auch Nichtchristen gerettet werden. Er sprach von *anonymen Christen*. Am Zweiten Vatikanischen Konzil wirkte er als Berater mit."
+  kurz: "In jedem Fragen und Lieben greift der Mensch über alles Endliche hinaus. Rahner sieht darin die Offenheit für Gott, der sich jedem Menschen schon angeboten hat."
+  abstract: "Rahner beginnt beim Menschen, weil er wissen will, wie dieser Gott überhaupt vernehmen kann. Seine Beobachtung: Wir erkennen jedes einzelne Ding als begrenzt. Das geht nur, wenn wir immer schon über die Grenze hinausgreifen, so wie wir Dinge vor einem Horizont sehen. Dieses Woraufhin lässt sich selbst nicht wie ein Gegenstand fassen. Rahner nennt es das *heilige Geheimnis*, und Christen nennen es Gott. Gott bleibt aber nicht bloß der ferne Horizont. Er teilt sich selbst mit und hat diese Gnade jedem Menschen von Anfang an angeboten (*übernatürliches Existenzial*). Jeder verhält sich dazu, auch wer nie von Christus gehört hat. Wer dem Gewissen folgt und selbstlos liebt, nimmt das Angebot an. So kommt Rahner zum umstrittenen Begriff des *anonymen Christen*. In Jesus Christus ist nach ihm endgültig geworden, worauf jeder Mensch angelegt ist: dass Gott sich ganz mitteilt und ein Mensch ihn ganz annimmt."
   werke:
     - titel: "Hörer des Wortes"
       jahr: "1941"
@@ -29,14 +29,14 @@ person:
     - {name: "Hans Küng", art: kritik, text: "Der Ausdruck *anonyme Christen* vereinnahme Menschen, die das gar nicht sein wollen.", beleg: "*Christ sein*, 1974"}
     - {name: "Johann Baptist Metz", art: kritik, text: "Sein Schüler. Er vermisst die Geschichte und die Leidenden.", beleg: "*Glaube in Geschichte und Gesellschaft*, 1977"}
 karten:
-  rahner-transzendenz: ["Was meint Rahner mit der Transzendenz des Menschen?", "Beim Fragen, Lieben und Hoffen greift der Mensch immer über das Endliche hinaus, letztlich auf Gott hin."]
-  rahner-anonym: ["Was ist ein *anonymer Christ*?", "Jemand, der Gottes Gnade annimmt, indem er seinem Gewissen folgt und liebt, ohne sich Christ zu nennen."]
-  rahner-geheimnis: ["Warum nennt Rahner Gott das *heilige Geheimnis*?", "Gott ist kein Ding unter Dingen, das man erklären kann, sondern der unbegreifliche Grund von allem."]
-  rahner-mystiker: ["Was sagt Rahner über den Christen der Zukunft?", "Er werde ein *Mystiker* sein, einer, der etwas erfahren hat, oder nicht mehr sein."]
+  rahner-transzendenz: ["Was meint Rahner mit der Transzendenz des Menschen?", "Der Mensch bleibt bei nichts Endlichem stehen. Jede Antwort weckt neue Fragen, jede Liebe will mehr als den Augenblick. Um etwas als begrenzt zu erkennen, muss er schon darüber hinausgreifen. Rahner nennt das den *Vorgriff* auf das Sein im Ganzen. Sein Woraufhin ist Gott."]
+  rahner-anonym: ["Was ist ein *anonymer Christ*?", "Jemand, der Gottes Gnade annimmt, ohne davon zu wissen: Er folgt seinem Gewissen und liebt selbstlos. Weil jede Gnade für Rahner Gnade Christi ist, lebt er schon in Beziehung zu Christus. Gedacht ist der Begriff für Christen, die über das Heil der anderen nachdenken, nicht als Name, den man anderen gibt."]
+  rahner-geheimnis: ["Warum nennt Rahner Gott das *heilige Geheimnis*?", "Weil Gott nicht vorläufig unbekannt ist wie ein ungelöstes Rätsel. Er ist der Horizont, in dem wir alles andere erkennen, und deshalb selbst nie ein Gegenstand davon. Auch in der Offenbarung und in der ewigen Seligkeit bleibt er unbegreiflich. *Heilig* heißt er, weil wir ihm liebend gegenüberstehen, nicht nur denkend."]
+  rahner-mystiker: ["Was sagt Rahner über den Christen der Zukunft?", "„Der Fromme der Zukunft wird ein ‚Mystiker‘ sein, einer, der etwas ‚erfahren‘ hat, oder er wird nicht mehr sein.“ Der Glaube wird nicht länger von einer christlichen Umwelt getragen. Er braucht eine eigene Gotteserfahrung. Gemeint sind keine Visionen, sondern Erfahrungen im Alltag, etwa Treue ohne Lohn."]
 karten2:
-  rahner-existenzial: ["Was ist das *übernatürliche Existenzial*?", "Gottes Gnade ist jedem Menschen von Anfang an angeboten und prägt sein Dasein, noch bevor er sich entscheidet."]
-  rahner-konzil: ["Wo zeigt sich sein Gedanke im Konzil?", "*Lumen gentium* 16: Auch wer Gott ohne Schuld nicht kennt und nach dem Gewissen lebt, kann das Heil erlangen."]
-  rahner-trinitaet: ["Wie lautet Rahners Regel zur Trinität?", "Die *ökonomische* Trinität ist die *immanente* und umgekehrt: Gott ist so, wie er sich in der Geschichte zeigt."]
+  rahner-existenzial: ["Was ist das *übernatürliche Existenzial*?", "Gottes Angebot, sich selbst mitzuteilen, gehört zur Lage jedes Menschen, noch bevor er Ja oder Nein sagt. *Existenzial* heißt es, weil es das ganze Dasein prägt. *Übernatürlich* heißt es, weil es trotzdem Geschenk bleibt und nicht zur Natur des Menschen gehört. Eine „reine Natur“ ohne Gnade ist nur ein Gedanke."]
+  rahner-konzil: ["Wo zeigt sich sein Gedanke im Konzil?", "*Lumen gentium* 16: Auch wer Gott ohne Schuld nicht kennt und nach dem Gewissen lebt, kann das Heil erlangen. Lange hatte man gelehrt, außerhalb der Kirche gebe es kein Heil. Das passt zu Rahners Gedanken, dass Gottes Gnade jedem Menschen schon angeboten ist, auch wenn er sie nicht beim Namen kennt."]
+  rahner-trinitaet: ["Wie lautet Rahners Regel zur Trinität?", "„Die ökonomische Trinität ist die immanente Trinität und umgekehrt.“ *Ökonomisch* heißt: wie Gott sich in der Geschichte als Vater, Sohn und Geist zeigt. *Immanent* heißt: wie er in sich selbst ist. Hinter seiner Offenbarung verbirgt sich also kein anderer Gott. Er teilt wirklich sich selbst mit."]
 ---
 
 ## Leben

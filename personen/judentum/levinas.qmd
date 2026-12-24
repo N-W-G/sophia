@@ -11,8 +11,8 @@ person:
   orte: "Kaunas, Straßburg, Paris"
   epoche: moderne
   richtungen: [phaenomenologie, dialogphilosophie]
-  kurz: "Das Gesicht des anderen sagt mir: Töte mich nicht. Damit fängt Ethik an."
-  abstract: "Levinas stammte aus einer jüdischen Familie in Litauen und lebte in Frankreich. Seine Eltern und Brüder wurden im Holocaust ermordet. Er fragte, was in der Philosophie falsch läuft, dass sie so etwas nicht verhindert hat. Seine Antwort: Sie will alles begreifen und einordnen, auch den Menschen. Doch der andere ist mehr als mein Bild von ihm. Sein *Antlitz* nimmt mich in die Verantwortung, noch bevor ich mich entscheide."
+  kurz: "Der andere Mensch lässt sich nie ganz begreifen. Sein Antlitz verpflichtet mich, bevor ich mich entscheide. Darum beginnt Philosophie mit der Ethik."
+  abstract: "Levinas wirft der abendländischen Philosophie vor, alles in ein Ganzes einordnen zu wollen. Dieses Denken nennt er *Totalität*. Auch der andere Mensch wird darin zu einem Fall, den ich begreife und über den ich verfüge. In den Verbrechen, denen auch seine Familie zum Opfer fiel, sieht er, wohin das führen kann. Was sich nicht einordnen lässt, ist der andere Mensch: Er ist immer unendlich viel mehr als mein Bild von ihm. Das erfahre ich in seinem *Antlitz*. Gemeint ist nicht das Aussehen, sondern dass mich jemand schutzlos ansieht und mir damit sagt: Du wirst nicht töten. Dieser Anspruch trifft mich, bevor ich ihm zustimme. Ich bin schon verantwortlich, und zwar ohne Gegenrechnung. Deshalb ist die Ethik für Levinas die *erste Philosophie* und kommt vor der Frage, was ist. Weil es immer auch einen Dritten gibt, muss ich zwischen Ansprüchen abwägen. So entstehen Recht und Staat."
   werke:
     - titel: "Totalität und Unendlichkeit"
       jahr: "1961"
@@ -33,14 +33,14 @@ person:
     - {name: "Martin Heidegger", art: kritik, text: "Sein früheres Vorbild. Ihm geht es um das Sein, Levinas zuerst um den Mitmenschen."}
     - {name: "Friedrich Nietzsche", art: kritik, text: "Ein Ich, das sich ganz für andere hergibt, hielte er für schwach und lebensfeindlich."}
 karten:
-  lev-antlitz: ["Was meint Levinas mit dem *Antlitz*?", "Nicht Augenfarbe und Nase. Gemeint ist, dass mich ein verletzlicher Mensch ansieht und mir damit etwas abverlangt."]
-  lev-gebot: ["Was sagt das Antlitz?", "Sinngemäß: Töte mich nicht, lass mich nicht allein."]
-  lev-erste: ["Was ist für Levinas die erste Philosophie?", "Die Ethik. Die Verantwortung kommt vor der Frage, was es gibt und was ich wissen kann."]
-  lev-totalitaet: ["Was kritisiert er als *Totalität*?", "Ein Denken, das alles in ein System einordnet. Auch Menschen werden dann nur noch Fälle."]
+  lev-antlitz: ["Was meint Levinas mit dem *Antlitz*?", "Nicht Augenfarbe oder Nase. Wer die beschreibt, macht den anderen schon zum Gegenstand. *Antlitz* heißt, dass sich der andere mir von sich aus zeigt, schutzlos und doch mit einem Anspruch, und jedes Bild übersteigt, das ich von ihm habe. Darin liegt für Levinas eine Spur des Unendlichen, also Gottes."]
+  lev-gebot: ["Was sagt das Antlitz?", "„Du wirst nicht töten.“ Töten kann ich den anderen zwar, aber das Antlitz widersteht mir ohne Gewalt, durch seinen Anspruch. Positiv heißt das Gebot: Lass mich in meinem Sterben nicht allein. Es umfasst also alles, was ich dem anderen an Hilfe schulde."]
+  lev-erste: ["Was ist für Levinas die erste Philosophie?", "Die Ethik. Seit Aristoteles hieß die Lehre vom Sein „erste Philosophie“. Für Levinas geht ihr die Verantwortung voraus: Bevor ich frage, was ist und was ich wissen kann, bin ich schon von jemandem angesprochen. Ethik ist also keine Anwendung der Theorie, sondern ihr Anfang."]
+  lev-totalitaet: ["Was kritisiert er als *Totalität*?", "Ein Denken, das alles aus einem umfassenden Ganzen versteht, aus dem Sein, der Geschichte oder dem Staat. Der Einzelne zählt darin nur durch seinen Platz. Seine Andersheit verschwindet, und so lässt er sich verwalten oder opfern. Dagegen setzt Levinas das *Unendliche*, das in keinem System aufgeht."]
 karten2:
-  lev-asymmetrie: ["Was bedeutet Asymmetrie bei Levinas?", "Ich bin für den anderen verantwortlich, ohne zu fragen, ob er es auch für mich ist."]
-  lev-dritte: ["Welche Rolle spielt der Dritte?", "Es gibt nie nur einen anderen. Darum muss ich vergleichen, und es braucht Recht, Staat und Gerechtigkeit."]
-  lev-kritik: ["Was wird gegen Levinas eingewandt?", "Er überfordert. Grenzenlose Verantwortung kann Menschen ausbeutbar machen."]
+  lev-asymmetrie: ["Was bedeutet Asymmetrie bei Levinas?", "Ich bin für den anderen verantwortlich, ohne zu fragen, ob er es auch für mich ist. Seine Verantwortung ist seine Sache. Levinas widerspricht damit Buber, bei dem Ich und Du einander gegenseitig begegnen. Wer Gegenleistung zur Bedingung macht, treibt Handel, keine Ethik."]
+  lev-dritte: ["Welche Rolle spielt der Dritte?", "Neben dem einen anderen steht immer noch jemand, der mich ebenso angeht. Nun muss ich vergleichen, was sich eigentlich nicht vergleichen lässt. So entstehen Gerechtigkeit, Gesetze und Staat. Sie begrenzen meine unendliche Verantwortung, bleiben aber an ihr zu messen."]
+  lev-kritik: ["Was wird gegen Levinas eingewandt?", "Eine Verantwortung ohne Grenze überfordert und kann Menschen ausbeutbar machen. Muss sich auch das Opfer für den Täter verantwortlich fühlen? Paul Ricœur wendet ein, dass ich dem Anspruch nur antworten kann, wenn ich mich selbst achte. Levinas verweist auf den Dritten: Gerechtigkeit gilt am Ende auch mir."]
 ---
 
 ## Leben

@@ -9,8 +9,8 @@ person:
   orte: "Lumbini, Bodhgaya, Sarnath, Kushinagar"
   epoche: antike
   richtungen: [buddhismus]
-  kurz: "Leben ist mit Leid verbunden, weil wir festhalten, was vergeht. Man kann lernen, loszulassen."
-  abstract: "Siddhartha Gautama verließ der Überlieferung nach ein reiches Elternhaus, um einen Weg aus dem Leid zu suchen. Weder Luxus noch strenges Fasten halfen. Unter einem Baum kam er zur Einsicht und hieß seitdem *Buddha*, der Erwachte. Er lehrte die *Vier Edlen Wahrheiten* und den *Achtfachen Pfad*. Einen Schöpfergott braucht seine Lehre nicht. Auch ein festes Ich sucht man nach ihm vergeblich."
+  kurz: "Leid entsteht, weil wir an Vergänglichem festhalten, als könnte es bleiben. Wer das durchschaut und sich darin übt loszulassen, wird frei."
+  abstract: "Der Buddha will keine Theorie der Welt geben, sondern einen Weg aus dem Leid. Seine Beobachtung: Alles ist vergänglich, auch das Schöne. Wir aber verlangen, dass es bleibt oder anders wird. Aus diesem „Durst“ entsteht *dukkha*, das Leidvolle und Unbefriedigende des Lebens. Tiefer liegt eine Täuschung über uns selbst. Wir halten uns für ein festes Ich, das es zu sichern gilt. Prüft man genau, findet man nur wechselnde Vorgänge: Körper, Empfindungen, Wahrnehmungen, Willensregungen, Bewusstsein. Hinter ihnen steht kein bleibender Kern (*anatta*). Weil Leid eine Ursache hat, kann es auch enden. Der *Achtfache Pfad* verbindet dafür Einsicht, ethisches Verhalten und geistige Übung, zwischen Genusssucht und Selbstquälerei. Ziel ist das *Nirwana*, das Erlöschen von Gier, Hass und Verblendung. Ein Schöpfergott spielt dabei keine Rolle, und auch die Lehre selbst soll man nicht festhalten."
   werke:
     - titel: "Lehrreden (Palikanon)"
       jahr: "mündlich überliefert, ab dem 1. Jh. v. Chr. aufgeschrieben"
@@ -27,15 +27,15 @@ person:
     - {name: "Stoiker", art: aehnlich, text: "Auch sie wollen frei werden von dem, woran das Herz hängt."}
     - {name: "Friedrich Nietzsche", art: kritik, text: "Achtet den Buddhismus, sieht in ihm aber eine müde Abkehr vom Leben."}
 karten:
-  budd-wahrheiten: ["Wie lauten die Vier Edlen Wahrheiten?", "Es gibt Leid. Es hat eine Ursache: das Begehren. Es kann enden. Der Weg dahin ist der Achtfache Pfad."]
-  budd-name: ["Was bedeutet *Buddha*?", "Der Erwachte. Es ist ein Ehrentitel, kein Name."]
-  budd-mitte: ["Was ist der Mittlere Weg?", "Ein Weg zwischen Genusssucht und Selbstquälerei."]
-  budd-nichtich: ["Was besagt die Lehre vom Nicht-Ich (*anatta*)?", "Hinter Körper, Gefühlen und Gedanken steckt kein fester, bleibender Kern."]
+  budd-wahrheiten: ["Wie lauten die Vier Edlen Wahrheiten?", "1. Leben ist mit Leid (*dukkha*) verbunden, weil alles vergeht. 2. Es entsteht aus „Durst“, dem Begehren und Festhalten. 3. Es kann enden, wenn dieser Durst erlischt. 4. Dahin führt der Achtfache Pfad aus Einsicht, Verhalten und Übung. Der Aufbau gleicht dem eines Arztes: Befund, Ursache, Aussicht, Behandlung."]
+  budd-name: ["Was bedeutet *Buddha*?", "„Der Erwachte“. Es ist ein Ehrentitel, kein Name. Gemeint ist jemand, der wie aus einem Traum aufgewacht ist: Er sieht die Dinge, wie sie sind, nämlich vergänglich, leidvoll und ohne festes Selbst. Ein Gott oder ein Gesandter Gottes ist er nicht."]
+  budd-mitte: ["Was ist der Mittlere Weg?", "Der Weg zwischen Genusssucht und Selbstquälerei. Der Buddha hatte beides erlebt. Beides kreist um das eigene Ich, einmal, indem man ihm alles gibt, einmal, indem man es bekämpft. Der Mittlere Weg ist also kein lauer Kompromiss, sondern der Achtfache Pfad."]
+  budd-nichtich: ["Was besagt die Lehre vom Nicht-Ich (*anatta*)?", "Was wir „Ich“ nennen, besteht aus fünf wechselnden Gruppen: Körper, Empfindung, Wahrnehmung, Willensregungen, Bewusstsein. Ein bleibender Besitzer dahinter lässt sich nicht finden. Das heißt nicht, dass es dich nicht gibt. Du bist ein Vorgang und kein festes Ding. Wer das einsieht, muss sich weniger verteidigen."]
 karten2:
-  budd-pfeil: ["Was sagt das Gleichnis vom Giftpfeil?", "Wer getroffen ist, lässt sich behandeln und fragt nicht erst nach dem Schützen. Grübeln über letzte Fragen heilt nicht."]
-  budd-floss: ["Was sagt das Gleichnis vom Floß?", "Die Lehre bringt ans andere Ufer. Danach soll man sie nicht mit sich herumtragen."]
-  budd-karma: ["Was bedeutet Karma?", "Tat: Was man mit Absicht tut, hat Folgen für einen selbst, auch über den Tod hinaus."]
-  budd-nirwana: ["Was ist das Nirwana?", "Wörtlich *Verlöschen*: das Ende von Gier, Hass und Verblendung und damit des Kreislaufs der Geburten."]
+  budd-pfeil: ["Was sagt das Gleichnis vom Giftpfeil?", "Wer von einem Giftpfeil getroffen ist, fragt nicht erst nach Name und Herkunft des Schützen. Er stürbe, bevor er es weiß. Ebenso lässt der Buddha offen, ob die Welt ewig ist. Er hält die Antwort nicht für verboten, sondern für unnötig: Sie befreit nicht vom Leid."]
+  budd-floss: ["Was sagt das Gleichnis vom Floß?", "Mit einem Floß setzt man über den Fluss, trägt es danach aber nicht auf dem Kopf weiter. So ist auch die Lehre ein Mittel und kein Besitz. Selbst an ihr kann man haften, und dann wird sie wieder zum Hindernis."]
+  budd-karma: ["Was bedeutet Karma?", "Wörtlich „Tat“. Entscheidend ist die Absicht: Was jemand aus Gier oder Güte tut, prägt ihn und trägt Früchte, auch über den Tod hinaus. Kein Richter verhängt das, es ist ein Zusammenhang von Ursache und Folge. Mit Schicksal hat es nichts zu tun, denn jeder kann jetzt anders handeln."]
+  budd-nirwana: ["Was ist das Nirwana?", "Wörtlich „Verlöschen“. Was erlischt, sind Gier, Hass und Verblendung, und damit endet der Kreislauf der Wiedergeburten. Es ist kein Ort wie ein Himmel und auch nicht einfach das Nichts. Der Buddha beschreibt es vor allem verneinend, weil unsere Begriffe nur für Entstandenes taugen."]
 ---
 
 ## Leben

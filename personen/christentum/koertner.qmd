@@ -1,0 +1,107 @@
+---
+title: "Ulrich Körtner"
+person:
+  id: koertner
+  bekanntheit: 3
+  nachname: Körtner
+  geboren: 1957
+  lebensdaten: "geboren 1957"
+  orte: "Hameln, Bielefeld, Wien"
+  epoche: moderne
+  richtungen: [moderne-theologie, hermeneutik, verantwortungsethik]
+  kurz: "Das Evangelium sagt zuerst, was Gott für uns tut, und erst danach, was wir tun sollen. Wer daraus nur Moral macht, verfehlt es und überfordert die Menschen."
+  abstract: "Von der Kirche hört man oft, was man tun soll: das Klima schützen, Flüchtlinge aufnehmen, anständig sein. Körtner hat nichts gegen Moral. Er fürchtet aber, dass dahinter das Eigentliche verschwindet. Das Evangelium ist für ihn die Botschaft, dass Gott den Menschen annimmt, bevor dieser etwas geleistet hat. Es ist also Zuspruch und nicht Forderung. Macht man daraus vor allem Appelle, entsteht eine neue Gesetzlichkeit, und niemand kann ihr je genügen. Das hat Folgen für die Politik. *Moralisierung* nennt Körtner den Missbrauch von Moral, etwa um Gegner als schlechte Menschen hinzustellen, statt mit ihnen zu streiten. Mit Max Weber fordert er eine Ethik, die nach den Folgen fragt und Grenzen des Machbaren anerkennt. Weil Christen nicht die Welt retten müssen, können sie nüchtern handeln. Der Sozialethiker Hartmut Kreß hält dagegen: Die Rechtfertigungslehre sei in einem Staat, der keine Religion bevorzugt, kein überzeugendes Fundament für Politik."
+  werke:
+    - titel: "Der inspirierte Leser"
+      jahr: "1994"
+      inhalt: "Zur Auslegung der Bibel: Ein Text spricht erst, wenn jemand ihn liest und sich von ihm treffen lässt."
+    - titel: "Evangelische Sozialethik"
+      jahr: "1999"
+      inhalt: "Lehrbuch, mehrfach neu bearbeitet. Begründet Verantwortung aus der Rechtfertigung und wendet sie auf Politik, Medizin und Wirtschaft an."
+    - titel: "Für die Vernunft"
+      jahr: "2017"
+      inhalt: "Streitschrift gegen Moralisierung und Emotionalisierung in Politik und Kirche."
+    - titel: "Dogmatik"
+      jahr: "2018"
+      inhalt: "Gesamtdarstellung des christlichen Glaubens aus reformatorischer Sicht."
+  verwandt:
+    - {name: "Rudolf Bultmann", art: aehnlich, text: "Von ihm übernimmt er die Frage, wie ein alter Text heutige Menschen so anspricht, dass sie sich neu verstehen."}
+    - {name: "Max Weber", art: aehnlich, text: "Liefert ihm die Unterscheidung von Gesinnungs- und Verantwortungsethik."}
+    - {name: "Martin Luther", art: aehnlich, text: "Auf ihn geht die Unterscheidung von Gesetz und Evangelium zurück."}
+    - {name: "Dorothee Sölle", art: kritik, text: "Für sie ist theologisches Reden ohne politische Folgen Heuchelei. Körtner will beides klarer unterscheiden."}
+    - {name: "Hartmut Kreß", art: kritik, text: "Rechtfertigung und Endzeithoffnung seien im weltanschaulich neutralen Staat kein plausibles Fundament für Politik.", beleg: "Rezension in *zeitzeichen*, Oktober 2017"}
+karten:
+  koert-zuspruch: ["Was ist nach Körtner der Kern des Evangeliums?", "Dass Gott den Menschen allein durch den Glauben annimmt, nicht wegen seiner Leistung. Zuerst kommt also ein Zuspruch und kein Auftrag. Der Anspruch Gottes gehört dazu, muss aber davon unterschieden werden. Sonst klingt die gute Nachricht wie eine lange Liste von Pflichten, und wer daran scheitert, bleibt mit seiner Schuld allein."]
+  koert-moral: ["Was unterscheidet Moral und *Moralisierung*?", "Moral braucht jede Gesellschaft. Moralisierung ist ihr Missbrauch, etwa für politische Zwecke: Aus einer schwierigen Sachfrage wird ein Streit zwischen Guten und Bösen. Wer anders denkt, gilt dann nicht als jemand, der sich irrt, sondern als schlechter Mensch. So endet das Gespräch, das eine Demokratie braucht."]
+  koert-weber: ["Wie nutzt Körtner Max Webers Unterscheidung?", "Eine Gesinnungsethik misst ihr Handeln an der guten Absicht, eine Verantwortungsethik auch an den Folgen. Den Kirchen warf Körtner in der Flüchtlingspolitik vor, einseitig von der Gesinnung her zu reden. Der barmherzige Samariter zeigt, wie ich dem Menschen vor mir helfe. Wie ein Staat Einwanderung regelt, sagt das Gleichnis noch nicht."]
+karten2:
+  koert-gesetz: ["Was bedeutet „neue Gesetzlichkeit“ bei Körtner?", "Luther unterschied das Gesetz, das fordert, vom Evangelium, das schenkt. Wird das Evangelium zum moralischen Programm, tritt an die Stelle der alten Bußleistungen eine neue: Man muss immer mehr tun, um zu den Guten zu gehören. Der Vorwurf trifft also ausgerechnet Christen, die besonders engagiert sein wollen."]
+  koert-seinlassen: ["Was meint die „Ethik des Sein-Lassens“?", "Vor dem Tun kommt das Hören. Wer weiß, dass er die Welt nicht retten muss, kann andere sein lassen, wie sie sind, und von sich selbst ablassen. Untätigkeit ist damit nicht gemeint. Gerade wer nicht alles leisten muss, kann überlegt handeln und auch zugeben, dass er sich geirrt hat."]
+  koert-leser: ["Was ist mit dem „inspirierten Leser“ gemeint?", "Früher hieß es, der Heilige Geist habe den Verfassern der Bibel die Worte eingegeben. Körtner verlegt das Augenmerk auf das Lesen: Der Sinn liegt nicht fertig im Text, er entsteht, wenn jemand sich von ihm ansprechen lässt. Beliebig ist das nicht. Der Text setzt Grenzen und kann dem Leser widersprechen."]
+  koert-kritik: ["Was wendet Hartmut Kreß gegen Körtner ein?", "Körtner habe recht, dass gute Absichten in der Politik nicht genügen. Die Rechtfertigungslehre sei dafür aber kein plausibles Fundament, denn der Staat muss für Menschen jeden Glaubens da sein. Man kann weiter fragen, ob der Vorwurf der Moralisierung nicht selbst dazu dienen kann, unbequeme moralische Kritik abzuwehren."]
+---
+
+## Leben
+
+Körtner wurde 1957 in Hameln geboren und wuchs in einem Pfarrhaus im westfälischen Enger auf. Er studierte in Bethel, Münster und Göttingen. In seiner Habilitation untersuchte er, wie die Angst vor dem Weltende mit dem christlichen Glauben zusammenhängt. Danach war er vier Jahre lang Pfarrer in Bielefeld.
+
+Von 1992 bis 2025 lehrte er Systematische Theologie an der Universität Wien. Daneben leitete er lange ein Institut für Ethik und Recht in der Medizin. Dort ging es um konkrete Fragen: Wann darf man eine Behandlung beenden? Was schulden wir Sterbenden? In Österreich ist er durch Zeitungsartikel und Interviews bekannt.
+
+## Grundgedanken
+
+### Zuspruch vor Anspruch
+
+Stell dir vor, jemand sagt dir: „Ich mag dich.“ Und gleich danach: „Darum musst du jetzt Folgendes tun.“ Der erste Satz verliert seine Kraft. So geht es nach Körtner dem Evangelium, wenn die Kirche vor allem Forderungen stellt.
+
+Er greift dafür auf die Reformation zurück. Dort unterscheidet man *Gesetz* und *Evangelium*. Das Gesetz sagt, was wir sollen, und zeigt uns, woran wir scheitern. Das Evangelium sagt, dass Gott uns trotzdem annimmt. Beides gehört zusammen. Man darf es nur nicht verwechseln, sonst wird aus der Gnade eine neue Pflicht.
+
+### Moral ja, Moralisierung nein
+
+Politische Fragen sind oft verwickelt. Wer viele Flüchtlinge aufnehmen will und wer Grenzen für nötig hält, kann in beiden Fällen gute Gründe haben. Moralisierung macht daraus eine Prüfung der Person: Wer ist gut, wer ist böse? Dann muss man nicht mehr argumentieren.
+
+Körtner beruft sich auf [Max Weber](../philosophie/weber.qmd). Wer Politik macht, muss für die Folgen einstehen, auch für die unerwünschten. Die Kirche soll dafür nicht selbst Politik betreiben. Sie soll helfen, dass vernünftige Politik möglich wird.
+
+::: {.mehr titel="Genauer: Der Samariter und der Staat"}
+Im Gleichnis vom barmherzigen Samariter (Lk 10,25–37) hilft einer dem Verletzten, der vor ihm liegt. Er fragt nicht nach Herkunft oder Kosten. Für den Einzelnen ist das ein klares Vorbild.
+
+Ein Staat hat es dagegen mit vielen Menschen zugleich zu tun, mit Gesetzen, begrenzten Mitteln und Folgen in zehn Jahren. Körtner meint deshalb, das Gleichnis sei für Migrationspolitik keine hinreichende Anleitung.
+
+**Rückfrage:** Hinreichend vielleicht nicht. Aber darf es deshalb schweigen? Wer die Folgen abwägt, muss auch sagen, welche Folgen für *wen* zählen. Dafür kann das Gleichnis sehr wohl ein Maßstab sein.
+:::
+
+### Freiheit, die loslassen kann
+
+Aus der Rechtfertigung folgt für Körtner eine besondere Freiheit. Ich muss meinen Wert nicht durch Taten beweisen. Das entlastet und macht den Blick frei für das, was der andere wirklich braucht. Körtner spricht von einer *Ethik des Sein-Lassens*. Gerade in der Medizin ist das anschaulich: Manchmal hilft es einem Sterbenden mehr, nicht noch eine Behandlung zu beginnen.
+
+### Die Bibel lesen
+
+In der Auslegung führt Körtner [Bultmann](bultmann.qmd) weiter. Die Schöpfungsberichte zum Beispiel sind für ihn religiöse Poesie und kein Bericht über den Ablauf. Ihr Sinn zeigt sich erst, wenn jemand sie als Aussage über das eigene Leben hört: Ich bin gewollt und nicht mein eigener Schöpfer.
+
+## Hauptwerke
+
+::: {.werke}
+:::
+
+## Kritik und Wirkung
+
+- **Fundament für wen?** Der Sozialethiker Hartmut Kreß hält die Rechtfertigungslehre im weltanschaulich neutralen Staat für keine plausible Grundlage der Politik. Den Kirchen gesteht er zu, dass sie dazugelernt haben.
+- **Zu wenig politisch?** Wer von der Befreiungstheologie herkommt, fragt, ob die Trennung von Glaube und Politik nicht denen nützt, denen es gut geht. Körtner antwortet: Er trennt nicht, er unterscheidet.
+- **Wer moralisiert?** Auch der Vorwurf der Moralisierung kann ein Gespräch beenden. Dann wird er selbst zu dem, was er kritisiert.
+- **Wirkung:** Körtner ist im deutschen Sprachraum eine wichtige Stimme der evangelischen Ethik, vor allem zu Medizin und Pflege. In Österreich wurde er 2001 „Wissenschaftler des Jahres“.
+
+## Lückentext
+
+::: {.lueckentext extra="Gefühl|Gesinnung|Leistung"}
+Das Evangelium ist für Körtner zuerst [Zuspruch]{.luecke} und nicht Forderung. Wer es zum moralischen Programm macht, schafft eine neue [Gesetzlichkeit]{.luecke}. Den Missbrauch von Moral nennt er [Moralisierung]{.luecke}. Mit Max Weber fordert er, für die [Folgen]{.luecke} des Handelns einzustehen. In der Auslegung der Bibel knüpft er an Rudolf [Bultmann]{.luecke} an.
+:::
+
+## Karteikarten
+
+::: {.karteikarten quelle="_daten/karten.json" stapel="Ulrich Körtner"}
+:::
+
+## Zum Weiterlesen
+
+- **Einführung:** *Für die Vernunft. Wider Moralisierung und Emotionalisierung in Politik und Kirche*, Leipzig: Evangelische Verlagsanstalt 2017
+- **Ausgabe:** *Dogmatik. Studienausgabe*, Leipzig: Evangelische Verlagsanstalt 2020
+- **Online:** [Kein Moralapostel](https://brefmagazin.ch/artikel/kein-moralapostel/), Gespräch im Magazin *bref* (2016), und als Gegenstimme die [Rezension von Hartmut Kreß](https://zeitzeichen.net/archiv/2017_Oktober_ulrich-koertner-fuer-die-vernunft) (2017)

@@ -9,8 +9,8 @@ person:
   orte: "Thagaste, Karthago, Mailand, Hippo Regius"
   epoche: antike
   richtungen: [patristik, platonismus]
-  kurz: "Verbindet Platon mit der Bibel und prägt, was das westliche Christentum über Sünde, Gnade und Zeit denkt."
-  abstract: "Augustinus suchte lange nach der Wahrheit: bei den Manichäern, bei den Skeptikern, bei den Neuplatonikern. 386 bekehrte er sich zum Christentum und wurde später Bischof in Nordafrika. Für ihn ist der Mensch durch die Erbsünde so beschädigt, dass nur Gottes Gnade ihn retten kann. Das Böse ist kein eigenes Wesen, sondern ein Mangel an Gutem."
+  kurz: "Der Mensch ist auf Gott hin geschaffen, liebt aber das Falsche an erster Stelle. Aus eigener Kraft kann er das nicht ändern, dazu braucht er Gottes Gnade."
+  abstract: "Augustinus fragt, warum der Mensch nie zur Ruhe kommt. Seine Antwort: Er ist auf Gott hin geschaffen, sucht aber in vergänglichen Dingen, was nur Gott geben kann. Sünde ist für ihn deshalb vor allem verkehrte Liebe. Als junger Mann hatte er mit den Manichäern geglaubt, das Böse sei eine eigene Macht neben Gott. Bei den Neuplatonikern lernte er, es anders zu denken: als Mangel an Gutem, so wie Blindheit fehlendes Sehen ist. Es entsteht, wenn der freie Wille sich vom höheren Gut abwendet. Seit Adam ist dieser Wille selbst beschädigt (*Erbsünde*). Der Mensch will dann zwar noch, aber er kann sich nicht mehr von sich aus dem Guten zuwenden. Gegen Pelagius besteht Augustinus darauf, dass Gottes Gnade schon das gute Wollen schenkt. Auch die Weltgeschichte versteht er von der Liebe her: Gottesliebe und Selbstliebe begründen zwei Gemeinschaften, die bis zum Ende vermischt bleiben."
   werke:
     - titel: "Confessiones (Bekenntnisse)"
       jahr: "um 397–401"
@@ -35,16 +35,16 @@ person:
     - {name: "Pelagius", art: kritik, text: "Lehrt, der Mensch könne aus eigener Kraft gut sein. Augustinus hält dagegen, dass er ganz auf Gnade angewiesen ist."}
     - {name: "Julian von Eclanum", art: kritik, text: "Greift die Lehre von der Erbsünde an: Ein gerechter Gott strafe keine Kinder für fremde Schuld."}
 karten:
-  augustinus-herz: ["Wie beschreibt Augustinus zu Beginn der *Bekenntnisse* die Suche des Menschen?", "Unruhig ist unser Herz, bis es ruht in Gott (*Confessiones* I,1)."]
-  augustinus-boeses: ["Was ist das Böse nach Augustinus?", "Kein eigenes Wesen, sondern ein Mangel an Gutem (*privatio boni*). Damit widerspricht er den Manichäern, die ein böses Prinzip neben Gott annehmen."]
-  augustinus-erbsuende: ["Was bedeutet Erbsünde bei Augustinus?", "Seit Adams Fall sind alle Menschen in Schuld verstrickt und können sich nicht aus eigener Kraft zum Guten wenden."]
-  augustinus-kirchenvater: ["Zu welcher Epoche der Theologie gehört Augustinus?", "Zur Patristik, der Zeit der Kirchenväter. Er gilt als einer der vier großen lateinischen Kirchenväter."]
+  augustinus-herz: ["Wie beschreibt Augustinus zu Beginn der *Bekenntnisse* die Suche des Menschen?", "„Unruhig ist unser Herz, bis es ruht in dir“ (*Confessiones* I,1). Gott hat den Menschen auf sich hin geschaffen. Alles Endliche kann ihn deshalb erfreuen, aber nie ganz erfüllen. Die Unruhe ist also kein Fehler, sie zeigt, wohin er gehört."]
+  augustinus-boeses: ["Was ist das Böse nach Augustinus?", "Ein Mangel an Gutem (*privatio boni*), kein eigenes Wesen. Alles, was ist, hat Gott geschaffen und ist insoweit gut. Böse ist, dass etwas fehlt, was da sein sollte, wie bei Blindheit das Sehen. Damit widerspricht er den Manichäern, die ein ewiges böses Prinzip neben Gott annehmen. Eingebildet ist das Böse deshalb nicht."]
+  augustinus-erbsuende: ["Was bedeutet Erbsünde bei Augustinus?", "Durch Adams Fall ist die ganze Menschheit in Schuld geraten, und jeder kommt mit einem verkehrten Willen zur Welt. Der Mensch sündigt also nicht nur gelegentlich. Er kann von sich aus gar nicht mehr aufhören, sich selbst über Gott zu stellen. Nur die Gnade befreit ihn."]
+  augustinus-kirchenvater: ["Zu welcher Epoche der Theologie gehört Augustinus?", "Zur Patristik, der Zeit der Kirchenväter. Damals klärte die Kirche mit Begriffen der griechischen Philosophie, was sie glaubt. Augustinus gilt als einer der vier großen lateinischen Kirchenväter. Seine Lehre von Gnade und Sünde prägte das Mittelalter und später auch Luther, der selbst Augustinermönch war."]
 karten2:
-  augustinus-pelagius: ["Worum ging der Streit mit Pelagius?", "Pelagius: Der Mensch kann aus eigener Kraft das Gute tun. Augustinus: Ohne Gottes Gnade kann er es nicht."]
-  augustinus-staaten: ["Was unterscheidet *civitas Dei* und *civitas terrena*?", "Die Gottesliebe bis zur Selbstverachtung begründet die eine, die Selbstliebe bis zur Gottesverachtung die andere. Beide sind in der Geschichte vermischt; der Gottesstaat ist nicht einfach die Kirche."]
-  augustinus-zeit: ["Was ist Zeit nach Buch XI der *Bekenntnisse*?", "Eine Ausdehnung des Geistes: Vergangenes ist als Erinnerung gegenwärtig, Gegenwärtiges als Anschauen, Zukünftiges als Erwartung."]
-  augustinus-ideen: ["Wie verändert Augustinus Platons Ideenlehre?", "Die Ideen bestehen nicht für sich, sondern sind Gedanken im Geist Gottes. Nach ihnen hat Gott die Welt geschaffen."]
-  augustinus-wille: ["Woher kommt das böse Handeln, wenn Gott gut ist?", "Aus dem Missbrauch des freien Willens: Der Mensch wendet sich vom höheren Gut ab und einem niedrigeren zu (*De libero arbitrio*)."]
+  augustinus-pelagius: ["Worum ging der Streit mit Pelagius?", "Ob der Mensch das Gute aus eigener Kraft wollen und tun kann. Pelagius: Ja, sonst wären Gottes Gebote sinnlos; Gnade hilft dabei durch Gesetz, Vergebung und Vorbild. Augustinus: Nein, Gott muss dem Willen zuvorkommen und ihn von innen heilen. Auch der Glaube ist schon ein Geschenk."]
+  augustinus-staaten: ["Was unterscheidet *civitas Dei* und *civitas terrena*?", "Die *civitas Dei* lebt aus der Gottesliebe bis zur Selbstverachtung, die *civitas terrena* aus der Selbstliebe bis zur Gottesverachtung. Gemeint sind zwei Arten zu lieben, nicht zwei Institutionen. In der Geschichte sind beide vermischt, auch in der Kirche. Erst das Gericht trennt sie."]
+  augustinus-zeit: ["Was ist Zeit nach Buch XI der *Bekenntnisse*?", "Eine Ausdehnung des Geistes (*distentio animi*). Vergangenes *ist* nicht mehr, Zukünftiges noch nicht. Messen können wir Zeit nur, weil der Geist Vergangenes erinnert, Gegenwärtiges anschaut und Zukünftiges erwartet. Streng genommen gibt es also eine Gegenwart von Vergangenem, von Gegenwärtigem und von Zukünftigem."]
+  augustinus-ideen: ["Wie verändert Augustinus Platons Ideenlehre?", "Bei Platon bestehen die Ideen für sich. Bei Augustinus sind sie Gedanken im Geist Gottes, nach denen er die Welt geschaffen hat. So bleibt nichts Ewiges neben Gott, und die Dinge sind trotzdem vernünftig geordnet."]
+  augustinus-wille: ["Woher kommt das böse Handeln, wenn Gott gut ist?", "Aus dem freien Willen des Geschöpfs. Der Wille ist gut, denn ohne ihn könnte niemand recht leben. Böse wird er, wenn er sich vom höheren Gut abwendet und ein niedrigeres vorzieht (*De libero arbitrio*). Eine weitere Ursache dafür gibt es nach Augustinus nicht."]
 ---
 
 ## Leben
@@ -71,7 +71,7 @@ Augustinus erklärt die Unruhe mit einem Bild aus der antiken Physik. Jeder Kör
 
 ### Woher kommt das Böse?
 
-Als Manichäer hatte Augustinus geglaubt, Gut und Böse seien zwei gleich starke Mächte. Als Christ kann er das nicht mehr sagen, denn Gott hat alles geschaffen, und zwar gut. Woher kommt dann das Böse? Seine Antwort: Es ist kein Ding, sondern ein Mangel an Gutem (*privatio boni*), so wie Blindheit das Fehlen des Sehens ist.
+Als Manichäer hatte Augustinus geglaubt, Gut und Böse seien zwei gleich ewige Mächte, die miteinander kämpfen. Als Christ kann er das nicht mehr sagen, denn Gott hat alles geschaffen, und zwar gut. Woher kommt dann das Böse? Seine Antwort: Es ist kein Ding, sondern ein Mangel an Gutem (*privatio boni*), so wie Blindheit das Fehlen des Sehens ist.
 
 Das *moralische* Übel entsteht, wenn der freie Wille sich vom höheren Gut zum niederen wendet. Verantwortlich ist also der Mensch und nicht Gott. Das ist eine klassische Antwort auf die *Theodizeefrage*, warum ein guter und allmächtiger Gott das Übel zulässt.
 

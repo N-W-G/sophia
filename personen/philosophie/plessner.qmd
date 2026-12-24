@@ -10,8 +10,8 @@ person:
   orte: "Wiesbaden, Köln, Groningen, Göttingen"
   epoche: moderne
   richtungen: [philosophische-anthropologie]
-  kurz: "Das Tier lebt aus seiner Mitte, der Mensch kann neben sich stehen und sich selbst zusehen."
-  abstract: "Plessner beschreibt Pflanze, Tier und Mensch danach, wie sie sich zu ihrer Umwelt verhalten. Der Mensch lebt *exzentrisch*: Er ist ein Leib und hat zugleich einen Körper, zu dem er Abstand nimmt. Deshalb ist er nie ganz bei sich zu Hause und muss sein Leben erst führen. Lachen und Weinen zeigen, wo diese Haltung zusammenbricht."
+  kurz: "Ein Tier lebt einfach aus seiner Mitte heraus. Der Mensch weiß außerdem, dass er das tut. Dieser Abstand zu sich selbst macht ihn frei und nimmt ihm zugleich die feste Heimat."
+  abstract: "Seit Descartes zerfällt der Mensch in zwei Teile: einen Körper, den die Naturwissenschaft untersucht, und einen Geist, um den sich die Philosophie kümmert. Plessner will ihn wieder als Ganzes verstehen. Er fragt deshalb nicht, was im Menschen steckt, sondern wie ein Lebewesen zu seiner Grenze und seiner Umwelt steht. Die Pflanze ist offen in ihre Umgebung eingefügt. Das Tier hat eine Mitte, von der aus es wahrnimmt und handelt. Der Mensch hat diese Mitte ebenfalls, kann aber neben sie treten und sich selbst zusehen. Plessner nennt das *exzentrische Positionalität*. Du kennst es, wenn du beim Reden plötzlich deine eigene Stimme hörst. Weil der Mensch nie einfach mit sich eins ist, muss er sein Leben führen und sich eine Welt aus Regeln, Werkzeugen und Rollen schaffen. Kultur kommt also nicht zur Natur hinzu, sie gehört zu ihr. Wo diese Haltung zerbricht, lachen oder weinen wir. Gefragt wird, ob seine Stufen nicht doch den Menschen über das Tier stellen, obwohl er nur Unterschiede beschreiben will."
   werke:
     - titel: "Die Stufen des Organischen und der Mensch"
       jahr: "1928"
@@ -27,13 +27,13 @@ person:
     - {name: "Jean-Paul Sartre", art: aehnlich, text: "Auch bei ihm ist der Mensch nie einfach das, was er ist."}
     - {name: "René Descartes", art: kritik, text: "Trennt Geist und Körper. Plessner beschreibt *ein* Lebewesen mit zwei Blickrichtungen auf sich."}
 karten:
-  pless-exzentrisch: ["Was ist *exzentrische Positionalität*?", "Der Mensch lebt nicht nur aus seiner Mitte, er kann sich auch von außen betrachten."]
-  pless-leib: ["Was ist der Unterschied zwischen Leib sein und Körper haben?", "Leib *sein*: Ich spüre mich von innen. Körper *haben*: Ich benutze und betrachte ihn wie ein Ding."]
-  pless-stufen: ["Wie unterscheiden sich Pflanze, Tier und Mensch?", "Pflanze: offen, ohne Mitte. Tier: lebt aus einer Mitte. Mensch: weiß auch noch, dass er aus ihr lebt."]
+  pless-exzentrisch: ["Was ist *exzentrische Positionalität*?", "Die Stellung des Menschen zu sich selbst: Er lebt aus seiner Mitte und steht zugleich außerhalb von ihr. Beim Vortrag redest du und beobachtest dich dabei, wie du redest. Deshalb kannst du dich schämen, verstellen und planen. Der Preis ist, dass du nie einfach mit dir eins bist. *Exzentrisch* heißt hier nicht „verschroben“, sondern „außerhalb der Mitte“."]
+  pless-leib: ["Was ist der Unterschied zwischen Leib sein und Körper haben?", "Leib *bin* ich: Ich spüre Hunger und Müdigkeit von innen, ohne darüber nachzudenken. Körper *habe* ich: Ich kann ihn wiegen, trainieren und im Spiegel prüfen wie ein Ding. Beides ist dasselbe Lebewesen, nur verschieden erfahren. Der Mensch muss ständig zwischen beidem vermitteln, etwa wenn die Hand beim Schreiben plötzlich nicht mehr gehorcht."]
+  pless-stufen: ["Wie unterscheiden sich Pflanze, Tier und Mensch?", "Daran, wie sie zu ihrer Umwelt stehen. Die Pflanze ist offen in ihre Umgebung eingegliedert und hat kein Zentrum. Das Tier hat eine Mitte, aus der es merkt und handelt, aber es weiß nichts von ihr. Der Mensch weiß zusätzlich um diese Mitte und kann Abstand zu ihr nehmen. Jede Stufe enthält die vorige."]
 karten2:
-  pless-gesetze: ["Welche drei anthropologischen Grundgesetze nennt Plessner?", "Natürliche Künstlichkeit, vermittelte Unmittelbarkeit und utopischer Standort."]
-  pless-kuenstlich: ["Was bedeutet *natürliche Künstlichkeit*?", "Es gehört zur Natur des Menschen, sich Künstliches zu schaffen: Kleidung, Werkzeug, Regeln."]
-  pless-lachen: ["Was geschieht beim Lachen und Weinen?", "Wir finden keine passende Antwort mehr. Der Körper übernimmt und antwortet für uns."]
+  pless-gesetze: ["Welche drei anthropologischen Grundgesetze nennt Plessner?", "Erstens *natürliche Künstlichkeit*: Der Mensch braucht von Natur aus Kultur. Zweitens *vermittelte Unmittelbarkeit*: Selbst was er direkt erlebt, erreicht ihn über Sprache, Körper und Wissen. Drittens *utopischer Standort*: Er findet nirgends endgültig Halt, deshalb sucht er etwa in der Religion nach einem festen Grund. Alle drei folgen aus dem Abstand zu sich selbst."]
+  pless-kuenstlich: ["Was bedeutet *natürliche Künstlichkeit*?", "Dass Künstliches zur Natur des Menschen gehört. Ein Tier lebt einfach, ein Mensch muss sein Leben erst führen und braucht dafür Kleidung, Werkzeug, Sitten und Regeln. Darum ist die Suche nach einem „natürlichen“ Menschen ohne Kultur vergeblich. Anders als bei Gehlen gleicht Kultur keinen Mangel aus, sie folgt aus der Stellung des Menschen zu sich selbst."]
+  pless-lachen: ["Was geschieht beim Lachen und Weinen?", "Wir geraten in eine Lage, auf die es keine passende Antwort gibt. Ein Witz ist zu mehrdeutig, ein Schmerz zu groß. Dann verlieren wir die Beherrschung und überlassen dem Körper die Antwort. Gerade darin zeigt sich der Mensch: Nur wer Abstand zu seinem Körper hat, kann ihn auf diese Weise verlieren."]
 ---
 
 ## Leben

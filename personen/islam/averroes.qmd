@@ -10,8 +10,8 @@ person:
   orte: "Córdoba, Sevilla, Marrakesch"
   epoche: mittelalter
   richtungen: [aristotelismus, islamische-philosophie]
-  kurz: "Vernunft und Offenbarung können sich nicht widersprechen, denn beide sagen die Wahrheit."
-  abstract: "Averroes heißt eigentlich Ibn Ruschd. Er war Richter, Arzt und Philosoph im muslimischen Spanien. Er erklärte fast alle Schriften des Aristoteles so gründlich, dass man ihn in Europa einfach *den Kommentator* nannte. Philosophie ist für ihn nicht nur erlaubt, sondern für dafür Begabte geboten: Der Koran selbst fordert zum Nachdenken auf. Widerspricht ein Vers dem, was bewiesen ist, muss man ihn bildlich verstehen."
+  kurz: "Was bewiesen ist und was offenbart ist, kann sich nicht widersprechen, denn es gibt nur eine Wahrheit. Wo es so scheint, muss man die Schrift bildlich verstehen."
+  abstract: "Darf ein Muslim die Philosophie der heidnischen Griechen studieren? Averroes (Ibn Ruschd) beantwortet das als Richter mit einem Rechtsgutachten: Wer dazu fähig ist, *muss* es sogar. Der Koran fordert auf, über die Schöpfung nachzudenken, und am gründlichsten geschieht das durch strenge Beweise. Offenbarung und Vernunft sprechen über dieselbe Wirklichkeit, darum kann die eine Wahrheit der anderen nicht widersprechen. Scheint ein Vers gegen einen Beweis zu stehen, ist er bildlich gemeint und muss ausgelegt werden. Solche Deutungen gehören aber nicht vor alle. Menschen gelangen auf verschiedenen Wegen zur selben Wahrheit: die einen durch Beweise, andere durch Streitgespräche, die meisten durch anschauliche Rede. Gegen al-Ghazali verteidigt er, dass Dinge wirkliche Ursachen haben, denn ohne sie gäbe es kein Wissen. Seine Kommentare zu Aristoteles prägten das lateinische Mittelalter. Heftig umstritten war dort seine Lehre, alle Menschen dächten mit *einem* gemeinsamen Intellekt."
   werke:
     - titel: "Die entscheidende Abhandlung"
       jahr: "um 1179"
@@ -28,14 +28,14 @@ person:
     - {name: "Platon", art: aehnlich, text: "Über dessen *Staat* schrieb er einen Kommentar, auch zur Rolle der Frauen."}
     - {name: "al-Ghazali", art: kritik, text: "Die Philosophen beweisen weniger, als sie behaupten, und widersprechen in drei Punkten dem Islam.", beleg: "*Die Inkohärenz der Philosophen*, 1095"}
 karten:
-  aver-wer: ["Wer war Averroes?", "Ibn Ruschd, Richter, Arzt und Philosoph aus Córdoba. In Europa hieß er „der Kommentator“, weil er Aristoteles erklärte."]
-  aver-wahrheit: ["Wie verhalten sich Philosophie und Koran bei Averroes?", "Wahrheit kann Wahrheit nicht widersprechen. Passt ein Vers nicht zu einem Beweis, ist er bildlich gemeint."]
-  aver-pflicht: ["Darf man als Muslim Philosophie treiben?", "Wer dafür begabt ist, *soll* es sogar. Der Koran fordert auf, über die Welt nachzudenken."]
+  aver-wer: ["Wer war Averroes?", "Ibn Ruschd, Richter, Arzt und Philosoph aus Córdoba im 12. Jahrhundert. In Europa hieß er „der Kommentator“, weil er Aristoteles Schritt für Schritt erklärte. Als Richter prüfte er auch, ob Muslime Philosophie treiben dürfen. Sein Ergebnis: Wer dazu fähig ist, ist durch den Koran sogar dazu verpflichtet."]
+  aver-wahrheit: ["Wie verhalten sich Philosophie und Koran bei Averroes?", "„Wahrheit widerspricht der Wahrheit nicht.“ Koran und Beweis handeln von derselben Wirklichkeit. Stößt ein Vers mit etwas streng Bewiesenem zusammen, hat er neben dem wörtlichen einen tieferen Sinn, den man nach den Regeln der arabischen Sprache suchen muss. Die Vernunft entscheidet also mit, wie die Schrift zu lesen ist."]
+  aver-pflicht: ["Darf man als Muslim Philosophie treiben?", "Wer dafür begabt ist, *soll* es sogar. Averroes prüft das wie eine Rechtsfrage: Der Koran fordert, über die Schöpfung nachzudenken. Am besten gelingt das mit Beweisen, und die lernt man aus der Logik der Griechen. Woher das Werkzeug stammt, spielt keine Rolle, solange es taugt."]
 karten2:
-  aver-wege: ["Welche drei Wege zur Wahrheit unterscheidet er?", "Beweis (für Philosophen), Streitgespräch (für Theologen) und anschauliche Rede (für alle)."]
-  aver-intellekt: ["Was lehrt Averroes über den Intellekt?", "Alle Menschen denken mit einem gemeinsamen Geist. Thomas hält dagegen: Dann denke nicht mehr *ich*."]
-  aver-frauen: ["Was sagt er über Frauen?", "Sie haben dieselbe Natur wie Männer und könnten Philosophinnen und Herrscherinnen sein. Dass man sie davon abhält, macht die Städte arm."]
-  aver-doppelt: ["Lehrte Averroes eine *doppelte Wahrheit*?", "Nein. Das unterstellte man später seinen Anhängern in Paris. Er selbst kennt nur eine Wahrheit."]
+  aver-wege: ["Welche drei Wege zur Wahrheit unterscheidet er?", "Beweis (Philosophen), Streitgespräch auf Grundlage anerkannter Meinungen (Theologen) und anschauliche, überredende Rede (alle). Das Ziel ist dasselbe, nur die Fähigkeit ist verschieden. Der Koran spricht nach Averroes alle drei Gruppen an. Darum soll man bildliche Deutungen nicht vor Menschen ausbreiten, die sie nicht nachvollziehen können."]
+  aver-intellekt: ["Was lehrt Averroes über den Intellekt?", "Verstehen zwei Menschen denselben Satz, verstehen sie *dasselbe*. Averroes folgert, dass der aufnehmende Intellekt für alle Menschen nur einer ist. Dem Einzelnen gehören bloß die Vorstellungsbilder, an denen dieser Geist denkt. Thomas hält dagegen: Dann denkt nicht mehr *dieser* Mensch, und persönliche Verantwortung und Unsterblichkeit entfallen."]
+  aver-frauen: ["Was sagt er über Frauen?", "Sie haben dieselbe Natur wie Männer und könnten Philosophinnen und Herrscherinnen sein. Dass man sie nur Kinder aufziehen lässt, macht die Städte arm. Averroes schreibt das in seinem Kommentar zu Platons *Politeia*. Er begründet es also nicht mit Mitleid, sondern damit, dass Fähigkeiten verschwendet werden."]
+  aver-doppelt: ["Lehrte Averroes eine *doppelte Wahrheit*?", "Nein. Er lehrt das Gegenteil: Es gibt nur eine Wahrheit, aber verschiedene Wege zu ihr. Dass etwas philosophisch wahr und zugleich im Glauben falsch sein könne, warf man im 13. Jahrhundert Pariser Gelehrten vor, die sich auf ihn stützten. Ob es dort jemand so vertrat, ist umstritten."]
 ---
 
 ## Leben
