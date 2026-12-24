@@ -32,7 +32,7 @@ karten:
   rahner-transzendenz: ["Was meint Rahner mit der Transzendenz des Menschen?", "Der Mensch bleibt bei nichts Endlichem stehen. Jede Antwort weckt neue Fragen, jede Liebe will mehr als den Augenblick. Um etwas als begrenzt zu erkennen, muss er schon darüber hinausgreifen. Rahner nennt das den *Vorgriff* auf das Sein im Ganzen. Sein Woraufhin ist Gott."]
   rahner-anonym: ["Was ist ein *anonymer Christ*?", "Jemand, der Gottes Gnade annimmt, ohne davon zu wissen: Er folgt seinem Gewissen und liebt selbstlos. Weil jede Gnade für Rahner Gnade Christi ist, lebt er schon in Beziehung zu Christus. Gedacht ist der Begriff für Christen, die über das Heil der anderen nachdenken, nicht als Name, den man anderen gibt."]
   rahner-geheimnis: ["Warum nennt Rahner Gott das *heilige Geheimnis*?", "Weil Gott nicht vorläufig unbekannt ist wie ein ungelöstes Rätsel. Er ist der Horizont, in dem wir alles andere erkennen, und deshalb selbst nie ein Gegenstand davon. Auch in der Offenbarung und in der ewigen Seligkeit bleibt er unbegreiflich. *Heilig* heißt er, weil wir ihm liebend gegenüberstehen, nicht nur denkend."]
-  rahner-mystiker: ["Was sagt Rahner über den Christen der Zukunft?", "„Der Fromme der Zukunft wird ein ‚Mystiker‘ sein, einer, der etwas ‚erfahren‘ hat, oder er wird nicht mehr sein.“ Der Glaube wird nicht länger von einer christlichen Umwelt getragen. Er braucht eine eigene Gotteserfahrung. Gemeint sind keine Visionen, sondern Erfahrungen im Alltag, etwa Treue ohne Lohn."]
+  rahner-mystiker: ["Was sagt Rahner über den Christen der Zukunft?", "„Der Fromme von morgen wird ein ‚Mystiker‘ sein, einer, der etwas ‚erfahren‘ hat, oder er wird nicht mehr sein.“ Der Glaube wird nicht länger von einer christlichen Umwelt getragen. Er braucht eine eigene Gotteserfahrung. Gemeint sind keine Visionen, sondern Erfahrungen im Alltag, etwa Treue ohne Lohn."]
 karten2:
   rahner-existenzial: ["Was ist das *übernatürliche Existenzial*?", "Gottes Angebot, sich selbst mitzuteilen, gehört zur Lage jedes Menschen, noch bevor er Ja oder Nein sagt. *Existenzial* heißt es, weil es das ganze Dasein prägt. *Übernatürlich* heißt es, weil es trotzdem Geschenk bleibt und nicht zur Natur des Menschen gehört. Eine „reine Natur“ ohne Gnade ist nur ein Gedanke."]
   rahner-konzil: ["Wo zeigt sich sein Gedanke im Konzil?", "*Lumen gentium* 16: Auch wer Gott ohne Schuld nicht kennt und nach dem Gewissen lebt, kann das Heil erlangen. Lange hatte man gelehrt, außerhalb der Kirche gebe es kein Heil. Das passt zu Rahners Gedanken, dass Gottes Gnade jedem Menschen schon angeboten ist, auch wenn er sie nicht beim Namen kennt."]
@@ -69,7 +69,7 @@ Wenn Gottes Angebot jedem gilt, hat das eine weite Folge. Die Bibel sagt, Gott w
 
 ### Mystik im Alltag
 
-> Der Fromme der Zukunft wird ein „Mystiker“ sein, einer, der etwas „erfahren“ hat, oder er wird nicht mehr sein.
+> Der Fromme von morgen wird ein „Mystiker“ sein, einer, der etwas „erfahren“ hat, oder er wird nicht mehr sein.
 >
 > *Frömmigkeit heute und morgen* (1966)
 
@@ -89,7 +89,7 @@ Früher wurde man in den Glauben hineingeboren, Dorf und Familie trugen ihn mit.
 ## Lückentext
 
 ::: {.lueckentext extra="Dominikaner|Protestant|Beweis"}
-Rahner gehörte dem Orden der [Jesuiten]{.luecke} an. Er beriet das Zweite [Vatikanische]{.luecke} Konzil. Gott nennt er das heilige [Geheimnis]{.luecke}. Wer liebt und dem Gewissen folgt, kann ein [anonymer]{.luecke} Christ sein. Der Fromme der Zukunft wird ein [Mystiker]{.luecke} sein.
+Rahner gehörte dem Orden der [Jesuiten]{.luecke} an. Er beriet das Zweite [Vatikanische]{.luecke} Konzil. Gott nennt er das heilige [Geheimnis]{.luecke}. Wer liebt und dem Gewissen folgt, kann ein [anonymer]{.luecke} Christ sein. Der Fromme von morgen wird ein [Mystiker]{.luecke} sein.
 :::
 
 ## Karteikarten

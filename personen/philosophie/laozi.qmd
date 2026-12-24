@@ -28,7 +28,7 @@ karten:
   lao-wasser: ["Wofür steht das Wasser?", "Es nützt allen, streitet nicht und sammelt sich an den niedrigen Orten, die andere meiden. Nichts ist weicher, und doch höhlt es das Harte aus (Kapitel 8 und 78). Es zeigt, dass Nachgiebigkeit eine Kraft ist und dass Größe keinen Vorrang beanspruchen muss."]
 karten2:
   lao-leere: ["Was zeigt das Beispiel vom Gefäß?", "Der Ton macht das Gefäß, brauchbar ist es aber durch die Leere darin. Ebenso dienen beim Rad die Nabe und beim Haus die Fenster und Türen (Kapitel 11). Wir achten nur auf das Vorhandene. Laozi zeigt: Was fehlt, Pausen, Stille, freier Raum, macht das Vorhandene erst nützlich."]
-  lao-herrscher: ["Welcher Herrscher ist nach Laozi der beste?", "Der, von dem man kaum merkt, dass er da ist. Danach kommt der geliebte, dann der gefürchtete, zuletzt der verachtete. Ist das Werk getan, sagen die Leute: „Wir sind von selber so“ (Kapitel 17). Gute Führung schafft also Raum, statt sich zu zeigen. Viele Verbote machen das Volk nur ärmer (Kapitel 57)."]
+  lao-herrscher: ["Welcher Herrscher ist nach Laozi der beste?", "Der, von dem man kaum merkt, dass er da ist. Danach kommt der geliebte, dann der gefürchtete, zuletzt der verachtete. Ist das Werk getan, sagen die Leute, es sei von selbst so gekommen (Kapitel 17). Gute Führung schafft also Raum, statt sich zu zeigen. Viele Verbote machen das Volk nur ärmer (Kapitel 57)."]
   lao-person: ["Hat Laozi gelebt?", "Ungewiss, viele Forscher halten ihn für eine Legende. „Laozi“ heißt nur „Alter Meister“. Das Buch ist wohl über längere Zeit aus Sprüchen gewachsen, die ältesten gefundenen Teile stammen aus der Zeit um 300 v. Chr. Am Inhalt ändert das wenig, wohl aber daran, ob man eine einheitliche Lehre erwarten darf."]
 ---
 

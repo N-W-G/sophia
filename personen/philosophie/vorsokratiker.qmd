@@ -27,79 +27,178 @@ person:
     - {name: "Sokrates", art: kritik, text: "Wendet sich von der Natur ab und fragt stattdessen, wie man leben soll."}
     - {name: "Aristoteles", art: kritik, text: "Seine wichtigste Quelle über sie. Er meint, sie hätten nur einen Teil der Ursachen gesehen, vor allem den Stoff."}
 karten:
-  vorsok-frage: ["Was unterscheidet die Vorsokratiker vom Mythos?", "Sie erklären die Welt aus einem Grund, der überall gleich wirkt, und nicht aus dem Willen von Göttern. Ein solcher Satz lässt sich prüfen: Anaximander widerspricht seinem Vorgänger Thales mit einem Argument. Einem Mythos widerspricht man nicht, man erzählt einen anderen. Ganz ohne Götter denken sie trotzdem nicht. Für Thales ist „alles voll von Göttern“."]
+  vorsok-frage: ["Was unterscheidet die Vorsokratiker vom Mythos?", "Sie erklären die Welt aus einem Grund, der überall gleich wirkt, und nicht aus dem Willen von Göttern. Ein solcher Satz lässt sich prüfen: Schon Anaximander ersetzt die Lehre seines Vorgängers Thales durch eine andere und hat Gründe dafür. Einem Mythos widerspricht man nicht, man erzählt einen anderen. Ganz ohne Götter denken sie trotzdem nicht. Für Thales ist „alles voll von Göttern“."]
   vorsok-arche: ["Was bedeutet *Archē*?", "Anfang und Prinzip zugleich. Gemeint ist, woraus alles entstanden ist, und auch, was es jetzt noch trägt und bestimmt. Hinter der Frage steckt eine kühne Vermutung: Die vielen verschiedenen Dinge haben einen gemeinsamen Grund. Danach sucht die Physik mit ihren Grundbausteinen bis heute."]
-  vorsok-milesier: ["Welchen Urgrund nennen Thales, Anaximander und Anaximenes?", "Thales nennt das Wasser, wohl weil alles Lebendige Feuchtigkeit braucht. Anaximander wendet ein, dass ein bestimmter Stoff nicht auch sein Gegenteil hervorbringen kann, und nennt das Unbegrenzte (*Apeiron*). Anaximenes nimmt die Luft und erklärt den Wandel: Verdünnt wird sie zu Feuer, verdichtet zu Wind, Wasser und Erde."]
+  vorsok-milesier: ["Welchen Urgrund nennen Thales, Anaximander und Anaximenes?", "Thales nennt das Wasser, wohl weil alles Lebendige Feuchtigkeit braucht. Anaximander nennt das Unbegrenzte (*Apeiron*), vermutlich weil ein bestimmter Stoff nicht auch sein Gegenteil hervorbringen könnte. Anaximenes nimmt die Luft und erklärt den Wandel: Verdünnt wird sie zu Feuer, verdichtet zu Wind, Wasser und Erde."]
   vorsok-heraklit: ["Wofür steht Heraklit?", "Für den Wandel und die Einheit der Gegensätze. Ein Fluss bleibt derselbe Fluss, gerade weil immer neues Wasser strömt. Ein Bogen hält, weil Holz und Sehne gegeneinander ziehen. Spannung zerstört die Dinge also nicht, sie macht sie erst aus. Dahinter wirkt eine gemeinsame Ordnung, der *Logos*, den die meisten nicht bemerken."]
   vorsok-parmenides: ["Was behauptet Parmenides?", "Nur das Sein ist, denn Nichtsein lässt sich weder denken noch aussprechen. Entstehen hieße aber, dass etwas aus Nichtsein kommt. Also gibt es kein Entstehen, Vergehen oder Verändern, auch wenn die Sinne es uns vorspielen. Hier vertraut jemand einem Argument mehr als seinen Augen. Alle Späteren mussten erklären, wie Wandel trotzdem möglich ist."]
   vorsok-demokrit: ["Was lehrt Demokrit?", "Wirklich sind nur Atome und leerer Raum. Atome sind unteilbar, ewig und unterscheiden sich in Form, Lage und Anordnung. Wandel heißt, dass sie sich neu verbinden. Süß und bitter, warm und kalt gibt es nur für uns. So bleibt mit Parmenides das Kleinste unverändert, und mit Heraklit ist die Welt doch in Bewegung."]
+  vorsok-pythagoras: ["Was weiß man über Pythagoras?", "Er kam von Samos nach Kroton in Süditalien und gründete dort eine Gemeinschaft mit strengen Lebensregeln. Recht sicher lehrte er, dass die Seele nach dem Tod in ein anderes Lebewesen wandert. Geschrieben hat er nichts. Dass Zahlen die Welt ordnen, ist vor allem von seinen Nachfolgern überliefert. Den nach ihm benannten Satz kannte man in Babylon schon viel früher."]
 karten2:
   vorsok-empedokles: ["Wie verbindet Empedokles Heraklit und Parmenides?", "Vier Elemente, nämlich Erde, Wasser, Luft und Feuer, entstehen und vergehen nicht. Darin behält Parmenides recht. Zwei Kräfte, Liebe und Streit, mischen und trennen sie. So gibt es Wandel, wie Heraklit ihn sieht. Empedokles vergleicht das mit Malern, die aus wenigen Farben Bäume, Tiere und Menschen entstehen lassen."]
   vorsok-zenon: ["Was soll Zenons Achilles zeigen?", "Dass Bewegung in Widersprüche führt. Achilles muss immer erst dorthin, wo die Schildkröte eben noch war. Inzwischen ist sie ein Stück weiter, und so geht es ohne Ende. Zenon verteidigt damit Parmenides. Dass Achilles gewinnt, weiß jeder, die Frage ist nur, warum. Heute sagt man: Unendlich viele Teilstrecken können eine endliche Summe haben."]
-  vorsok-xenophanes: ["Was kritisiert Xenophanes an den Göttern Homers?", "Dass Menschen sich Götter nach ihrem eigenen Bild machen. Bei Homer stehlen und betrügen sie wie Menschen. Könnten Rinder malen, sähen ihre Götter aus wie Rinder. Xenophanes schließt daraus nicht, dass es keinen Gott gibt. Er nimmt einen einzigen an, der den Menschen weder an Gestalt noch an Denken gleicht. Feuerbach geht später weiter."]
+  vorsok-xenophanes: ["Was kritisiert Xenophanes an den Göttern Homers?", "Dass Menschen sich Götter nach ihrem eigenen Bild machen. Bei Homer stehlen und betrügen sie wie Menschen. Könnten Rinder malen, sähen ihre Götter aus wie Rinder. Xenophanes schließt daraus nicht, dass es keinen Gott gibt. Er spricht von einem größten Gott, der den Menschen weder an Gestalt noch an Denken gleicht. Ob er damit nur *einen* Gott meint, ist umstritten. Feuerbach geht später weiter."]
   vorsok-fliessen: ["Hat Heraklit „Alles fließt“ gesagt?", "Wörtlich ist der Satz bei ihm nicht überliefert, er ist eine spätere Zusammenfassung. Echt ist das Bild vom Fluss: Wer in denselben Fluss steigt, dem strömt immer anderes Wasser zu. Der Unterschied ist wichtig. Die Kurzformel sagt nur, dass alles vergeht. Das Bild sagt auch, dass etwas im Wechsel dasselbe bleibt."]
   vorsok-anaxagoras: ["Was ist der *Nous* bei Anaxagoras?", "Der Geist, der die ursprüngliche Mischung aller Stoffe in einen Wirbel versetzt und so ordnet. Er selbst ist mit nichts vermischt, sonst könnte er nicht über alles herrschen. Im *Phaidon* ist Sokrates zuerst begeistert und dann enttäuscht: Anaxagoras erkläre am Ende doch alles mit Luft und Wasser und nicht damit, wofür es gut ist."]
+  vorsok-quellen: ["Woher kennen wir die Vorsokratiker, und warum ist das ein Problem?", "Kein Buch von ihnen ist vollständig erhalten. Wir haben nur Zitate und Berichte späterer Autoren. Aristoteles etwa stellt sie als Vorläufer seiner eigenen Lehre dar und sieht deshalb vor allem, was dazu passt. Lebensgeschichten wie der Sprung des Empedokles in den Ätna sind oft erfunden. Man muss also immer fragen, wer etwas berichtet und wozu."]
 ---
 
 ## Wer sie waren
 
-„Vorsokratiker“ ist ein Name aus der Neuzeit. Die Gruppe war keine Schule. Sie lebten über zwei Jahrhunderte verteilt an den Rändern der griechischen Welt, vor allem an der Küste der heutigen Türkei und in Süditalien. Manche waren sogar jünger als Sokrates oder etwa gleich alt.
+„Vorsokratiker“ ist ein Name aus der Neuzeit. Eine gemeinsame Schule waren sie nicht. Sie lebten über zwei Jahrhunderte verteilt an den Rändern der griechischen Welt, vor allem an der Küste der heutigen Türkei und in Süditalien. Demokrit war sogar jünger als Sokrates. Verbunden sind sie durch ihre Fragen und dadurch, dass die Späteren auf die Früheren antworten.
 
 | Wer, wann (v. Chr.), wo | Kerngedanke |
 |---|---|
-| **Thales**, um 624–546, Milet | Alles kommt aus dem Wasser. |
-| **Anaximander**, um 610–546, Milet | Ursprung ist das Unbegrenzte (*Apeiron*). |
-| **Anaximenes**, 6. Jh., Milet | Alles ist verdichtete oder verdünnte Luft. |
-| **Pythagoras**, um 570–500, Kroton | Zahlen ordnen die Welt. Die Seele wandert. |
-| **Xenophanes**, um 570–475, Kolophon, Elea | Menschen machen sich Götter nach ihrem Bild. |
-| **Heraklit**, um 500, Ephesos | Wandel und Einheit der Gegensätze |
-| **Parmenides**, um 500, Elea | Nur das Sein ist. Wandel ist Schein. |
-| **Empedokles**, um 495–435, Akragas | vier Elemente, Liebe und Streit |
-| **Anaxagoras**, um 500–428, Klazomenai, Athen | Der Geist (*Nous*) ordnet alles. |
-| **Demokrit**, um 460–370, Abdera | Atome und leerer Raum |
+| [**Thales**](#thales), um 624–546, Milet | Alles kommt aus dem Wasser. |
+| [**Anaximander**](#anaximander), um 610–546, Milet | Ursprung ist das Unbegrenzte (*Apeiron*). |
+| [**Anaximenes**](#anaximenes), 6. Jh., Milet | Alles ist verdichtete oder verdünnte Luft. |
+| [**Pythagoras**](#pythagoras), um 570–490, Samos, Kroton | Die Seele wandert. Zahlen ordnen die Welt. |
+| [**Xenophanes**](#xenophanes), um 570–475, Kolophon | Menschen machen sich Götter nach ihrem Bild. |
+| [**Heraklit**](#heraklit), um 500, Ephesos | Wandel und Einheit der Gegensätze |
+| [**Parmenides**](#parmenides), geboren um 515, Elea | Nur das Sein ist. Wandel ist Schein. |
+| [**Zenon**](#zenon), geboren um 490, Elea | Bewegung führt in Widersprüche. |
+| [**Anaxagoras**](#anaxagoras), um 500–428, Klazomenai, Athen | Der Geist (*Nous*) ordnet alles. |
+| [**Empedokles**](#empedokles), um 495–435, Akragas | vier Elemente, Liebe und Streit |
+| [**Leukipp und Demokrit**](#demokrit), 5. Jh. bis um 370, Abdera | Atome und leerer Raum |
 
-Die Jahreszahlen sind Schätzungen.
+Die Jahreszahlen sind Schätzungen. Auch die Lebensgeschichten sind unsicher, denn viele wurden erst Jahrhunderte später aufgeschrieben und manche aus den Lehren herausgesponnen. Deshalb steht bei jedem dabei, was als Legende gilt.
+
+## Vom Mythos zum Logos
+
+Warum bebt die Erde? Der Mythos antwortet: Poseidon ist zornig. Thales soll geantwortet haben: Die Erde schwimmt auf Wasser und schwankt manchmal. Die Antwort ist falsch, aber sie ist von neuer Art. Man kann sie prüfen, und man kann eine bessere vorschlagen. Genau das tat schon sein Nachfolger Anaximander.
+
+::: {.mehr titel="Vorsicht bei dieser Formel"}
+„Vom Mythos zum Logos“ klingt nach einem plötzlichen Schritt. Parmenides lässt aber noch eine Göttin sprechen, Pythagoras gründete eine religiöse Gemeinschaft, und Thales soll gesagt haben, alles sei voll von Göttern. Neu ist nicht, dass Götter fehlen. Neu ist, dass man Gründe nennt.
+:::
+
+## Die ersten drei aus Milet
+
+Milet war eine reiche Handelsstadt an der Küste Kleinasiens. Dort trafen griechische Vorstellungen auf Wissen aus Ägypten und Babylon.
+
+### Thales {#thales}
+
+Thales galt in der Antike als einer der Sieben Weisen, bekannt für politischen Rat und praktische Klugheit. Eine Schrift von ihm ist nicht erhalten, vielleicht gab es nie eine. Schon Aristoteles kannte seine Lehre nur vom Hörensagen.
+
+Alles kommt aus dem Wasser, soll Thales gelehrt haben. Aristoteles vermutet als Grund, dass Nahrung und Samen feucht sind. Wichtiger als die Antwort ist die Frage dahinter: Gibt es etwas Gemeinsames, aus dem alles besteht? Leblos war dieser Stoff für Thales wohl nicht. Dem Magneten schrieb er eine Seele zu, weil er Eisen bewegt.
 
 ::: {.mehr titel="Geschichten und was daran stimmt"}
-Thales soll beim Betrachten der Sterne in einen Brunnen gefallen sein, und eine Magd lachte ihn aus. Platon erzählt das im *Theaitetos* (174a) als Bild für den weltfremden Philosophen. Aristoteles erzählt das Gegenstück: Thales sah eine gute Olivenernte voraus, mietete rechtzeitig alle Ölpressen und wurde reich (*Politik* I, 11). Ob eines davon geschehen ist, weiß niemand. Zusammen zeigen sie, wie früh man sich fragte, wozu Philosophie gut ist.
+**Der Brunnen:** Beim Betrachten der Sterne soll Thales in einen Brunnen gefallen sein, und eine Magd lachte ihn aus. Platon erzählt das im *Theaitetos* (174a) als Bild für den weltfremden Philosophen.
+
+**Die Ölpressen:** Aristoteles erzählt das Gegenstück. Thales sah eine gute Olivenernte voraus, mietete rechtzeitig alle Ölpressen und wurde reich (*Politik* I, 11). Ob eines davon geschehen ist, weiß niemand.
+
+**Die Sonnenfinsternis:** Nach Herodot sagte er eine Finsternis voraus, vermutlich die von 585 v. Chr. Genau berechnen konnte man so etwas damals nicht. Viele Forscher zweifeln deshalb an der Geschichte.
 :::
 
-## Grundgedanken
+### Anaximander {#anaximander}
 
-### Vom Mythos zum Logos
+Anaximander war etwas jünger als Thales und gilt als sein Schüler. Er schrieb eines der ersten griechischen Bücher in Prosa. Erhalten ist daraus kaum mehr als ein Satz. Er soll auch die erste Weltkarte der Griechen gezeichnet haben.
 
-Warum bebt die Erde? Der Mythos antwortet: Poseidon ist zornig. Thales soll geantwortet haben: Die Erde schwimmt auf Wasser und schwankt manchmal. Die Antwort ist falsch, aber sie ist von neuer Art. Man kann sie prüfen, und man kann ihr widersprechen. Genau das tat schon sein Nachfolger Anaximander.
+Sein Ursprung ist kein bekannter Stoff, sondern das *Apeiron*, das Unbegrenzte. Der Grund ist vermutlich dieser: Wäre alles aus Wasser, wie könnte dann das Gegenteil entstehen, das Feuer? In dem erhaltenen Satz zahlen die Dinge einander Buße für ihr Unrecht, nach der Ordnung der Zeit. Gemeint ist wohl, dass kein Gegensatz auf Dauer siegt: Auf den Sommer folgt der Winter.
 
-::: {.mehr titel="Genauer"}
-Anaximander fragte: Wenn die Erde auf Wasser ruht, worauf ruht das Wasser? Er ließ die Erde frei schweben, weil sie überall gleich weit vom Rand entfernt sei und keinen Grund habe, sich zu einer Seite zu bewegen. Auch sein Urgrund ist kein bestimmter Stoff. Wäre alles Wasser, wie könnte dann das Gegenteil entstehen, das Feuer?
+::: {.mehr titel="Genauer: die schwebende Erde und die Fische"}
+Bei Thales liegt die Erde auf dem Wasser. Aristoteles fragte später, worauf dann das Wasser ruhe. Bei Anaximander stellt sich diese Frage nicht. Seine Erde schwebt frei, weil sie überall gleich weit vom Rand entfernt ist und keinen Grund hat, sich zu einer Seite zu bewegen. Hier trägt allein ein Argument die Erde.
 
-**Vorsicht bei „vom Mythos zum Logos“:** Die Formel klingt nach einem plötzlichen Schritt. Parmenides lässt noch eine Göttin sprechen, Pythagoras gründete eine religiöse Gemeinschaft, und Thales soll gesagt haben, alles sei voll von Göttern.
+Auch über die Herkunft des Menschen dachte er nach. Ein Säugling braucht lange Pflege und hätte am Anfang allein nicht überlebt. Also müssen die ersten Menschen in fischähnlichen Wesen herangewachsen sein. Eine Evolutionslehre wie bei Darwin ist das nicht, aber ein Schluss aus einer Beobachtung.
 :::
 
-### Fließt alles, oder steht alles still?
+### Anaximenes {#anaximenes}
 
-**Heraklit** sieht überall Wandel. In denselben Fluss steigen wir, und doch strömt immer anderes Wasser heran (B 12). Gegensätze gehören zusammen: Der Weg hinauf und der Weg hinab sind derselbe (B 60). Der Wechsel ist aber kein Durcheinander. In ihm herrscht ein Gesetz, der *Logos*.
+Über das Leben des Anaximenes ist fast nichts bekannt. Er war der Jüngste der drei und wohl ein Schüler Anaximanders.
 
-**Parmenides** widerspricht. Was ist, das ist. Was nicht ist, kann man nicht einmal denken. Würde etwas entstehen, käme es aus dem Nichts, und das gibt es nicht. Also gibt es kein Entstehen und keine Veränderung. Die Sinne zeigen uns etwas anderes, aber die Sinne täuschen.
+Er kehrt zu einem bestimmten Stoff zurück, zur Luft. Das wirkt wie ein Rückschritt, bringt aber etwas Neues: Anaximenes erklärt, *wie* aus einem Stoff viele werden. Verdünnt wird Luft zu Feuer, verdichtet zu Wind, Wolken, Wasser, Erde und Stein. Unterschiede der Art werden so zu Unterschieden der Menge. Du kannst sein Beispiel ausprobieren: Hauche mit offenem Mund auf deine Hand, dann ist der Atem warm. Blase mit gespitzten Lippen, dann ist er kühl. Seine Deutung war allerdings falsch, denn Verdichten macht Luft in Wirklichkeit wärmer.
+
+## Zwei Wanderer nach Westen
+
+### Pythagoras {#pythagoras}
+
+Pythagoras stammte von der Insel Samos und zog mit etwa vierzig Jahren nach Kroton in Süditalien. Dort gründete er eine Gemeinschaft mit strengen Regeln, etwa für das Essen. Geschrieben hat er nichts. Die ausführlichen Lebensbeschreibungen entstanden rund 800 Jahre nach ihm und machen aus ihm fast einen Wundertäter.
+
+Recht sicher ist, dass er die Seelenwanderung lehrte: Die Seele stirbt nicht, sie kommt in einem anderen Lebewesen wieder. Darüber spottete schon Xenophanes. Pythagoras habe jemanden gebeten, einen Hund nicht zu schlagen, weil er an der Stimme einen Freund erkenne (B 7). Aus der Lehre folgt aber etwas Ernstes: Mensch und Tier sind verwandt, und es kommt darauf an, wie man lebt.
+
+::: {.mehr titel="Genauer: Zahlen und der berühmte Satz"}
+Der Satz über das rechtwinklige Dreieck war in Babylon über tausend Jahre früher bekannt. Dass Pythagoras ihn bewiesen hat, ist unwahrscheinlich.
+
+Dass Zahlen die Welt ordnen, ist vor allem von seinen Nachfolgern überliefert, etwa von Philolaos. Ihr bestes Beispiel war die Musik: Halbiert man eine Saite, klingt sie eine Oktave höher. Was schön klingt, folgt also einfachen Zahlenverhältnissen. Der Gedanke beeindruckte Platon und wirkt bis in die heutige Physik.
+:::
+
+### Xenophanes {#xenophanes}
+
+Xenophanes verließ als junger Mann seine Heimat Kolophon in Kleinasien. Danach zog er nach eigener Auskunft 67 Jahre als Dichter durch die griechische Welt (B 8). Wer so viel reist, sieht, dass jedes Volk andere Götter hat.
+
+Die Äthiopier stellen sich ihre Götter schwarz vor, die Thraker blauäugig und rothaarig (B 16). Könnten Rinder malen, sähen ihre Götter aus wie Rinder (B 15). Dagegen setzt Xenophanes einen Gott, der den Menschen weder an Gestalt noch an Denken gleicht und alles allein durch seinen Geist bewegt. Oft nennt man ihn deshalb den ersten griechischen Monotheisten. Umstritten ist das, weil er im wichtigsten Bruchstück dazu auch von „Göttern“ in der Mehrzahl spricht (B 23).
+
+::: {.mehr titel="Genauer: Was können wir wissen?"}
+Xenophanes wendet den Zweifel auch auf sich selbst an. Die volle Wahrheit über die Götter kennt niemand. Selbst wer sie zufällig ausspräche, wüsste es nicht, denn wir haben nur Meinungen (B 34). Aufgeben muss man deshalb nicht: Wer sucht, findet mit der Zeit Besseres (B 18). [Karl Popper](popper.qmd) sah darin einen Vorläufer seiner eigenen Lehre.
+:::
+
+## Fließt alles, oder steht alles still?
+
+### Heraklit {#heraklit}
+
+Heraklit kam aus Ephesos, wahrscheinlich aus einer vornehmen Familie. Er schrieb ein einziges Buch und soll es im Tempel der Artemis hinterlegt haben. Über hundert kurze, oft rätselhafte Sätze sind daraus erhalten. Schon die Antike nannte ihn „den Dunklen“. Viele Geschichten über seinen Hochmut und seinen Tod sind wohl aus diesen Sätzen erfunden.
+
+In denselben Fluss steigen wir, und doch strömt immer anderes Wasser heran (B 12). Gegensätze gehören zusammen: Der Weg hinauf und der Weg hinab sind derselbe (B 60). Der Wechsel ist aber kein Durcheinander. In ihm herrscht ein Gesetz, der *Logos*. Er ist allen gemeinsam, doch die meisten leben, als hätten sie eine eigene Einsicht (B 2). Als Bild für diese Ordnung wählt Heraklit das Feuer, das sich ständig verändert und dabei nach festem Maß brennt (B 30).
+
+### Parmenides {#parmenides}
+
+Parmenides lebte in Elea in Süditalien und soll seiner Stadt Gesetze gegeben haben. Seine Lehre schrieb er als Gedicht. Darin fährt ein junger Mann mit einem Wagen zu einer Göttin, die ihm die Wahrheit zeigt. Auf die Offenbarung folgt dann aber ein strenges Argument, und die Göttin fordert ihn auf, es selbst zu prüfen (B 7).
+
+Was ist, das ist. Was nicht ist, kann man nicht einmal denken. Würde etwas entstehen, käme es aus dem Nichts, und das gibt es nicht. Also gibt es kein Entstehen und keine Veränderung. Die Sinne zeigen uns etwas anderes, aber die Sinne täuschen.
+
+::: {.mehr titel="Warum das wichtig ist"}
+Hier trennen sich *Denken* und *Wahrnehmen* mit aller Schärfe. Parmenides folgt dem Denken auch dann, wenn der Augenschein dagegenspricht. Im Rückblick kann man darin eine Vorform des neuzeitlichen [Rationalismus](../../denkrichtungen/erkenntnistheorie.qmd#rationalismus) sehen.
+
+Rätselhaft bleibt der zweite Teil des Gedichts. Dort beschreibt die Göttin doch noch die Welt der Erscheinungen, und zwar kenntnisreich: Der Mond leuchtet mit fremdem Licht (B 14). Wozu diese Naturlehre, wenn sie nur Meinung ist? Darüber streitet die Forschung bis heute.
+:::
+
+### Zenon {#zenon}
+
+Zenon aus Elea war der Schüler des Parmenides. Mit dem [Stoiker](stoiker.qmd) Zenon, der zweihundert Jahre später lebte, hat er nur den Namen gemeinsam. Er soll sich an einer Verschwörung gegen einen Tyrannen beteiligt haben. Was daran stimmt, lässt sich nicht mehr klären.
+
+Alle fanden die Lehre seines Lehrers verrückt. Zenon verteidigt sie, indem er den Spieß umdreht: Wer annimmt, dass es Bewegung gibt, gerät in noch größere Schwierigkeiten. Ein fliegender Pfeil zum Beispiel ist in jedem einzelnen Augenblick an genau einem Ort. Dort ruht er also. Wann bewegt er sich dann? Einen Gegner aus dessen eigenen Annahmen zu widerlegen, wurde ein wichtiges Werkzeug der Philosophie.
 
 ::: {.mehr titel="Genauer: Achilles und die Schildkröte"}
-Zenon verteidigt seinen Lehrer Parmenides mit einem Rätsel. Achilles gibt der Schildkröte einen Vorsprung. Bis er dort ist, wo sie war, ist sie ein Stück weiter. Bis er dieses Stück gelaufen ist, wieder ein kleines. Er müsste unendlich viele Strecken zurücklegen und holt sie scheinbar nie ein. Natürlich überholt er sie. Aber *warum* der Gedankengang falsch ist, war lange unklar. Die Mathematik zeigt heute, dass unendlich viele immer kleinere Strecken zusammen eine endliche Länge ergeben können. Ob das Zenons Frage ganz erledigt, wird weiter diskutiert.
-
-**Warum der Streit wichtig ist:** Hier trennen sich zum ersten Mal *Denken* und *Wahrnehmen*. Parmenides folgt dem Denken auch dann, wenn der Augenschein dagegenspricht. Im Rückblick kann man darin eine Vorform des neuzeitlichen [Rationalismus](../../denkrichtungen/erkenntnistheorie.qmd#rationalismus) sehen.
+Achilles gibt der Schildkröte einen Vorsprung. Bis er dort ist, wo sie war, ist sie ein Stück weiter. Bis er dieses Stück gelaufen ist, wieder ein kleines. Er müsste unendlich viele Strecken zurücklegen und holt sie scheinbar nie ein. Natürlich überholt er sie. Aber *warum* der Gedankengang falsch ist, war lange unklar. Die Mathematik zeigt heute, dass unendlich viele immer kleinere Strecken zusammen eine endliche Länge ergeben können. Ob das Zenons Frage ganz erledigt, wird weiter diskutiert.
 :::
 
-### Atome und leerer Raum
+## Die Vermittler
 
-**Demokrit** und sein Lehrer Leukipp suchen einen Mittelweg. Es gibt etwas, das sich nie verändert, wie Parmenides es will: winzige, unteilbare Teilchen (*atomos* heißt unteilbar). Sie bewegen sich im leeren Raum, stoßen zusammen und bilden Dinge. So gibt es auch Wandel, wie Heraklit es will.
+Nach Parmenides stand fest: Aus nichts wird nichts. Trotzdem sieht jeder, dass sich die Welt verändert. Die drei folgenden Lehren lösen das auf ähnliche Weise. Die Bestandteile bleiben immer gleich, nur ihre Mischung wechselt.
+
+### Anaxagoras {#anaxagoras}
+
+Anaxagoras aus Klazomenai in Kleinasien brachte die Naturforschung nach Athen und gehörte zum Kreis des Politikers Perikles. Er lehrte, die Sonne sei kein Gott, sondern ein glühender Stein. Dafür klagte man ihn wegen Gottlosigkeit an, vielleicht auch, um Perikles zu treffen. Er verließ die Stadt und starb in Lampsakos. Jahrzehnte später traf ein ähnlicher Vorwurf [Sokrates](sokrates.qmd).
+
+Für Anaxagoras steckt in allem etwas von allem. Sonst könnte aus Brot nicht Fleisch, Blut und Knochen werden. Am Anfang war alles ununterscheidbar vermischt. Dann brachte der Geist, der *Nous*, die Mischung in einen Wirbel, und die Dinge sonderten sich voneinander ab. Er erkannte auch, wie Finsternisse entstehen: Ein Himmelskörper verdeckt den anderen oder wirft seinen Schatten auf ihn.
+
+### Empedokles {#empedokles}
+
+Empedokles aus Akragas, dem heutigen Agrigent auf Sizilien, war Dichter, Politiker und Arzt in einem. Er stand auf der Seite des Volkes und soll die Königswürde abgelehnt haben. In seinen Versen tritt er zugleich wie ein Gott auf, dem die Menschen folgen, um geheilt zu werden (B 112). Dass er in den Krater des Ätna sprang, ist eine Legende.
+
+Erde, Wasser, Luft und Feuer nennt er die vier „Wurzeln“ aller Dinge. Sie entstehen und vergehen nicht. Zwei Kräfte bewegen sie: Die Liebe verbindet, der Streit trennt. Mal überwiegt die eine, mal die andere, in einem endlosen Kreislauf. Die vier Elemente bestimmten die Naturlehre über zweitausend Jahre lang.
+
+::: {.mehr titel="Genauer: Zufall und Seelenwanderung"}
+Zuerst, so Empedokles, wuchsen einzelne Glieder, die sich zufällig verbanden, etwa Rinder mit Menschenköpfen (B 61). Was nicht lebensfähig war, ging unter. Das erinnert an die natürliche Auslese. Es fehlt aber der Gedanke, dass sich Arten über viele Generationen allmählich verändern.
+
+Wie Pythagoras glaubte er an die Seelenwanderung und lehnte deshalb Tieropfer ab. Früher ordnete man Naturlehre und Religion zwei getrennten Gedichten zu. Ein in Straßburg entdeckter Papyrus mit neuen Versen hat die Frage wieder geöffnet, ob beides zusammengehört.
+:::
+
+### Leukipp und Demokrit {#demokrit}
+
+Leukipp gilt als Begründer der Atomlehre, ist aber kaum zu fassen. Epikur soll sogar bestritten haben, dass es ihn gab. Ausgebaut hat die Lehre sein Schüler Demokrit aus Abdera in Nordgriechenland. Er schrieb Dutzende Bücher über Natur, Mathematik, Musik und das gute Leben, keines ist vollständig erhalten. Er selbst sagt, er wolle lieber eine einzige Ursache finden als König der Perser werden (B 118). Später nannte man ihn den „lachenden Philosophen“.
+
+Es gibt etwas, das sich nie verändert, wie Parmenides es will: winzige, unteilbare Teilchen (*atomos* heißt unteilbar). Sie bewegen sich im leeren Raum, stoßen zusammen und bilden Dinge. So gibt es auch Wandel, wie Heraklit ihn sieht. Einen Geist, der alles lenkt, braucht diese Welt nicht.
 
 > Scheinbar ist Farbe, scheinbar Süßigkeit, scheinbar Bitterkeit: wirklich nur Atome und Leeres.
 >
 > Demokrit, B 125, übersetzt von Hermann Diels
 
-::: {.mehr titel="Genauer"}
+::: {.mehr titel="Genauer: Atome, Sinne und gute Laune"}
 Demokrit kam durch Nachdenken auf seine Atome, nicht durch Versuche. Mit den Atomen der heutigen Physik haben sie wenig mehr als den Namen gemeinsam. Unsere Atome sind teilbar.
 
-Demokrit sah auch die Schwierigkeit. In einem anderen Bruchstück derselben Überlieferung antworten die Sinne dem Verstand: Von uns nimmst du deine Beweise und willst uns damit niederwerfen? Dein Sieg ist dein Fall. Wer den Sinnen gar nicht traut, dem fehlt der Ausgangspunkt. Diese Frage nehmen später [Descartes](descartes.qmd) und [Locke](locke.qmd) wieder auf.
+Demokrit sah auch die Schwierigkeit. In demselben Bruchstück antworten die Sinne dem Verstand: Von uns nimmst du deine Beweise und willst uns damit niederwerfen? Dein Sieg ist dein Fall. Wer den Sinnen gar nicht traut, dem fehlt der Ausgangspunkt. Diese Frage nehmen später [Descartes](descartes.qmd) und [Locke](locke.qmd) wieder auf.
+
+Auch über das Leben dachte er nach. Ziel ist die Wohlgemutheit (*euthymia*), eine heitere Ruhe. Man erreicht sie durch Maß und nicht durch Besitz. [Epikur](epikur.qmd) führt später beides weiter, die Atome und die Seelenruhe.
 :::
 
 ## Hauptwerke
